@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-11-26T18:01:01+00:00",
- "count": 172,
+ "generated_at": "2026-11-29T17:14:56+00:00",
+ "count": 173,
  "publications": [
+  {
+   "publication_id": 28234785,
+   "slug": "umrah-statistics-q2-2026",
+   "title_ar": "إحصاءات العمرة للربع الثاني 2026",
+   "title_en": "Umrah Statistics Q2 2026",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات السياحة والحج والعمرة",
+    "إحصاءات العمرة",
+    "الإحصاءات المكانية والموارد"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-11-29",
+   "published_at_utc": "2026-11-29T05:42:00Z",
+   "reference_period": "2026-Q2",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Umrah Statistics Q2 2026 AR.pdf",
+     "size_bytes": 197898,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Umrah+Statistics+Q2+2026+AR.pdf/ed1ed79a-52af-c4b5-6280-b795a8ec602d",
+     "version": "version=1.0&t=1795926864247",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Umrah Statistics Q2 2026-AR.xlsx",
+     "size_bytes": 479122,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Umrah+Statistics+Q2+2026-AR.xlsx/915151bd-debc-f8fd-b205-7788d2f460c0",
+     "version": "version=1.0&t=1795926901194",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28173775,
    "slug": "non-oil-international-trade-in-goods-for-saudi-arabia-in-october-2026",
