@@ -65,7 +65,7 @@ Reference implementation: `gastat/verdict.py` (`check_claim(claim)`), with 14 te
 - `change_prev` / `change_yoy`: for indices and quantities the change is in **percent** of the earlier value; for rates, shares and weights it is the difference in **percentage points**.
 - `direction`: `up` and `down` require a change larger than the tolerance; `flat` requires it to be within the tolerance.
 - Units are shown in `unit_text` (`%`, `نقطة`, `ريال`...). Series with `unit_ok: false` have a unit that the source does not settle; numeric claims on them return `insufficient_data` (direction claims still work).
-- Values in the series files keep 7 significant digits. The exact value is in the Parquet or CSV table and in the Excel cell named by `cells`.
+- Values in the series files keep 7 significant digits. The exact value is in the Parquet table (`data/<domain>/<dataset_id>.parquet`) and in the Excel cell named by `cellref`.
 - Some tables hold fractions of 1 (for example the Business Confidence monthly rates). The series files already show them in percent; the stored table keeps the original with `unit = fraction`.
 
 ## 5. What to keep with each verdict

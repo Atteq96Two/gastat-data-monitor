@@ -118,6 +118,15 @@ BASIS = {("monthly", 1): "عن الشهر السابق", ("monthly", 12): "عن 
          ("quarterly", 1): "عن الربع السابق", ("quarterly", 4): "عن الربع نفسه من العام السابق"}
 
 
+def published_vs_computed(rid, points, published, lag):
+    """The change shown is computed from the plotted values, so it always agrees with the chart. GASTAT's published figure must agree up to its own rounding."""
+    a, b = points[-1][1], points[-1 - lag][1]
+    computed = sig((a / b - 1) * 100)
+    if abs(computed - published) > 0.06:
+        raise AssertionError(f"{rid}: computed change {computed:.3f} differs from the published {published} by more than rounding")
+    return computed
+
+
 def basis_of(spec, ch):
     """The comparison an arrow stands for, in words. Computed changes name their lag; a published change must say its basis in the spec."""
     if ch.get("basis_ar"):
@@ -155,8 +164,8 @@ def fill_headline(spec, rep):
     else:
         cs = to_series(select(ch["series"]))
         assert cs["points"][-1][0] == last_p, "published change is for another period"
-        cv = cs["points"][-1][1]
-        change = dict(value=cv, unit="%", kind="pct", ref=None)
+        cv = published_vs_computed(rid, hs["points"], cs["points"][-1][1], ch["lag"])
+        change = dict(value=cv, unit="%", kind="pct", ref=hs["points"][-1 - ch["lag"]][0])
     pr = h.get("press_release_value")
     if pr is not None and abs(round(last_v, 1) - pr) > 0.051:
         raise AssertionError(f"{rid}: headline {last_v:.3f} does not match the GASTAT press release ({pr})")
@@ -168,7 +177,7 @@ def fill_headline(spec, rep):
     for a in h.get("also") or []:
         cs2 = to_series(select(a["series"]))
         assert cs2["points"][-1][0] == last_p, "published change is for another period"
-        v2 = cs2["points"][-1][1]
+        v2 = published_vs_computed(rid, hs["points"], cs2["points"][-1][1], a["lag"])
         if a.get("press_release_change") is not None and abs(round(v2, 1) - a["press_release_change"]) > 0.051:
             raise AssertionError(f"{rid}: {a['basis_ar']} change {v2:.3f} does not match the GASTAT press release ({a['press_release_change']})")
         also.append(dict(value=v2, unit="%", kind="pct", basis=a["basis_ar"]))

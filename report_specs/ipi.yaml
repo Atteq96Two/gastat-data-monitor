@@ -1,3 +1,4 @@
+schema: 2
 id: ipi
 name_ar: الرقم القياسي للإنتاج الصناعي
 group: growth
@@ -10,19 +11,50 @@ headline:
   change: {mode: pp}
   press_release_value: -10.9    # GASTAT press release, September 2026 (year on year)
 level1:
-  title_ar: الرقم القياسي العام، شهرياً
-  unit_ar: "نقطة"
+  kind: line
+  title_ar: الرقم القياسي العام للإنتاج الصناعي
+  unit_ar: "الرقم القياسي (2021 = 100)"
+  why_ar: "هل ينتج القطاع الصناعي أكثر أم أقل؟ الخط هو الرقم العام شهرياً منذ 2023؛ يقيس حجم الإنتاج لا قيمته."
+  explain: [ipi_def]
   series:
     - {label_ar: الرقم القياسي العام, dataset: industrial-production-index-1_3, name: "^الرقم القياسي العام \\| الرقم القياسي", measure: index, period_type: month}
 level2:
-  title_ar: النفطي وغير النفطي
-  kind: line
-  unit_ar: "نقطة"
-  series:
-    - {label_ar: الأنشطة النفطية, dataset: industrial-production-index-1_3, name: "^الأنشطة النفطية \\|", measure: index, period_type: month}
-    - {label_ar: الأنشطة غير النفطية, dataset: industrial-production-index-1_3, name: "^الأنشطة غير النفطية \\|", measure: index, period_type: month}
+  - kind: line
+    title_ar: الأنشطة الرئيسة
+    unit_ar: "الرقم القياسي (2021 = 100)"
+    why_ar: "من يحرّك الإنتاج الصناعي؟ الوزن بجانب كل نشاط هو حصته من الرقم العام، واستخراج النفط الخام والغاز الطبيعي أكبر الأنشطة وزناً بفارق كبير."
+    explain: [ipi_weight]
+    pick:
+      dataset: industrial-production-index-1_3
+      block: 0
+      measure: index
+      period_type: month
+      min_points: 20
+      label_re: "^(.*?) \\|"
+      names:
+        - "الأنشطة النفطية | الرقم القياسي"
+        - "الأنشطة غير النفطية | الرقم القياسي"
+        - "استخراج النفط الخام والغاز الطبيعي | الرقم القياسي"
+        - "الصناعة التحويلية | الرقم القياسي"
+        - "إمدادات الكهرباء والغاز والبخار وتكييف الهواء | الرقم القياسي"
+        - "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها | الرقم القياسي"
+        - "الأنشطة الاقتصادية الأخرى | الرقم القياسي"
+      weights: {dataset: industrial-production-index-1_3}
+      default: [الأنشطة النفطية, الأنشطة غير النفطية, استخراج النفط الخام والغاز الطبيعي]
 level3:
-  - title_ar: أنشطة الصناعة التحويلية، التغير السنوي
-    kind: bars
-    unit_ar: "%"
-    items: {dataset: industrial-production-index-1_1, name: "^(صنع|صُنع|صناعة).* \\| معدل التغير / سنوي$", measure: rate, label_cut: " | معدل التغير / سنوي"}
+  - kind: line
+    tab: أنشطة الصناعة التحويلية
+    title_ar: الأنشطة الفرعية للصناعة التحويلية
+    unit_ar: "الرقم القياسي (2021 = 100)"
+    why_ar: "أي الصناعات التحويلية ارتفع إنتاجها؟ اختر حتى ستة؛ الوزن حصة الصناعة من الرقم العام."
+    explain: [ipi_weight]
+    pick:
+      dataset: industrial-production-index-1_3
+      block: 0
+      measure: index
+      period_type: month
+      min_points: 20
+      name: "^(صنع|صُنع) .* \\| الرقم القياسي$"
+      label_re: "^(.*?) \\|"
+      weights: {dataset: industrial-production-index-1_3}
+      default: [صنع فحم الكوك والمنتجات النفطية المكررة, صُنع المواد الكيميائية والمنتجات الكيميائية, صُنع المنتجات الغذائية]

@@ -30,12 +30,13 @@ const ARROW = {
   flat: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 };
 const dirOf = v => v == null || Math.abs(v) < 0.005 ? 'flat' : v > 0 ? 'up' : 'down';
-const deltaFrom = (c, dir) => {
+const deltaFrom = (c, dir, dec) => {
   const word = dir === 'up' ? 'ارتفاع' : dir === 'down' ? 'انخفاض' : 'دون تغيّر';
   const unit = c.kind === 'pp' ? 'نقطة مئوية' : '%';
-  return `<span class="delta" title="${c.ref ? 'مقارنة بـ ' + plabel(c.ref) : ''}">${ARROW[dir]}<span aria-label="${word}">${ltr(fmt(Math.abs(c.value), 2))}</span><span class="u">${unit}</span>${c.basis ? `<span class="basis">${c.basis}</span>` : ''}</span>`;
+  return `<span class="delta" title="${c.ref ? 'مقارنة بـ ' + plabel(c.ref) : ''}">${ARROW[dir]}<span aria-label="${word}">${ltr(fmt(Math.abs(c.value), dec))}</span><span class="u">${unit}</span>${c.basis ? `<span class="basis">${c.basis}</span>` : ''}</span>`;
 };
-const deltaHTML = (h, all) => deltaFrom(h.change, h.direction) + (all ? (h.also || []).map(a => deltaFrom(a, dirOf(a.value))).join('') : '');
+// the arrow's size carries the same number of decimals as the headline reading, so a computed 1.18 is never padded or rounded differently from it
+const deltaHTML = (h, all) => deltaFrom(h.change, h.direction, decimalsFor(h.unit)) + (all ? (h.also || []).map(a => deltaFrom(a, dirOf(a.value), decimalsFor(h.unit))).join('') : '');
 
 /* ------------------------------------------------------------ home */
 let HOME = null;
@@ -187,7 +188,8 @@ function chart2(c) {
   if (c.computed) d.append(el('p', 'note', 'الأرقام هنا محسوبة من نسب الهيئة المنشورة، وليست رقماً منشوراً بذاته.'));
   for (const x of c.explain || []) {
     const e = el('details', 'explain');
-    e.innerHTML = `<summary>${x.term_ar}</summary><p>${x.text_ar}</p><p class="q">من منهجية الهيئة: «${x.quote}»</p><p class="s"><a href="${x.url}" target="_blank" rel="noopener">${x.source_ar}</a></p>`;
+    const qs = x.quotes || (x.quote ? [x.quote] : []);
+    e.innerHTML = `<summary>${x.term_ar}</summary><p>${x.text_ar}</p>${x.undefined ? '<p class="q">لا يوجد تعريف منشور لدى الهيئة في المصدر المرفق.</p>' : qs.map(q => `<p class="q">من منهجية الهيئة: «${q}»</p>`).join('')}<p class="s"><a href="${x.url}" target="_blank" rel="noopener">${x.source_ar}</a></p>`;
     d.append(e);
   }
   d.append(srcLine(c.source));

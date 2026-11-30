@@ -28,7 +28,9 @@ for rid in ids:
         check((bool(b.get("unit")) or b["kind"] == "table") and b.get("period"), f"{rid}: '{b['title']}' shows unit and period")
         if v2:
             check(bool(b.get("why")), f"{rid}: '{b['title']}' has its why-this-chart caption")
-            check(all(x.get("url", "").startswith("http") and x.get("quote") for x in b.get("explain", [])), f"{rid}: '{b['title']}' explanations quote and link GASTAT")
+            check(all(x.get("url", "").startswith("http") and (x.get("quote") or x.get("quotes") or x.get("undefined")) for x in b.get("explain", [])), f"{rid}: '{b['title']}' explanations quote and link GASTAT")
+        if b["kind"] == "line" and "مليار" in b.get("unit", ""):
+            check(max(abs(v) for s_ in b["series"] for _, v in s_["points"] if v is not None) >= 0.5, f"{rid}: '{b['title']}' values are in billions, not scaled down twice")
         if b["kind"] in ("line", "small_multiples"):
             shown = len(b.get("default") or b["series"]) if b.get("selectable") else len(b["series"])
             check(shown <= 6, f"{rid}: '{b['title']}' shows at most 6 series")

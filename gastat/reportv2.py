@@ -284,9 +284,9 @@ def build_avg_headline(spec, rep):
     ch = d[(d["measure_type"] == "rate") & (d["_off"] == 1) & d["row_label_ar"].str.contains(it["row"], regex=True)]
     ch = ch.sort_values(["_ord", "release_date"]).drop_duplicates("period", keep="last").iloc[-1]
     assert ch["period"] == s["points"][-1][0], "published monthly change is for another period"
-    cv = R.sig(ch["value"])
+    cv = R.published_vs_computed("avgprices", s["points"], R.sig(ch["value"]), 1)
     rep["headline"] = dict(label=h["label_ar"], value=s["points"][-1][1], unit=it["unit_ar"], period=s["points"][-1][0],
-                           change=dict(value=cv, unit="%", kind="pct", ref=None, basis="عن الشهر السابق"), direction=R.direction(cv), press_release_value=None)
+                           change=dict(value=cv, unit="%", kind="pct", ref=s["points"][-2][0], basis="عن الشهر السابق"), direction=R.direction(cv), press_release_value=None)
     rep["period"] = s["points"][-1][0]; rep["release_date"] = s["release"]
     rep["source"] = R.source_of(s, spec["dataset"])
     return s

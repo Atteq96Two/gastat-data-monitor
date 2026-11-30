@@ -9,9 +9,9 @@ headline:
   label_ar: الرقم القياسي العام (2023=100)
   unit_ar: "نقطة"
   series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / المؤشر$", measure: index, period_type: quarter}
-  change: {mode: published, basis_ar: "عن الربع السابق", series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر الربعي$", measure: rate, period_type: quarter}}
+  change: {mode: published, lag: 1, basis_ar: "عن الربع السابق", series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر الربعي$", measure: rate, period_type: quarter}}
   also:
-    - {basis_ar: "عن الربع نفسه من العام السابق", press_release_change: 1.2, series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر السنوي$", measure: rate, period_type: quarter}}   # GASTAT press release, Q3 2026: +1.2% on the same quarter last year
+    - {basis_ar: "عن الربع نفسه من العام السابق", lag: 4, press_release_change: 1.2, series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر السنوي$", measure: rate, period_type: quarter}}   # GASTAT press release, Q3 2026: +1.2% on the same quarter last year
 level1:
   kind: line
   title_ar: الرقم القياسي العام لأسعار العقارات
