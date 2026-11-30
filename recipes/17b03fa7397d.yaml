@@ -1,0 +1,26 @@
+fingerprint: 17b03fa7397d
+status: held
+first_seen:
+  publication_id: 11071628
+  sheet: '11'
+  release_date: '2026-01-25'
+label_roles:
+- code
+- label_ar
+- label_en
+- code
+header_level_types: []
+value_columns: 11
+measure_types:
+- unknown
+units:
+- index_base_2023
+scales:
+- 1
+period_sources:
+- publication
+title_sample: المنتجات المعدنية Minral Prodcuats
+validation_on_first_run: fail
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

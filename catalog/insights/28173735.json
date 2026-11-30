@@ -1,20 +1,69 @@
 {
  "publication_id": "28173735",
- "datasets": 15,
- "insight_count": 98,
+ "datasets": 24,
+ "insight_count": 154,
  "headline_ids": [
   "28173735-001",
   "28173735-002",
-  "28173735-004",
+  "28173735-003",
   "28173735-005",
+  "28173735-006",
   "28173735-007",
-  "28173735-008",
   "28173735-009",
   "28173735-010",
-  "28173735-011",
+  "28173735-012",
   "28173735-013"
  ],
  "insights": [
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / المجموع | صادرات غير بترولية Non-oil export: 4,138 مليون ريال في سبتمبر 2026، مقابل 5,306 (-22.01%) في أغسطس 2026، ومقابل 8,930 (-53.66%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Total / Air | صادرات غير بترولية Non-oil export: 4,138 million SAR in September 2026, versus 5,306 (-22.01%) in August 2026, and versus 8,930 (-53.66%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 4138.210889,
+    "period": "2026-09",
+    "prev_value": 5306.013385,
+    "prev_period": "2026-08",
+    "prev_diff": -1167.802496,
+    "prev_pct": -22.0090378833,
+    "yoy_value": 8929.911429,
+    "yoy_period": "2025-09",
+    "yoy_diff": -4791.70054,
+    "yoy_pct": -53.6589929038,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 4138.210889,
+     "cell": "5!R35C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 5306.013385,
+     "cell": "5!R35C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 8929.911429,
+     "cell": "5!R35C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "جوي / المجموع | صادرات غير بترولية Non-oil export",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-001",
+   "headline": true
+  },
   {
    "kind": "series_change",
    "flag": "low",
@@ -61,7 +110,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "نسبة من الإجمالي العام | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-001",
+   "id": "28173735-002",
    "headline": true
   },
   {
@@ -110,7 +159,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "نسبة من الإجمالي العام | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-002",
+   "id": "28173735-003",
    "headline": true
   },
   {
@@ -159,8 +208,217 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-003",
+   "id": "28173735-004",
    "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | صادرات Export: 3,608 مليون ريال في سبتمبر 2026، مقابل 1,187 (+204.09%) في أغسطس 2026، ومقابل 2,349 (+53.61%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Gross Fixed Capital Formation | صادرات Export: 3,608 million SAR in September 2026, versus 1,187 (+204.09%) in August 2026, and versus 2,349 (+53.61%) in September 2025.",
+   "numbers": {
+    "value": 3608.201452,
+    "period": "2026-09",
+    "prev_value": 1186.561307,
+    "prev_period": "2026-08",
+    "prev_diff": 2421.640145,
+    "prev_pct": 204.0889190229,
+    "yoy_value": 2348.915311,
+    "yoy_period": "2025-09",
+    "yoy_diff": 1259.286141,
+    "yoy_pct": 53.6113896956,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 3608.201452,
+     "cell": "7.4!R20C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 1186.561307,
+     "cell": "7.4!R20C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 2348.915311,
+     "cell": "7.4!R20C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | صادرات Export",
+   "table_title": "",
+   "id": "28173735-005",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 3,878 مليون ريال في سبتمبر 2026، مقابل 1,628 (+138.25%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 3,878 million SAR in September 2026, versus 1,628 (+138.25%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 3877.740338,
+    "period": "2026-09",
+    "prev_value": 1627.622548,
+    "prev_period": "2026-08",
+    "prev_diff": 2250.11779,
+    "prev_pct": 138.2456757413,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 3877.740338,
+     "cell": "6.1!R140C20"
+    },
+    {
+     "period": "2026-08",
+     "value": 1627.622548,
+     "cell": "6.1!R137C20"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-006",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 312.47 مليون ريال في سبتمبر 2026، مقابل 132.05 (+136.63%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 312.47 million SAR in September 2026, versus 132.05 (+136.63%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 312.473402,
+    "period": "2026-09",
+    "prev_value": 132.05209,
+    "prev_period": "2026-08",
+    "prev_diff": 180.421312,
+    "prev_pct": 136.6288954609,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 312.473402,
+     "cell": "6.1!R140C21"
+    },
+    {
+     "period": "2026-08",
+     "value": 132.05209,
+     "cell": "6.1!R137C21"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | منتجات نباتية: 521.12 مليون ريال في سبتمبر 2026، مقابل 351.34 (+48.32%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Plant Products: 521.12 million SAR in September 2026, versus 351.34 (+48.32%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 521.117964,
+    "period": "2026-09",
+    "prev_value": 351.335809,
+    "prev_period": "2026-08",
+    "prev_diff": 169.782155,
+    "prev_pct": 48.3247510361,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 521.117964,
+     "cell": "6.1!R140C5"
+    },
+    {
+     "period": "2026-08",
+     "value": 351.335809,
+     "cell": "6.1!R137C5"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | منتجات نباتية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 8,713 مليون ريال في سبتمبر 2026، مقابل 5,943 (+46.62%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 8,713 million SAR in September 2026, versus 5,943 (+46.62%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 8713.421548,
+    "period": "2026-09",
+    "prev_value": 5942.844897,
+    "prev_period": "2026-08",
+    "prev_diff": 2770.576651,
+    "prev_pct": 46.6203762511,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 8713.421548,
+     "cell": "6.2!R134C20"
+    },
+    {
+     "period": "2026-08",
+     "value": 5942.844897,
+     "cell": "6.2!R133C20"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-009",
+   "headline": true
   },
   {
    "kind": "series_change",
@@ -208,8 +466,195 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | نسبة من الإجمالي العام | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-004",
+   "id": "28173735-010",
    "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي: 17.3 مليون ريال في سبتمبر 2026، مقابل 12.73 (+35.95%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Footwear, headgear, umbrellas, sticks: 17.3 million SAR in September 2026, versus 12.73 (+35.95%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 17.300686,
+    "period": "2026-09",
+    "prev_value": 12.725506,
+    "prev_period": "2026-08",
+    "prev_diff": 4.57518,
+    "prev_pct": 35.9528336241,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 17.300686,
+     "cell": "6.1!R140C15"
+    },
+    {
+     "period": "2026-08",
+     "value": 12.725506,
+     "cell": "6.1!R137C15"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بري / المجموع | واردات Import: 8,408 مليون ريال في سبتمبر 2026، مقابل 6,210 (+35.4%) في أغسطس 2026، ومقابل 8,268 (+1.7%) في سبتمبر 2025.",
+   "text_en": "Total / Land | واردات Import: 8,408 million SAR in September 2026, versus 6,210 (+35.4%) in August 2026, and versus 8,268 (+1.7%) in September 2025.",
+   "numbers": {
+    "value": 8408.377662,
+    "period": "2026-09",
+    "prev_value": 6210.022879,
+    "prev_period": "2026-08",
+    "prev_diff": 2198.354783,
+    "prev_pct": 35.4001076298,
+    "yoy_value": 8267.587479,
+    "yoy_period": "2025-09",
+    "yoy_diff": 140.790183,
+    "yoy_pct": 1.7029173669,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 8408.377662,
+     "cell": "5!R22C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 6210.022879,
+     "cell": "5!R22C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 8267.587479,
+     "cell": "5!R22C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بري / المجموع | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-012",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي العام | صادرات Export: 115,500 مليون ريال في سبتمبر 2026، مقابل 87,534 (+31.95%) في أغسطس 2026، ومقابل 101,166 (+14.17%) في سبتمبر 2025.",
+   "text_en": "Grand Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
+   "numbers": {
+    "value": 115499.510865,
+    "period": "2026-09",
+    "prev_value": 87534.349385,
+    "prev_period": "2026-08",
+    "prev_diff": 27965.16148,
+    "prev_pct": 31.9476430412,
+    "yoy_value": 101166.482447,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14333.028418,
+    "yoy_pct": 14.1677639385,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 115499.510865,
+     "cell": "4!R155C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 87534.349385,
+     "cell": "4!R155C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 101166.482447,
+     "cell": "4!R155C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي العام | صادرات Export",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-013",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | الإجمالي | صادرات Export: 115,500 مليون ريال في سبتمبر 2026، مقابل 87,534 (+31.95%) في أغسطس 2026، ومقابل 101,166 (+14.17%) في سبتمبر 2025.",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
+   "numbers": {
+    "value": 115499.51086,
+    "period": "2026-09",
+    "prev_value": 87534.349391,
+    "prev_period": "2026-08",
+    "prev_diff": 27965.161469,
+    "prev_pct": 31.9476430265,
+    "yoy_value": 101166.482462,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14333.028398,
+    "yoy_pct": 14.1677639167,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 115499.51086,
+     "cell": "3!R34C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 87534.349391,
+     "cell": "3!R34C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 101166.482462,
+     "cell": "3!R34C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | الإجمالي | صادرات Export",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-014",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -257,8 +702,106 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | صادرات Export",
    "table_title": "الصادرات والواردات حسب الأقسام، القيمة بالمليون ريال Exports and imports by section, value in SAR million صادرات Export واردات Import",
-   "id": "28173735-005",
-   "headline": true
+   "id": "28173735-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | الإجمالي | صادرات Export: 115,500 مليون ريال في سبتمبر 2026، مقابل 87,534 (+31.95%) في أغسطس 2026، ومقابل 101,166 (+14.17%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
+   "numbers": {
+    "value": 115499.510857,
+    "period": "2026-09",
+    "prev_value": 87534.349391,
+    "prev_period": "2026-08",
+    "prev_diff": 27965.161466,
+    "prev_pct": 31.9476430231,
+    "yoy_value": 101166.482452,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14333.028405,
+    "yoy_pct": 14.167763925,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 115499.510857,
+     "cell": "7.4!R22C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 87534.349391,
+     "cell": "7.4!R22C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 101166.482452,
+     "cell": "7.4!R22C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | الإجمالي | صادرات Export",
+   "table_title": "",
+   "id": "28173735-016",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب طبيعة المواد: By nature of items: | الإجمالي | صادرات Export: 115,500 مليون ريال في سبتمبر 2026، مقابل 87,534 (+31.95%) في أغسطس 2026، ومقابل 101,166 (+14.17%) في سبتمبر 2025.",
+   "text_en": "حسب طبيعة المواد: By nature of items: | Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
+   "numbers": {
+    "value": 115499.510857,
+    "period": "2026-09",
+    "prev_value": 87534.349391,
+    "prev_period": "2026-08",
+    "prev_diff": 27965.161466,
+    "prev_pct": 31.9476430231,
+    "yoy_value": 101166.482451,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14333.028406,
+    "yoy_pct": 14.1677639261,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 115499.510857,
+     "cell": "7.4!R11C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 87534.349391,
+     "cell": "7.4!R11C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 101166.482451,
+     "cell": "7.4!R11C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب طبيعة المواد: By nature of items: | الإجمالي | صادرات Export",
+   "table_title": "الصادرات والواردات حسب طبيعة المواد وحسب الاستخدام النهائي، القيمة بالمليون ريال(***) Exports and imports by nature of items and by end use, value in SAR million(***)",
+   "id": "28173735-017",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -306,7 +849,96 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-006",
+   "id": "28173735-018",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات: 2,983 مليون ريال في سبتمبر 2026، مقابل 3,804 (-21.57%) في أغسطس 2026، وهي الأدنى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Precious stones or metals and their articles, jewelry: 2,983 million SAR in September 2026, versus 3,804 (-21.57%) in August 2026, the lowest in the available data (since March 2026).",
+   "numbers": {
+    "value": 2983.400368,
+    "period": "2026-09",
+    "prev_value": 3804.060665,
+    "prev_period": "2026-08",
+    "prev_diff": -820.660297,
+    "prev_pct": -21.5732704936,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 2983.400368,
+     "cell": "6.2!R134C17"
+    },
+    {
+     "period": "2026-08",
+     "value": 3804.060665,
+     "cell": "6.2!R133C17"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-019",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / المجموع | صادرات غير بترولية Non-oil export: 15,922 مليون ريال في سبتمبر 2026، مقابل 13,145 (+21.13%) في أغسطس 2026، ومقابل 16,993 (-6.3%) في سبتمبر 2025.",
+   "text_en": "Total / Sea | صادرات غير بترولية Non-oil export: 15,922 million SAR in September 2026, versus 13,145 (+21.13%) in August 2026, and versus 16,993 (-6.3%) in September 2025.",
+   "numbers": {
+    "value": 15922.416938,
+    "period": "2026-09",
+    "prev_value": 13144.720417,
+    "prev_period": "2026-08",
+    "prev_diff": 2777.696521,
+    "prev_pct": 21.13165159,
+    "yoy_value": 16993.414394,
+    "yoy_period": "2025-09",
+    "yoy_diff": -1070.997456,
+    "yoy_pct": -6.3024265234,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 15922.416938,
+     "cell": "5!R7C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 13144.720417,
+     "cell": "5!R7C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 16993.414394,
+     "cell": "5!R7C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / المجموع | صادرات غير بترولية Non-oil export",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-020",
    "headline": false
   },
   {
@@ -355,8 +987,8 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | الإجمالي | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-007",
-   "headline": true
+   "id": "28173735-021",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -404,8 +1036,48 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "نسبة من الإجمالي العام | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-008",
-   "headline": true
+   "id": "28173735-022",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | مواد نسجية ومصنوعاتها: 2,289 مليون ريال في سبتمبر 2026، مقابل 1,965 (+16.49%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Textiles and their articles: 2,289 million SAR in September 2026, versus 1,965 (+16.49%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 2289.171881,
+    "period": "2026-09",
+    "prev_value": 1965.204253,
+    "prev_period": "2026-08",
+    "prev_diff": 323.967628,
+    "prev_pct": 16.4851886263,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 2289.171881,
+     "cell": "6.2!R134C14"
+    },
+    {
+     "period": "2026-08",
+     "value": 1965.204253,
+     "cell": "6.2!R133C14"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-023",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -453,8 +1125,88 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "نسبة من الإجمالي العام | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-009",
-   "headline": true
+   "id": "28173735-024",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أصناف مصنوعات متنوعة: 1,476 مليون ريال في سبتمبر 2026، مقابل 1,294 (+14.06%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Miscellaneous manufactured articles: 1,476 million SAR in September 2026, versus 1,294 (+14.06%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 1475.879074,
+    "period": "2026-09",
+    "prev_value": 1293.964967,
+    "prev_period": "2026-08",
+    "prev_diff": 181.914107,
+    "prev_pct": 14.0586578184,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 1475.879074,
+     "cell": "6.2!R134C23"
+    },
+    {
+     "period": "2026-08",
+     "value": 1293.964967,
+     "cell": "6.2!R133C23"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | أصناف مصنوعات متنوعة",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-025",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أصناف مصنوعات متنوعة: 138.11 مليون ريال في سبتمبر 2026، مقابل 124.29 (+11.12%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Miscellaneous manufactured articles: 138.11 million SAR in September 2026, versus 124.29 (+11.12%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 138.109029,
+    "period": "2026-09",
+    "prev_value": 124.292052,
+    "prev_period": "2026-08",
+    "prev_diff": 13.816977,
+    "prev_pct": 11.1165410641,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 138.109029,
+     "cell": "6.1!R140C23"
+    },
+    {
+     "period": "2026-08",
+     "value": 124.292052,
+     "cell": "6.1!R137C23"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | أصناف مصنوعات متنوعة",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-026",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -502,8 +1254,226 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-010",
-   "headline": true
+   "id": "28173735-027",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها: 517.27 مليون ريال في سبتمبر 2026، مقابل 470.67 (+9.9%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Wood, cork, plaiting materials and their articles: 517.27 million SAR in September 2026, versus 470.67 (+9.9%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 517.26816,
+    "period": "2026-09",
+    "prev_value": 470.668582,
+    "prev_period": "2026-08",
+    "prev_diff": 46.599578,
+    "prev_pct": 9.9007199083,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 517.26816,
+     "cell": "6.2!R134C12"
+    },
+    {
+     "period": "2026-08",
+     "value": 470.668582,
+     "cell": "6.2!R133C12"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-028",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | منتجات نباتية: 4,237 مليون ريال في سبتمبر 2026، مقابل 3,886 (+9.04%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Plant Products: 4,237 million SAR in September 2026, versus 3,886 (+9.04%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 4237.354545,
+    "period": "2026-09",
+    "prev_value": 3885.99769,
+    "prev_period": "2026-08",
+    "prev_diff": 351.356855,
+    "prev_pct": 9.0416125543,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 4237.354545,
+     "cell": "6.2!R134C5"
+    },
+    {
+     "period": "2026-08",
+     "value": 3885.99769,
+     "cell": "6.2!R133C5"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | منتجات نباتية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-029",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | معادن عادية ومصنوعاتها: 2,791 مليون ريال في سبتمبر 2026، مقابل 2,567 (+8.69%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Total | Base metals and their articles: 2,791 million SAR in September 2026, versus 2,567 (+8.69%) in August 2026, the highest in the available data (since March 2026).",
+   "numbers": {
+    "value": 2790.522539,
+    "period": "2026-09",
+    "prev_value": 2567.427259,
+    "prev_period": "2026-08",
+    "prev_diff": 223.09528,
+    "prev_pct": 8.6894489111,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 2790.522539,
+     "cell": "6.1!R140C18"
+    },
+    {
+     "period": "2026-08",
+     "value": 2567.427259,
+     "cell": "6.1!R137C18"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي | معادن عادية ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-030",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | واردات Import: 11,333 مليون ريال في سبتمبر 2026، مقابل 10,495 (+7.99%) في أغسطس 2026، ومقابل 13,081 (-13.36%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Gross Fixed Capital Formation | واردات Import: 11,333 million SAR in September 2026, versus 10,495 (+7.99%) in August 2026, and versus 13,081 (-13.36%) in September 2025.",
+   "numbers": {
+    "value": 11332.778241,
+    "period": "2026-09",
+    "prev_value": 10494.615352,
+    "prev_period": "2026-08",
+    "prev_diff": 838.162889,
+    "prev_pct": 7.9865994216,
+    "yoy_value": 13080.961198,
+    "yoy_period": "2025-09",
+    "yoy_diff": -1748.182957,
+    "yoy_pct": -13.3643310345,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 11332.778241,
+     "cell": "7.4!R20C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 10494.615352,
+     "cell": "7.4!R20C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 13080.961198,
+     "cell": "7.4!R20C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | واردات Import",
+   "table_title": "",
+   "id": "28173735-031",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / الإجمالي | صادرات غير بترولية Non-oil export: 28,366 مليون ريال في سبتمبر 2026، مقابل 26,452 (+7.24%) في أغسطس 2026، ومقابل 31,803 (-10.81%) في سبتمبر 2025.",
+   "text_en": "Total | صادرات غير بترولية Non-oil export: 28,366 million SAR in September 2026, versus 26,452 (+7.24%) in August 2026, and versus 31,803 (-10.81%) in September 2025.",
+   "numbers": {
+    "value": 28366.4396309999,
+    "period": "2026-09",
+    "prev_value": 26452.356109,
+    "prev_period": "2026-08",
+    "prev_diff": 1914.0835219999,
+    "prev_pct": 7.2359661049,
+    "yoy_value": 31802.817538,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3436.3779070001,
+    "yoy_pct": -10.8052624674,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 28366.4396309999,
+     "cell": "5!R52C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 26452.356109,
+     "cell": "5!R52C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 31802.817538,
+     "cell": "5!R52C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "جوي / الإجمالي | صادرات غير بترولية Non-oil export",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-032",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -551,8 +1521,8 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-011",
-   "headline": true
+   "id": "28173735-033",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -600,7 +1570,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | نسبة من الإجمالي العام | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-012",
+   "id": "28173735-034",
    "headline": false
   },
   {
@@ -649,8 +1619,302 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | واردات Import",
    "table_title": "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية- النسخة 4(*)، بالمليون ريال Exports and imports by Standard International Trade Classification Rev.4(*), value in SAR million",
-   "id": "28173735-013",
-   "headline": true
+   "id": "28173735-035",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / الإجمالي | واردات Import: 74,131 مليون ريال في سبتمبر 2026، مقابل 70,552 (+5.07%) في أغسطس 2026، ومقابل 77,464 (-4.3%) في سبتمبر 2025.",
+   "text_en": "Total | واردات Import: 74,131 million SAR in September 2026, versus 70,552 (+5.07%) in August 2026, and versus 77,464 (-4.3%) in September 2025.",
+   "numbers": {
+    "value": 74131.1284249999,
+    "period": "2026-09",
+    "prev_value": 70551.8961309999,
+    "prev_period": "2026-08",
+    "prev_diff": 3579.232294,
+    "prev_pct": 5.0731907862,
+    "yoy_value": 77463.6001089999,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3332.471684,
+    "yoy_pct": -4.3019840019,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 74131.1284249999,
+     "cell": "5!R52C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 70551.8961309999,
+     "cell": "5!R52C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 77463.6001089999,
+     "cell": "5!R52C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "جوي / الإجمالي | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-036",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | الإجمالي | واردات Import: 74,131 مليون ريال في سبتمبر 2026، مقابل 70,552 (+5.07%) في أغسطس 2026، ومقابل 77,464 (-4.3%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Total | واردات Import: 74,131 million SAR in September 2026, versus 70,552 (+5.07%) in August 2026, and versus 77,464 (-4.3%) in September 2025.",
+   "numbers": {
+    "value": 74131.128425,
+    "period": "2026-09",
+    "prev_value": 70551.896131,
+    "prev_period": "2026-08",
+    "prev_diff": 3579.232294,
+    "prev_pct": 5.0731907862,
+    "yoy_value": 77463.600038,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3332.471613,
+    "yoy_pct": -4.3019839142,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 74131.128425,
+     "cell": "7.4!R22C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 70551.896131,
+     "cell": "7.4!R22C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 77463.600038,
+     "cell": "7.4!R22C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | الإجمالي | واردات Import",
+   "table_title": "",
+   "id": "28173735-037",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب طبيعة المواد: By nature of items: | الإجمالي | واردات Import: 74,131 مليون ريال في سبتمبر 2026، مقابل 70,552 (+5.07%) في أغسطس 2026، ومقابل 77,464 (-4.3%) في سبتمبر 2025.",
+   "text_en": "حسب طبيعة المواد: By nature of items: | Total | واردات Import: 74,131 million SAR in September 2026, versus 70,552 (+5.07%) in August 2026, and versus 77,464 (-4.3%) in September 2025.",
+   "numbers": {
+    "value": 74131.128425,
+    "period": "2026-09",
+    "prev_value": 70551.896131,
+    "prev_period": "2026-08",
+    "prev_diff": 3579.232294,
+    "prev_pct": 5.0731907862,
+    "yoy_value": 77463.600037,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3332.471612,
+    "yoy_pct": -4.301983913,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 74131.128425,
+     "cell": "7.4!R11C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 70551.896131,
+     "cell": "7.4!R11C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 77463.600037,
+     "cell": "7.4!R11C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب طبيعة المواد: By nature of items: | الإجمالي | واردات Import",
+   "table_title": "الصادرات والواردات حسب طبيعة المواد وحسب الاستخدام النهائي، القيمة بالمليون ريال(***) Exports and imports by nature of items and by end use, value in SAR million(***)",
+   "id": "28173735-038",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | الإجمالي | واردات Import: 74,131 مليون ريال في سبتمبر 2026، مقابل 70,552 (+5.07%) في أغسطس 2026، ومقابل 77,464 (-4.3%) في سبتمبر 2025.",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Total | واردات Import: 74,131 million SAR in September 2026, versus 70,552 (+5.07%) in August 2026, and versus 77,464 (-4.3%) in September 2025.",
+   "numbers": {
+    "value": 74131.128423,
+    "period": "2026-09",
+    "prev_value": 70551.89613,
+    "prev_period": "2026-08",
+    "prev_diff": 3579.232293,
+    "prev_pct": 5.0731907848,
+    "yoy_value": 77463.600111,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3332.471688,
+    "yoy_pct": -4.301984007,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 74131.128423,
+     "cell": "3!R34C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 70551.89613,
+     "cell": "3!R34C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 77463.600111,
+     "cell": "3!R34C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | الإجمالي | واردات Import",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-039",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي العام | واردات Import: 74,131 مليون ريال في سبتمبر 2026، مقابل 70,552 (+5.07%) في أغسطس 2026، ومقابل 77,464 (-4.3%) في سبتمبر 2025.",
+   "text_en": "Grand Total | واردات Import: 74,131 million SAR in September 2026, versus 70,552 (+5.07%) in August 2026, and versus 77,464 (-4.3%) in September 2025.",
+   "numbers": {
+    "value": 74131.128424,
+    "period": "2026-09",
+    "prev_value": 70551.896133,
+    "prev_period": "2026-08",
+    "prev_diff": 3579.232291,
+    "prev_pct": 5.0731907818,
+    "yoy_value": 77463.600043,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3332.471619,
+    "yoy_pct": -4.3019839217,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 74131.128424,
+     "cell": "4!R155C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 70551.896133,
+     "cell": "4!R155C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 77463.600043,
+     "cell": "4!R155C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الإجمالي العام | واردات Import",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-040",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / المجموع | واردات Import: 45,219 مليون ريال في سبتمبر 2026، مقابل 43,442 (+4.09%) في أغسطس 2026، ومقابل 45,779 (-1.22%) في سبتمبر 2025.",
+   "text_en": "Total / Sea | واردات Import: 45,219 million SAR in September 2026, versus 43,442 (+4.09%) in August 2026, and versus 45,779 (-1.22%) in September 2025.",
+   "numbers": {
+    "value": 45218.677219,
+    "period": "2026-09",
+    "prev_value": 43441.869817,
+    "prev_period": "2026-08",
+    "prev_diff": 1776.807402,
+    "prev_pct": 4.0900803982,
+    "yoy_value": 45779.074666,
+    "yoy_period": "2025-09",
+    "yoy_diff": -560.397447,
+    "yoy_pct": -1.2241345005,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 45218.677219,
+     "cell": "5!R7C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 43441.869817,
+     "cell": "5!R7C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 45779.074666,
+     "cell": "5!R7C43"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / المجموع | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-041",
+   "headline": false
   },
   {
    "kind": "series_change",
@@ -698,7 +1962,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "نسبة من الإجمالي العام | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-014",
+   "id": "28173735-042",
    "headline": false
   },
   {
@@ -747,7 +2011,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "نسبة من الإجمالي العام | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-015",
+   "id": "28173735-043",
    "headline": false
   },
   {
@@ -796,7 +2060,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | الإجمالي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-016",
+   "id": "28173735-044",
    "headline": false
   },
   {
@@ -845,7 +2109,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-017",
+   "id": "28173735-045",
    "headline": false
   },
   {
@@ -894,463 +2158,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الإجمالي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-018",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 3,878 مليون ريال في سبتمبر 2026، مقابل 1,628 (+138.25%) في أغسطس 2026.",
-   "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 3,878 million SAR in September 2026, versus 1,628 (+138.25%) in August 2026.",
-   "numbers": {
-    "value": 3877.740338,
-    "period": "2026-09",
-    "prev_value": 1627.622548,
-    "prev_period": "2026-08",
-    "prev_diff": 2250.11779,
-    "prev_pct": 138.2456757413
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 3877.740338,
-     "cell": "6.1!R140C20"
-    },
-    {
-     "period": "2026-08",
-     "value": 1627.622548,
-     "cell": "6.1!R137C20"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-019",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 312.47 مليون ريال في سبتمبر 2026، مقابل 132.05 (+136.63%) في أغسطس 2026.",
-   "text_en": "Total | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 312.47 million SAR in September 2026, versus 132.05 (+136.63%) in August 2026.",
-   "numbers": {
-    "value": 312.473402,
-    "period": "2026-09",
-    "prev_value": 132.05209,
-    "prev_period": "2026-08",
-    "prev_diff": 180.421312,
-    "prev_pct": 136.6288954609
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 312.473402,
-     "cell": "6.1!R140C21"
-    },
-    {
-     "period": "2026-08",
-     "value": 132.05209,
-     "cell": "6.1!R137C21"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-020",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | مواد نسجية ومصنوعاتها: 238.79 مليون ريال في سبتمبر 2026، مقابل 749.89 (-68.16%) في أغسطس 2026.",
-   "text_en": "Total | Textiles and their articles: 238.79 million SAR in September 2026, versus 749.89 (-68.16%) in August 2026.",
-   "numbers": {
-    "value": 238.790956,
-    "period": "2026-09",
-    "prev_value": 749.887773,
-    "prev_period": "2026-08",
-    "prev_diff": -511.096817,
-    "prev_pct": -68.1564409239
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 238.790956,
-     "cell": "6.1!R140C14"
-    },
-    {
-     "period": "2026-08",
-     "value": 749.887773,
-     "cell": "6.1!R137C14"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | مواد نسجية ومصنوعاتها",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-021",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | منتجات نباتية: 521.12 مليون ريال في سبتمبر 2026، مقابل 351.34 (+48.32%) في أغسطس 2026.",
-   "text_en": "Total | Plant Products: 521.12 million SAR in September 2026, versus 351.34 (+48.32%) in August 2026.",
-   "numbers": {
-    "value": 521.117964,
-    "period": "2026-09",
-    "prev_value": 351.335809,
-    "prev_period": "2026-08",
-    "prev_diff": 169.782155,
-    "prev_pct": 48.3247510361
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 521.117964,
-     "cell": "6.1!R140C5"
-    },
-    {
-     "period": "2026-08",
-     "value": 351.335809,
-     "cell": "6.1!R137C5"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | منتجات نباتية",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-022",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | المنتجات المعدنية: 641.98 مليون ريال في سبتمبر 2026، مقابل 434.39 (+47.79%) في أغسطس 2026.",
-   "text_en": "Total | Mineral products: 641.98 million SAR in September 2026, versus 434.39 (+47.79%) in August 2026.",
-   "numbers": {
-    "value": 641.97557,
-    "period": "2026-09",
-    "prev_value": 434.392043,
-    "prev_period": "2026-08",
-    "prev_diff": 207.583527,
-    "prev_pct": 47.787138449
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 641.97557,
-     "cell": "6.1!R140C8"
-    },
-    {
-     "period": "2026-08",
-     "value": 434.392043,
-     "cell": "6.1!R137C8"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | المنتجات المعدنية",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-023",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 8,713 مليون ريال في سبتمبر 2026، مقابل 5,943 (+46.62%) في أغسطس 2026.",
-   "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 8,713 million SAR in September 2026, versus 5,943 (+46.62%) in August 2026.",
-   "numbers": {
-    "value": 8713.421548,
-    "period": "2026-09",
-    "prev_value": 5942.844897,
-    "prev_period": "2026-08",
-    "prev_diff": 2770.576651,
-    "prev_pct": 46.6203762511
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 8713.421548,
-     "cell": "6.2!R134C20"
-    },
-    {
-     "period": "2026-08",
-     "value": 5942.844897,
-     "cell": "6.2!R133C20"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-024",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها: 517.46 مليون ريال في سبتمبر 2026، مقابل 909.05 (-43.08%) في أغسطس 2026.",
-   "text_en": "Total | Arms and ammunition; parts and accessories thereof: 517.46 million SAR in September 2026, versus 909.05 (-43.08%) in August 2026.",
-   "numbers": {
-    "value": 517.457523,
-    "period": "2026-09",
-    "prev_value": 909.05028,
-    "prev_period": "2026-08",
-    "prev_diff": -391.592757,
-    "prev_pct": -43.077128473
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 517.457523,
-     "cell": "6.2!R134C22"
-    },
-    {
-     "period": "2026-08",
-     "value": 909.05028,
-     "cell": "6.2!R133C22"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-025",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي: 17.3 مليون ريال في سبتمبر 2026، مقابل 12.73 (+35.95%) في أغسطس 2026.",
-   "text_en": "Total | Footwear, headgear, umbrellas, sticks: 17.3 million SAR in September 2026, versus 12.73 (+35.95%) in August 2026.",
-   "numbers": {
-    "value": 17.300686,
-    "period": "2026-09",
-    "prev_value": 12.725506,
-    "prev_period": "2026-08",
-    "prev_diff": 4.57518,
-    "prev_pct": 35.9528336241
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 17.300686,
-     "cell": "6.1!R140C15"
-    },
-    {
-     "period": "2026-08",
-     "value": 12.725506,
-     "cell": "6.1!R137C15"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-026",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها: 544.83 مليون ريال في سبتمبر 2026، مقابل 745.48 (-26.92%) في أغسطس 2026.",
-   "text_en": "Total | Animal and vegetable fats, oils, waxex and their products: 544.83 million SAR in September 2026, versus 745.48 (-26.92%) in August 2026.",
-   "numbers": {
-    "value": 544.831458,
-    "period": "2026-09",
-    "prev_value": 745.47715,
-    "prev_period": "2026-08",
-    "prev_diff": -200.645692,
-    "prev_pct": -26.915069362
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 544.831458,
-     "cell": "6.2!R134C6"
-    },
-    {
-     "period": "2026-08",
-     "value": 745.47715,
-     "cell": "6.2!R133C6"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-027",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات: 2,983 مليون ريال في سبتمبر 2026، مقابل 3,804 (-21.57%) في أغسطس 2026.",
-   "text_en": "Total | Precious stones or metals and their articles, jewelry: 2,983 million SAR in September 2026, versus 3,804 (-21.57%) in August 2026.",
-   "numbers": {
-    "value": 2983.400368,
-    "period": "2026-09",
-    "prev_value": 3804.060665,
-    "prev_period": "2026-08",
-    "prev_diff": -820.660297,
-    "prev_pct": -21.5732704936
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 2983.400368,
-     "cell": "6.2!R134C17"
-    },
-    {
-     "period": "2026-08",
-     "value": 3804.060665,
-     "cell": "6.2!R133C17"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-028",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | تحف فنية وقطع أثرية: 1,437 مليون ريال في سبتمبر 2026، مقابل 1,832 (-21.53%) في أغسطس 2026.",
-   "text_en": "Total | Works of arts and antiqes: 1,437 million SAR in September 2026, versus 1,832 (-21.53%) in August 2026.",
-   "numbers": {
-    "value": 1437.496961,
-    "period": "2026-09",
-    "prev_value": 1831.828904,
-    "prev_period": "2026-08",
-    "prev_diff": -394.331943,
-    "prev_pct": -21.5266798192
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 1437.496961,
-     "cell": "6.2!R134C24"
-    },
-    {
-     "period": "2026-08",
-     "value": 1831.828904,
-     "cell": "6.2!R133C24"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | تحف فنية وقطع أثرية",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-029",
-   "headline": false
-  },
-  {
-   "kind": "series_change",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي | صلال وجلود ومصنوعاتها، حقائب وما يماثلها: 196.07 مليون ريال في سبتمبر 2026، مقابل 242.97 (-19.3%) في أغسطس 2026.",
-   "text_en": "Total | Skins, leather and their articles, handbags and similar: 196.07 million SAR in September 2026, versus 242.97 (-19.3%) in August 2026.",
-   "numbers": {
-    "value": 196.069704,
-    "period": "2026-09",
-    "prev_value": 242.967236,
-    "prev_period": "2026-08",
-    "prev_diff": -46.897532,
-    "prev_pct": -19.3019983978
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 196.069704,
-     "cell": "6.2!R134C11"
-    },
-    {
-     "period": "2026-08",
-     "value": 242.967236,
-     "cell": "6.2!R133C11"
-    }
-   ],
-   "is_total": true,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي | صلال وجلود ومصنوعاتها، حقائب وما يماثلها",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-030",
+   "id": "28173735-046",
    "headline": false
   },
   {
@@ -1397,7 +2205,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصادرات البترولية | دوري",
    "table_title": "الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly, value in SAR million",
-   "id": "28173735-031",
+   "id": "28173735-047",
    "headline": false
   },
   {
@@ -1444,7 +2252,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصادرات السلعية | دوري",
    "table_title": "الصادرات والواردات وحجم التجارة والميزان التجاري في السلع، شهري، القيمة بالمليون ريال Goods exports, imports, trade volume and trade balance, monthly, value in SAR million",
-   "id": "28173735-032",
+   "id": "28173735-048",
    "headline": false
   },
   {
@@ -1491,7 +2299,203 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "إجمالي الصادرات | دوري",
    "table_title": "الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly, value in SAR million",
-   "id": "28173735-033",
+   "id": "28173735-049",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء جازان | واردات Import: 0.15 مليون ريال في سبتمبر 2026، مقابل 422.14 (-99.96%) في أغسطس 2026، ومقابل 278.67 (-99.95%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Jazan Sea Port | واردات Import: 0.15 million SAR in September 2026, versus 422.14 (-99.96%) in August 2026, and versus 278.67 (-99.95%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 0.148947,
+    "period": "2026-09",
+    "prev_value": 422.13645,
+    "prev_period": "2026-08",
+    "prev_diff": -421.987503,
+    "prev_pct": -99.9647159112,
+    "yoy_value": 278.665801,
+    "yoy_period": "2025-09",
+    "yoy_diff": -278.516854,
+    "yoy_pct": -99.9465499536,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.148947,
+     "cell": "5!R20C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 422.13645,
+     "cell": "5!R20C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 278.665801,
+     "cell": "5!R20C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / ميناء جازان | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-050",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أوزبكستان | واردات Import: 9.29 مليون ريال في سبتمبر 2026، مقابل 225.83 (-95.88%) في أغسطس 2026، ومقابل 114.04 (-91.85%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Uzbekistan | واردات Import: 9.29 million SAR in September 2026, versus 225.83 (-95.88%) in August 2026, and versus 114.04 (-91.85%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 9.294855,
+    "period": "2026-09",
+    "prev_value": 225.826236,
+    "prev_period": "2026-08",
+    "prev_diff": -216.531381,
+    "prev_pct": -95.8840676953,
+    "yoy_value": 114.039024,
+    "yoy_period": "2025-09",
+    "yoy_diff": -104.744169,
+    "yoy_pct": -91.8494084972,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 9.294855,
+     "cell": "4!R110C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 225.826236,
+     "cell": "4!R110C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 114.039024,
+     "cell": "4!R110C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أوزبكستان | واردات Import",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-051",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "النمسا | صادرات Export: 0.22 مليون ريال في سبتمبر 2026، مقابل 1.96 (-88.77%) في أغسطس 2026، ومقابل 2.23 (-90.1%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Austria | صادرات Export: 0.22 million SAR in September 2026, versus 1.96 (-88.77%) in August 2026, and versus 2.23 (-90.1%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 0.220354,
+    "period": "2026-09",
+    "prev_value": 1.962251,
+    "prev_period": "2026-08",
+    "prev_diff": -1.741897,
+    "prev_pct": -88.7703458936,
+    "yoy_value": 2.226377,
+    "yoy_period": "2025-09",
+    "yoy_diff": -2.006023,
+    "yoy_pct": -90.1025747212,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.220354,
+     "cell": "4!R53C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 1.962251,
+     "cell": "4!R53C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 2.226377,
+     "cell": "4!R53C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "النمسا | صادرات Export",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-052",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | آسيا الوسطى | واردات Import: 33.23 مليون ريال في سبتمبر 2026، مقابل 271.82 (-87.78%) في أغسطس 2026، ومقابل 115.33 (-71.19%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Central Asia | واردات Import: 33.23 million SAR in September 2026, versus 271.82 (-87.78%) in August 2026, and versus 115.33 (-71.19%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 33.227373,
+    "period": "2026-09",
+    "prev_value": 271.820156,
+    "prev_period": "2026-08",
+    "prev_diff": -238.592783,
+    "prev_pct": -87.7759716244,
+    "yoy_value": 115.329952,
+    "yoy_period": "2025-09",
+    "yoy_diff": -82.102579,
+    "yoy_pct": -71.1892943474,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 33.227373,
+     "cell": "3!R22C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 271.820156,
+     "cell": "3!R22C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 115.329952,
+     "cell": "3!R22C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | آسيا الوسطى | واردات Import",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-053",
    "headline": false
   },
   {
@@ -1540,7 +2544,154 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "خامات المعادن | صادرات Export",
    "table_title": "الصادرات والواردات حسب التصنيف المركزي للمنتجات- النسخة 2.1(*)، بالمليون ريال(**) Exports and imports by Central Product Classification Ver 2.1(*), value in SAR million(**)",
-   "id": "28173735-034",
+   "id": "28173735-054",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "فلسطين | واردات Import: 0.34 مليون ريال في سبتمبر 2026، مقابل 2.06 (-83.52%) في أغسطس 2026، ومقابل 1.4 (-75.76%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Palestine | واردات Import: 0.34 million SAR in September 2026, versus 2.06 (-83.52%) in August 2026, and versus 1.4 (-75.76%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 0.339025,
+    "period": "2026-09",
+    "prev_value": 2.057778,
+    "prev_period": "2026-08",
+    "prev_diff": -1.718753,
+    "prev_pct": -83.5247048029,
+    "yoy_value": 1.39867,
+    "yoy_period": "2025-09",
+    "yoy_diff": -1.059645,
+    "yoy_pct": -75.7609014278,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.339025,
+     "cell": "4!R112C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 2.057778,
+     "cell": "4!R112C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 1.39867,
+     "cell": "4!R112C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "فلسطين | واردات Import",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-055",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء ينبع التجاري | صادرات غير بترولية Non-oil export: 111.44 مليون ريال في سبتمبر 2026، مقابل 656.94 (-83.04%) في أغسطس 2026، ومقابل 269.39 (-58.63%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Yanbu Commercial Sea Port | صادرات غير بترولية Non-oil export: 111.44 million SAR in September 2026, versus 656.94 (-83.04%) in August 2026, and versus 269.39 (-58.63%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 111.436349,
+    "period": "2026-09",
+    "prev_value": 656.940742,
+    "prev_period": "2026-08",
+    "prev_diff": -545.504393,
+    "prev_pct": -83.0370774903,
+    "yoy_value": 269.389432,
+    "yoy_period": "2025-09",
+    "yoy_diff": -157.953083,
+    "yoy_pct": -58.6337340063,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 111.436349,
+     "cell": "5!R11C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 656.940742,
+     "cell": "5!R11C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 269.389432,
+     "cell": "5!R11C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / ميناء ينبع التجاري | صادرات غير بترولية Non-oil export",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-056",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أفريقيا جنوب الصحراء الكبرى: Sub-Saharan Africa: | أفريقيا الجنوبية | صادرات Export: 89.45 مليون ريال في سبتمبر 2026، مقابل 449.17 (-80.09%) في أغسطس 2026، ومقابل 839.65 (-89.35%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "أفريقيا جنوب الصحراء الكبرى: Sub-Saharan Africa: | Southern Africa | صادرات Export: 89.45 million SAR in September 2026, versus 449.17 (-80.09%) in August 2026, and versus 839.65 (-89.35%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 89.445027,
+    "period": "2026-09",
+    "prev_value": 449.169922,
+    "prev_period": "2026-08",
+    "prev_diff": -359.724895,
+    "prev_pct": -80.0865947119,
+    "yoy_value": 839.649128,
+    "yoy_period": "2025-09",
+    "yoy_diff": -750.204101,
+    "yoy_pct": -89.3473328302,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 89.445027,
+     "cell": "3!R13C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 449.169922,
+     "cell": "3!R13C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 839.649128,
+     "cell": "3!R13C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أفريقيا جنوب الصحراء الكبرى: Sub-Saharan Africa: | أفريقيا الجنوبية | صادرات Export",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-057",
    "headline": false
   },
   {
@@ -1589,7 +2740,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "صلال (جلود خام) الذبائح الكبيرة والصغيرة وجلود الفراء، خام | صادرات Export",
    "table_title": "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية- النسخة 4(*)، بالمليون ريال Exports and imports by Standard International Trade Classification Rev.4(*), value in SAR million",
-   "id": "28173735-035",
+   "id": "28173735-058",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | أوروبا الشرقية | صادرات Export: 1,627 مليون ريال في سبتمبر 2026، مقابل 4,922 (-66.95%) في أغسطس 2026، ومقابل 4,604 (-64.67%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Eastern Europe | صادرات Export: 1,627 million SAR in September 2026, versus 4,922 (-66.95%) in August 2026, and versus 4,604 (-64.67%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 1626.761572,
+    "period": "2026-09",
+    "prev_value": 4922.327034,
+    "prev_period": "2026-08",
+    "prev_diff": -3295.565462,
+    "prev_pct": -66.9513715614,
+    "yoy_value": 4604.374326,
+    "yoy_period": "2025-09",
+    "yoy_diff": -2977.612754,
+    "yoy_pct": -64.6692154716,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 1626.761572,
+     "cell": "3!R28C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 4922.327034,
+     "cell": "3!R28C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 4604.374326,
+     "cell": "3!R28C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | أوروبا الشرقية | صادرات Export",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-059",
    "headline": false
   },
   {
@@ -1638,7 +2838,301 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الكيمياء | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-036",
+   "id": "28173735-060",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء رأس تنورة | واردات Import: 131.59 مليون ريال في سبتمبر 2026، مقابل 326.09 (-59.65%) في أغسطس 2026، ومقابل 1,377 (-90.44%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Ras Tanura Sea Port | واردات Import: 131.59 million SAR in September 2026, versus 326.09 (-59.65%) in August 2026, and versus 1,377 (-90.44%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 131.588815,
+    "period": "2026-09",
+    "prev_value": 326.088465,
+    "prev_period": "2026-08",
+    "prev_diff": -194.49965,
+    "prev_pct": -59.6462834096,
+    "yoy_value": 1376.715194,
+    "yoy_period": "2025-09",
+    "yoy_diff": -1245.126379,
+    "yoy_pct": -90.4418273603,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 131.588815,
+     "cell": "5!R10C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 326.088465,
+     "cell": "5!R10C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 1376.715194,
+     "cell": "5!R10C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / ميناء رأس تنورة | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-061",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_13-2",
+   "sheet": "13.2",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة: 80.03 نقطة في سبتمبر 2026، مقابل 103.84 (-22.93%) في أغسطس 2026، ومقابل 96.67 (-17.21%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Pearls, Precious and Semi-Precious, False Jewelry: 80.03 points in September 2026, versus 103.84 (-22.93%) in August 2026, and versus 96.67 (-17.21%) in September 2025, the lowest in the available data (since January 2023).",
+   "numbers": {
+    "value": 80.03,
+    "period": "2026-09",
+    "prev_value": 103.84,
+    "prev_period": "2026-08",
+    "prev_diff": -23.81,
+    "prev_pct": -22.9295069337,
+    "yoy_value": 96.67,
+    "yoy_period": "2025-09",
+    "yoy_diff": -16.64,
+    "yoy_pct": -17.2131995448,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 80.03,
+     "cell": "13.2!R69C17"
+    },
+    {
+     "period": "2026-08",
+     "value": 103.84,
+     "cell": "13.2!R68C17"
+    },
+    {
+     "period": "2025-09",
+     "value": 96.67,
+     "cell": "13.2!R52C17"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط كمية الواردات حسب الأقسام الرئيسية، 2023=100 Time series of import average quantity indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minr",
+   "id": "28173735-062",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_12-2",
+   "sheet": "12.2",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة: 113.57 نقطة في سبتمبر 2026، مقابل 95.67 (+18.71%) في أغسطس 2026، ومقابل 96.01 (+18.29%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Pearls, Precious and Semi-Precious, False Jewelry: 113.57 points in September 2026, versus 95.67 (+18.71%) in August 2026, and versus 96.01 (+18.29%) in September 2025, the highest in the available data (since January 2023).",
+   "numbers": {
+    "value": 113.57,
+    "period": "2026-09",
+    "prev_value": 95.67,
+    "prev_period": "2026-08",
+    "prev_diff": 17.9,
+    "prev_pct": 18.7101494721,
+    "yoy_value": 96.01,
+    "yoy_period": "2025-09",
+    "yoy_diff": 17.56,
+    "yoy_pct": 18.2897614832,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 113.57,
+     "cell": "12.2!R69C17"
+    },
+    {
+     "period": "2026-08",
+     "value": 95.67,
+     "cell": "12.2!R68C17"
+    },
+    {
+     "period": "2025-09",
+     "value": 96.01,
+     "cell": "12.2!R52C17"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط كمية الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average quantity Indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minr",
+   "id": "28173735-063",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_13-2",
+   "sheet": "13.2",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "معدات النقل وأجزاؤها: 114.44 نقطة في سبتمبر 2026، مقابل 100.35 (+14.04%) في أغسطس 2026، ومقابل 106.07 (+7.89%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Transport Equipment and Parts Thereof: 114.44 points in September 2026, versus 100.35 (+14.04%) in August 2026, and versus 106.07 (+7.89%) in September 2025, the highest in the available data (since January 2023).",
+   "numbers": {
+    "value": 114.44,
+    "period": "2026-09",
+    "prev_value": 100.35,
+    "prev_period": "2026-08",
+    "prev_diff": 14.09,
+    "prev_pct": 14.0408570005,
+    "yoy_value": 106.07,
+    "yoy_period": "2025-09",
+    "yoy_diff": 8.37,
+    "yoy_pct": 7.8910153672,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 114.44,
+     "cell": "13.2!R69C20"
+    },
+    {
+     "period": "2026-08",
+     "value": 100.35,
+     "cell": "13.2!R68C20"
+    },
+    {
+     "period": "2025-09",
+     "value": 106.07,
+     "cell": "13.2!R52C20"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "معدات النقل وأجزاؤها",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط كمية الواردات حسب الأقسام الرئيسية، 2023=100 Time series of import average quantity indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minr",
+   "id": "28173735-064",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_13-2",
+   "sheet": "13.2",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الأنسجة ومصنوعاتها: 113.85 نقطة في سبتمبر 2026، مقابل 100.78 (+12.97%) في أغسطس 2026، ومقابل 103.62 (+9.87%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Textiles and Textile Articles: 113.85 points in September 2026, versus 100.78 (+12.97%) in August 2026, and versus 103.62 (+9.87%) in September 2025, the highest in the available data (since January 2023).",
+   "numbers": {
+    "value": 113.85,
+    "period": "2026-09",
+    "prev_value": 100.78,
+    "prev_period": "2026-08",
+    "prev_diff": 13.07,
+    "prev_pct": 12.9688430244,
+    "yoy_value": 103.62,
+    "yoy_period": "2025-09",
+    "yoy_diff": 10.23,
+    "yoy_pct": 9.872611465,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 113.85,
+     "cell": "13.2!R69C14"
+    },
+    {
+     "period": "2026-08",
+     "value": 100.78,
+     "cell": "13.2!R68C14"
+    },
+    {
+     "period": "2025-09",
+     "value": 103.62,
+     "cell": "13.2!R52C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الأنسجة ومصنوعاتها",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط كمية الواردات حسب الأقسام الرئيسية، 2023=100 Time series of import average quantity indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minr",
+   "id": "28173735-065",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_13-1",
+   "sheet": "13.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "المنتجات المعدنية: 118.24 نقطة في سبتمبر 2026، مقابل 106.42 (+11.11%) في أغسطس 2026، ومقابل 104.05 (+13.64%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Mineral products.: 118.24 points in September 2026, versus 106.42 (+11.11%) in August 2026, and versus 104.05 (+13.64%) in September 2025, the highest in the available data (since January 2023).",
+   "numbers": {
+    "value": 118.24,
+    "period": "2026-09",
+    "prev_value": 106.42,
+    "prev_period": "2026-08",
+    "prev_diff": 11.82,
+    "prev_pct": 11.1069347867,
+    "yoy_value": 104.05,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14.19,
+    "yoy_pct": 13.6376741951,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 118.24,
+     "cell": "13.1!R69C26"
+    },
+    {
+     "period": "2026-08",
+     "value": 106.42,
+     "cell": "13.1!R68C26"
+    },
+    {
+     "period": "2025-09",
+     "value": 104.05,
+     "cell": "13.1!R52C26"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "المنتجات المعدنية",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط السعر للواردات حسب الأقسام الرئيسية، 2023=100 Time series of import average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral",
+   "id": "28173735-066",
    "headline": false
   },
   {
@@ -1687,7 +3181,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع تكوين رأس المال الثابت | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-037",
+   "id": "28173735-067",
    "headline": false
   },
   {
@@ -1736,7 +3230,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية، سلع استهلاك نهائي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-038",
+   "id": "28173735-068",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_12-1",
+   "sheet": "12.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الأحذية وأغطية الرأس، مظلات، عصي، سياط، زهور صناعية، مصنوعات من الشعر البشري: 125.12 نقطة في سبتمبر 2026، مقابل 119.06 (+5.09%) في أغسطس 2026، ومقابل 101.61 (+23.14%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Footwear, Headgear, Umbrellas, Whips, Artificial Flowers, Articles of Human Hair: 125.12 points in September 2026, versus 119.06 (+5.09%) in August 2026, and versus 101.61 (+23.14%) in September 2025, the highest in the available data (since January 2023).",
+   "numbers": {
+    "value": 125.12,
+    "period": "2026-09",
+    "prev_value": 119.06,
+    "prev_period": "2026-08",
+    "prev_diff": 6.06,
+    "prev_pct": 5.0898706535,
+    "yoy_value": 101.61,
+    "yoy_period": "2025-09",
+    "yoy_diff": 23.51,
+    "yoy_pct": 23.1374864679,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 125.12,
+     "cell": "12.1!R69C15"
+    },
+    {
+     "period": "2026-08",
+     "value": 119.06,
+     "cell": "12.1!R68C15"
+    },
+    {
+     "period": "2025-09",
+     "value": 101.61,
+     "cell": "12.1!R52C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الأحذية وأغطية الرأس، مظلات، عصي، سياط، زهور صناعية، مصنوعات من الشعر البشري",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط سعر الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral P",
+   "id": "28173735-069",
    "headline": false
   },
   {
@@ -1785,7 +3328,105 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "سلع تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-039",
+   "id": "28173735-070",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_12-1",
+   "sheet": "12.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الخشب ومصنوعاته، الفحم الخشبي، الفلين: 107.86 نقطة في سبتمبر 2026، مقابل 103.86 (+3.85%) في أغسطس 2026، ومقابل 104.66 (+3.06%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Wood and Articles of Wood Charcoal; Cork and Articles of Cork.: 107.86 points in September 2026, versus 103.86 (+3.85%) in August 2026, and versus 104.66 (+3.06%) in September 2025, the highest in the available data (since January 2023).",
+   "numbers": {
+    "value": 107.86,
+    "period": "2026-09",
+    "prev_value": 103.86,
+    "prev_period": "2026-08",
+    "prev_diff": 4.0,
+    "prev_pct": 3.8513383401,
+    "yoy_value": 104.66,
+    "yoy_period": "2025-09",
+    "yoy_diff": 3.2,
+    "yoy_pct": 3.0575195872,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 107.86,
+     "cell": "12.1!R69C12"
+    },
+    {
+     "period": "2026-08",
+     "value": 103.86,
+     "cell": "12.1!R68C12"
+    },
+    {
+     "period": "2025-09",
+     "value": 104.66,
+     "cell": "12.1!R52C12"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الخشب ومصنوعاته، الفحم الخشبي، الفلين",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط سعر الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral P",
+   "id": "28173735-071",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_12-1",
+   "sheet": "12.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "منتجات نباتية: 92.56 نقطة في سبتمبر 2026، مقابل 94.89 (-2.46%) في أغسطس 2026، ومقابل 104.48 (-11.41%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2023).",
+   "text_en": "Plant Products: 92.56 points in September 2026, versus 94.89 (-2.46%) in August 2026, and versus 104.48 (-11.41%) in September 2025, the lowest in the available data (since January 2023).",
+   "numbers": {
+    "value": 92.56,
+    "period": "2026-09",
+    "prev_value": 94.89,
+    "prev_period": "2026-08",
+    "prev_diff": -2.33,
+    "prev_pct": -2.4554747602,
+    "yoy_value": 104.48,
+    "yoy_period": "2025-09",
+    "yoy_diff": -11.92,
+    "yoy_pct": -11.4088820827,
+    "history_start": "2023-01",
+    "history_observations": 45
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 92.56,
+     "cell": "12.1!R69C7"
+    },
+    {
+     "period": "2026-08",
+     "value": 94.89,
+     "cell": "12.1!R68C7"
+    },
+    {
+     "period": "2025-09",
+     "value": 104.48,
+     "cell": "12.1!R52C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "منتجات نباتية",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط سعر الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral P",
+   "id": "28173735-072",
    "headline": false
   },
   {
@@ -1834,7 +3475,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها | صادرات Export",
    "table_title": "الصادرات والواردات حسب الأقسام، القيمة بالمليون ريال Exports and imports by section, value in SAR million صادرات Export واردات Import",
-   "id": "28173735-040",
+   "id": "28173735-073",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "اليابان | صادرات Export: 3,168 مليون ريال في سبتمبر 2026، مقابل 5,897 (-46.28%) في أغسطس 2026، ومقابل 5,947 (-46.73%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+   "text_en": "Japan | صادرات Export: 3,168 million SAR in September 2026, versus 5,897 (-46.28%) in August 2026, and versus 5,947 (-46.73%) in September 2025, the lowest in the available data (since 2025).",
+   "numbers": {
+    "value": 3167.70808,
+    "period": "2026-09",
+    "prev_value": 5896.631509,
+    "prev_period": "2026-08",
+    "prev_diff": -2728.923429,
+    "prev_pct": -46.279361782,
+    "yoy_value": 5946.762772,
+    "yoy_period": "2025-09",
+    "yoy_diff": -2779.054692,
+    "yoy_pct": -46.7322272394,
+    "history_start": "2025",
+    "history_observations": 29
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 3167.70808,
+     "cell": "4!R13C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 5896.631509,
+     "cell": "4!R13C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 5946.762772,
+     "cell": "4!R13C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "اليابان | صادرات Export",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-074",
    "headline": false
   },
   {
@@ -1881,7 +3571,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الميزان التجاري السلعي | دوري",
    "table_title": "الصادرات والواردات وحجم التجارة والميزان التجاري في السلع، شهري، القيمة بالمليون ريال Goods exports, imports, trade volume and trade balance, monthly, value in SAR million",
-   "id": "28173735-041",
+   "id": "28173735-075",
    "headline": false
   },
   {
@@ -1928,7 +3618,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الميزان التجاري السلعي | سنوي",
    "table_title": "الصادرات والواردات وحجم التجارة والميزان التجاري في السلع، شهري، القيمة بالمليون ريال Goods exports, imports, trade volume and trade balance, monthly, value in SAR million",
-   "id": "28173735-042",
+   "id": "28173735-076",
    "headline": false
   },
   {
@@ -1975,7 +3665,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "إعادة التصدير | دوري",
    "table_title": "الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly, value in SAR million",
-   "id": "28173735-043",
+   "id": "28173735-077",
    "headline": false
   },
   {
@@ -2022,7 +3712,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصادرات البترولية | سنوي",
    "table_title": "الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly, value in SAR million",
-   "id": "28173735-044",
+   "id": "28173735-078",
    "headline": false
   },
   {
@@ -2069,7 +3759,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصادرات غير البترولية | دوري",
    "table_title": "الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly, value in SAR million",
-   "id": "28173735-045",
+   "id": "28173735-079",
    "headline": false
   },
   {
@@ -2116,30 +3806,79 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصادرات غير البترولية | سنوي",
    "table_title": "الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly, value in SAR million",
-   "id": "28173735-046",
+   "id": "28173735-080",
    "headline": false
   },
   {
    "kind": "revision",
-   "dataset_id": "international-trade-in-goods_7-3",
+   "dataset_id": "international-trade-in-goods_4",
    "sheet": "",
-   "period": "2026-08",
+   "period": "2026-07",
    "measure_type": "",
    "unit": "",
    "unit_ok": true,
    "is_total": false,
-   "text_ar": "عُدّلت 327 قيمة منشورة سابقاً في 11 جدولاً. أكبر تعديل نسبي: خامات المعادن (2026-08) من 34.48 إلى 294.8.",
-   "text_en": "327 previously published values were revised across 11 tables. Largest relative change: خامات المعادن (2026-08) from 34.48 to 294.8.",
+   "text_ar": "عُدّلت 3218 قيمة منشورة سابقاً في 18 جدولاً. أكبر تعديل نسبي: بقية الدول (2026-07) من 3.02 إلى 432.48.",
+   "text_en": "3218 previously published values were revised across 18 tables. Largest relative change: بقية الدول (2026-07) from 3.02 to 432.48.",
    "numbers": {
-    "revised_values": 327,
-    "tables": 11,
-    "old": 34.478226,
-    "new": 294.798004
+    "revised_values": 3218,
+    "tables": 18,
+    "old": 3.016576,
+    "new": 432.476914
    },
    "evidence": [],
-   "series_label": "خامات المعادن",
+   "series_label": "بقية الدول",
    "table_title": "",
-   "id": "28173735-047",
+   "id": "28173735-081",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | آسيا: | صادرات Export: 90,996 مليون ريال في سبتمبر 2026، مقابل 59,575 (+52.74%) في أغسطس 2026، ومقابل 71,929 (+26.51%) في سبتمبر 2025.",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Asia: | صادرات Export: 90,996 million SAR in September 2026, versus 59,575 (+52.74%) in August 2026, and versus 71,929 (+26.51%) in September 2025.",
+   "numbers": {
+    "value": 90996.319841,
+    "period": "2026-09",
+    "prev_value": 59574.93403,
+    "prev_period": "2026-08",
+    "prev_diff": 31421.385811,
+    "prev_pct": 52.7426279569,
+    "yoy_value": 71928.754969,
+    "yoy_period": "2025-09",
+    "yoy_diff": 19067.564872,
+    "yoy_pct": 26.5089599844,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 90996.319841,
+     "cell": "3!R21C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 59574.93403,
+     "cell": "3!R21C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 71928.754969,
+     "cell": "3!R21C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | آسيا: | صادرات Export",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-082",
    "headline": false
   },
   {
@@ -2188,7 +3927,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "النفط الخام والغاز الطبيعي | صادرات Export",
    "table_title": "الصادرات والواردات حسب التصنيف المركزي للمنتجات- النسخة 2.1(*)، بالمليون ريال(**) Exports and imports by Central Product Classification Ver 2.1(*), value in SAR million(**)",
-   "id": "28173735-048",
+   "id": "28173735-083",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "كوريا الجنوبية | صادرات Export: 21,817 مليون ريال في سبتمبر 2026، مقابل 9,747 (+123.83%) في أغسطس 2026، ومقابل 8,517 (+156.15%) في سبتمبر 2025.",
+   "text_en": "South Korea | صادرات Export: 21,817 million SAR in September 2026, versus 9,747 (+123.83%) in August 2026, and versus 8,517 (+156.15%) in September 2025.",
+   "numbers": {
+    "value": 21816.834219,
+    "period": "2026-09",
+    "prev_value": 9747.13966,
+    "prev_period": "2026-08",
+    "prev_diff": 12069.694559,
+    "prev_pct": 123.8280662842,
+    "yoy_value": 8517.336349,
+    "yoy_period": "2025-09",
+    "yoy_diff": 13299.49787,
+    "yoy_pct": 156.1462096253,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 21816.834219,
+     "cell": "4!R8C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 9747.13966,
+     "cell": "4!R8C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 8517.336349,
+     "cell": "4!R8C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "كوريا الجنوبية | صادرات Export",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-084",
    "headline": false
   },
   {
@@ -2237,7 +4025,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "خامات المعادن | واردات Import",
    "table_title": "الصادرات والواردات حسب التصنيف المركزي للمنتجات- النسخة 2.1(*)، بالمليون ريال(**) Exports and imports by Central Product Classification Ver 2.1(*), value in SAR million(**)",
-   "id": "28173735-049",
+   "id": "28173735-085",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | أوروبا: | صادرات Export: 11,334 مليون ريال في سبتمبر 2026، مقابل 14,697 (-22.88%) في أغسطس 2026، ومقابل 15,548 (-27.11%) في سبتمبر 2025.",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Europe: | صادرات Export: 11,334 million SAR in September 2026, versus 14,697 (-22.88%) in August 2026, and versus 15,548 (-27.11%) in September 2025.",
+   "numbers": {
+    "value": 11333.551358,
+    "period": "2026-09",
+    "prev_value": 14696.691972,
+    "prev_period": "2026-08",
+    "prev_diff": -3363.140614,
+    "prev_pct": -22.8836572231,
+    "yoy_value": 15547.980663,
+    "yoy_period": "2025-09",
+    "yoy_diff": -4214.429305,
+    "yoy_pct": -27.1059592647,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 11333.551358,
+     "cell": "3!R27C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 14696.691972,
+     "cell": "3!R27C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 15547.980663,
+     "cell": "3!R27C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | أوروبا: | صادرات Export",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-086",
    "headline": false
   },
   {
@@ -2286,7 +4123,203 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "المكنات ومعدات النقل | واردات Import",
    "table_title": "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية- النسخة 4(*)، بالمليون ريال Exports and imports by Standard International Trade Classification Rev.4(*), value in SAR million",
-   "id": "28173735-050",
+   "id": "28173735-087",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | واردات Import: 18,449 مليون ريال في سبتمبر 2026، مقابل 15,779 (+16.92%) في أغسطس 2026، ومقابل 22,459 (-17.85%) في سبتمبر 2025.",
+   "text_en": "China | واردات Import: 18,449 million SAR in September 2026, versus 15,779 (+16.92%) in August 2026, and versus 22,459 (-17.85%) in September 2025.",
+   "numbers": {
+    "value": 18449.310114,
+    "period": "2026-09",
+    "prev_value": 15779.163019,
+    "prev_period": "2026-08",
+    "prev_diff": 2670.147095,
+    "prev_pct": 16.9219818046,
+    "yoy_value": 22458.828837,
+    "yoy_period": "2025-09",
+    "yoy_diff": -4009.518723,
+    "yoy_pct": -17.8527507026,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 18449.310114,
+     "cell": "4!R7C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 15779.163019,
+     "cell": "4!R7C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 22458.828837,
+     "cell": "4!R7C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الصين | واردات Import",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-088",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء رأس تنورة | صادرات غير بترولية Non-oil export: 2,498 مليون ريال في سبتمبر 2026، مقابل 257.05 (+871.76%) في أغسطس 2026، ومقابل 746.12 (+234.79%) في سبتمبر 2025.",
+   "text_en": "Ras Tanura Sea Port | صادرات غير بترولية Non-oil export: 2,498 million SAR in September 2026, versus 257.05 (+871.76%) in August 2026, and versus 746.12 (+234.79%) in September 2025.",
+   "numbers": {
+    "value": 2497.927826,
+    "period": "2026-09",
+    "prev_value": 257.051548,
+    "prev_period": "2026-08",
+    "prev_diff": 2240.876278,
+    "prev_pct": 871.7614406275,
+    "yoy_value": 746.115192,
+    "yoy_period": "2025-09",
+    "yoy_diff": 1751.812634,
+    "yoy_pct": 234.7911760521,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 2497.927826,
+     "cell": "5!R10C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 257.051548,
+     "cell": "5!R10C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 746.115192,
+     "cell": "5!R10C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / ميناء رأس تنورة | صادرات غير بترولية Non-oil export",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-089",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء جدة الإسلامي | واردات Import: 31,456 مليون ريال في سبتمبر 2026، مقابل 33,290 (-5.51%) في أغسطس 2026، ومقابل 16,653 (+88.89%) في سبتمبر 2025.",
+   "text_en": "Jeddah Islamic Sea Port | واردات Import: 31,456 million SAR in September 2026, versus 33,290 (-5.51%) in August 2026, and versus 16,653 (+88.89%) in September 2025.",
+   "numbers": {
+    "value": 31455.729486,
+    "period": "2026-09",
+    "prev_value": 33290.203895,
+    "prev_period": "2026-08",
+    "prev_diff": -1834.474409,
+    "prev_pct": -5.510553239,
+    "yoy_value": 16653.369358,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14802.360128,
+    "yoy_pct": 88.885076706,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 31455.729486,
+     "cell": "5!R8C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 33290.203895,
+     "cell": "5!R8C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 16653.369358,
+     "cell": "5!R8C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / ميناء جدة الإسلامي | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-090",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء الملك عبدالله برابغ | واردات Import: 4,200 مليون ريال في سبتمبر 2026، مقابل 2,398 (+75.13%) في أغسطس 2026، ومقابل 1,108 (+278.9%) في سبتمبر 2025.",
+   "text_en": "King Abdullah Sea Port in Rabigh | واردات Import: 4,200 million SAR in September 2026, versus 2,398 (+75.13%) in August 2026, and versus 1,108 (+278.9%) in September 2025.",
+   "numbers": {
+    "value": 4199.852878,
+    "period": "2026-09",
+    "prev_value": 2398.178286,
+    "prev_period": "2026-08",
+    "prev_diff": 1801.674592,
+    "prev_pct": 75.126799476,
+    "yoy_value": 1108.436646,
+    "yoy_period": "2025-09",
+    "yoy_diff": 3091.416232,
+    "yoy_pct": 278.89877542,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 4199.852878,
+     "cell": "5!R9C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 2398.178286,
+     "cell": "5!R9C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 1108.436646,
+     "cell": "5!R9C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "بحري / ميناء الملك عبدالله برابغ | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-091",
    "headline": false
   },
   {
@@ -2335,7 +4368,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | التراث الثقافي والطبيعي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-051",
+   "id": "28173735-092",
    "headline": false
   },
   {
@@ -2384,7 +4417,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | البرمجيات، ألعاب الفيديو والوسائط المسجلة | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-052",
+   "id": "28173735-093",
    "headline": false
   },
   {
@@ -2433,7 +4466,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "معاملات وسلع خاصة غير مصنفة حسب النوع | واردات Import",
    "table_title": "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية- النسخة 4(*)، بالمليون ريال Exports and imports by Standard International Trade Classification Rev.4(*), value in SAR million",
-   "id": "28173735-053",
+   "id": "28173735-094",
    "headline": false
   },
   {
@@ -2482,7 +4515,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الخدمات الحكومية والعسكرية وغيرها، سلع تكوين رأس المال الثابت | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-054",
+   "id": "28173735-095",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_5",
+   "sheet": "5",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / مطار الملك عبدالعزيز الدولي بجدة | صادرات غير بترولية Non-oil export: 2,093 مليون ريال في سبتمبر 2026، مقابل 2,721 (-23.07%) في أغسطس 2026، ومقابل 5,384 (-61.13%) في سبتمبر 2025.",
+   "text_en": "King Abdulaziz International Airport in Jeddah | صادرات غير بترولية Non-oil export: 2,093 million SAR in September 2026, versus 2,721 (-23.07%) in August 2026, and versus 5,384 (-61.13%) in September 2025.",
+   "numbers": {
+    "value": 2092.946491,
+    "period": "2026-09",
+    "prev_value": 2720.759661,
+    "prev_period": "2026-08",
+    "prev_diff": -627.81317,
+    "prev_pct": -23.0749220153,
+    "yoy_value": 5384.05244,
+    "yoy_period": "2025-09",
+    "yoy_diff": -3291.105949,
+    "yoy_pct": -61.1269296812,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 2092.946491,
+     "cell": "5!R37C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 2720.759661,
+     "cell": "5!R37C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 5384.05244,
+     "cell": "5!R37C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "جوي / مطار الملك عبدالعزيز الدولي بجدة | صادرات غير بترولية Non-oil export",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million صادرات غير بترولية No",
+   "id": "28173735-096",
    "headline": false
   },
   {
@@ -2531,7 +4613,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "المنتجات الغذائية والمشروبات والتبغ؛ المنسوجات والملابس والمنتجات الجلدية | صادرات Export",
    "table_title": "الصادرات والواردات حسب التصنيف المركزي للمنتجات- النسخة 2.1(*)، بالمليون ريال(**) Exports and imports by Central Product Classification Ver 2.1(*), value in SAR million(**)",
-   "id": "28173735-055",
+   "id": "28173735-097",
    "headline": false
   },
   {
@@ -2580,7 +4662,96 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "معدات الكترونية استهلاكية | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-056",
+   "id": "28173735-098",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_4",
+   "sheet": "4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إيرلندا | واردات Import: 710.26 مليون ريال في سبتمبر 2026، مقابل 1,141 (-37.73%) في أغسطس 2026، ومقابل 666.07 (+6.64%) في سبتمبر 2025.",
+   "text_en": "Ireland | واردات Import: 710.26 million SAR in September 2026, versus 1,141 (-37.73%) in August 2026, and versus 666.07 (+6.64%) in September 2025.",
+   "numbers": {
+    "value": 710.264008,
+    "period": "2026-09",
+    "prev_value": 1140.653988,
+    "prev_period": "2026-08",
+    "prev_diff": -430.38998,
+    "prev_pct": -37.7318612417,
+    "yoy_value": 666.069722,
+    "yoy_period": "2025-09",
+    "yoy_diff": 44.194286,
+    "yoy_pct": 6.6350840671,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 710.264008,
+     "cell": "4!R39C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 1140.653988,
+     "cell": "4!R39C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 666.069722,
+     "cell": "4!R39C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "إيرلندا | واردات Import",
+   "table_title": "الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports by country, value in SAR million",
+   "id": "28173735-099",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الهند | لدائن ومطاط ومصنوعاتها: 866.18 مليون ريال في سبتمبر 2026، مقابل 561.59 (+54.24%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "India | Plastics, rubber and their articles: 866.18 million SAR in September 2026, versus 561.59 (+54.24%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 866.178781,
+    "period": "2026-09",
+    "prev_value": 561.591796,
+    "prev_period": "2026-08",
+    "prev_diff": 304.586985,
+    "prev_pct": 54.2363665512,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 866.178781,
+     "cell": "6.1!R8C10"
+    },
+    {
+     "period": "2026-08",
+     "value": 561.591796,
+     "cell": "6.1!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الهند | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-100",
    "headline": false
   },
   {
@@ -2629,7 +4800,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الأدوات العلمية | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-057",
+   "id": "28173735-101",
    "headline": false
   },
   {
@@ -2678,7 +4849,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "أدوات وأجهزة مهنية وعلمية، وأدوات وأجهزة تحكم، غير مذكورة ولا داخلة في موضع آخر | صادرات Export",
    "table_title": "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية- النسخة 4(*)، بالمليون ريال Exports and imports by Standard International Trade Classification Rev.4(*), value in SAR million",
-   "id": "28173735-058",
+   "id": "28173735-102",
    "headline": false
   },
   {
@@ -2727,7 +4898,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الخدمات الحكومية والعسكرية وغيرها، سلع تكوين رأس المال الثابت | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-059",
+   "id": "28173735-103",
    "headline": false
   },
   {
@@ -2776,7 +4947,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "عربات، طائرات، بواخر، ومعدات نقل مماثلة | صادرات Export",
    "table_title": "الصادرات والواردات حسب الأقسام، القيمة بالمليون ريال Exports and imports by section, value in SAR million صادرات Export واردات Import",
-   "id": "28173735-060",
+   "id": "28173735-104",
    "headline": false
   },
   {
@@ -2825,7 +4996,47 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "المحاريات | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-061",
+   "id": "28173735-105",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أوزبكستان | الإجمالي: 9.29 مليون ريال في سبتمبر 2026، مقابل 225.83 (-95.88%) في أغسطس 2026، وهي الأدنى في البيانات المتاحة (منذ مارس 2026).",
+   "text_en": "Uzbekistan | القسم Section / Total: 9.29 million SAR in September 2026, versus 225.83 (-95.88%) in August 2026, the lowest in the available data (since March 2026).",
+   "numbers": {
+    "value": 9.294855,
+    "period": "2026-09",
+    "prev_value": 225.826236,
+    "prev_period": "2026-08",
+    "prev_diff": -216.531381,
+    "prev_pct": -95.8840676953,
+    "history_start": "2026-03",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 9.294855,
+     "cell": "6.2!R97C3"
+    },
+    {
+     "period": "2026-08",
+     "value": 225.826236,
+     "cell": "6.2!R50C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أوزبكستان | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-106",
    "headline": false
   },
   {
@@ -2874,7 +5085,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الفواكه | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-062",
+   "id": "28173735-107",
    "headline": false
   },
   {
@@ -2923,7 +5134,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "خيوط نسجية، ونسيج، وأصناف جاهزة غير مذكورة ولا داخلة في موضع آخر، ومنتجات متصلة بها | صادرات Export",
    "table_title": "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية- النسخة 4(*)، بالمليون ريال Exports and imports by Standard International Trade Classification Rev.4(*), value in SAR million",
-   "id": "28173735-063",
+   "id": "28173735-108",
    "headline": false
   },
   {
@@ -2972,7 +5183,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "المياه الطبيعية | واردات Import",
    "table_title": "الصادرات والواردات حسب التصنيف المركزي للمنتجات- النسخة 2.1(*)، بالمليون ريال(**) Exports and imports by Central Product Classification Ver 2.1(*), value in SAR million(**)",
-   "id": "28173735-064",
+   "id": "28173735-109",
    "headline": false
   },
   {
@@ -3021,7 +5232,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "مواد نسجية ومصنوعاتها | صادرات Export",
    "table_title": "الصادرات والواردات حسب الأقسام، القيمة بالمليون ريال Exports and imports by section, value in SAR million صادرات Export واردات Import",
-   "id": "28173735-065",
+   "id": "28173735-110",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_3",
+   "sheet": "3",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | مجموعات أخرى | واردات Import: 0.53 مليون ريال في سبتمبر 2026، مقابل 0.32 (+68.07%) في أغسطس 2026، ومقابل 0.94 (-43.53%) في سبتمبر 2025.",
+   "text_en": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | Other Countries groups | واردات Import: 0.53 million SAR in September 2026, versus 0.32 (+68.07%) in August 2026, and versus 0.94 (-43.53%) in September 2025.",
+   "numbers": {
+    "value": 0.529545,
+    "period": "2026-09",
+    "prev_value": 0.315074,
+    "prev_period": "2026-08",
+    "prev_diff": 0.214471,
+    "prev_pct": 68.0700406889,
+    "yoy_value": 0.937798,
+    "yoy_period": "2025-09",
+    "yoy_diff": -0.408253,
+    "yoy_pct": -43.5331489297,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.529545,
+     "cell": "3!R33C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 0.315074,
+     "cell": "3!R33C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 0.937798,
+     "cell": "3!R33C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أمريكا اللاتينية والكاريبي: Latin America and the Caribbean: | مجموعات أخرى | واردات Import",
+   "table_title": "الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and imports by group of countries, value in SAR million صادرات Export واردات Import",
+   "id": "28173735-111",
    "headline": false
   },
   {
@@ -3070,7 +5330,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الفضاء | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-066",
+   "id": "28173735-112",
    "headline": false
   },
   {
@@ -3119,7 +5379,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "البذور الزيتية | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-067",
+   "id": "28173735-113",
    "headline": false
   },
   {
@@ -3168,7 +5428,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "المنسوجات والملابس والأحذية، سلع استهلاك نهائي | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-068",
+   "id": "28173735-114",
    "headline": false
   },
   {
@@ -3217,7 +5477,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "عربات، طائرات، بواخر، ومعدات نقل مماثلة | واردات Import",
    "table_title": "الصادرات والواردات حسب الأقسام، القيمة بالمليون ريال Exports and imports by section, value in SAR million صادرات Export واردات Import",
-   "id": "28173735-069",
+   "id": "28173735-115",
    "headline": false
   },
   {
@@ -3266,7 +5526,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | منتجات الخوص | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-070",
+   "id": "28173735-116",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب طبيعة المواد: By nature of items: | مواد خام | صادرات Export: 75,280 مليون ريال في سبتمبر 2026، مقابل 50,312 (+49.63%) في أغسطس 2026، ومقابل 60,217 (+25.01%) في سبتمبر 2025.",
+   "text_en": "حسب طبيعة المواد: By nature of items: | Raw items | صادرات Export: 75,280 million SAR in September 2026, versus 50,312 (+49.63%) in August 2026, and versus 60,217 (+25.01%) in September 2025.",
+   "numbers": {
+    "value": 75279.851845,
+    "period": "2026-09",
+    "prev_value": 50311.896091,
+    "prev_period": "2026-08",
+    "prev_diff": 24967.955754,
+    "prev_pct": 49.6263462399,
+    "yoy_value": 60217.053452,
+    "yoy_period": "2025-09",
+    "yoy_diff": 15062.798393,
+    "yoy_pct": 25.0141737756,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 75279.851845,
+     "cell": "7.4!R8C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 50311.896091,
+     "cell": "7.4!R8C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 60217.053452,
+     "cell": "7.4!R8C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب طبيعة المواد: By nature of items: | مواد خام | صادرات Export",
+   "table_title": "الصادرات والواردات حسب طبيعة المواد وحسب الاستخدام النهائي، القيمة بالمليون ريال(***) Exports and imports by nature of items and by end use, value in SAR million(***)",
+   "id": "28173735-117",
    "headline": false
   },
   {
@@ -3315,7 +5624,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الخدمات الحكومية والعسكرية وغيرها، سلع استهلاك نهائي | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)، بالمليون ريال(**) Exports and imports by classification of Broad Economic Categories Rev.5(*), value in SAR million(**)",
-   "id": "28173735-071",
+   "id": "28173735-118",
    "headline": false
   },
   {
@@ -3364,7 +5673,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "أسلحة وذخائر، أجزاؤها ولوازمها | واردات Import",
    "table_title": "الصادرات والواردات حسب الأقسام، القيمة بالمليون ريال Exports and imports by section, value in SAR million صادرات Export واردات Import",
-   "id": "28173735-072",
+   "id": "28173735-119",
    "headline": false
   },
   {
@@ -3413,7 +5722,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "أصناف متنوعة | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-073",
+   "id": "28173735-120",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | استهلاك وسيط | صادرات Export: 88,644 مليون ريال في سبتمبر 2026، مقابل 64,501 (+37.43%) في أغسطس 2026، ومقابل 73,894 (+19.96%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Intermediate Consumption | صادرات Export: 88,644 million SAR in September 2026, versus 64,501 (+37.43%) in August 2026, and versus 73,894 (+19.96%) in September 2025.",
+   "numbers": {
+    "value": 88643.509385,
+    "period": "2026-09",
+    "prev_value": 64501.334311,
+    "prev_period": "2026-08",
+    "prev_diff": 24142.175074,
+    "prev_pct": 37.4289545044,
+    "yoy_value": 73894.176156,
+    "yoy_period": "2025-09",
+    "yoy_diff": 14749.333229,
+    "yoy_pct": 19.9600753351,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 88643.509385,
+     "cell": "7.4!R19C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 64501.334311,
+     "cell": "7.4!R19C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 73894.176156,
+     "cell": "7.4!R19C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | استهلاك وسيط | صادرات Export",
+   "table_title": "",
+   "id": "28173735-121",
    "headline": false
   },
   {
@@ -3462,7 +5820,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | الكتب والنشر | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف مجموعات منتجات الاقتصاد الإبداعي(*)، بالمليون ريال Exports and imports by classification of Creative Economy Product Groups(*), value in SAR million 2026* 2026*",
-   "id": "28173735-074",
+   "id": "28173735-122",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | أخرى** | صادرات Export: 81.25 مليون ريال في سبتمبر 2026، مقابل 121.65 (-33.21%) في أغسطس 2026، ومقابل 105.78 (-23.19%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Other** | صادرات Export: 81.25 million SAR in September 2026, versus 121.65 (-33.21%) in August 2026, and versus 105.78 (-23.19%) in September 2025.",
+   "numbers": {
+    "value": 81.253576,
+    "period": "2026-09",
+    "prev_value": 121.654595,
+    "prev_period": "2026-08",
+    "prev_diff": -40.401019,
+    "prev_pct": -33.2096120167,
+    "yoy_value": 105.783983,
+    "yoy_period": "2025-09",
+    "yoy_diff": -24.530407,
+    "yoy_pct": -23.1891504785,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 81.253576,
+     "cell": "7.4!R21C30"
+    },
+    {
+     "period": "2026-08",
+     "value": 121.654595,
+     "cell": "7.4!R21C29"
+    },
+    {
+     "period": "2025-09",
+     "value": 105.783983,
+     "cell": "7.4!R21C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | أخرى** | صادرات Export",
+   "table_title": "",
+   "id": "28173735-123",
    "headline": false
   },
   {
@@ -3511,7 +5918,105 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الحبوب | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف فئات الأغذية ومكوناتها(*)، بالمليون ريال Exports and imports by classification of Food Categories and Composition(*), value in SAR million 2026* 2026*",
-   "id": "28173735-075",
+   "id": "28173735-124",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_12-1",
+   "sheet": "12.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "منتجات الصناعات الكيماوية وما يتصل بها: 102.81 نقطة في سبتمبر 2026، مقابل 83.9 (+22.54%) في أغسطس 2026، ومقابل 102.27 (+0.53%) في سبتمبر 2025.",
+   "text_en": "Products of The Chemical and Allied Industries: 102.81 points in September 2026, versus 83.9 (+22.54%) in August 2026, and versus 102.27 (+0.53%) in September 2025.",
+   "numbers": {
+    "value": 102.81,
+    "period": "2026-09",
+    "prev_value": 83.9,
+    "prev_period": "2026-08",
+    "prev_diff": 18.91,
+    "prev_pct": 22.5387365912,
+    "yoy_value": 102.27,
+    "yoy_period": "2025-09",
+    "yoy_diff": 0.54,
+    "yoy_pct": 0.5280140804,
+    "history_observations": 45,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 102.81,
+     "cell": "12.1!R69C10"
+    },
+    {
+     "period": "2026-08",
+     "value": 83.9,
+     "cell": "12.1!R68C10"
+    },
+    {
+     "period": "2025-09",
+     "value": 102.27,
+     "cell": "12.1!R52C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "منتجات الصناعات الكيماوية وما يتصل بها",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط سعر الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral P",
+   "id": "28173735-125",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_7-4",
+   "sheet": "7.4",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | أخرى** | واردات Import: 1,413 مليون ريال في سبتمبر 2026، مقابل 1,795 (-21.3%) في أغسطس 2026، ومقابل 1,312 (+7.71%) في سبتمبر 2025.",
+   "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Other** | واردات Import: 1,413 million SAR in September 2026, versus 1,795 (-21.3%) in August 2026, and versus 1,312 (+7.71%) in September 2025.",
+   "numbers": {
+    "value": 1412.678717,
+    "period": "2026-09",
+    "prev_value": 1795.095759,
+    "prev_period": "2026-08",
+    "prev_diff": -382.417042,
+    "prev_pct": -21.3034340972,
+    "yoy_value": 1311.58785,
+    "yoy_period": "2025-09",
+    "yoy_diff": 101.090867,
+    "yoy_pct": 7.7075177999,
+    "history_observations": 29,
+    "history_start": "2025"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 1412.678717,
+     "cell": "7.4!R21C60"
+    },
+    {
+     "period": "2026-08",
+     "value": 1795.095759,
+     "cell": "7.4!R21C59"
+    },
+    {
+     "period": "2025-09",
+     "value": 1311.58785,
+     "cell": "7.4!R21C43"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "حسب الاستخدام النهائي(*) by end-use(*) | أخرى** | واردات Import",
+   "table_title": "",
+   "id": "28173735-126",
    "headline": false
   },
   {
@@ -3560,7 +6065,105 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الآلات الكهربائية | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف المنتجات عالية التقنية(*)، بالمليون ريال Exports and imports by classification of High-Technology Products(*), value in SAR million 2026* 2026*",
-   "id": "28173735-076",
+   "id": "28173735-127",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_13-2",
+   "sheet": "13.2",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الآلات والأجهزة والمعدات الكهربائية وأجزاؤها: 115.53 نقطة في سبتمبر 2026، مقابل 99.16 (+16.51%) في أغسطس 2026، ومقابل 112.23 (+2.94%) في سبتمبر 2025.",
+   "text_en": "Machinery and Mechanical Appliances; Electrical Equipment; Parts Thereof: 115.53 points in September 2026, versus 99.16 (+16.51%) in August 2026, and versus 112.23 (+2.94%) in September 2025.",
+   "numbers": {
+    "value": 115.53,
+    "period": "2026-09",
+    "prev_value": 99.16,
+    "prev_period": "2026-08",
+    "prev_diff": 16.37,
+    "prev_pct": 16.508672852,
+    "yoy_value": 112.23,
+    "yoy_period": "2025-09",
+    "yoy_diff": 3.3,
+    "yoy_pct": 2.94039027,
+    "history_observations": 45,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 115.53,
+     "cell": "13.2!R69C19"
+    },
+    {
+     "period": "2026-08",
+     "value": 99.16,
+     "cell": "13.2!R68C19"
+    },
+    {
+     "period": "2025-09",
+     "value": 112.23,
+     "cell": "13.2!R52C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الآلات والأجهزة والمعدات الكهربائية وأجزاؤها",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط كمية الواردات حسب الأقسام الرئيسية، 2023=100 Time series of import average quantity indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minr",
+   "id": "28173735-128",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_12-2",
+   "sheet": "12.2",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الأحذية وأغطية الرأس، مظلات، عصي، سياط، زهور صناعية، مصنوعات من الشعر البشري: 95.03 نقطة في سبتمبر 2026، مقابل 107.96 (-11.98%) في أغسطس 2026، ومقابل 101.87 (-6.71%) في سبتمبر 2025.",
+   "text_en": "Footwear, Headgear, Umbrellas, Whips, Artificial Flowers, Articles of Human Hair: 95.03 points in September 2026, versus 107.96 (-11.98%) in August 2026, and versus 101.87 (-6.71%) in September 2025.",
+   "numbers": {
+    "value": 95.03,
+    "period": "2026-09",
+    "prev_value": 107.96,
+    "prev_period": "2026-08",
+    "prev_diff": -12.93,
+    "prev_pct": -11.9766580215,
+    "yoy_value": 101.87,
+    "yoy_period": "2025-09",
+    "yoy_diff": -6.84,
+    "yoy_pct": -6.7144399725,
+    "history_observations": 45,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 95.03,
+     "cell": "12.2!R69C15"
+    },
+    {
+     "period": "2026-08",
+     "value": 107.96,
+     "cell": "12.2!R68C15"
+    },
+    {
+     "period": "2025-09",
+     "value": 101.87,
+     "cell": "12.2!R52C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "الأحذية وأغطية الرأس، مظلات، عصي، سياط، زهور صناعية، مصنوعات من الشعر البشري",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط كمية الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average quantity Indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minr",
+   "id": "28173735-129",
    "headline": false
   },
   {
@@ -3609,7 +6212,56 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "معدات الاتصالات | واردات Import",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-077",
+   "id": "28173735-130",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_12-1",
+   "sheet": "12.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "معدات النقل وأجزاؤها: 103.25 نقطة في سبتمبر 2026، مقابل 105.85 (-2.46%) في أغسطس 2026، ومقابل 99.97 (+3.28%) في سبتمبر 2025.",
+   "text_en": "Transport Equipment and Parts Thereof: 103.25 points in September 2026, versus 105.85 (-2.46%) in August 2026, and versus 99.97 (+3.28%) in September 2025.",
+   "numbers": {
+    "value": 103.25,
+    "period": "2026-09",
+    "prev_value": 105.85,
+    "prev_period": "2026-08",
+    "prev_diff": -2.6,
+    "prev_pct": -2.4563060935,
+    "yoy_value": 99.97,
+    "yoy_period": "2025-09",
+    "yoy_diff": 3.28,
+    "yoy_pct": 3.2809842953,
+    "history_observations": 45,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 103.25,
+     "cell": "12.1!R69C20"
+    },
+    {
+     "period": "2026-08",
+     "value": 105.85,
+     "cell": "12.1!R68C20"
+    },
+    {
+     "period": "2025-09",
+     "value": 99.97,
+     "cell": "12.1!R52C20"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "معدات النقل وأجزاؤها",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط سعر الصادرات حسب الأقسام الرئيسية، 2023=100 Time series of export average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral P",
+   "id": "28173735-131",
    "headline": false
   },
   {
@@ -3658,7 +6310,296 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "مكونات الكترونية | صادرات Export",
    "table_title": "الصادرات والواردات حسب تصنيف سلع تكنولوجيا الاتصالات والمعلومات(*)، بالمليون ريال Exports and imports by classification of Information and Communication Technology goods(*), value in SAR million 2026* 2026*",
-   "id": "28173735-078",
+   "id": "28173735-132",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_13-1",
+   "sheet": "13.1",
+   "period": "2026-09",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "مصنوعات من حجر وجبس أو اسمنت والميكا وخزف وفخار الزجاج ومصنوعاته: 102.07 نقطة في سبتمبر 2026، مقابل 103.48 (-1.36%) في أغسطس 2026، ومقابل 94.27 (+8.27%) في سبتمبر 2025.",
+   "text_en": "Articles of Stone, of Plaster, Cement, Asbestos, Mica, Ceramic Products, Glassware: 102.07 points in September 2026, versus 103.48 (-1.36%) in August 2026, and versus 94.27 (+8.27%) in September 2025.",
+   "numbers": {
+    "value": 102.07,
+    "period": "2026-09",
+    "prev_value": 103.48,
+    "prev_period": "2026-08",
+    "prev_diff": -1.41,
+    "prev_pct": -1.3625821415,
+    "yoy_value": 94.27,
+    "yoy_period": "2025-09",
+    "yoy_diff": 7.8,
+    "yoy_pct": 8.2741062904,
+    "history_observations": 45,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 102.07,
+     "cell": "13.1!R69C16"
+    },
+    {
+     "period": "2026-08",
+     "value": 103.48,
+     "cell": "13.1!R68C16"
+    },
+    {
+     "period": "2025-09",
+     "value": 94.27,
+     "cell": "13.1!R52C16"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "مصنوعات من حجر وجبس أو اسمنت والميكا وخزف وفخار الزجاج ومصنوعاته",
+   "table_title": "السلاسل الزمنية للأرقام القياسية لمتوسط السعر للواردات حسب الأقسام الرئيسية، 2023=100 Time series of import average price indices by main sections, 2023=100 الأوزان Weights المنتجات غير المعدنية Non Minral Prodcuats المنتجات المعدنية Minral",
+   "id": "28173735-133",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "كوريا الجنوبية | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 24.84 مليون ريال في سبتمبر 2026، مقابل 0 (+909,551%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "South Korea | Vehicles, alrcraft, vessels and associated transport equipment: 24.84 million SAR in September 2026, versus 0 (+909,551%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 24.842567,
+    "period": "2026-09",
+    "prev_value": 0.002731,
+    "prev_period": "2026-08",
+    "prev_diff": 24.839836,
+    "prev_pct": 909550.9337239106,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 24.842567,
+     "cell": "6.1!R34C20"
+    },
+    {
+     "period": "2026-08",
+     "value": 0.002731,
+     "cell": "6.1!R40C20"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "كوريا الجنوبية | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-134",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "قبرص | تحف فنية وقطع أثرية: 0.03 مليون ريال في سبتمبر 2026، مقابل 0 (+662,975%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Cyprus | Works of arts and antiqes: 0.03 million SAR in September 2026, versus 0 (+662,975%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.026523,
+    "period": "2026-09",
+    "prev_value": 4e-06,
+    "prev_period": "2026-08",
+    "prev_diff": 0.026519,
+    "prev_pct": 662975.0000000001,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.026523,
+     "cell": "6.2!R90C24"
+    },
+    {
+     "period": "2026-08",
+     "value": 4e-06,
+     "cell": "6.2!R92C24"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "قبرص | تحف فنية وقطع أثرية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-135",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أذربيجان | معادن عادية ومصنوعاتها: 0.4 مليون ريال في سبتمبر 2026، مقابل 0 (+119,605%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Azerbaijan | Base metals and their articles: 0.4 million SAR in September 2026, versus 0 (+119,605%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.402208,
+    "period": "2026-09",
+    "prev_value": 0.000336,
+    "prev_period": "2026-08",
+    "prev_diff": 0.401872,
+    "prev_pct": 119604.7619047619,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.402208,
+     "cell": "6.2!R106C18"
+    },
+    {
+     "period": "2026-08",
+     "value": 0.000336,
+     "cell": "6.2!R121C18"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "أذربيجان | معادن عادية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-136",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إكوادور | ورق وورق مقوى ومصنوعاتهما: 0 مليون ريال في سبتمبر 2026، مقابل 0 (+115,675%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Ecuador | Paper, paperboard and their articles: 0 million SAR in September 2026, versus 0 (+115,675%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.004631,
+    "period": "2026-09",
+    "prev_value": 4e-06,
+    "prev_period": "2026-08",
+    "prev_diff": 0.004627,
+    "prev_pct": 115675.0,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.004631,
+     "cell": "6.2!R59C13"
+    },
+    {
+     "period": "2026-08",
+     "value": 4e-06,
+     "cell": "6.2!R60C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "إكوادور | ورق وورق مقوى ومصنوعاتهما",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "28173735-137",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "غانا | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: 3.46 مليون ريال في سبتمبر 2026، مقابل 0 (+86,296%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Ghana | Machinery and mechanical appliances, electrical equipment, parts thereof: 3.46 million SAR in September 2026, versus 0 (+86,296%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 3.455824,
+    "period": "2026-09",
+    "prev_value": 0.004,
+    "prev_period": "2026-08",
+    "prev_diff": 3.451824,
+    "prev_pct": 86295.6,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 3.455824,
+     "cell": "6.1!R54C19"
+    },
+    {
+     "period": "2026-08",
+     "value": 0.004,
+     "cell": "6.1!R55C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "غانا | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-138",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-09",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "المملكة المتحدة | أحذية، أغطية رأس، مظلات وعصي: 0.38 مليون ريال في سبتمبر 2026، مقابل 0 (+75,719%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "United Kingdom | Footwear, headgear, umbrellas, sticks: 0.38 million SAR in September 2026, versus 0 (+75,719%) in August 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.379094,
+    "period": "2026-09",
+    "prev_value": 0.0005,
+    "prev_period": "2026-08",
+    "prev_diff": 0.378594,
+    "prev_pct": 75718.8,
+    "history_start": "2025-11",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-09",
+     "value": 0.379094,
+     "cell": "6.1!R26C15"
+    },
+    {
+     "period": "2026-08",
+     "value": 0.0005,
+     "cell": "6.1!R18C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
+   "series_label": "المملكة المتحدة | أحذية، أغطية رأس، مظلات وعصي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
+   "id": "28173735-139",
    "headline": false
   },
   {
@@ -3695,7 +6636,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "معدات النقل وأجزاؤها",
    "table_title": "السلاسل الزمنية لمعدل التبادل التجاري الإجمالي حسب الأقسام الرئيسية، 2023=100 Time series of gross terms of trade ratio by main sections, 2023=100",
-   "id": "28173735-079",
+   "id": "28173735-140",
    "headline": false
   },
   {
@@ -3732,7 +6673,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الأحذية وأغطية الرأس، مظلات، عصي، سياط، زهور صناعية، مصنوعات من الشعر البشري",
    "table_title": "السلاسل الزمنية لمعدل التبادل التجاري الإجمالي حسب الأقسام الرئيسية، 2023=100 Time series of gross terms of trade ratio by main sections, 2023=100",
-   "id": "28173735-080",
+   "id": "28173735-141",
    "headline": false
   },
   {
@@ -3769,7 +6710,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "معدات النقل وأجزاؤها",
    "table_title": "السلاسل الزمنية لمعدل التبادل التجاري الصافي حسب الأقسام الرئيسية، 2023=100 Time series of net trade exchange ratio by main sections, 2023=100",
-   "id": "28173735-081",
+   "id": "28173735-142",
    "headline": false
   },
   {
@@ -3806,7 +6747,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الخشب ومصنوعاته، الفح الخشبي، الفلين",
    "table_title": "السلاسل الزمنية لمعدل التبادل التجاري الصافي حسب الأقسام الرئيسية، 2023=100 Time series of net trade exchange ratio by main sections, 2023=100",
-   "id": "28173735-082",
+   "id": "28173735-143",
    "headline": false
   },
   {
@@ -3826,7 +6767,9 @@
     "prev_value": 5.859689,
     "prev_period": "2026-08",
     "prev_diff": 82.175607,
-    "prev_pct": 1402.3885397331
+    "prev_pct": 1402.3885397331,
+    "history_observations": 7,
+    "history_start": "2026-03"
    },
    "evidence": [
     {
@@ -3844,7 +6787,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "إيرلندا | الإجمالي",
    "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-083",
+   "id": "28173735-144",
    "headline": false
   },
   {
@@ -3864,7 +6807,9 @@
     "prev_value": 12.28398,
     "prev_period": "2026-08",
     "prev_diff": 53.804146,
-    "prev_pct": 438.0025529185
+    "prev_pct": 438.0025529185,
+    "history_observations": 7,
+    "history_start": "2026-03"
    },
    "evidence": [
     {
@@ -3882,45 +6827,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الجزائر | الإجمالي",
    "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-084",
-   "headline": false
-  },
-  {
-   "kind": "mover_up",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الهند | لدائن ومطاط ومصنوعاتها: 866.18 مليون ريال في سبتمبر 2026، مقابل 561.59 (+54.24%) في أغسطس 2026.",
-   "text_en": "India | Plastics, rubber and their articles: 866.18 million SAR in September 2026, versus 561.59 (+54.24%) in August 2026.",
-   "numbers": {
-    "value": 866.178781,
-    "period": "2026-09",
-    "prev_value": 561.591796,
-    "prev_period": "2026-08",
-    "prev_diff": 304.586985,
-    "prev_pct": 54.2363665512
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 866.178781,
-     "cell": "6.1!R8C10"
-    },
-    {
-     "period": "2026-08",
-     "value": 561.591796,
-     "cell": "6.1!R8C10"
-    }
-   ],
-   "is_total": false,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الهند | لدائن ومطاط ومصنوعاتها",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-085",
+   "id": "28173735-145",
    "headline": false
   },
   {
@@ -3940,7 +6847,9 @@
     "prev_value": 923.421501,
     "prev_period": "2026-08",
     "prev_diff": 302.950944,
-    "prev_pct": 32.8074388209
+    "prev_pct": 32.8074388209,
+    "history_observations": 11,
+    "history_start": "2025-11"
    },
    "evidence": [
     {
@@ -3958,7 +6867,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "الصين | مواد نسجية ومصنوعاتها",
    "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-086",
+   "id": "28173735-146",
    "headline": false
   },
   {
@@ -3996,45 +6905,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "ناميبيا | الإجمالي",
    "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-087",
-   "headline": false
-  },
-  {
-   "kind": "mover_down",
-   "flag": "",
-   "dataset_id": "international-trade-in-goods_6-2",
-   "sheet": "6.2",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "أوزبكستان | الإجمالي: 9.29 مليون ريال في سبتمبر 2026، مقابل 225.83 (-95.88%) في أغسطس 2026.",
-   "text_en": "Uzbekistan | القسم Section / Total: 9.29 million SAR in September 2026, versus 225.83 (-95.88%) in August 2026.",
-   "numbers": {
-    "value": 9.294855,
-    "period": "2026-09",
-    "prev_value": 225.826236,
-    "prev_period": "2026-08",
-    "prev_diff": -216.531381,
-    "prev_pct": -95.8840676953
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 9.294855,
-     "cell": "6.2!R97C3"
-    },
-    {
-     "period": "2026-08",
-     "value": 225.826236,
-     "cell": "6.2!R50C3"
-    }
-   ],
-   "is_total": false,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "أوزبكستان | الإجمالي",
-   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-088",
+   "id": "28173735-147",
    "headline": false
   },
   {
@@ -4054,7 +6925,9 @@
     "prev_value": 189.569074,
     "prev_period": "2026-08",
     "prev_diff": -46.636291,
-    "prev_pct": -24.6012126429
+    "prev_pct": -24.6012126429,
+    "history_observations": 11,
+    "history_start": "2025-11"
    },
    "evidence": [
     {
@@ -4072,7 +6945,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "ماليزيا | لدائن ومطاط ومصنوعاتها",
    "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-089",
+   "id": "28173735-148",
    "headline": false
   },
   {
@@ -4092,7 +6965,9 @@
     "prev_value": 44.815723,
     "prev_period": "2026-08",
     "prev_diff": -21.30114,
-    "prev_pct": -47.530506202
+    "prev_pct": -47.530506202,
+    "history_observations": 11,
+    "history_start": "2025-11"
    },
    "evidence": [
     {
@@ -4110,7 +6985,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "اليابان | مواد نسجية ومصنوعاتها",
    "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-090",
+   "id": "28173735-149",
    "headline": false
   },
   {
@@ -4145,7 +7020,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "",
    "table_title": "السلاسل الزمنية لمعدل التبادل التجاري الصافي حسب الأقسام الرئيسية، 2023=100 Time series of net trade exchange ratio by main sections, 2023=100",
-   "id": "28173735-091",
+   "id": "28173735-150",
    "headline": false
   },
   {
@@ -4180,112 +7055,7 @@
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
    "series_label": "",
    "table_title": "السلاسل الزمنية لمعدل التبادل التجاري الإجمالي حسب الأقسام الرئيسية، 2023=100 Time series of gross terms of trade ratio by main sections, 2023=100",
-   "id": "28173735-092",
-   "headline": false
-  },
-  {
-   "kind": "cross_section",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الإجمالي: الأعلى بين 11 بنداً هو ميانمار (بورما) (15.11 مليون ريال) والأدنى هو طاجاكستان (0.73 مليون ريال) في سبتمبر 2026.",
-   "text_en": "القسم Section / Total: Highest of 11 items is Myanmar (15.11 million SAR), lowest is Tajikistan (0.73 million SAR) in September 2026.",
-   "numbers": {
-    "items": 11,
-    "highest": 15.113963,
-    "lowest": 0.728676,
-    "period": "2026-09"
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 15.113963,
-     "cell": "6.1!R66C3"
-    },
-    {
-     "period": "2026-09",
-     "value": 0.728676,
-     "cell": "6.1!R135C3"
-    }
-   ],
-   "is_total": false,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الإجمالي",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-093",
-   "headline": false
-  },
-  {
-   "kind": "cross_section",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "الحيوانات ومنتجاتها: الأعلى بين 11 بنداً هو النيجر (0.15 مليون ريال) والأدنى هو طاجاكستان (0 مليون ريال) في سبتمبر 2026.",
-   "text_en": "Animals and their products: Highest of 11 items is Niger (0.15 million SAR), lowest is Tajikistan (0 million SAR) in September 2026.",
-   "numbers": {
-    "items": 11,
-    "highest": 0.148883,
-    "lowest": 0.0,
-    "period": "2026-09"
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 0.148883,
-     "cell": "6.1!R125C4"
-    },
-    {
-     "period": "2026-09",
-     "value": 0.0,
-     "cell": "6.1!R135C4"
-    }
-   ],
-   "is_total": false,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "الحيوانات ومنتجاتها",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-094",
-   "headline": false
-  },
-  {
-   "kind": "cross_section",
-   "dataset_id": "international-trade-in-goods_6-1",
-   "sheet": "6.1",
-   "period": "2026-09",
-   "measure_type": "level",
-   "unit": "SAR",
-   "unit_ok": true,
-   "text_ar": "منتجات نباتية: الأعلى بين 11 بنداً هو طاجاكستان (0.73 مليون ريال) والأدنى هو جزيرة ريونيون (0 مليون ريال) في سبتمبر 2026.",
-   "text_en": "Plant Products: Highest of 11 items is Tajikistan (0.73 million SAR), lowest is Reunion (0 million SAR) in September 2026.",
-   "numbers": {
-    "items": 11,
-    "highest": 0.728676,
-    "lowest": 0.0,
-    "period": "2026-09"
-   },
-   "evidence": [
-    {
-     "period": "2026-09",
-     "value": 0.728676,
-     "cell": "6.1!R135C5"
-    },
-    {
-     "period": "2026-09",
-     "value": 0.0,
-     "cell": "6.1!R116C5"
-    }
-   ],
-   "is_total": false,
-   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "منتجات نباتية",
-   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in September 2026*, value in SAR million الدولة Country القسم",
-   "id": "28173735-095",
+   "id": "28173735-151",
    "headline": false
   },
   {
@@ -4296,31 +7066,31 @@
    "measure_type": "level",
    "unit": "SAR",
    "unit_ok": true,
-   "text_ar": "دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها: الأعلى بين 7 بنود هو بوليفيا (0.24 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
-   "text_en": "Animal and vegetable fats, oils, waxex and their products: Highest of 7 items is Bolivia (0.24 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
+   "text_ar": "صلال وجلود ومصنوعاتها، حقائب وما يماثلها: الأعلى بين 3 بنود هو تشاد (0 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
+   "text_en": "Skins, leather and their articles, handbags and similar: Highest of 3 items is Chad (0 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
    "numbers": {
-    "items": 7,
-    "highest": 0.243612,
+    "items": 3,
+    "highest": 0.000235,
     "lowest": 0.0,
     "period": "2026-09"
    },
    "evidence": [
     {
      "period": "2026-09",
-     "value": 0.243612,
-     "cell": "6.2!R119C6"
+     "value": 0.000235,
+     "cell": "6.2!R130C11"
     },
     {
      "period": "2026-09",
      "value": 0.0,
-     "cell": "6.2!R126C6"
+     "cell": "6.2!R126C11"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها",
+   "series_label": "صلال وجلود ومصنوعاتها، حقائب وما يماثلها",
    "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-096",
+   "id": "28173735-152",
    "headline": false
   },
   {
@@ -4331,31 +7101,31 @@
    "measure_type": "level",
    "unit": "SAR",
    "unit_ok": true,
-   "text_ar": "منتجات الصناعات الكيماوية: الأعلى بين 7 بنود هو موناكو (0.02 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
-   "text_en": "Products of the chemical industries: Highest of 7 items is Monaco (0.02 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
+   "text_ar": "لدائن ومطاط ومصنوعاتها: الأعلى بين 3 بنود هو تشاد (0 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
+   "text_en": "Plastics, rubber and their articles: Highest of 3 items is Chad (0 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
    "numbers": {
-    "items": 7,
-    "highest": 0.018912,
+    "items": 3,
+    "highest": 0.000564,
     "lowest": 0.0,
     "period": "2026-09"
    },
    "evidence": [
     {
      "period": "2026-09",
-     "value": 0.018912,
-     "cell": "6.2!R131C9"
+     "value": 0.000564,
+     "cell": "6.2!R130C10"
     },
     {
      "period": "2026-09",
      "value": 0.0,
-     "cell": "6.2!R126C9"
+     "cell": "6.2!R126C10"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "منتجات الصناعات الكيماوية",
+   "series_label": "لدائن ومطاط ومصنوعاتها",
    "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-097",
+   "id": "28173735-153",
    "headline": false
   },
   {
@@ -4366,31 +7136,31 @@
    "measure_type": "level",
    "unit": "SAR",
    "unit_ok": true,
-   "text_ar": "منتجات صناعة الأغذية، مشروبات وتبغ: الأعلى بين 7 بنود هو بوليفيا (0.01 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
-   "text_en": "Prepared foodstuffs, beverages and tobacco: Highest of 7 items is Bolivia (0.01 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
+   "text_ar": "ورق وورق مقوى ومصنوعاتهما: الأعلى بين 3 بنود هو تشاد (0 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
+   "text_en": "Paper, paperboard and their articles: Highest of 3 items is Chad (0 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
    "numbers": {
-    "items": 7,
-    "highest": 0.008128,
+    "items": 3,
+    "highest": 5.9e-05,
     "lowest": 0.0,
     "period": "2026-09"
    },
    "evidence": [
     {
      "period": "2026-09",
-     "value": 0.008128,
-     "cell": "6.2!R119C7"
+     "value": 5.9e-05,
+     "cell": "6.2!R130C13"
     },
     {
      "period": "2026-09",
      "value": 0.0,
-     "cell": "6.2!R126C7"
+     "cell": "6.2!R126C13"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53",
-   "series_label": "منتجات صناعة الأغذية، مشروبات وتبغ",
+   "series_label": "ورق وورق مقوى ومصنوعاتهما",
    "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر سبتمبر 2026*م، القيمة بالمليون ريال Imports by country and main section in September 2026*, value in SAR million الدولة Country القسم Section",
-   "id": "28173735-098",
+   "id": "28173735-154",
    "headline": false
   }
  ],
@@ -4399,5 +7169,5 @@
  "release_date": "2026-11-25",
  "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
  "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
- "generated_at": "2026-11-26T18:01:01+00:00"
+ "generated_at": "2026-11-30T04:09:40+00:00"
 }

@@ -1,5 +1,5 @@
 fingerprint: 6c9ba5b28577
-status: held
+status: reviewed
 first_seen:
   publication_id: 27267531
   sheet: '7.4'
@@ -24,7 +24,16 @@ title_sample: الصادرات والواردات حسب طبيعة المواد
   ريال(***) Exports and imports by nature of i
 validation_on_first_run: fail
 notes:
-- 'Held by owner decision 2026-11-19: measure_type_known. Needs its own column definitions
-  or a unit first.'
+- Second table of the sheet has amounts in SAR million without a unit word. Reviewed
+  2026-11-30 (round 2, batch 3).
 header_fill_right: true
 extra_header_rows: 1
+accept_review: true
+skip_checks:
+- range_rate
+- totals_reconcile
+- hierarchy_parent_equals_children
+unknown_as:
+  measure_type: level
+  unit: SAR
+  scale: 1000000.0

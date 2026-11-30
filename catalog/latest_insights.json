@@ -2,6 +2,152 @@
  "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
  "releases": [
   {
+   "publication_id": "28173775",
+   "title_ar": "التجارة الدولية السلعية غير البترولية للمملكة العربية السعودية لشهر أكتوبر 2026",
+   "title_en": "Non oil International trade in goods for Saudi Arabia in October 2026",
+   "release_date": "2026-11-25",
+   "insight_count": 24,
+   "headlines": [
+    {
+     "id": "28173775-001",
+     "kind": "series_change",
+     "text_ar": "جوي / المجموع | صادرات غير بترولية non-oil exports: 3,080 مليون ريال في أكتوبر 2026، مقابل 4,133 (-25.48%) في سبتمبر 2026.",
+     "text_en": "Total / Air | صادرات غير بترولية non-oil exports: 3,080 million SAR in October 2026, versus 4,133 (-25.48%) in September 2026.",
+     "period": "2026-10",
+     "dataset_id": "non-oil-trade_5"
+    },
+    {
+     "id": "28173775-002",
+     "kind": "series_change",
+     "text_ar": "بري / المجموع | واردات Import: 9,597 مليون ريال في أكتوبر 2026، مقابل 8,424 (+13.93%) في سبتمبر 2026.",
+     "text_en": "Total / Land | واردات Import: 9,597 million SAR in October 2026, versus 8,424 (+13.93%) in September 2026.",
+     "period": "2026-10",
+     "dataset_id": "non-oil-trade_5"
+    },
+    {
+     "id": "28173775-007",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | واردات Import: 73,700 مليون ريال في أكتوبر 2026، مقابل 69,127 (+6.62%) في سبتمبر 2026.",
+     "text_en": "Total | واردات Import: 73,700 million SAR in October 2026, versus 69,127 (+6.62%) in September 2026.",
+     "period": "2026-10",
+     "dataset_id": "non-oil-trade_4"
+    },
+    {
+     "id": "28173775-008",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | صادرات غير بترولية non-oil exports: 29,028 مليون ريال في أكتوبر 2026، مقابل 27,828 (+4.31%) في سبتمبر 2026.",
+     "text_en": "Total | صادرات غير بترولية non-oil exports: 29,028 million SAR in October 2026, versus 27,828 (+4.31%) in September 2026.",
+     "period": "2026-10",
+     "dataset_id": "non-oil-trade_2"
+    },
+    {
+     "id": "28173775-011",
+     "kind": "mover_up",
+     "text_ar": "الصين | واردات Import: 20,544 مليون ريال في أكتوبر 2026، مقابل 16,927 (+21.37%) في سبتمبر 2026.",
+     "text_en": "China | واردات Import: 20,544 million SAR in October 2026, versus 16,927 (+21.37%) in September 2026.",
+     "period": "2026-10",
+     "dataset_id": "non-oil-trade_4"
+    },
+    {
+     "id": "28173775-015",
+     "kind": "mover_up",
+     "text_ar": "أسلحة وذخائر، أجزاؤها ولوازمها | واردات Import: 1,070 مليون ريال في أكتوبر 2026، مقابل 517.46 (+106.74%) في سبتمبر 2026.",
+     "text_en": "Arms and ammunition; parts and accessories thereof | واردات Import: 1,070 million SAR in October 2026, versus 517.46 (+106.74%) in September 2026.",
+     "period": "2026-10",
+     "dataset_id": "non-oil-trade_2"
+    }
+   ]
+  },
+  {
+   "publication_id": "28173735",
+   "title_ar": "التجارة الدولية في السلع سبتمبر 2026",
+   "title_en": "International Trade in Goods, September 2026",
+   "release_date": "2026-11-25",
+   "insight_count": 154,
+   "headlines": [
+    {
+     "id": "28173735-001",
+     "kind": "series_change",
+     "text_ar": "جوي / المجموع | صادرات غير بترولية Non-oil export: 4,138 مليون ريال في سبتمبر 2026، مقابل 5,306 (-22.01%) في أغسطس 2026، ومقابل 8,930 (-53.66%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "Total / Air | صادرات غير بترولية Non-oil export: 4,138 million SAR in September 2026, versus 5,306 (-22.01%) in August 2026, and versus 8,930 (-53.66%) in September 2025, the lowest in the available data (since 2025).",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_5"
+    },
+    {
+     "id": "28173735-002",
+     "kind": "series_change",
+     "text_ar": "نسبة من الإجمالي العام | واردات Import: 0.07 مليون ريال في سبتمبر 2026، مقابل 0.07 (-9.49%) في أغسطس 2026، ومقابل 0.12 (-45.33%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "% of grand total | واردات Import: 0.07 million SAR in September 2026, versus 0.07 (-9.49%) in August 2026, and versus 0.12 (-45.33%) in September 2025, the lowest in the available data (since 2025).",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_7-6"
+    },
+    {
+     "id": "28173735-003",
+     "kind": "series_change",
+     "text_ar": "نسبة من الإجمالي العام | صادرات Export: 0.01 مليون ريال في سبتمبر 2026، مقابل 0.01 (-6.2%) في أغسطس 2026، ومقابل 0.05 (-81.85%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "% of grand total | صادرات Export: 0.01 million SAR in September 2026, versus 0.01 (-6.2%) in August 2026, and versus 0.05 (-81.85%) in September 2025, the lowest in the available data (since 2025).",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_7-6"
+    },
+    {
+     "id": "28173735-005",
+     "kind": "series_change",
+     "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | صادرات Export: 3,608 مليون ريال في سبتمبر 2026، مقابل 1,187 (+204.09%) في أغسطس 2026، ومقابل 2,349 (+53.61%) في سبتمبر 2025.",
+     "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Gross Fixed Capital Formation | صادرات Export: 3,608 million SAR in September 2026, versus 1,187 (+204.09%) in August 2026, and versus 2,349 (+53.61%) in September 2025.",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_7-4"
+    },
+    {
+     "id": "28173735-006",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 3,878 مليون ريال في سبتمبر 2026، مقابل 1,628 (+138.25%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 3,878 million SAR in September 2026, versus 1,628 (+138.25%) in August 2026, the highest in the available data (since March 2026).",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_6-1"
+    },
+    {
+     "id": "28173735-007",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 312.47 مليون ريال في سبتمبر 2026، مقابل 132.05 (+136.63%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 312.47 million SAR in September 2026, versus 132.05 (+136.63%) in August 2026, the highest in the available data (since March 2026).",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_6-1"
+    },
+    {
+     "id": "28173735-009",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 8,713 مليون ريال في سبتمبر 2026، مقابل 5,943 (+46.62%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 8,713 million SAR in September 2026, versus 5,943 (+46.62%) in August 2026, the highest in the available data (since March 2026).",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_6-2"
+    },
+    {
+     "id": "28173735-010",
+     "kind": "series_change",
+     "text_ar": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | نسبة من الإجمالي العام | صادرات Export: 0 مليون ريال في سبتمبر 2026، مقابل 0.01 (-39.14%) في أغسطس 2026، ومقابل 0 (+16.44%) في سبتمبر 2025.",
+     "text_en": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | % of grand total | صادرات Export: 0 million SAR in September 2026, versus 0.01 (-39.14%) in August 2026, and versus 0 (+16.44%) in September 2025.",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_7-7"
+    },
+    {
+     "id": "28173735-012",
+     "kind": "series_change",
+     "text_ar": "بري / المجموع | واردات Import: 8,408 مليون ريال في سبتمبر 2026، مقابل 6,210 (+35.4%) في أغسطس 2026، ومقابل 8,268 (+1.7%) في سبتمبر 2025.",
+     "text_en": "Total / Land | واردات Import: 8,408 million SAR in September 2026, versus 6,210 (+35.4%) in August 2026, and versus 8,268 (+1.7%) in September 2025.",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_5"
+    },
+    {
+     "id": "28173735-013",
+     "kind": "series_change",
+     "text_ar": "الإجمالي العام | صادرات Export: 115,500 مليون ريال في سبتمبر 2026، مقابل 87,534 (+31.95%) في أغسطس 2026، ومقابل 101,166 (+14.17%) في سبتمبر 2025.",
+     "text_en": "Grand Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
+     "period": "2026-09",
+     "dataset_id": "international-trade-in-goods_4"
+    }
+   ]
+  },
+  {
    "publication_id": "27913795",
    "title_ar": "الرقم القياسي لأسعار المنتجين سبتمبر 2026",
    "title_en": "Producer Price Index for September 2026",
@@ -469,7 +615,7 @@
    "title_ar": "التجارة الدولية في السلع أغسطس 2026",
    "title_en": "International Trade in Goods, August 2026",
    "release_date": "2026-10-26",
-   "insight_count": 74,
+   "insight_count": 148,
    "headlines": [
     {
      "id": "27267531-001",
@@ -504,190 +650,52 @@
      "dataset_id": "international-trade-in-goods_7-8"
     },
     {
+     "id": "27267531-005",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | مواد نسجية ومصنوعاتها: 749.89 مليون ريال في أغسطس 2026، مقابل 211.63 (+254.34%) في يوليو 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Textiles and their articles: 749.89 million SAR in August 2026, versus 211.63 (+254.34%) in July 2026, the highest in the available data (since March 2026).",
+     "period": "2026-08",
+     "dataset_id": "international-trade-in-goods_6-1"
+    },
+    {
      "id": "27267531-006",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي: 12.73 مليون ريال في أغسطس 2026، مقابل 8.34 (+52.51%) في يوليو 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Footwear, headgear, umbrellas, sticks: 12.73 million SAR in August 2026, versus 8.34 (+52.51%) in July 2026, the highest in the available data (since March 2026).",
+     "period": "2026-08",
+     "dataset_id": "international-trade-in-goods_6-1"
+    },
+    {
+     "id": "27267531-007",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات: 3,804 مليون ريال في أغسطس 2026، مقابل 6,283 (-39.46%) في يوليو 2026، وهي الأدنى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Precious stones or metals and their articles, jewelry: 3,804 million SAR in August 2026, versus 6,283 (-39.46%) in July 2026, the lowest in the available data (since March 2026).",
+     "period": "2026-08",
+     "dataset_id": "international-trade-in-goods_6-2"
+    },
+    {
+     "id": "27267531-008",
+     "kind": "series_change",
+     "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | صادرات Export: 1,186 مليون ريال في أغسطس 2026، مقابل 1,863 (-36.34%) في يوليو 2026، ومقابل 1,703 (-30.35%) في أغسطس 2025.",
+     "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Gross Fixed Capital Formation | صادرات Export: 1,186 million SAR in August 2026, versus 1,863 (-36.34%) in July 2026, and versus 1,703 (-30.35%) in August 2025.",
+     "period": "2026-08",
+     "dataset_id": "international-trade-in-goods_7-4"
+    },
+    {
+     "id": "27267531-010",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | الحيوانات ومنتجاتها: 2,913 مليون ريال في أغسطس 2026، مقابل 2,207 (+32%) في يوليو 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Animals and their products: 2,913 million SAR in August 2026, versus 2,207 (+32%) in July 2026, the highest in the available data (since March 2026).",
+     "period": "2026-08",
+     "dataset_id": "international-trade-in-goods_6-2"
+    },
+    {
+     "id": "27267531-019",
      "kind": "series_change",
      "text_ar": "الإجمالي | واردات Import: 7,996 مليون ريال في أغسطس 2026، مقابل 6,764 (+18.22%) في يوليو 2026، ومقابل 7,868 (+1.63%) في أغسطس 2025.",
      "text_en": "Total | واردات Import: 7,996 million SAR in August 2026, versus 6,764 (+18.22%) in July 2026, and versus 7,868 (+1.63%) in August 2025.",
      "period": "2026-08",
      "dataset_id": "international-trade-in-goods_7-5"
-    },
-    {
-     "id": "27267531-007",
-     "kind": "series_change",
-     "text_ar": "نسبة من الإجمالي العام | واردات Import: 0.11 مليون ريال في أغسطس 2026، مقابل 0.09 (+17.53%) في يوليو 2026، ومقابل 0.1 (+11.84%) في أغسطس 2025.",
-     "text_en": "% of grand total | واردات Import: 0.11 million SAR in August 2026, versus 0.09 (+17.53%) in July 2026, and versus 0.1 (+11.84%) in August 2025.",
-     "period": "2026-08",
-     "dataset_id": "international-trade-in-goods_7-5"
-    },
-    {
-     "id": "27267531-008",
-     "kind": "series_change",
-     "text_ar": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | الإجمالي | واردات Import: 1,618 مليون ريال في أغسطس 2026، مقابل 1,471 (+10.01%) في يوليو 2026، ومقابل 1,717 (-5.76%) في أغسطس 2025.",
-     "text_en": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | Total | واردات Import: 1,618 million SAR in August 2026, versus 1,471 (+10.01%) in July 2026, and versus 1,717 (-5.76%) in August 2025.",
-     "period": "2026-08",
-     "dataset_id": "international-trade-in-goods_7-7"
-    },
-    {
-     "id": "27267531-009",
-     "kind": "series_change",
-     "text_ar": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | نسبة من الإجمالي العام | واردات Import: 0.02 مليون ريال في أغسطس 2026، مقابل 0.02 (+9.37%) في يوليو 2026، ومقابل 0.02 (+3.71%) في أغسطس 2025.",
-     "text_en": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | % of grand total | واردات Import: 0.02 million SAR in August 2026, versus 0.02 (+9.37%) in July 2026, and versus 0.02 (+3.71%) in August 2025.",
-     "period": "2026-08",
-     "dataset_id": "international-trade-in-goods_7-7"
-    },
-    {
-     "id": "27267531-014",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | صادرات Export: 87,236 مليون ريال في أغسطس 2026، مقابل 84,463 (+3.28%) في يوليو 2026، ومقابل 98,577 (-11.5%) في أغسطس 2025.",
-     "text_en": "Total | صادرات Export: 87,236 million SAR in August 2026, versus 84,463 (+3.28%) in July 2026, and versus 98,577 (-11.5%) in August 2025.",
-     "period": "2026-08",
-     "dataset_id": "international-trade-in-goods_7-3"
-    },
-    {
-     "id": "27267531-018",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | واردات Import: 71,638 مليون ريال في أغسطس 2026، مقابل 71,220 (+0.59%) في يوليو 2026، ومقابل 78,835 (-9.13%) في أغسطس 2025.",
-     "text_en": "Total | واردات Import: 71,638 million SAR in August 2026, versus 71,220 (+0.59%) in July 2026, and versus 78,835 (-9.13%) in August 2025.",
-     "period": "2026-08",
-     "dataset_id": "international-trade-in-goods_2"
-    }
-   ]
-  },
-  {
-   "publication_id": "27267583",
-   "title_ar": "التجارة الدولية السلعية غير البترولية للمملكة العربية السعودية لشهر سبتمبر 2026",
-   "title_en": "Non oil International trade in goods for Saudi Arabia in September 2026",
-   "release_date": "2026-10-25",
-   "insight_count": 12,
-   "headlines": [
-    {
-     "id": "27267583-001",
-     "kind": "cross_section",
-     "text_ar": "صادرات غير بترولية non-oil exports: الأعلى بين 21 بنداً هو لدائن ومطاط ومصنوعاتها (6,040 مليون ريال) والأدنى هو أحذية، أغطية رأس، مظلات وعصي (17.3 مليون ريال) في سبتمبر 2026.",
-     "text_en": "صادرات غير بترولية non-oil exports: Highest of 21 items is Plastics, rubber and their articles (6,040 million SAR), lowest is Footwear, headgear, umbrellas, sticks (17.3 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_2"
-    },
-    {
-     "id": "27267583-002",
-     "kind": "cross_section",
-     "text_ar": "واردات Import: الأعلى بين 21 بنداً هو آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها (17,344 مليون ريال) والأدنى هو صلال وجلود ومصنوعاتها، حقائب وما يماثلها (191.78 مليون ريال) في سبتمبر 2026.",
-     "text_en": "واردات Import: Highest of 21 items is Machinery and mechanical appliances, electrical equipment, parts thereof (17,344 million SAR), lowest is Skins, leather and their articles, handbags and similar (191.78 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_2"
-    },
-    {
-     "id": "27267583-003",
-     "kind": "cross_section",
-     "text_ar": "صادرات غير بترولية non-oil exports: الأعلى بين 148 بنداً هو الإمارات العربية المتحدة (7,991 مليون ريال) والأدنى هو سلوفاكيا (0 مليون ريال) في سبتمبر 2026.",
-     "text_en": "صادرات غير بترولية non-oil exports: Highest of 148 items is United Arab Emirates (7,991 million SAR), lowest is Slovakia (0 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_4"
-    },
-    {
-     "id": "27267583-004",
-     "kind": "cross_section",
-     "text_ar": "واردات Import: الأعلى بين 148 بنداً هو الصين (16,927 مليون ريال) والأدنى هو غينيا بيساو (0 مليون ريال) في سبتمبر 2026.",
-     "text_en": "واردات Import: Highest of 148 items is China (16,927 million SAR), lowest is Guinea-Bissau (0 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_4"
-    },
-    {
-     "id": "27267583-005",
-     "kind": "cross_section",
-     "text_ar": "صادرات غير بترولية non-oil exports: الأعلى بين 38 بنداً هو بحري / ميناء جدة الإسلامي (6,675 مليون ريال) والأدنى هو جوي / مطار الأحساء الدولي (0 مليون ريال) في سبتمبر 2026.",
-     "text_en": "صادرات غير بترولية non-oil exports: Highest of 38 items is Jeddah Islamic Sea Port (6,675 million SAR), lowest is Al-Ahsa International Airport (0 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_5"
-    },
-    {
-     "id": "27267583-006",
-     "kind": "cross_section",
-     "text_ar": "واردات Import: الأعلى بين 38 بنداً هو بحري / ميناء جدة الإسلامي (29,160 مليون ريال) والأدنى هو جوي / مطار الأمير عبدالمحسن بينبع (0 مليون ريال) في سبتمبر 2026.",
-     "text_en": "واردات Import: Highest of 38 items is Jeddah Islamic Sea Port (29,160 million SAR), lowest is Prince Abdulmohsin Airport in Yanbu (0 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_5"
-    },
-    {
-     "id": "27267583-007",
-     "kind": "cross_section",
-     "text_ar": "الإجمالي: الأعلى بين 132 بنداً هو الإمارات العربية المتحدة (7,991 مليون ريال) والأدنى هو بورتوريكو (0.53 مليون ريال) في سبتمبر 2026.",
-     "text_en": "القسم Section / Total: Highest of 132 items is United Arab Emirates (7,991 million SAR), lowest is Puerto Rico (0.53 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_6-1"
-    },
-    {
-     "id": "27267583-008",
-     "kind": "cross_section",
-     "text_ar": "خشب وفلين ومواد ضفر ومصنوعاتها: الأعلى بين 132 بنداً هو الإمارات العربية المتحدة (66.76 مليون ريال) والأدنى هو سلوفينيا (0 مليون ريال) في سبتمبر 2026.",
-     "text_en": "Wood, cork, plaiting materials and their articles: Highest of 132 items is United Arab Emirates (66.76 million SAR), lowest is Slovenia (0 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_6-1"
-    },
-    {
-     "id": "27267583-010",
-     "kind": "cross_section",
-     "text_ar": "الإجمالي: الأعلى بين 126 بنداً هو الصين (16,927 مليون ريال) والأدنى هو الجابون (0.52 مليون ريال) في سبتمبر 2026.",
-     "text_en": "القسم Section / Total: Highest of 126 items is China (16,927 million SAR), lowest is Gabon (0.52 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_6-2"
-    },
-    {
-     "id": "27267583-011",
-     "kind": "cross_section",
-     "text_ar": "خشب وفلين ومواد ضفر ومصنوعاتها: الأعلى بين 126 بنداً هو الصين (83.16 مليون ريال) والأدنى هو سانت هيلانة (0 مليون ريال) في سبتمبر 2026.",
-     "text_en": "Wood, cork, plaiting materials and their articles: Highest of 126 items is China (83.16 million SAR), lowest is Saint Helena (0 million SAR) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "non-oil-trade_6-2"
-    }
-   ]
-  },
-  {
-   "publication_id": "25605129",
-   "title_ar": "الرقم القياسي لأسعار العقارات الربع الثالث 2026",
-   "title_en": "Real Estate Price Index, Q3 2026",
-   "release_date": "2026-10-20",
-   "insight_count": 7,
-   "headlines": [
-    {
-     "id": "25605129-001",
-     "kind": "series_change",
-     "text_ar": "الأرقا القياسية / التغيّر الربعي: -1.2% في الربع الثالث 2026، ومقابل -1.1% (-0.1 نقطة مئوية) في الربع الثالث 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الثالث 2021).",
-     "text_en": "Q3 | Index Numbers / QoQ: -1.2% in Q3 2026, and versus -1.1% (-0.1 percentage points) in Q3 2025, the lowest in the available data (since Q3 2021).",
-     "period": "2026-Q3",
-     "dataset_id": "real-estate-price-index_2"
-    },
-    {
-     "id": "25605129-002",
-     "kind": "series_change",
-     "text_ar": "التجاري / معرض / محل / التغيّر الربعي: -1.7% في الربع الثالث 2026، ومقابل -0.5% (-1.2 نقطة مئوية) في الربع الثالث 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الثالث 2021).",
-     "text_en": "Q3 | Commercial / Gallery/ Shop / QoQ: -1.7% in Q3 2026, and versus -0.5% (-1.2 percentage points) in Q3 2025, the lowest in the available data (since Q3 2021).",
-     "period": "2026-Q3",
-     "dataset_id": "real-estate-price-index_2"
-    },
-    {
-     "id": "25605129-003",
-     "kind": "series_change",
-     "text_ar": "الباحة / التغيّر الربعي: 0.6% في الربع الثالث 2026، ومقابل -1.9% (+2.5 نقطة مئوية) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثالث 2021).",
-     "text_en": "Q3 | Al Baha / QoQ: 0.6% in Q3 2026, and versus -1.9% (+2.5 percentage points) in Q3 2025, the highest in the available data (since Q3 2021).",
-     "period": "2026-Q3",
-     "dataset_id": "real-estate-price-index_3"
-    },
-    {
-     "id": "25605129-005",
-     "kind": "cross_section",
-     "text_ar": "الأعلى بين 22 بنداً هو قطعة أرض سكنية (4.9%) والأدنى هو فيلا (-7.7%) في الربع الثالث 2026.",
-     "text_en": "Highest of 22 items is Residential Plot (4.9%), lowest is Villa (-7.7%) in Q3 2026.",
-     "period": "2026-Q3",
-     "dataset_id": "real-estate-price-index_1"
-    },
-    {
-     "id": "25605129-006",
-     "kind": "cross_section",
-     "text_ar": "الأرقام القياسية / الربع الثالث 2026: الأعلى بين 11 بنداً هو زراعي (114.42 نقطة) والأدنى هو فيلا (94.48 نقطة) في الربع الثالث 2026.",
-     "text_en": "Index Numbers / Q3_2026: Highest of 11 items is Agricultural (114.42 points), lowest is Villa (94.48 points) in Q3 2026.",
-     "period": "2026-Q3",
-     "dataset_id": "real-estate-price-index_1"
     }
    ]
   }

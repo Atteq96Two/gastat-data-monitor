@@ -1,0 +1,393 @@
+{
+ "publication_id": "14528895",
+ "datasets": 2,
+ "insight_count": 10,
+ "headline_ids": [
+  "14528895-001",
+  "14528895-002",
+  "14528895-003",
+  "14528895-004"
+ ],
+ "insights": [
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | مواد نسجية ومصنوعاتها: 484.27 مليون ريال في مارس 2026، مقابل 1,266 (-61.74%) في فبراير 2026.",
+   "text_en": "China | Textiles and their articles: 484.27 million SAR in March 2026, versus 1,266 (-61.74%) in February 2026.",
+   "numbers": {
+    "value": 484.267826,
+    "period": "2026-03",
+    "prev_value": 1265.704557,
+    "prev_period": "2026-02",
+    "prev_diff": -781.436731,
+    "prev_pct": -61.7392681948
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 484.267826,
+     "cell": "6.2!R7C14"
+    },
+    {
+     "period": "2026-02",
+     "value": 1265.704557,
+     "cell": "6.2!R7C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "الصين | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Imports by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-001",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الهند | معادن عادية ومصنوعاتها: 312.23 مليون ريال في مارس 2026، مقابل 687.47 (-54.58%) في فبراير 2026.",
+   "text_en": "India | Base metals and their articles: 312.23 million SAR in March 2026, versus 687.47 (-54.58%) in February 2026.",
+   "numbers": {
+    "value": 312.230965,
+    "period": "2026-03",
+    "prev_value": 687.472209,
+    "prev_period": "2026-02",
+    "prev_diff": -375.241244,
+    "prev_pct": -54.5827509952
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 312.230965,
+     "cell": "6.1!R8C18"
+    },
+    {
+     "period": "2026-02",
+     "value": 687.472209,
+     "cell": "6.1!R8C18"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "الهند | معادن عادية ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-002",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الهند | منتجات نباتية: 283.43 مليون ريال في مارس 2026، مقابل 643.51 (-55.96%) في فبراير 2026.",
+   "text_en": "India | Plant Products: 283.43 million SAR in March 2026, versus 643.51 (-55.96%) in February 2026.",
+   "numbers": {
+    "value": 283.428115,
+    "period": "2026-03",
+    "prev_value": 643.505387,
+    "prev_period": "2026-02",
+    "prev_diff": -360.077272,
+    "prev_pct": -55.9555955978
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 283.428115,
+     "cell": "6.2!R14C5"
+    },
+    {
+     "period": "2026-02",
+     "value": 643.505387,
+     "cell": "6.2!R10C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "الهند | منتجات نباتية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Imports by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-003",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | لدائن ومطاط ومصنوعاتها: 323.72 مليون ريال في مارس 2026، مقابل 654.67 (-50.55%) في فبراير 2026.",
+   "text_en": "China | Plastics, rubber and their articles: 323.72 million SAR in March 2026, versus 654.67 (-50.55%) in February 2026.",
+   "numbers": {
+    "value": 323.717301,
+    "period": "2026-03",
+    "prev_value": 654.672684,
+    "prev_period": "2026-02",
+    "prev_diff": -330.955383,
+    "prev_pct": -50.552801589
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 323.717301,
+     "cell": "6.1!R9C10"
+    },
+    {
+     "period": "2026-02",
+     "value": 654.672684,
+     "cell": "6.1!R9C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "الصين | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-004",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "رومانيا | منتجات نباتية: 186.53 مليون ريال في مارس 2026، مقابل 6.05 (+2,982%) في فبراير 2026.",
+   "text_en": "Romania | Plant Products: 186.53 million SAR in March 2026, versus 6.05 (+2,982%) in February 2026.",
+   "numbers": {
+    "value": 186.531102,
+    "period": "2026-03",
+    "prev_value": 6.053037,
+    "prev_period": "2026-02",
+    "prev_diff": 180.478065,
+    "prev_pct": 2981.6117925597
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 186.531102,
+     "cell": "6.2!R35C5"
+    },
+    {
+     "period": "2026-02",
+     "value": 6.053037,
+     "cell": "6.2!R56C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "رومانيا | منتجات نباتية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Imports by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-005",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "المغرب | لدائن ومطاط ومصنوعاتها: 171.11 مليون ريال في مارس 2026، مقابل 93.42 (+83.15%) في فبراير 2026.",
+   "text_en": "Morocco | Plastics, rubber and their articles: 171.11 million SAR in March 2026, versus 93.42 (+83.15%) in February 2026.",
+   "numbers": {
+    "value": 171.107987,
+    "period": "2026-03",
+    "prev_value": 93.422554,
+    "prev_period": "2026-02",
+    "prev_diff": 77.685433,
+    "prev_pct": 83.1549017596
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 171.107987,
+     "cell": "6.1!R30C10"
+    },
+    {
+     "period": "2026-02",
+     "value": 93.422554,
+     "cell": "6.1!R32C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "المغرب | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-006",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إيطاليا | معادن عادية ومصنوعاتها: 53 مليون ريال في مارس 2026، مقابل 12.84 (+312.83%) في فبراير 2026.",
+   "text_en": "Italy | Base metals and their articles: 53 million SAR in March 2026, versus 12.84 (+312.83%) in February 2026.",
+   "numbers": {
+    "value": 52.997507,
+    "period": "2026-03",
+    "prev_value": 12.837668,
+    "prev_period": "2026-02",
+    "prev_diff": 40.159839,
+    "prev_pct": 312.8281476044
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 52.997507,
+     "cell": "6.1!R29C18"
+    },
+    {
+     "period": "2026-02",
+     "value": 12.837668,
+     "cell": "6.1!R40C18"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "إيطاليا | معادن عادية ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-007",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "المملكة المتحدة | مواد نسجية ومصنوعاتها: 37.52 مليون ريال في مارس 2026، مقابل 31.5 (+19.12%) في فبراير 2026.",
+   "text_en": "United Kingdom | Textiles and their articles: 37.52 million SAR in March 2026, versus 31.5 (+19.12%) in February 2026.",
+   "numbers": {
+    "value": 37.521827,
+    "period": "2026-03",
+    "prev_value": 31.497917,
+    "prev_period": "2026-02",
+    "prev_diff": 6.02391,
+    "prev_pct": 19.1247884741
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 37.521827,
+     "cell": "6.2!R18C14"
+    },
+    {
+     "period": "2026-02",
+     "value": 31.497917,
+     "cell": "6.2!R18C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "المملكة المتحدة | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Imports by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-008",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 122 بنداً هو الإمارات العربية المتحدة (7,431 مليون ريال) والأدنى هو النمسا (0.5 مليون ريال) في مارس 2026.",
+   "text_en": "القسم Section / Total: Highest of 122 items is United Arab Emirates (7,431 million SAR), lowest is Austria (0.5 million SAR) in March 2026.",
+   "numbers": {
+    "items": 122,
+    "highest": 7430.689179,
+    "lowest": 0.501112,
+    "period": "2026-03"
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 7430.689179,
+     "cell": "6.1!R7C3"
+    },
+    {
+     "period": "2026-03",
+     "value": 0.501112,
+     "cell": "6.1!R127C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-009",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-03",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 118 بنداً هو الصين (15,455 مليون ريال) والأدنى هو بوليفيا (0.53 مليون ريال) في مارس 2026.",
+   "text_en": "القسم Section / Total: Highest of 118 items is China (15,455 million SAR), lowest is Bolivia (0.53 million SAR) in March 2026.",
+   "numbers": {
+    "items": 118,
+    "highest": 15455.129889,
+    "lowest": 0.526746,
+    "period": "2026-03"
+   },
+   "evidence": [
+    {
+     "period": "2026-03",
+     "value": 15455.129889,
+     "cell": "6.2!R7C3"
+    },
+    {
+     "period": "2026-03",
+     "value": 0.526746,
+     "cell": "6.2!R123C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
+   "series_label": "الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مارس 2026*م، القيمة بالمليون ريال Imports by main section in March 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "14528895-010",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية السلعية لشهر مارس 2026",
+ "title_en": "International Trade in Goods, March 2026",
+ "release_date": "2026-05-21",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T04:09:40+00:00"
+}

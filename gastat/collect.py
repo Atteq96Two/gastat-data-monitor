@@ -133,7 +133,7 @@ def poll(dry_run=False):
             for k in ("title_ar", "title_en"): old[k] = rec[k] or old.get(k)
     todo = [pid for pid in set(new_ids) | {p for p, v in pubs.items() if v.get("status") in ("failed", "new")}
             if (pubs[pid]["release_date"] >= GO_LIVE_FROM or pubs[pid].get("seed")) and in_scope(pubs[pid])]
-    for pid in sorted(todo):
+    for pid in sorted(todo, key=lambda x: (pubs[x]["release_date"], str(x))):   # oldest edition first, so the newest numbers are merged last and win
         p = pubs[pid]
         xl = next((f for f in p["files"] if f["type"] == "xlsx"), None)
         if not xl:

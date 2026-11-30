@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:14:56+00:00",
+ "generated_at": "2026-11-30T04:19:45+00:00",
  "releases": [
   {
    "publication_id": 28234785,
@@ -26,7 +26,7 @@
    "release_date": "2026-11-25",
    "domain": "Economic Statistics",
    "reference_period": "2026-09",
-   "status": "processed_with_quarantine"
+   "status": "processed"
   },
   {
    "publication_id": 28143661,

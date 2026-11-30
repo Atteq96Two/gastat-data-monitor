@@ -25,6 +25,10 @@ period_sources:
 title_sample: الصادرات والواردات حسب تصنيف الفئات الاقتصادية الواسعة- النسخة 5(*)،
   بالمليون ريال(**) Exports and imports by classifica
 validation_on_first_run: fail
-notes: []
+notes:
+- Percentage changes above 1000% come from very small bases (owner-approved reason,
+  2026-11-19); range check skipped (round 2, batch 3).
 header_fill_right: true
 extra_header_rows: 1
+skip_checks:
+- range_rate

@@ -1,0 +1,44 @@
+fingerprint: b7b493ccaf01
+status: held
+first_seen:
+  publication_id: 21454741
+  sheet: '11'
+  release_date: '2026-09-24'
+label_roles:
+- code
+- label_en
+- label_ar
+- label_en
+- code
+- code
+- code
+- code
+- label_en
+- label_ar
+- label_en
+- label_ar
+- label_en
+- code
+- code
+- code
+header_level_types:
+- ar
+- mixed
+- mixed
+value_columns: 5
+measure_types:
+- level
+- rate
+units:
+- SAR
+scales:
+- 1000000.0
+period_sources:
+- header
+- sheet_title
+title_sample: 'الصادرات والواردات حسب أكبر 3 سلع لجميع الفصول (الحد السادس من النظام
+  المنسق) في شهر يوليو 2026*م، القيمة بالمليون ريال '
+validation_on_first_run: review
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

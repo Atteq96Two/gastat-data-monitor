@@ -39,6 +39,8 @@ for rid in ids:
                 kinds = {("Q" if "Q" in p else "M" if len(p) == 7 else "Y") for p, _ in s["points"]}
                 check(len(kinds) == 1, f"{rid}: '{s['label']}' does not mix annual and monthly periods")
                 check("=100" not in s["label"] and "=" not in s["label"][:6], f"{rid}: '{s['label']}' has no base-year text in its name")
+        if b["kind"] in ("trade_matrix", "trade_cs"):
+            check((ROOT / "web" / b["src"]).exists(), f"{rid}: '{b['title']}' has its data file")
         if b["kind"] == "bars":
             check(all("=100" not in x["label"] for x in b["bars"]), f"{rid}: no base-year text in bar labels")
         if b["kind"] == "bars_filter":

@@ -1,0 +1,229 @@
+{
+ "publication_id": "11071628",
+ "datasets": 2,
+ "insight_count": 6,
+ "headline_ids": [
+  "11071628-001",
+  "11071628-002",
+  "11071628-004",
+  "11071628-005"
+ ],
+ "insights": [
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2025-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 133 بنداً هو الإمارات العربية المتحدة (10,482 مليون ريال) والأدنى هو أروبا (0.66 مليون ريال) في نوفمبر 2025.",
+   "text_en": "Total: Highest of 133 items is United Arab Emirates (10,482 million SAR), lowest is Aruba (0.66 million SAR) in November 2025.",
+   "numbers": {
+    "items": 133,
+    "highest": 10481.71363,
+    "lowest": 0.656673,
+    "period": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2025-11",
+     "value": 10481.71363,
+     "cell": "6.1!R7C3"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.656673,
+     "cell": "6.1!R138C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
+   "series_label": "الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر نوفمبر 2025*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in Novmber 2025*, value in SAR million الدولة Country",
+   "id": "11071628-001",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2025-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "خشب وفلين ومواد ضفر ومصنوعاتها: الأعلى بين 133 بنداً هو الجمهورية اليمنية (14.97 مليون ريال) والأدنى هو سلوفاكيا (0 مليون ريال) في نوفمبر 2025.",
+   "text_en": "Wood, cork, plaiting materials and their articles: Highest of 133 items is Republic of Yemen (14.97 million SAR), lowest is Slovakia (0 million SAR) in November 2025.",
+   "numbers": {
+    "items": 133,
+    "highest": 14.974593,
+    "lowest": 0.0,
+    "period": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2025-11",
+     "value": 14.974593,
+     "cell": "6.1!R24C12"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0,
+     "cell": "6.1!R123C12"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
+   "series_label": "خشب وفلين ومواد ضفر ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر نوفمبر 2025*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in Novmber 2025*, value in SAR million الدولة Country",
+   "id": "11071628-002",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2025-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "ورق وورق مقوى ومصنوعاتهما: الأعلى بين 133 بنداً هو مصر (27.52 مليون ريال) والأدنى هو سلوفاكيا (0 مليون ريال) في نوفمبر 2025.",
+   "text_en": "Paper, paperboard and their articles: Highest of 133 items is Egypt (27.52 million SAR), lowest is Slovakia (0 million SAR) in November 2025.",
+   "numbers": {
+    "items": 133,
+    "highest": 27.520254,
+    "lowest": 0.0,
+    "period": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2025-11",
+     "value": 27.520254,
+     "cell": "6.1!R12C13"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0,
+     "cell": "6.1!R123C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
+   "series_label": "ورق وورق مقوى ومصنوعاتهما",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر نوفمبر 2025*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in Novmber 2025*, value in SAR million الدولة Country",
+   "id": "11071628-003",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2025-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 125 بنداً هو الصين (20,669 مليون ريال) والأدنى هو نيكاراجوا (0.45 مليون ريال) في نوفمبر 2025.",
+   "text_en": "Total: Highest of 125 items is China (20,669 million SAR), lowest is Nicaragua (0.45 million SAR) in November 2025.",
+   "numbers": {
+    "items": 125,
+    "highest": 20669.336326,
+    "lowest": 0.451245,
+    "period": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2025-11",
+     "value": 20669.336326,
+     "cell": "6.2!R7C3"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.451245,
+     "cell": "6.2!R130C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
+   "series_label": "الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر نوفمبر 2025*م، القيمة بالمليون ريال Imports by main section in Novmber 2025*, value in SAR million الدولة Country",
+   "id": "11071628-004",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2025-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها: الأعلى بين 125 بنداً هو إندونيسيا (305.39 مليون ريال) والأدنى هو سلوفاكيا (0 مليون ريال) في نوفمبر 2025.",
+   "text_en": "Animal and vegetable fats, oils, waxex and their products: Highest of 125 items is Indonesia (305.39 million SAR), lowest is Slovakia (0 million SAR) in November 2025.",
+   "numbers": {
+    "items": 125,
+    "highest": 305.386451,
+    "lowest": 0.0,
+    "period": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2025-11",
+     "value": 305.386451,
+     "cell": "6.2!R23C6"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0,
+     "cell": "6.2!R47C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
+   "series_label": "دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر نوفمبر 2025*م، القيمة بالمليون ريال Imports by main section in Novmber 2025*, value in SAR million الدولة Country",
+   "id": "11071628-005",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2025-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "منتجات نباتية: الأعلى بين 125 بنداً هو الهند (455.71 مليون ريال) والأدنى هو سلوفينيا (0 مليون ريال) في نوفمبر 2025.",
+   "text_en": "Plant Products: Highest of 125 items is India (455.71 million SAR), lowest is Slovenia (0 million SAR) in November 2025.",
+   "numbers": {
+    "items": 125,
+    "highest": 455.706042,
+    "lowest": 0.0,
+    "period": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2025-11",
+     "value": 455.706042,
+     "cell": "6.2!R12C5"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0,
+     "cell": "6.2!R65C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
+   "series_label": "منتجات نباتية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر نوفمبر 2025*م، القيمة بالمليون ريال Imports by main section in Novmber 2025*, value in SAR million الدولة Country",
+   "id": "11071628-006",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية السلعية لشهر نوفمبر 2025",
+ "title_en": "International Trade in goods, November 2025",
+ "release_date": "2026-01-25",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T04:09:40+00:00"
+}

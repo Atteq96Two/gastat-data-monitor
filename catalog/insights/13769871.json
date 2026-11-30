@@ -1,0 +1,428 @@
+{
+ "publication_id": "13769871",
+ "datasets": 2,
+ "insight_count": 11,
+ "headline_ids": [
+  "13769871-001",
+  "13769871-002",
+  "13769871-003",
+  "13769871-005"
+ ],
+ "insights": [
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "ليتوانيا | الإجمالي: 33.06 مليون ريال في فبراير 2026، مقابل 1.93 (+1,615%) في يناير 2026.",
+   "text_en": "Lithuania | Total: 33.06 million SAR in February 2026, versus 1.93 (+1,615%) in January 2026.",
+   "numbers": {
+    "value": 33.06338,
+    "period": "2026-02",
+    "prev_value": 1.92812575,
+    "prev_period": "2026-01",
+    "prev_diff": 31.13525425,
+    "prev_pct": 1614.7937576167
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 33.06338,
+     "cell": "6.1!R58C3"
+    },
+    {
+     "period": "2026-01",
+     "value": 1.92812575,
+     "cell": "6.1!R120C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "ليتوانيا | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-001",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أروبا | الإجمالي: 68.38 مليون ريال في فبراير 2026، مقابل 9.58 (+613.73%) في يناير 2026.",
+   "text_en": "Aruba | Total: 68.38 million SAR in February 2026, versus 9.58 (+613.73%) in January 2026.",
+   "numbers": {
+    "value": 68.377854,
+    "period": "2026-02",
+    "prev_value": 9.58035512,
+    "prev_period": "2026-01",
+    "prev_diff": 58.79749888,
+    "prev_pct": 613.7298476259
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 68.377854,
+     "cell": "6.2!R64C3"
+    },
+    {
+     "period": "2026-01",
+     "value": 9.58035512,
+     "cell": "6.2!R93C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "أروبا | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-002",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "البرازيل | منتجات نباتية: 90.98 مليون ريال في فبراير 2026، مقابل 337.99 (-73.08%) في يناير 2026.",
+   "text_en": "Brazil | Plant Products: 90.98 million SAR in February 2026, versus 337.99 (-73.08%) in January 2026.",
+   "numbers": {
+    "value": 90.979895,
+    "period": "2026-02",
+    "prev_value": 337.9896462,
+    "prev_period": "2026-01",
+    "prev_diff": -247.0097512,
+    "prev_pct": -73.0820467364
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 90.979895,
+     "cell": "6.2!R24C5"
+    },
+    {
+     "period": "2026-01",
+     "value": 337.9896462,
+     "cell": "6.2!R19C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "البرازيل | منتجات نباتية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-003",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أستراليا | منتجات نباتية: 147.47 مليون ريال في فبراير 2026، مقابل 33.82 (+336.09%) في يناير 2026.",
+   "text_en": "Australia | Plant Products: 147.47 million SAR in February 2026, versus 33.82 (+336.09%) in January 2026.",
+   "numbers": {
+    "value": 147.468183,
+    "period": "2026-02",
+    "prev_value": 33.81592005,
+    "prev_period": "2026-01",
+    "prev_diff": 113.65226295,
+    "prev_pct": 336.090997323
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 147.468183,
+     "cell": "6.2!R38C5"
+    },
+    {
+     "period": "2026-01",
+     "value": 33.81592005,
+     "cell": "6.2!R40C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "أستراليا | منتجات نباتية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-004",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "لوكسمبورج | الإجمالي: 0.66 مليون ريال في فبراير 2026، مقابل 70.22 (-99.06%) في يناير 2026.",
+   "text_en": "Luxembourg | Total: 0.66 million SAR in February 2026, versus 70.22 (-99.06%) in January 2026.",
+   "numbers": {
+    "value": 0.660983,
+    "period": "2026-02",
+    "prev_value": 70.21899619,
+    "prev_period": "2026-01",
+    "prev_diff": -69.55801319,
+    "prev_pct": -99.0586834961
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 0.660983,
+     "cell": "6.1!R138C3"
+    },
+    {
+     "period": "2026-01",
+     "value": 70.21899619,
+     "cell": "6.1!R49C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "لوكسمبورج | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-005",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "لاوس | الإجمالي: 2.31 مليون ريال في فبراير 2026، مقابل 32.34 (-92.87%) في يناير 2026.",
+   "text_en": "Laos | Total: 2.31 million SAR in February 2026, versus 32.34 (-92.87%) in January 2026.",
+   "numbers": {
+    "value": 2.306211,
+    "period": "2026-02",
+    "prev_value": 32.33859653,
+    "prev_period": "2026-01",
+    "prev_diff": -30.03238553,
+    "prev_pct": -92.8685495122
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 2.306211,
+     "cell": "6.2!R109C3"
+    },
+    {
+     "period": "2026-01",
+     "value": 32.33859653,
+     "cell": "6.2!R80C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "لاوس | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-006",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "سنغافورة | لدائن ومطاط ومصنوعاتها: 263.58 مليون ريال في فبراير 2026، مقابل 333.07 (-20.86%) في يناير 2026.",
+   "text_en": "Singapore | Plastics, rubber and their articles: 263.58 million SAR in February 2026, versus 333.07 (-20.86%) in January 2026.",
+   "numbers": {
+    "value": 263.579779,
+    "period": "2026-02",
+    "prev_value": 333.07234264,
+    "prev_period": "2026-01",
+    "prev_diff": -69.49256364,
+    "prev_pct": -20.8641051038
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 263.579779,
+     "cell": "6.1!R19C10"
+    },
+    {
+     "period": "2026-01",
+     "value": 333.07234264,
+     "cell": "6.1!R18C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "سنغافورة | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-007",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "فيتنام | لدائن ومطاط ومصنوعاتها: 131.83 مليون ريال في فبراير 2026، مقابل 97.87 (+34.69%) في يناير 2026.",
+   "text_en": "Vietnam | Plastics, rubber and their articles: 131.83 million SAR in February 2026, versus 97.87 (+34.69%) in January 2026.",
+   "numbers": {
+    "value": 131.829308,
+    "period": "2026-02",
+    "prev_value": 97.87499536,
+    "prev_period": "2026-01",
+    "prev_diff": 33.95431264,
+    "prev_pct": 34.6915088119
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 131.829308,
+     "cell": "6.1!R33C10"
+    },
+    {
+     "period": "2026-01",
+     "value": 97.87499536,
+     "cell": "6.1!R34C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "فيتنام | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-008",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أحذية، أغطية رأس، مظلات وعصي: الأعلى بين 3 بنود هو دول أخرى (القيمة أقل من 0.5) (0.09 مليون ريال) والأدنى هو نيبال (0 مليون ريال) في فبراير 2026.",
+   "text_en": "Footwear, headgear, umbrellas, sticks: Highest of 3 items is Other countries (value <0.5) (0.09 million SAR), lowest is Nepal (0 million SAR) in February 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.088217,
+    "lowest": 0.0,
+    "period": "2026-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 0.088217,
+     "cell": "6.2!R126C15"
+    },
+    {
+     "period": "2026-02",
+     "value": 0.0,
+     "cell": "6.2!R122C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "أحذية، أغطية رأس، مظلات وعصي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-009",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "مصنوعات من حجر، جص، إسمنت، خزف، زجاج: الأعلى بين 3 بنود هو دول أخرى (القيمة أقل من 0.5) (0 مليون ريال) والأدنى هو نيبال (0 مليون ريال) في فبراير 2026.",
+   "text_en": "Articles of stone, plaster, cement, ceramic, glass: Highest of 3 items is Other countries (value <0.5) (0 million SAR), lowest is Nepal (0 million SAR) in February 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.000109,
+    "lowest": 0.0,
+    "period": "2026-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 0.000109,
+     "cell": "6.2!R126C16"
+    },
+    {
+     "period": "2026-02",
+     "value": 0.0,
+     "cell": "6.2!R122C16"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "مصنوعات من حجر، جص، إسمنت، خزف، زجاج",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-010",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-02",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "مواد نسجية ومصنوعاتها: الأعلى بين 3 بنود هو دول أخرى (القيمة أقل من 0.5) (1.01 مليون ريال) والأدنى هو أرمينيا (0.01 مليون ريال) في فبراير 2026.",
+   "text_en": "Textiles and their articles: Highest of 3 items is Other countries (value <0.5) (1.01 million SAR), lowest is Armenia (0.01 million SAR) in February 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 1.014572,
+    "lowest": 0.013055,
+    "period": "2026-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-02",
+     "value": 1.014572,
+     "cell": "6.2!R126C14"
+    },
+    {
+     "period": "2026-02",
+     "value": 0.013055,
+     "cell": "6.2!R124C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
+   "series_label": "مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر فبراير 2026*م، القيمة بالمليون ريال Imports by main section in February 2026*, value in SAR million الدولة Country",
+   "id": "13769871-011",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية السلعية لشهر فبراير 2026",
+ "title_en": "International Trade in Goods, February 2026",
+ "release_date": "2026-04-23",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T04:09:40+00:00"
+}

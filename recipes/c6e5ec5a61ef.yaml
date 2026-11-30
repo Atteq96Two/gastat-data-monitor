@@ -1,0 +1,33 @@
+fingerprint: c6e5ec5a61ef
+status: held
+first_seen:
+  publication_id: 11071628
+  sheet: '1.1'
+  release_date: '2026-01-25'
+label_roles:
+- label_ar
+- label_ar
+- label_en
+header_level_types:
+- mixed
+- mixed
+value_columns: 12
+measure_types:
+- level
+- rate
+units:
+- A
+- A + B
+- A - B
+- B
+- SAR
+scales:
+- 1000000.0
+period_sources:
+- publication
+title_sample: حجم التجارة والميزان التجاري، شهري، القيمة بالمليون ريال Trade volume
+  and trade balance, monthly, value in SAR million
+validation_on_first_run: fail
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

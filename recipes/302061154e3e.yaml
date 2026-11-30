@@ -1,0 +1,28 @@
+fingerprint: 302061154e3e
+status: reviewed
+first_seen:
+  publication_id: 11071628
+  sheet: '6.1'
+  release_date: '2026-01-25'
+label_roles:
+- label_ar
+- label_en
+header_level_types:
+- mixed
+- ar
+- en
+value_columns: 22
+measure_types:
+- level
+units:
+- SAR
+scales:
+- 1000000.0
+period_sources:
+- sheet_title
+title_sample: الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة
+  في شهر نوفمبر 2025*م، القيمة بالمليون ريال Non-oi
+validation_on_first_run: pass
+notes:
+- Non-oil exports/imports by country and section for one month (sheets 6.1/6.2). Reviewed
+  2026-11-30 for the 2026 monthly backfill (round 2, batch 3).

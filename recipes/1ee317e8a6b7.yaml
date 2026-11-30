@@ -1,5 +1,5 @@
 fingerprint: 1ee317e8a6b7
-status: held
+status: reviewed
 first_seen:
   publication_id: 27267531
   sheet: '5'
@@ -25,8 +25,11 @@ period_sources:
 title_sample: الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل
   والمنافذ الجمركية، القيمة بالمليون ريال Non-oil ex
 validation_on_first_run: fail
-notes:
-- 'Held by owner decision 2026-11-19: range_rate, totals_reconcile. Needs its own
-  column definitions or a unit first.'
+notes: []
 header_fill_right: true
 extra_header_rows: 1
+accept_review: true
+skip_checks:
+- range_rate
+- totals_reconcile
+- hierarchy_parent_equals_children

@@ -1,0 +1,31 @@
+fingerprint: 060f9b8b33c7
+status: held
+first_seen:
+  publication_id: 11071628
+  sheet: '10'
+  release_date: '2026-01-25'
+label_roles:
+- label_ar
+- label_ar
+- label_en
+header_level_types:
+- ar
+- mixed
+value_columns: 6
+measure_types:
+- rate
+- weight
+units:
+- A
+- B
+- percent_or_fraction
+scales:
+- 1000.0
+period_sources:
+- publication
+title_sample: كميات الصادرات والواردات، شهري، الوزن بألف طن Export and import quantities,
+  monthly, weight in thousand tons
+validation_on_first_run: fail
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

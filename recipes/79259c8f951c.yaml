@@ -1,0 +1,28 @@
+fingerprint: 79259c8f951c
+status: held
+first_seen:
+  publication_id: 11071628
+  sheet: '3'
+  release_date: '2026-01-25'
+label_roles:
+- label_ar
+- label_en
+header_level_types:
+- ar
+- ar
+value_columns: 10
+measure_types:
+- level
+- rate
+units:
+- SAR
+scales:
+- 1000000.0
+period_sources:
+- publication
+title_sample: الصادرات والواردات حسب مجموعات الدول، القيمة بالمليون ريال Exports and
+  imports by group of countries, value in SAR milli
+validation_on_first_run: fail
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

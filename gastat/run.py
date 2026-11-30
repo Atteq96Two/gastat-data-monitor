@@ -2,7 +2,7 @@
 import json, re, sys, pathlib, warnings, csv, collections, datetime as dt, yaml, openpyxl
 from .grid import Grid, norm
 from .detect import segment, describe_block, fingerprint
-from .extract import extract_block
+from .extract import extract_block, matrix_rows
 from .validate import validate_table
 warnings.filterwarnings("ignore")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -47,6 +47,9 @@ def process(pub, xlsx, strict=False):
     wb = openpyxl.load_workbook(xlsx, data_only=True)
     tables, all_rows = [], []
     for ws in wb.worksheets:
+        if pub.get("only_sheets") and ws.title not in pub["only_sheets"]:     # a backfilled edition contributes only the sheets named here (the rest of its history is inside the newest edition)
+            tables.append(dict(pub=pub["publication_id"], sheet=ws.title, status="skipped_backfill", checks=[], rows=0))
+            continue
         g = Grid(ws)
         sheet_id = f"{family(pub)}_{slug(PERIOD_WORDS.sub(' ', ws.title))}"
         infos, c0, blocks = segment(g)
@@ -58,7 +61,10 @@ def process(pub, xlsx, strict=False):
             d = describe_block(g, infos, c0, b)
             fp, _ = fingerprint(g, infos, c0, b, d)
             recipe = load_recipe(fp)
-            rows, meta = extract_block(g, infos, c0, b, d, pub, ws.title, bi, recipe)
+            if recipe and recipe.get("matrix"):
+                rows, meta = matrix_rows(g, pub, ws.title, bi, recipe)
+            else:
+                rows, meta = extract_block(g, infos, c0, b, d, pub, ws.title, bi, recipe)
             if recipe and recipe.get("status") == "held":
                 # the owner decided to leave this table out for now (reason in the recipe notes); not an alert, not published
                 tables.append(dict(pub=pub["publication_id"], sheet=ws.title, block=bi, dataset_id=sheet_id, fingerprint=fp, status="held",

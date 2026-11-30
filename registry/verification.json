@@ -1,16 +1,16 @@
 {
- "verified_at": "2026-11-30T03:07:53+00:00",
+ "verified_at": "2026-11-30T04:27:56+00:00",
  "publications": {
   "21692297": {
    "checked": 216,
    "different": 0
   },
   "27267531": {
-   "checked": 8679,
+   "checked": 9325,
    "different": 0
   },
   "28173735": {
-   "checked": 33248,
+   "checked": 52061,
    "different": 0
   },
   "27800375": {
@@ -93,8 +93,44 @@
    "checked": 1970,
    "different": 0
   },
+  "11071628": {
+   "checked": 5676,
+   "different": 0
+  },
+  "11961259": {
+   "checked": 5852,
+   "different": 0
+  },
+  "12851950": {
+   "checked": 5676,
+   "different": 0
+  },
+  "13769871": {
+   "checked": 5588,
+   "different": 0
+  },
+  "14528895": {
+   "checked": 5324,
+   "different": 0
+  },
+  "16922435": {
+   "checked": 5566,
+   "different": 0
+  },
+  "19811182": {
+   "checked": 5368,
+   "different": 0
+  },
+  "20573115": {
+   "checked": 5720,
+   "different": 0
+  },
+  "21454741": {
+   "checked": 5456,
+   "different": 0
+  },
   "21717650": {
-   "checked": 28,
+   "checked": 42,
    "different": 0
   },
   "21717806": {
@@ -106,6 +142,6 @@
    "different": 0
   }
  },
- "total_checked": 275445,
+ "total_checked": 345144,
  "total_different": 0
 }

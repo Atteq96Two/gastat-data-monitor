@@ -1,0 +1,28 @@
+fingerprint: 88046191b8df
+status: held
+first_seen:
+  publication_id: 14528895
+  sheet: '7'
+  release_date: '2026-05-21'
+label_roles:
+- label_ar
+- label_en
+header_level_types:
+- ar
+- mixed
+value_columns: 21
+measure_types:
+- level
+units:
+- SAR
+scales:
+- 1000000.0
+period_sources:
+- header
+- publication
+title_sample: الواردات حسب استخدام المواد وحسب طبيعة المواد، القيمة بالمليون ريال
+  Imports by utilization of items and by nature of ite
+validation_on_first_run: fail
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

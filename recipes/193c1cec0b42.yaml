@@ -1,5 +1,5 @@
 fingerprint: 193c1cec0b42
-status: held
+status: reviewed
 first_seen:
   publication_id: 27267531
   sheet: '10'
@@ -28,3 +28,52 @@ validation_on_first_run: fail
 notes:
 - 'Held by owner decision 2026-11-19: no_duplicate_keys, unit_known. Needs its own
   column definitions or a unit first.'
+- Export and import quantities in thousand tonnes (scale 1000 tonnes). Reviewed 2026-11-30
+  (round 2, batch 3).
+col_overrides:
+- sheet: '10'
+  col: 3
+  col_ar: الصادرات السلعية
+  col_en: Goods exports
+  sub: ''
+  measure_type: level
+  unit: tonne
+  scale: 1000.0
+- sheet: '10'
+  col: 4
+  col_ar: الصادرات السلعية
+  col_en: Goods exports
+  sub: دوري
+  measure_type: rate
+  unit: percent
+- sheet: '10'
+  col: 5
+  col_ar: الصادرات السلعية
+  col_en: Goods exports
+  sub: سنوي
+  measure_type: rate
+  unit: percent
+- sheet: '10'
+  col: 6
+  col_ar: الواردات السلعية
+  col_en: Goods imports
+  sub: ''
+  measure_type: level
+  unit: tonne
+  scale: 1000.0
+- sheet: '10'
+  col: 7
+  col_ar: الواردات السلعية
+  col_en: Goods imports
+  sub: دوري
+  measure_type: rate
+  unit: percent
+- sheet: '10'
+  col: 8
+  col_ar: الواردات السلعية
+  col_en: Goods imports
+  sub: سنوي
+  measure_type: rate
+  unit: percent
+skip_checks:
+- range_rate

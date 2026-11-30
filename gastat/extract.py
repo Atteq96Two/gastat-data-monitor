@@ -136,6 +136,33 @@ def infer_percent_types(rows, title=""):
             r["measure_type"] = t; r["measure_inferred"] = True
 
 
+def matrix_rows(g, pub, sheet, block_idx, recipe):
+    """A month-by-item matrix whose header the generic reader cannot take (a weights row above the header, index series 2023=100 ...).
+    The recipe's `matrix` names the rows and columns (0-based): label_ar_row, label_en_row, first_row, year_col, month_col, first_col; every
+    column from first_col whose Arabic label cell is filled is one series; the row's year and month name give the period."""
+    mx = recipe["matrix"]
+    title_txt = " ".join(clean(g.cells[r][c]) for r in range(0, mx["label_ar_row"]) for c in range(g.ncols) if g.anchor[r][c] and kind(g.cells[r][c]) == "text")
+    cols = [c for c in range(mx["first_col"], g.ncols) if kind(g.cells[mx["label_ar_row"]][c]) == "text"]
+    rows = []
+    for r in range(mx["first_row"], g.nrows):
+        y = clean(g.cells[r][mx["year_col"]]) if kind(g.cells[r][mx["year_col"]]) != "empty" else ""
+        y = re.sub(r"\s*\*+$", "", y)
+        m = norm(clean(g.cells[r][mx["month_col"]])) if kind(g.cells[r][mx["month_col"]]) != "empty" else ""
+        if not (re.fullmatch(r"(19|20)\d\d", y) and m in MONTHS_AR):
+            continue
+        per = f"{y}-{MONTHS_AR.index(m) + 1:02d}"
+        for c in cols:
+            if g.k(r, c) not in ("num", "numtext"):
+                continue
+            rows.append(dict(sheet=sheet, block=block_idx, source_row=r + 1, source_col=c + 1, row_code="", row_level="",
+                             row_label_ar=clean(g.cells[mx["label_ar_row"]][c]), row_label_en=clean(g.cells[mx["label_en_row"]][c]) if mx.get("label_en_row") is not None else "",
+                             row_unit="", row_group="", row_parent="", is_total_row=False, col_label_ar="", col_label_en="", col_sub="",
+                             period=per, period_type="month", period_source="row", col_code="", base_period=None,
+                             measure_type=recipe.get("measure_type", "unknown"), unit=recipe.get("unit"), scale=float(recipe.get("scale", 1.0)),
+                             value=to_num(g.cells[r][c]), table_title=re.sub(r"\s+", " ", title_txt).strip()[:240]))
+    return rows, dict(title=title_txt[:200], col_info={})
+
+
 def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
     rows, notes = [], []
     title_txt = " ".join(clean(g.cells[r][c]) for r in b["title"] for c in range(g.ncols)
@@ -419,6 +446,15 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
         if len(comp) >= 2 and all(0 <= r["value"] <= 1 for r in comp) and abs(sum(r["value"] for r in comp) - 1) <= 0.015:
             for r in rs:
                 r["unit"] = "fraction"
+    # a reviewed recipe may say what the columns without any measure word are (e.g. a second table under the same title holds amounts)
+    ua = (recipe or {}).get("unknown_as")
+    if ua:
+        for r in rows:
+            if r["measure_type"] == "unknown":
+                for k in ("measure_type", "unit", "scale"):
+                    if k in ua:
+                        r[k] = ua[k]
+                r["measure_inferred"] = False; r["unit_inferred"] = False
     # reviewed recipes may fix single rows of a mixed-unit table (e.g. a summary table: amount, headcount, ratio in one column)
     for o in (recipe or {}).get("row_overrides", []) or []:
         pat = re.compile(o["match"])

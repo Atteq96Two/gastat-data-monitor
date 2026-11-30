@@ -176,13 +176,15 @@ function tabs(box, charts) {
 function chart2(c) {
   const d = el('div', 'chart');
   d.append(el('h4', null, c.title));
-  const meta = c.kind === 'table' || c.kind === 'updown' || c.kind === 'bars' || c.kind === 'bars_filter' ? 'الفترة: ' : 'حتى ';
+  const meta = ['table', 'updown', 'bars', 'bars_filter', 'trade_matrix', 'trade_cs'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
   d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${meta}${plabel(c.period)}`));
   if (c.kind === 'line') c.selectable ? pickLine(d, c) : fixedLine(d, c);
   else if (c.kind === 'bars') bars(d, c);
   else if (c.kind === 'bars_filter') barsFilter(d, c);
   else if (c.kind === 'table') table(d, c);
   else if (c.kind === 'updown') updown(d, c);
+  else if (c.kind === 'trade_matrix') tradeMatrix(d, c);
+  else if (c.kind === 'trade_cs') tradeCs(d, c);
   d.append(el('p', 'why', c.why));
   if (c.note) d.append(el('p', 'note', c.note));
   if (c.computed) d.append(el('p', 'note', 'الأرقام هنا محسوبة من نسب الهيئة المنشورة، وليست رقماً منشوراً بذاته.'));
@@ -261,6 +263,58 @@ function updown(d, c) {
   }
   d.append(w);
 }
+const jsonCache = {};
+const getJson = u => jsonCache[u] || (jsonCache[u] = fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+const fnum = v => v == null ? '<span class="na">–</span>' : ltr(fmt(v, 0));
+function periodSelect(periods, def) {
+  const sel = el('select', 'pick'); sel.setAttribute('aria-label', 'الفترة');
+  for (const [n, t] of [['شهري', p => /^\d{4}-\d{2}$/.test(p)], ['ربع سنوي', p => /-Q\d$/.test(p)], ['سنوي', p => /^\d{4}$/.test(p)]]) {
+    const og = el('optgroup'); og.label = n;
+    periods.filter(t).slice().reverse().forEach(p => { const o = el('option', null, plabel(p)); o.value = p; if (p === def) o.selected = true; og.append(o); });
+    if (og.childElementCount) sel.append(og);
+  }
+  return sel;
+}
+function flowTable(wrap, rows, groups) {
+  const net = r => (r.x || 0) - (r.m || 0);
+  let h = '<table class="tbl"><thead><tr><th class="l">البند</th><th>الصادرات</th><th>الواردات</th><th>الصافي</th></tr></thead><tbody>';
+  const line = r => `<tr class="${r.total ? 'lv1' : ''}"><td class="l">${r.label}</td><td>${fnum(r.x)}</td><td>${fnum(r.m)}</td><td>${(r.x == null && r.m == null) ? '<span class="na">–</span>' : chg2(net(r))}</td></tr>`;
+  const order = rs => [...rs.filter(r => r.total), ...rs.filter(r => !r.total).sort((a, b) => ((b.x || 0) + (b.m || 0)) - ((a.x || 0) + (a.m || 0)))];
+  if (groups && groups.length) groups.forEach((g, gi) => { const rs = rows.filter(r => r.g === gi); if (rs.length) { h += `<tr class="grp"><td colspan="4">${g}</td></tr>`; h += order(rs).map(line).join(''); } });
+  else h += order(rows).map(line).join('');
+  wrap.innerHTML = h + '</tbody></table>';
+}
+const chg2 = v => `<span class="chg">${v > 0.05 ? ARROW.up : v < -0.05 ? ARROW.down : ARROW.flat}${ltr(fmt(v, 0))}</span>`;   // the net keeps its sign: a negative net is a deficit
+function tradeMatrix(d, c) {
+  const box = el('div'); box.append(el('p', 'note', 'جارٍ التحميل…')); d.append(box);
+  getJson(c.src).then(data => {
+    box.innerHTML = '';
+    const sel = periodSelect(data.periods, data.default), wrap = el('div', 'tblwrap'); box.append(sel, wrap);
+    const draw = () => {
+      const i = data.periods.indexOf(sel.value);
+      flowTable(wrap, data.rows.map(r => ({ label: r.label, g: r.g, total: r.total, x: r.x[i], m: r.m[i] })).filter(r => r.x != null || r.m != null), data.groups);
+    };
+    sel.addEventListener('change', draw); draw();
+  }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الجدول.</p>'; });
+}
+function tradeCs(d, c) {
+  const box = el('div'); box.append(el('p', 'note', 'جارٍ التحميل…')); d.append(box);
+  getJson(c.src).then(data => {
+    box.innerHTML = '';
+    const secSel = el('select', 'pick'); secSel.setAttribute('aria-label', 'القسم');
+    data.sections.forEach((n, i) => { const o = el('option', null, n); o.value = i; secSel.append(o); });
+    const perSel = el('select', 'pick'); perSel.setAttribute('aria-label', 'الشهر');
+    data.periods.slice().reverse().forEach(p => { const o = el('option', null, plabel(p)); o.value = data.periods.indexOf(p); if (p === data.default) o.selected = true; perSel.append(o); });
+    const wrap = el('div', 'tblwrap'); box.append(el('div', 'selrow'), wrap); box.firstChild.append(secSel, perSel);
+    const draw = () => {
+      const rows = (data.data[secSel.value + '|' + perSel.value] || []).map(t => ({ label: t[0], x: t[1], m: t[2] }));
+      if (!rows.length) { wrap.innerHTML = '<p class="empty">لا توجد بيانات لهذا القسم في هذا الشهر.</p>'; return; }
+      flowTable(wrap, rows, null);
+    };
+    secSel.addEventListener('change', draw); perSel.addEventListener('change', draw); draw();
+  }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الجدول.</p>'; });
+}
+
 function differs(x) {
   const s = el('section', 'differs'); s.append(el('h3', null, x.title_ar));
   const g = el('div', 'dgrid');

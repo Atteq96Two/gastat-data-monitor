@@ -1,0 +1,1027 @@
+{
+ "publication_id": "21454741",
+ "datasets": 2,
+ "insight_count": 26,
+ "headline_ids": [
+  "21454741-001",
+  "21454741-002",
+  "21454741-006",
+  "21454741-007"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنتجات المعدنية: 815.35 مليون ريال في يوليو 2026، مقابل 328.92 (+147.89%) في يونيو 2026.",
+   "text_en": "Total | Mineral products: 815.35 million SAR in July 2026, versus 328.92 (+147.89%) in June 2026.",
+   "numbers": {
+    "value": 815.353171,
+    "period": "2026-07",
+    "prev_value": 328.916584,
+    "prev_period": "2026-06",
+    "prev_diff": 486.436587,
+    "prev_pct": 147.8905627331
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 815.353171,
+     "cell": "6.1!R127C8"
+    },
+    {
+     "period": "2026-06",
+     "value": 328.916584,
+     "cell": "6.1!R134C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | المنتجات المعدنية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | تحف فنية وقطع أثرية: 168.79 مليون ريال في يوليو 2026، مقابل 108.46 (+55.62%) في يونيو 2026.",
+   "text_en": "Total | Works of arts and antiqes: 168.79 million SAR in July 2026, versus 108.46 (+55.62%) in June 2026.",
+   "numbers": {
+    "value": 168.792473,
+    "period": "2026-07",
+    "prev_value": 108.463231,
+    "prev_period": "2026-06",
+    "prev_diff": 60.329242,
+    "prev_pct": 55.6218374133
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 168.792473,
+     "cell": "6.1!R127C24"
+    },
+    {
+     "period": "2026-06",
+     "value": 108.463231,
+     "cell": "6.1!R134C24"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | تحف فنية وقطع أثرية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | ورق وورق مقوى ومصنوعاتهما: 296.15 مليون ريال في يوليو 2026، مقابل 225.92 (+31.09%) في يونيو 2026.",
+   "text_en": "Total | Paper, paperboard and their articles: 296.15 million SAR in July 2026, versus 225.92 (+31.09%) in June 2026.",
+   "numbers": {
+    "value": 296.153303,
+    "period": "2026-07",
+    "prev_value": 225.924291,
+    "prev_period": "2026-06",
+    "prev_diff": 70.229012,
+    "prev_pct": 31.0851974744
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 296.153303,
+     "cell": "6.1!R127C13"
+    },
+    {
+     "period": "2026-06",
+     "value": 225.924291,
+     "cell": "6.1!R134C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | ورق وورق مقوى ومصنوعاتهما",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-003",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها: 105.38 مليون ريال في يوليو 2026، مقابل 83.7 (+25.89%) في يونيو 2026.",
+   "text_en": "Total | Wood, cork, plaiting materials and their articles: 105.38 million SAR in July 2026, versus 83.7 (+25.89%) in June 2026.",
+   "numbers": {
+    "value": 105.376081,
+    "period": "2026-07",
+    "prev_value": 83.703138,
+    "prev_period": "2026-06",
+    "prev_diff": 21.672943,
+    "prev_pct": 25.8926290195
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 105.376081,
+     "cell": "6.1!R127C12"
+    },
+    {
+     "period": "2026-06",
+     "value": 83.703138,
+     "cell": "6.1!R134C12"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-004",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي: 8.34 مليون ريال في يوليو 2026، مقابل 11.07 (-24.6%) في يونيو 2026.",
+   "text_en": "Total | Footwear, headgear, umbrellas, sticks: 8.34 million SAR in July 2026, versus 11.07 (-24.6%) in June 2026.",
+   "numbers": {
+    "value": 8.343978,
+    "period": "2026-07",
+    "prev_value": 11.066346,
+    "prev_period": "2026-06",
+    "prev_diff": -2.722368,
+    "prev_pct": -24.6004236629
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 8.343978,
+     "cell": "6.1!R127C15"
+    },
+    {
+     "period": "2026-06",
+     "value": 11.066346,
+     "cell": "6.1!R134C15"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها: 477.58 مليون ريال في يوليو 2026، مقابل 625.88 (-23.69%) في يونيو 2026.",
+   "text_en": "Total | Arms and ammunition; parts and accessories thereof: 477.58 million SAR in July 2026, versus 625.88 (-23.69%) in June 2026.",
+   "numbers": {
+    "value": 477.578809,
+    "period": "2026-07",
+    "prev_value": 625.875884,
+    "prev_period": "2026-06",
+    "prev_diff": -148.297075,
+    "prev_pct": -23.6943264297
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 477.578809,
+     "cell": "6.2!R133C22"
+    },
+    {
+     "period": "2026-06",
+     "value": 625.875884,
+     "cell": "6.2!R138C22"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-006",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | منتجات الصناعات الكيماوية: 6,410 مليون ريال في يوليو 2026، مقابل 7,896 (-18.81%) في يونيو 2026.",
+   "text_en": "Total | Products of the chemical industries: 6,410 million SAR in July 2026, versus 7,896 (-18.81%) in June 2026.",
+   "numbers": {
+    "value": 6410.468305,
+    "period": "2026-07",
+    "prev_value": 7895.763677,
+    "prev_period": "2026-06",
+    "prev_diff": -1485.295372,
+    "prev_pct": -18.8112946735
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 6410.468305,
+     "cell": "6.2!R133C9"
+    },
+    {
+     "period": "2026-06",
+     "value": 7895.763677,
+     "cell": "6.2!R138C9"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | منتجات الصناعات الكيماوية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 7,115 مليون ريال في يوليو 2026، مقابل 6,008 (+18.41%) في يونيو 2026.",
+   "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 7,115 million SAR in July 2026, versus 6,008 (+18.41%) in June 2026.",
+   "numbers": {
+    "value": 7114.784885,
+    "period": "2026-07",
+    "prev_value": 6008.432482,
+    "prev_period": "2026-06",
+    "prev_diff": 1106.352403,
+    "prev_pct": 18.4133283733
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 7114.784885,
+     "cell": "6.2!R133C20"
+    },
+    {
+     "period": "2026-06",
+     "value": 6008.432482,
+     "cell": "6.2!R138C20"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | معادن عادية ومصنوعاتها: 6,592 مليون ريال في يوليو 2026، مقابل 5,603 (+17.65%) في يونيو 2026.",
+   "text_en": "Total | Base metals and their articles: 6,592 million SAR in July 2026, versus 5,603 (+17.65%) in June 2026.",
+   "numbers": {
+    "value": 6591.86589,
+    "period": "2026-07",
+    "prev_value": 5602.762194,
+    "prev_period": "2026-06",
+    "prev_diff": 989.103696,
+    "prev_pct": 17.6538582533
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 6591.86589,
+     "cell": "6.2!R133C18"
+    },
+    {
+     "period": "2026-06",
+     "value": 5602.762194,
+     "cell": "6.2!R138C18"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | معادن عادية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها: 93.78 مليون ريال في يوليو 2026، مقابل 109.42 (-14.29%) في يونيو 2026.",
+   "text_en": "Total | Arms and ammunition; parts and accessories thereof: 93.78 million SAR in July 2026, versus 109.42 (-14.29%) in June 2026.",
+   "numbers": {
+    "value": 93.782961,
+    "period": "2026-07",
+    "prev_value": 109.416914,
+    "prev_period": "2026-06",
+    "prev_diff": -15.633953,
+    "prev_pct": -14.2884243655
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 93.782961,
+     "cell": "6.1!R127C22"
+    },
+    {
+     "period": "2026-06",
+     "value": 109.416914,
+     "cell": "6.1!R134C22"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | منتجات صناعة الأغذية، مشروبات وتبغ: 3,116 مليون ريال في يوليو 2026، مقابل 3,604 (-13.53%) في يونيو 2026.",
+   "text_en": "Total | Prepared foodstuffs, beverages and tobacco: 3,116 million SAR in July 2026, versus 3,604 (-13.53%) in June 2026.",
+   "numbers": {
+    "value": 3116.311322,
+    "period": "2026-07",
+    "prev_value": 3604.100302,
+    "prev_period": "2026-06",
+    "prev_diff": -487.78898,
+    "prev_pct": -13.5342787139
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 3116.311322,
+     "cell": "6.2!R133C7"
+    },
+    {
+     "period": "2026-06",
+     "value": 3604.100302,
+     "cell": "6.2!R138C7"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | منتجات صناعة الأغذية، مشروبات وتبغ",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها: 435.59 مليون ريال في يوليو 2026، مقابل 487.55 (-10.66%) في يونيو 2026.",
+   "text_en": "Total | Wood, cork, plaiting materials and their articles: 435.59 million SAR in July 2026, versus 487.55 (-10.66%) in June 2026.",
+   "numbers": {
+    "value": 435.585983,
+    "period": "2026-07",
+    "prev_value": 487.547689,
+    "prev_period": "2026-06",
+    "prev_diff": -51.961706,
+    "prev_pct": -10.657768906
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 435.585983,
+     "cell": "6.2!R133C12"
+    },
+    {
+     "period": "2026-06",
+     "value": 487.547689,
+     "cell": "6.2!R138C12"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-012",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جنوب أفريقيا | دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها: 3.08 مليون ريال في يوليو 2026، مقابل 0 (+570,607%) في يونيو 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "South Africa | Animal and vegetable fats, oils, waxex and their products: 3.08 million SAR in July 2026, versus 0 (+570,607%) in June 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 3.076111,
+    "period": "2026-07",
+    "prev_value": 0.000539,
+    "prev_period": "2026-06",
+    "prev_diff": 3.075572,
+    "prev_pct": 570607.0500927644,
+    "history_start": "2025-11",
+    "history_observations": 9
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 3.076111,
+     "cell": "6.2!R23C6"
+    },
+    {
+     "period": "2026-06",
+     "value": 0.000539,
+     "cell": "6.2!R31C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "جنوب أفريقيا | دهون وزيوت وشموع حيوانية أو نباتية ومنتجاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-013",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إيطاليا | أصناف مصنوعات متنوعة: 4.98 مليون ريال في يوليو 2026، مقابل 0 (+442,131%) في يونيو 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Italy | Miscellaneous manufactured articles: 4.98 million SAR in July 2026, versus 0 (+442,131%) in June 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 4.983944,
+    "period": "2026-07",
+    "prev_value": 0.001127,
+    "prev_period": "2026-06",
+    "prev_diff": 4.982817,
+    "prev_pct": 442131.0559006211,
+    "history_start": "2025-11",
+    "history_observations": 9
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 4.983944,
+     "cell": "6.1!R32C23"
+    },
+    {
+     "period": "2026-06",
+     "value": 0.001127,
+     "cell": "6.1!R30C23"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "إيطاليا | أصناف مصنوعات متنوعة",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-014",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "سلطنة عمان | صلال وجلود ومصنوعاتها، حقائب وما يماثلها: 0.01 مليون ريال في يوليو 2026، مقابل 0 (+201,375%) في يونيو 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Sultanate of Oman | Skins, leather and their articles, handbags and similar: 0.01 million SAR in July 2026, versus 0 (+201,375%) in June 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.008059,
+    "period": "2026-07",
+    "prev_value": 4e-06,
+    "prev_period": "2026-06",
+    "prev_diff": 0.008055,
+    "prev_pct": 201375.0,
+    "history_start": "2025-11",
+    "history_observations": 9
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 0.008059,
+     "cell": "6.2!R32C11"
+    },
+    {
+     "period": "2026-06",
+     "value": 4e-06,
+     "cell": "6.2!R25C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "سلطنة عمان | صلال وجلود ومصنوعاتها، حقائب وما يماثلها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "قبرص | تحف فنية وقطع أثرية: 0.01 مليون ريال في يوليو 2026، مقابل 0 (+186,125%) في يونيو 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Cyprus | Works of arts and antiqes: 0.01 million SAR in July 2026, versus 0 (+186,125%) in June 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.007449,
+    "period": "2026-07",
+    "prev_value": 4e-06,
+    "prev_period": "2026-06",
+    "prev_diff": 0.007445,
+    "prev_pct": 186125.0,
+    "history_start": "2025-11",
+    "history_observations": 9
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 0.007449,
+     "cell": "6.2!R91C24"
+    },
+    {
+     "period": "2026-06",
+     "value": 4e-06,
+     "cell": "6.2!R53C24"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "قبرص | تحف فنية وقطع أثرية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-016",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجابون | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: 151.23 مليون ريال في يوليو 2026، مقابل 0.13 (+116,478%) في يونيو 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Gabon | Machinery and mechanical appliances, electrical equipment, parts thereof: 151.23 million SAR in July 2026, versus 0.13 (+116,478%) in June 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 151.232621,
+    "period": "2026-07",
+    "prev_value": 0.129726,
+    "prev_period": "2026-06",
+    "prev_diff": 151.102895,
+    "prev_pct": 116478.496985955,
+    "history_start": "2025-11",
+    "history_observations": 9
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 151.232621,
+     "cell": "6.1!R34C19"
+    },
+    {
+     "period": "2026-06",
+     "value": 0.129726,
+     "cell": "6.1!R99C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الجابون | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إيطاليا | تحف فنية وقطع أثرية: 10.07 مليون ريال في يوليو 2026، مقابل 0.04 (+26,324%) في يونيو 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Italy | Works of arts and antiqes: 10.07 million SAR in July 2026, versus 0.04 (+26,324%) in June 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 10.073064,
+    "period": "2026-07",
+    "prev_value": 0.038121,
+    "prev_period": "2026-06",
+    "prev_diff": 10.034943,
+    "prev_pct": 26323.9238215157,
+    "history_start": "2025-11",
+    "history_observations": 9
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 10.073064,
+     "cell": "6.1!R32C24"
+    },
+    {
+     "period": "2026-06",
+     "value": 0.038121,
+     "cell": "6.1!R30C24"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "إيطاليا | تحف فنية وقطع أثرية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-018",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجابون | الإجمالي: 152.99 مليون ريال في يوليو 2026، مقابل 3.24 (+4,621%) في يونيو 2026.",
+   "text_en": "Gabon | القسم Section / Total: 152.99 million SAR in July 2026, versus 3.24 (+4,621%) in June 2026.",
+   "numbers": {
+    "value": 152.991294,
+    "period": "2026-07",
+    "prev_value": 3.240983,
+    "prev_period": "2026-06",
+    "prev_diff": 149.750311,
+    "prev_pct": 4620.5213356565
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 152.991294,
+     "cell": "6.1!R34C3"
+    },
+    {
+     "period": "2026-06",
+     "value": 3.240983,
+     "cell": "6.1!R99C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الجابون | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-019",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "لاوس | الإجمالي: 48.35 مليون ريال في يوليو 2026، مقابل 3.26 (+1,385%) في يونيو 2026.",
+   "text_en": "Laos | القسم Section / Total: 48.35 million SAR in July 2026, versus 3.26 (+1,385%) in June 2026.",
+   "numbers": {
+    "value": 48.345685,
+    "period": "2026-07",
+    "prev_value": 3.256118,
+    "prev_period": "2026-06",
+    "prev_diff": 45.089567,
+    "prev_pct": 1384.764526347
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 48.345685,
+     "cell": "6.2!R74C3"
+    },
+    {
+     "period": "2026-06",
+     "value": 3.256118,
+     "cell": "6.2!R107C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "لاوس | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-020",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | لدائن ومطاط ومصنوعاتها: 586.5 مليون ريال في يوليو 2026، مقابل 680.47 (-13.81%) في يونيو 2026.",
+   "text_en": "China | Plastics, rubber and their articles: 586.5 million SAR in July 2026, versus 680.47 (-13.81%) in June 2026.",
+   "numbers": {
+    "value": 586.504858,
+    "period": "2026-07",
+    "prev_value": 680.473325,
+    "prev_period": "2026-06",
+    "prev_diff": -93.968467,
+    "prev_pct": -13.8092800331,
+    "history_observations": 9,
+    "history_start": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 586.504858,
+     "cell": "6.1!R9C10"
+    },
+    {
+     "period": "2026-06",
+     "value": 680.473325,
+     "cell": "6.1!R9C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الصين | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-021",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "قبرص | الإجمالي: 13.72 مليون ريال في يوليو 2026، مقابل 169.11 (-91.89%) في يونيو 2026.",
+   "text_en": "Cyprus | القسم Section / Total: 13.72 million SAR in July 2026, versus 169.11 (-91.89%) in June 2026.",
+   "numbers": {
+    "value": 13.718563,
+    "period": "2026-07",
+    "prev_value": 169.106236,
+    "prev_period": "2026-06",
+    "prev_diff": -155.387673,
+    "prev_pct": -91.8876066758
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 13.718563,
+     "cell": "6.2!R91C3"
+    },
+    {
+     "period": "2026-06",
+     "value": 169.106236,
+     "cell": "6.2!R53C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "قبرص | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-022",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "نيوزيلندا | الإجمالي: 7.02 مليون ريال في يوليو 2026، مقابل 69.73 (-89.93%) في يونيو 2026.",
+   "text_en": "New Zealand | القسم Section / Total: 7.02 million SAR in July 2026, versus 69.73 (-89.93%) in June 2026.",
+   "numbers": {
+    "value": 7.018805,
+    "period": "2026-07",
+    "prev_value": 69.726712,
+    "prev_period": "2026-06",
+    "prev_diff": -62.707907,
+    "prev_pct": -89.9338362606
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 7.018805,
+     "cell": "6.1!R84C3"
+    },
+    {
+     "period": "2026-06",
+     "value": 69.726712,
+     "cell": "6.1!R49C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "نيوزيلندا | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-023",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الهند | لدائن ومطاط ومصنوعاتها: 308.38 مليون ريال في يوليو 2026، مقابل 238.08 (+29.52%) في يونيو 2026.",
+   "text_en": "India | Plastics, rubber and their articles: 308.38 million SAR in July 2026, versus 238.08 (+29.52%) in June 2026.",
+   "numbers": {
+    "value": 308.378476,
+    "period": "2026-07",
+    "prev_value": 238.084729,
+    "prev_period": "2026-06",
+    "prev_diff": 70.293747,
+    "prev_pct": 29.5246769061,
+    "history_observations": 9,
+    "history_start": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 308.378476,
+     "cell": "6.1!R8C10"
+    },
+    {
+     "period": "2026-06",
+     "value": 238.084729,
+     "cell": "6.1!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الهند | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in July 2026*, value in SAR million الدولة Country القسم Secti",
+   "id": "21454741-024",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بنغلاديش | مواد نسجية ومصنوعاتها: 125.89 مليون ريال في يوليو 2026، مقابل 89.99 (+39.9%) في يونيو 2026.",
+   "text_en": "Bangladesh | Textiles and their articles: 125.89 million SAR in July 2026, versus 89.99 (+39.9%) in June 2026.",
+   "numbers": {
+    "value": 125.890493,
+    "period": "2026-07",
+    "prev_value": 89.987035,
+    "prev_period": "2026-06",
+    "prev_diff": 35.903458,
+    "prev_pct": 39.8984787086,
+    "history_observations": 9,
+    "history_start": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 125.890493,
+     "cell": "6.2!R55C14"
+    },
+    {
+     "period": "2026-06",
+     "value": 89.987035,
+     "cell": "6.2!R55C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "بنغلاديش | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-025",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-07",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الهند | مواد نسجية ومصنوعاتها: 187.3 مليون ريال في يوليو 2026، مقابل 207.14 (-9.58%) في يونيو 2026.",
+   "text_en": "India | Textiles and their articles: 187.3 million SAR in July 2026, versus 207.14 (-9.58%) in June 2026.",
+   "numbers": {
+    "value": 187.298873,
+    "period": "2026-07",
+    "prev_value": 207.142388,
+    "prev_period": "2026-06",
+    "prev_diff": -19.843515,
+    "prev_pct": -9.5796496273,
+    "history_observations": 9,
+    "history_start": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-07",
+     "value": 187.298873,
+     "cell": "6.2!R13C14"
+    },
+    {
+     "period": "2026-06",
+     "value": 207.142388,
+     "cell": "6.2!R10C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
+   "series_label": "الهند | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يوليو 2026*م، القيمة بالمليون ريال Imports by country and main section in July 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "21454741-026",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية في السلع لشهر يوليو 2026",
+ "title_en": "International Trade in Goods, July 2026",
+ "release_date": "2026-09-24",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T04:09:40+00:00"
+}

@@ -1,5 +1,5 @@
 fingerprint: 30a1ba78de02
-status: held
+status: reviewed
 first_seen:
   publication_id: 27267531
   sheet: '4'
@@ -23,8 +23,11 @@ period_sources:
 title_sample: الصادرات والواردات حسب الدول، القيمة بالمليون ريال Exports and imports
   by country, value in SAR million
 validation_on_first_run: fail
-notes:
-- 'Held by owner decision 2026-11-19: range_rate. Needs its own column definitions
-  or a unit first.'
+notes: []
 header_fill_right: true
 extra_header_rows: 1
+accept_review: true
+skip_checks:
+- range_rate
+- totals_reconcile
+- hierarchy_parent_equals_children

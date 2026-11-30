@@ -1,3 +1,4 @@
+schema: 2
 id: trade
 name_ar: التجارة الدولية للسلع
 group: trade
@@ -10,33 +11,81 @@ headline:
   change: {mode: published, lag: 12, basis_ar: "عن الشهر نفسه من العام السابق", series: {dataset: international-trade-in-goods_1-1, block: 0, name: "^الصادرات السلعية \\| سنوي$", measure: rate, period_type: month}}
   press_release_change: 14.2    # GASTAT press release, September 2026 (annual change in goods exports; August was -11.5)
 level1:
-  title_ar: الصادرات السلعية الشهرية
-  unit_ar: "مليار ريال"
-  series:
-    - {label_ar: الصادرات السلعية, dataset: international-trade-in-goods_1-1, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month, div: 1000}
-level2:
-  title_ar: الصادرات والواردات
   kind: line
+  title_ar: الصادرات والواردات والميزان التجاري
   unit_ar: "مليار ريال"
+  why_ar: "هل تبيع المملكة للعالم أكثر مما تشتري؟ الخطوط شهرية منذ 2017؛ الميزان التجاري هو الصادرات ناقص الواردات."
+  explain: [trade_balance]
   series:
     - {label_ar: الصادرات, dataset: international-trade-in-goods_1-1, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month, div: 1000}
     - {label_ar: الواردات, dataset: international-trade-in-goods_1-1, block: 0, name: "^الواردات السلعية$", measure: level, period_type: month, div: 1000}
-level3:
-  - title_ar: الميزان التجاري السلعي
-    kind: line
+    - {label_ar: الميزان التجاري, dataset: international-trade-in-goods_1-1, block: 0, name: "^الميزان التجاري السلعي$", measure: level, period_type: month, div: 1000}
+level2:
+  - kind: line
+    title_ar: "الصادرات الوطنية: النفطية وغير النفطية، وإعادة التصدير"
     unit_ar: "مليار ريال"
+    why_ar: "ماذا تبيع المملكة للخارج؟ إجمالي الصادرات مقسوم إلى نفطية وغير نفطية (وطنية) وإعادة تصدير، شهرياً منذ 2017."
+    explain: [trade_exports]
     series:
-      - {label_ar: الميزان التجاري, dataset: international-trade-in-goods_1-1, block: 0, name: "^الميزان التجاري السلعي$", measure: level, period_type: month, div: 1000}
-  - title_ar: الصادرات حسب النوع
-    kind: line
-    unit_ar: "مليار ريال"
-    series:
-      - {label_ar: البترولية, dataset: international-trade-in-goods_1-2, block: 0, name: "^الصادرات البترولية$", measure: level, period_type: month, div: 1000}
-      - {label_ar: غير البترولية, dataset: international-trade-in-goods_1-2, block: 0, name: "^الصادرات غير البترولية$", measure: level, period_type: month, div: 1000}
+      - {label_ar: الصادرات البترولية, dataset: international-trade-in-goods_1-2, block: 0, name: "^الصادرات البترولية$", measure: level, period_type: month, div: 1000}
+      - {label_ar: الصادرات الوطنية غير البترولية, dataset: international-trade-in-goods_1-2, block: 0, name: "^الصادرات غير البترولية$", measure: level, period_type: month, div: 1000}
       - {label_ar: إعادة التصدير, dataset: international-trade-in-goods_1-2, block: 0, name: "^إعادة التصدير$", measure: level, period_type: month, div: 1000}
-  - title_ar: نسبة الصادرات غير البترولية إلى الواردات
-    kind: line
+  - kind: net_bars
+    key: partners
+    title_ar: صافي التجارة مع أكبر الشركاء
+    unit_ar: "مليار ريال (الصادرات ناقص الواردات)"
+    why_ar: "مع من تفيض التجارة ومع من تعجز؟ لأكبر عشرة شركاء تجاريين في آخر شهر: الصادرات ناقص الواردات (محسوب من جدول الهيئة)."
+    explain: [trade_countries, trade_balance]
+    dataset: international-trade-in-goods_4
+    top: 10
+  - kind: line
+    title_ar: نسبة الصادرات غير البترولية إلى الواردات
     unit_ar: "%"
-    detail: true
+    why_ar: "هل تغطي الصادرات غير النفطية فاتورة الواردات؟ النسبة بين الصادرات غير البترولية (شاملة إعادة التصدير) والواردات، شهرياً."
     series:
       - {label_ar: النسبة, dataset: international-trade-in-goods_8, block: 0, name: "^نسبة الصادرات غير البترولية", measure: ratio, period_type: month}
+level3:
+  - {kind: trade_matrix, key: sections, tab: الأقسام السلعية, title_ar: "الصادرات والواردات حسب الأقسام السلعية", unit_ar: "مليون ريال", why_ar: "أي السلع أكبر صادراً وواردة؟ لكل قسم من أقسام النظام المنسق: الصادرات والواردات والصافي، لأي شهر أو ربع أو سنة منذ 2025.", dataset: international-trade-in-goods_2}
+  - {kind: trade_matrix, key: groups, tab: مجموعات الدول, title_ar: "الصادرات والواردات حسب مجموعات الدول", unit_ar: "مليون ريال", why_ar: "مع أي المناطق والتكتلات (الخليج، الاتحاد الأوروبي، أوبك...) نتاجر؟ الصادرات والواردات والصافي لكل مجموعة.", explain: [trade_countries], dataset: international-trade-in-goods_3, groups: {"0": المجموعات الجغرافية, "1": التكتلات والمنظمات}}
+  - {kind: trade_matrix, key: countries, tab: الدول, title_ar: "الصادرات والواردات حسب الدولة", unit_ar: "مليون ريال", why_ar: "مع أي دولة نتاجر وبكم؟ لكل دولة: الصادرات والواردات والصافي، مرتبة بحجم التبادل.", explain: [trade_countries], dataset: international-trade-in-goods_4}
+  - {kind: trade_matrix, key: ports, tab: وسيلة النقل والمنافذ, title_ar: "الصادرات غير البترولية والواردات حسب وسيلة النقل والمنفذ الجمركي", unit_ar: "مليون ريال", why_ar: "من أين تدخل السلع وتخرج؟ جواً وبحراً وبراً، ثم المنفذ الجمركي (الصادرات هنا غير بترولية وتشمل إعادة التصدير).", dataset: international-trade-in-goods_5, group_re: "^(بحري|بري|جوي) / (.+)$"}
+  - {kind: trade_cs, key: countrysections, tab: الدول والأقسام, title_ar: "الدول حسب القسم السلعي: الصادرات غير البترولية والواردات", unit_ar: "مليون ريال", why_ar: "ماذا نبيع ونشتري من كل دولة؟ اختر القسم والشهر لترى أكبر ثلاثين شريكاً.", explain: [trade_countries], exports_dataset: international-trade-in-goods_6-1, imports_dataset: international-trade-in-goods_6-2}
+  - {kind: trade_matrix, key: sitc, tab: المنتجات (SITC), title_ar: "الصادرات والواردات حسب التصنيف الموحد للتجارة الدولية", unit_ar: "مليون ريال", why_ar: "ما المنتجات الأكبر في كل اتجاه؟ التصنيف الموحد للتجارة الدولية، الصادرات والواردات والصافي.", dataset: international-trade-in-goods_7-1}
+  - {kind: trade_matrix, key: nature, tab: طبيعة المواد والاستخدام, title_ar: "الصادرات والواردات حسب طبيعة المواد والاستخدام النهائي", unit_ar: "مليون ريال", why_ar: "هل نستورد مواد خام أم سلعاً نهائية؟ حسب طبيعة المواد (خام ونصف مصنعة ومصنعة) وحسب الاستخدام النهائي.", dataset: international-trade-in-goods_7-4, groups: {"0": حسب طبيعة المواد, "1": حسب الاستخدام النهائي}}
+  - {kind: trade_matrix, key: hightech, tab: المنتجات عالية التقنية, title_ar: "الصادرات والواردات حسب المنتجات عالية التقنية", unit_ar: "مليون ريال", why_ar: "كم نستورد ونصدّر من المنتجات عالية التقنية؟ حسب تصنيف المنتجات عالية التقنية.", dataset: international-trade-in-goods_7-5}
+  - {kind: trade_matrix, key: food, tab: الأغذية ومكوناتها, title_ar: "الصادرات والواردات حسب فئات الأغذية", unit_ar: "مليون ريال", why_ar: "ما الأغذية التي نستوردها ونصدّرها؟ حسب فئات الأغذية ومكوناتها.", dataset: international-trade-in-goods_7-8, exclude: "^نسبة"}
+  - kind: line
+    tab: الكميات (ألف طن)
+    title_ar: كميات الصادرات والواردات
+    unit_ar: "ألف طن"
+    why_ar: "هل تغيّرت الكميات أم الأسعار؟ الكمية بالوزن الصافي شهرياً؛ إن انخفضت القيمة والكمية ثابتة فالسعر هو السبب، وإن انخفضتا معاً فالمبيعات نفسها قلّت."
+    explain: [trade_quantity]
+    series:
+      - {label_ar: الصادرات, dataset: international-trade-in-goods_10, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month}
+      - {label_ar: الواردات, dataset: international-trade-in-goods_10, block: 0, name: "^الواردات السلعية$", measure: level, period_type: month}
+  - kind: line
+    tab: كميات الصادرات (مؤشر)
+    title_ar: الرقم القياسي لمتوسط كمية الصادرات حسب الأقسام
+    unit_ar: "الرقم القياسي (2023 = 100)"
+    why_ar: "هل نصدّر كميات أكبر من كل قسم؟ المؤشر يفصل الكمية عن السعر: اختر حتى ستة أقسام."
+    explain: [trade_indices, trade_quantity]
+    pick:
+      dataset: international-trade-in-goods_12-2
+      block: 0
+      measure: index
+      period_type: month
+      min_points: 20
+      default: [الرقم القياسي لمتوسط الكمية حسب الأقسام الرئيسية, الرقم القياسي لكميات الصادرات غير المعدنية, المنتجات المعدنية]
+  - kind: line
+    tab: أسعار الصادرات (مؤشر)
+    title_ar: الرقم القياسي لمتوسط سعر الصادرات حسب الأقسام
+    unit_ar: "الرقم القياسي (2023 = 100)"
+    why_ar: "هل ارتفعت أسعار ما نصدّره؟ مؤشر متوسط السعر لكل قسم؛ قارنه بمؤشر الكمية لتعرف أيهما غيّر القيمة."
+    explain: [trade_indices]
+    pick:
+      dataset: international-trade-in-goods_12-1
+      block: 0
+      measure: index
+      period_type: month
+      min_points: 20
+      default: [الرقم القياسي لمتوسط السعر حسب الأقسام الرئيسية, الرقم القياسي لأسعار الصادرات غير المعدنية, المنتجات المعدنية]

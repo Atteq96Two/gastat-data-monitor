@@ -26,3 +26,6 @@ title_sample: نسبة الصادرات غير البترولية (تشمل إع
   بالمليون ريال Ratio of non-oil exports (includin
 validation_on_first_run: pass
 notes: []
+unit_by_measure:
+  level: SAR
+  ratio: percent

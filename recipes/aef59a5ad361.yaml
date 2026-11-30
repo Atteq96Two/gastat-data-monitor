@@ -1,0 +1,32 @@
+fingerprint: aef59a5ad361
+status: held
+first_seen:
+  publication_id: 11071628
+  sheet: '1.2'
+  release_date: '2026-01-25'
+label_roles:
+- label_ar
+- label_ar
+- label_en
+header_level_types:
+- ar
+- ar
+- mixed
+value_columns: 15
+measure_types:
+- level
+- rate
+- share
+units:
+- SAR
+- percent
+scales:
+- 1000000.0
+period_sources:
+- publication
+title_sample: الصادرات السلعية، شهري، القيمة بالمليون ريال Goods exports, monthly,
+  value in SAR million
+validation_on_first_run: fail
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

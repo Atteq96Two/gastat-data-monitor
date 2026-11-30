@@ -1,0 +1,1167 @@
+{
+ "publication_id": "19811182",
+ "datasets": 2,
+ "insight_count": 30,
+ "headline_ids": [
+  "19811182-001",
+  "19811182-002",
+  "19811182-003",
+  "19811182-006"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | تحف فنية وقطع أثرية: 74.89 مليون ريال في مايو 2026، مقابل 230.94 (-67.57%) في أبريل 2026.",
+   "text_en": "Total | Works of arts and antiqes: 74.89 million SAR in May 2026, versus 230.94 (-67.57%) in April 2026.",
+   "numbers": {
+    "value": 74.887096,
+    "period": "2026-05",
+    "prev_value": 230.94297,
+    "prev_period": "2026-04",
+    "prev_diff": -156.055874,
+    "prev_pct": -67.5733381276
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 74.887096,
+     "cell": "6.1!R127C24"
+    },
+    {
+     "period": "2026-04",
+     "value": 230.94297,
+     "cell": "6.1!R137C24"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | تحف فنية وقطع أثرية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنتجات المعدنية: 8,081 مليون ريال في مايو 2026، مقابل 5,258 (+53.7%) في أبريل 2026.",
+   "text_en": "Total | Mineral products: 8,081 million SAR in May 2026, versus 5,258 (+53.7%) in April 2026.",
+   "numbers": {
+    "value": 8081.034609,
+    "period": "2026-05",
+    "prev_value": 5257.797259,
+    "prev_period": "2026-04",
+    "prev_diff": 2823.23735,
+    "prev_pct": 53.6962003464
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 8081.034609,
+     "cell": "6.2!R129C8"
+    },
+    {
+     "period": "2026-04",
+     "value": 5257.797259,
+     "cell": "6.2!R128C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | المنتجات المعدنية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 1,867 مليون ريال في مايو 2026، مقابل 3,565 (-47.65%) في أبريل 2026.",
+   "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 1,867 million SAR in May 2026, versus 3,565 (-47.65%) in April 2026.",
+   "numbers": {
+    "value": 1866.539706,
+    "period": "2026-05",
+    "prev_value": 3565.191941,
+    "prev_period": "2026-04",
+    "prev_diff": -1698.652235,
+    "prev_pct": -47.6454637818
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 1866.539706,
+     "cell": "6.1!R127C20"
+    },
+    {
+     "period": "2026-04",
+     "value": 3565.191941,
+     "cell": "6.1!R137C20"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 110.99 مليون ريال في مايو 2026، مقابل 208.65 (-46.8%) في أبريل 2026.",
+   "text_en": "Total | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 110.99 million SAR in May 2026, versus 208.65 (-46.8%) in April 2026.",
+   "numbers": {
+    "value": 110.992973,
+    "period": "2026-05",
+    "prev_value": 208.649194,
+    "prev_period": "2026-04",
+    "prev_diff": -97.656221,
+    "prev_pct": -46.8040250374
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 110.992973,
+     "cell": "6.1!R127C21"
+    },
+    {
+     "period": "2026-04",
+     "value": 208.649194,
+     "cell": "6.1!R137C21"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-004",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: 5,038 مليون ريال في مايو 2026، مقابل 8,865 (-43.17%) في أبريل 2026.",
+   "text_en": "Total | Machinery and mechanical appliances, electrical equipment, parts thereof: 5,038 million SAR in May 2026, versus 8,865 (-43.17%) in April 2026.",
+   "numbers": {
+    "value": 5037.999238,
+    "period": "2026-05",
+    "prev_value": 8865.186227,
+    "prev_period": "2026-04",
+    "prev_diff": -3827.186989,
+    "prev_pct": -43.1709711562
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 5037.999238,
+     "cell": "6.1!R127C19"
+    },
+    {
+     "period": "2026-04",
+     "value": 8865.186227,
+     "cell": "6.1!R137C19"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات: 4,202 مليون ريال في مايو 2026، مقابل 6,657 (-36.87%) في أبريل 2026.",
+   "text_en": "Total | Precious stones or metals and their articles, jewelry: 4,202 million SAR in May 2026, versus 6,657 (-36.87%) in April 2026.",
+   "numbers": {
+    "value": 4202.468432,
+    "period": "2026-05",
+    "prev_value": 6656.523999,
+    "prev_period": "2026-04",
+    "prev_diff": -2454.055567,
+    "prev_pct": -36.8669228469
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 4202.468432,
+     "cell": "6.2!R129C17"
+    },
+    {
+     "period": "2026-04",
+     "value": 6656.523999,
+     "cell": "6.2!R128C17"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-006",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي: 7.92 مليون ريال في مايو 2026، مقابل 12.09 (-34.51%) في أبريل 2026.",
+   "text_en": "Total | Footwear, headgear, umbrellas, sticks: 7.92 million SAR in May 2026, versus 12.09 (-34.51%) in April 2026.",
+   "numbers": {
+    "value": 7.917318,
+    "period": "2026-05",
+    "prev_value": 12.089857,
+    "prev_period": "2026-04",
+    "prev_diff": -4.172539,
+    "prev_pct": -34.5127241786
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 7.917318,
+     "cell": "6.1!R127C15"
+    },
+    {
+     "period": "2026-04",
+     "value": 12.089857,
+     "cell": "6.1!R137C15"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | أحذية، أغطية رأس، مظلات وعصي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-007",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها: 170.73 مليون ريال في مايو 2026، مقابل 252.34 (-32.34%) في أبريل 2026.",
+   "text_en": "Total | Arms and ammunition; parts and accessories thereof: 170.73 million SAR in May 2026, versus 252.34 (-32.34%) in April 2026.",
+   "numbers": {
+    "value": 170.730244,
+    "period": "2026-05",
+    "prev_value": 252.341584,
+    "prev_period": "2026-04",
+    "prev_diff": -81.61134,
+    "prev_pct": -32.3416135804
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 170.730244,
+     "cell": "6.1!R127C22"
+    },
+    {
+     "period": "2026-04",
+     "value": 252.341584,
+     "cell": "6.1!R137C22"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: 17,872 مليون ريال في مايو 2026، مقابل 25,248 (-29.21%) في أبريل 2026.",
+   "text_en": "Total | Machinery and mechanical appliances, electrical equipment, parts thereof: 17,872 million SAR in May 2026, versus 25,248 (-29.21%) in April 2026.",
+   "numbers": {
+    "value": 17872.293481,
+    "period": "2026-05",
+    "prev_value": 25248.051986,
+    "prev_period": "2026-04",
+    "prev_diff": -7375.758505,
+    "prev_pct": -29.2131785418
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 17872.293481,
+     "cell": "6.2!R129C19"
+    },
+    {
+     "period": "2026-04",
+     "value": 25248.051986,
+     "cell": "6.2!R128C19"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها: 687.58 مليون ريال في مايو 2026، مقابل 543.51 (+26.51%) في أبريل 2026.",
+   "text_en": "Total | Arms and ammunition; parts and accessories thereof: 687.58 million SAR in May 2026, versus 543.51 (+26.51%) in April 2026.",
+   "numbers": {
+    "value": 687.584106,
+    "period": "2026-05",
+    "prev_value": 543.505626,
+    "prev_period": "2026-04",
+    "prev_diff": 144.07848,
+    "prev_pct": 26.5091055378
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 687.584106,
+     "cell": "6.2!R129C22"
+    },
+    {
+     "period": "2026-04",
+     "value": 543.505626,
+     "cell": "6.2!R128C22"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | أسلحة وذخائر، أجزاؤها ولوازمها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | تحف فنية وقطع أثرية: 1,826 مليون ريال في مايو 2026، مقابل 1,447 (+26.19%) في أبريل 2026.",
+   "text_en": "Total | Works of arts and antiqes: 1,826 million SAR in May 2026, versus 1,447 (+26.19%) in April 2026.",
+   "numbers": {
+    "value": 1825.653696,
+    "period": "2026-05",
+    "prev_value": 1446.791008,
+    "prev_period": "2026-04",
+    "prev_diff": 378.862688,
+    "prev_pct": 26.1864143408
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 1825.653696,
+     "cell": "6.2!R129C24"
+    },
+    {
+     "period": "2026-04",
+     "value": 1446.791008,
+     "cell": "6.2!R128C24"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | تحف فنية وقطع أثرية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الحيوانات ومنتجاتها: 2,441 مليون ريال في مايو 2026، مقابل 1,939 (+25.91%) في أبريل 2026.",
+   "text_en": "Total | Animals and their products: 2,441 million SAR in May 2026, versus 1,939 (+25.91%) in April 2026.",
+   "numbers": {
+    "value": 2441.180798,
+    "period": "2026-05",
+    "prev_value": 1938.906526,
+    "prev_period": "2026-04",
+    "prev_diff": 502.274272,
+    "prev_pct": 25.9050276671
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 2441.180798,
+     "cell": "6.2!R129C4"
+    },
+    {
+     "period": "2026-04",
+     "value": 1938.906526,
+     "cell": "6.2!R128C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي | الحيوانات ومنتجاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-012",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: 7,923 مليون ريال في مايو 2026، مقابل 15,234 (-48%) في أبريل 2026، وهي الأدنى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "China | Machinery and mechanical appliances, electrical equipment, parts thereof: 7,923 million SAR in May 2026, versus 15,234 (-48%) in April 2026, the lowest in the available data (since November 2025).",
+   "numbers": {
+    "value": 7922.595131,
+    "period": "2026-05",
+    "prev_value": 15234.438285,
+    "prev_period": "2026-04",
+    "prev_diff": -7311.843154,
+    "prev_pct": -47.9954890178,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 7922.595131,
+     "cell": "6.2!R7C19"
+    },
+    {
+     "period": "2026-04",
+     "value": 15234.438285,
+     "cell": "6.2!R7C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الصين | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "low",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تركيا | لدائن ومطاط ومصنوعاتها: 397.76 مليون ريال في مايو 2026، مقابل 683.32 (-41.79%) في أبريل 2026، وهي الأدنى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Turkey | Plastics, rubber and their articles: 397.76 million SAR in May 2026, versus 683.32 (-41.79%) in April 2026, the lowest in the available data (since November 2025).",
+   "numbers": {
+    "value": 397.761939,
+    "period": "2026-05",
+    "prev_value": 683.323971,
+    "prev_period": "2026-04",
+    "prev_diff": -285.562032,
+    "prev_pct": -41.7901382242,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 397.761939,
+     "cell": "6.1!R14C10"
+    },
+    {
+     "period": "2026-04",
+     "value": 683.323971,
+     "cell": "6.1!R14C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "تركيا | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-014",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "البوسنة والهرسك | خشب وفلين ومواد ضفر ومصنوعاتها: 1.56 مليون ريال في مايو 2026، مقابل 0 (+672,506%) في أبريل 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Bosnia and Herzegovina | Wood, cork, plaiting materials and their articles: 1.56 million SAR in May 2026, versus 0 (+672,506%) in April 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 1.560447,
+    "period": "2026-05",
+    "prev_value": 0.000232,
+    "prev_period": "2026-04",
+    "prev_diff": 1.560215,
+    "prev_pct": 672506.4655172413,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 1.560447,
+     "cell": "6.2!R94C12"
+    },
+    {
+     "period": "2026-04",
+     "value": 0.000232,
+     "cell": "6.2!R107C12"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "البوسنة والهرسك | خشب وفلين ومواد ضفر ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "سلطنة عمان | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات: 0.89 مليون ريال في مايو 2026، مقابل 0 (+482,398%) في أبريل 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Sultanate of Oman | Precious stones or metals and their articles, jewelry: 0.89 million SAR in May 2026, versus 0 (+482,398%) in April 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.887797,
+    "period": "2026-05",
+    "prev_value": 0.000184,
+    "prev_period": "2026-04",
+    "prev_diff": 0.887613,
+    "prev_pct": 482398.3695652174,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 0.887797,
+     "cell": "6.1!R19C17"
+    },
+    {
+     "period": "2026-04",
+     "value": 0.000184,
+     "cell": "6.1!R19C17"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "سلطنة عمان | أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-016",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "كازاخستان | لدائن ومطاط ومصنوعاتها: 2.19 مليون ريال في مايو 2026، مقابل 0 (+142,011%) في أبريل 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Kazakhstan | Plastics, rubber and their articles: 2.19 million SAR in May 2026, versus 0 (+142,011%) in April 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 2.187087,
+    "period": "2026-05",
+    "prev_value": 0.001539,
+    "prev_period": "2026-04",
+    "prev_diff": 2.185548,
+    "prev_pct": 142010.9161793372,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 2.187087,
+     "cell": "6.1!R97C10"
+    },
+    {
+     "period": "2026-04",
+     "value": 0.001539,
+     "cell": "6.1!R91C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "كازاخستان | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "النرويج | ورق وورق مقوى ومصنوعاتهما: 0.64 مليون ريال في مايو 2026، مقابل 0 (+77,935%) في أبريل 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Norway | Paper, paperboard and their articles: 0.64 million SAR in May 2026, versus 0 (+77,935%) in April 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.638328,
+    "period": "2026-05",
+    "prev_value": 0.000818,
+    "prev_period": "2026-04",
+    "prev_diff": 0.63751,
+    "prev_pct": 77935.2078239609,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 0.638328,
+     "cell": "6.2!R62C13"
+    },
+    {
+     "period": "2026-04",
+     "value": 0.000818,
+     "cell": "6.2!R70C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "النرويج | ورق وورق مقوى ومصنوعاتهما",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-018",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إثيوبيا | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 0.01 مليون ريال في مايو 2026، مقابل 0 (+69,633%) في أبريل 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Ethiopia | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 0.01 million SAR in May 2026, versus 0 (+69,633%) in April 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 0.01046,
+    "period": "2026-05",
+    "prev_value": 1.5e-05,
+    "prev_period": "2026-04",
+    "prev_diff": 0.010445,
+    "prev_pct": 69633.3333333333,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 0.01046,
+     "cell": "6.2!R41C21"
+    },
+    {
+     "period": "2026-04",
+     "value": 1.5e-05,
+     "cell": "6.2!R52C21"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "إثيوبيا | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-019",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تركيا | مصنوعات من حجر، جص، إسمنت، خزف، زجاج: 1.23 مليون ريال في مايو 2026، مقابل 0 (+28,478%) في أبريل 2026، وهي الأعلى في البيانات المتاحة (منذ نوفمبر 2025).",
+   "text_en": "Turkey | Articles of stone, plaster, cement, ceramic, glass: 1.23 million SAR in May 2026, versus 0 (+28,478%) in April 2026, the highest in the available data (since November 2025).",
+   "numbers": {
+    "value": 1.227418,
+    "period": "2026-05",
+    "prev_value": 0.004295,
+    "prev_period": "2026-04",
+    "prev_diff": 1.223123,
+    "prev_pct": 28477.8346915017,
+    "history_start": "2025-11",
+    "history_observations": 7
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 1.227418,
+     "cell": "6.1!R14C16"
+    },
+    {
+     "period": "2026-04",
+     "value": 0.004295,
+     "cell": "6.1!R14C16"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "تركيا | مصنوعات من حجر، جص، إسمنت، خزف، زجاج",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-020",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجزائر | الإجمالي: 74.23 مليون ريال في مايو 2026، مقابل 2.66 (+2,693%) في أبريل 2026.",
+   "text_en": "Algeria | القسم Section / Total: 74.23 million SAR in May 2026, versus 2.66 (+2,693%) in April 2026.",
+   "numbers": {
+    "value": 74.233379,
+    "period": "2026-05",
+    "prev_value": 2.65821,
+    "prev_period": "2026-04",
+    "prev_diff": 71.575169,
+    "prev_pct": 2692.6077698903
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 74.233379,
+     "cell": "6.2!R64C3"
+    },
+    {
+     "period": "2026-04",
+     "value": 2.65821,
+     "cell": "6.2!R111C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الجزائر | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-021",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جزر الأنتيل الهولندية | الإجمالي: 13.34 مليون ريال في مايو 2026، مقابل 3 (+343.95%) في أبريل 2026.",
+   "text_en": "Netherlands Antilles | القسم Section / Total: 13.34 million SAR in May 2026, versus 3 (+343.95%) in April 2026.",
+   "numbers": {
+    "value": 13.338064,
+    "period": "2026-05",
+    "prev_value": 3.00438,
+    "prev_period": "2026-04",
+    "prev_diff": 10.333684,
+    "prev_pct": 343.9539605509
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 13.338064,
+     "cell": "6.1!R68C3"
+    },
+    {
+     "period": "2026-04",
+     "value": 3.00438,
+     "cell": "6.1!R97C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "جزر الأنتيل الهولندية | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-022",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الولايات المتحدة الأمريكية | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: 2,007 مليون ريال في مايو 2026، مقابل 1,802 (+11.4%) في أبريل 2026.",
+   "text_en": "U.S.A | Machinery and mechanical appliances, electrical equipment, parts thereof: 2,007 million SAR in May 2026, versus 1,802 (+11.4%) in April 2026.",
+   "numbers": {
+    "value": 2006.920589,
+    "period": "2026-05",
+    "prev_value": 1801.553693,
+    "prev_period": "2026-04",
+    "prev_diff": 205.366896,
+    "prev_pct": 11.3994324342,
+    "history_observations": 7,
+    "history_start": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 2006.920589,
+     "cell": "6.2!R8C19"
+    },
+    {
+     "period": "2026-04",
+     "value": 1801.553693,
+     "cell": "6.2!R9C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الولايات المتحدة الأمريكية | آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-023",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | لدائن ومطاط ومصنوعاتها: 312.55 مليون ريال في مايو 2026، مقابل 212.72 (+46.93%) في أبريل 2026.",
+   "text_en": "China | Plastics, rubber and their articles: 312.55 million SAR in May 2026, versus 212.72 (+46.93%) in April 2026.",
+   "numbers": {
+    "value": 312.547532,
+    "period": "2026-05",
+    "prev_value": 212.717382,
+    "prev_period": "2026-04",
+    "prev_diff": 99.83015,
+    "prev_pct": 46.9308850369,
+    "history_observations": 7,
+    "history_start": "2025-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 312.547532,
+     "cell": "6.1!R11C10"
+    },
+    {
+     "period": "2026-04",
+     "value": 212.717382,
+     "cell": "6.1!R10C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الصين | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-024",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الأرجنتين | الإجمالي: 2.49 مليون ريال في مايو 2026، مقابل 145.72 (-98.29%) في أبريل 2026.",
+   "text_en": "Argentina | القسم Section / Total: 2.49 million SAR in May 2026, versus 145.72 (-98.29%) in April 2026.",
+   "numbers": {
+    "value": 2.492176,
+    "period": "2026-05",
+    "prev_value": 145.716497,
+    "prev_period": "2026-04",
+    "prev_diff": -143.224321,
+    "prev_pct": -98.2897090918
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 2.492176,
+     "cell": "6.1!R96C3"
+    },
+    {
+     "period": "2026-04",
+     "value": 145.716497,
+     "cell": "6.1!R42C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الأرجنتين | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-025",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تنزانيا | الإجمالي: 3.44 مليون ريال في مايو 2026، مقابل 56.62 (-93.92%) في أبريل 2026.",
+   "text_en": "Tanzania | القسم Section / Total: 3.44 million SAR in May 2026, versus 56.62 (-93.92%) in April 2026.",
+   "numbers": {
+    "value": 3.443438,
+    "period": "2026-05",
+    "prev_value": 56.620378,
+    "prev_period": "2026-04",
+    "prev_diff": -53.17694,
+    "prev_pct": -93.9183768784
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 3.443438,
+     "cell": "6.2!R104C3"
+    },
+    {
+     "period": "2026-04",
+     "value": 56.620378,
+     "cell": "6.2!R72C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "تنزانيا | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-026",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 4 بنود هو إريتريا (0.99 مليون ريال) والأدنى هو أرمينيا (0.5 مليون ريال) في مايو 2026.",
+   "text_en": "القسم Section / Total: Highest of 4 items is Eritrea (0.99 million SAR), lowest is Armenia (0.5 million SAR) in May 2026.",
+   "numbers": {
+    "items": 4,
+    "highest": 0.992449,
+    "lowest": 0.50058,
+    "period": "2026-05"
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 0.992449,
+     "cell": "6.1!R112C3"
+    },
+    {
+     "period": "2026-05",
+     "value": 0.50058,
+     "cell": "6.1!R125C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-027",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: الأعلى بين 3 بنود هو تركمانستان (0.02 مليون ريال) والأدنى هو ملاوي (0 مليون ريال) في مايو 2026.",
+   "text_en": "Machinery and mechanical appliances, electrical equipment, parts thereof: Highest of 3 items is Turkmenistan (0.02 million SAR), lowest is Malawi (0 million SAR) in May 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.022219,
+    "lowest": 0.0,
+    "period": "2026-05"
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 0.022219,
+     "cell": "6.2!R112C19"
+    },
+    {
+     "period": "2026-05",
+     "value": 0.0,
+     "cell": "6.2!R124C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-028",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: الأعلى بين 3 بنود هو إيران (0.11 مليون ريال) والأدنى هو ملاوي (0 مليون ريال) في مايو 2026.",
+   "text_en": "Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: Highest of 3 items is Iran (0.11 million SAR), lowest is Malawi (0 million SAR) in May 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.107747,
+    "lowest": 0.0,
+    "period": "2026-05"
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 0.107747,
+     "cell": "6.2!R117C21"
+    },
+    {
+     "period": "2026-05",
+     "value": 0.0,
+     "cell": "6.2!R124C21"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-029",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-05",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 6 بنود هو نيكاراجوا (1.59 مليون ريال) والأدنى هو ملاوي (0.61 مليون ريال) في مايو 2026.",
+   "text_en": "القسم Section / Total: Highest of 6 items is Nicaragua (1.59 million SAR), lowest is Malawi (0.61 million SAR) in May 2026.",
+   "numbers": {
+    "items": 6,
+    "highest": 1.594355,
+    "lowest": 0.607713,
+    "period": "2026-05"
+   },
+   "evidence": [
+    {
+     "period": "2026-05",
+     "value": 1.594355,
+     "cell": "6.2!R110C3"
+    },
+    {
+     "period": "2026-05",
+     "value": 0.607713,
+     "cell": "6.2!R124C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
+   "series_label": "الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر مايو 2026*م، القيمة بالمليون ريال Imports by country and main section in May 2026*, value in SAR million الدولة Country القسم Section",
+   "id": "19811182-030",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية في السلع لشهر مايو 2026",
+ "title_en": "International Trade in Goods, May 2026",
+ "release_date": "2026-07-26",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T04:09:40+00:00"
+}

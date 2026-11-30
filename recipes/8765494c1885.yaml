@@ -1,0 +1,33 @@
+fingerprint: 8765494c1885
+status: held
+first_seen:
+  publication_id: 13769871
+  sheet: '15.1'
+  release_date: '2026-04-23'
+label_roles:
+- label_ar
+- label_ar
+- label_en
+- code
+- label_ar
+- label_ar
+- code
+header_level_types:
+- mixed
+- ar
+- en
+value_columns: 19
+measure_types:
+- index
+units:
+- index_base_2023
+scales:
+- 1
+period_sources:
+- publication
+title_sample: السلاسل الزمنية للأرقام القياسية لمتوسط السعر للواردات حسب الأقسام الرئيسية،
+  2023=100 Time series of import average pric
+validation_on_first_run: pass
+notes:
+- 'Held 2026-11-30: older edition layout; the history of this table is inside the
+  newest edition (round 2, batch 3).'

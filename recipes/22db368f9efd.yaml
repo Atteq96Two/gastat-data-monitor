@@ -1,5 +1,5 @@
 fingerprint: 22db368f9efd
-status: held
+status: reviewed
 first_seen:
   publication_id: 27267531
   sheet: '13.2'
@@ -33,3 +33,19 @@ validation_on_first_run: review
 notes:
 - 'Held by owner decision 2026-11-19: hierarchy_parent_equals_children, range_share_0_100.
   Needs its own column definitions or a unit first.'
+- Price and quantity index series (2023=100) by main section; the detector read the
+  section weights row as shares. Reviewed 2026-11-30 (round 2, batch 3).
+measure_type: index
+unit: index_base_2023
+skip_checks:
+- range_share_0_100
+- hierarchy_parent_equals_children
+- totals_reconcile
+- measure_type_known
+matrix:
+  label_ar_row: 5
+  label_en_row: 6
+  first_row: 7
+  year_col: 0
+  month_col: 1
+  first_col: 3

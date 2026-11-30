@@ -24,4 +24,4 @@ title_sample: 'تدفقات الاستثمار الأجنبي المباشر ا�
   flow , out flow , net inflow ) FDI 2026* (مليون ريال '
 validation_on_first_run: pass
 notes: []
-extra_header_rows: 1
+header_fill_right: true

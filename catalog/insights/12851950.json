@@ -1,0 +1,533 @@
+{
+ "publication_id": "12851950",
+ "datasets": 2,
+ "insight_count": 14,
+ "headline_ids": [
+  "12851950-001",
+  "12851950-002",
+  "12851950-003",
+  "12851950-004"
+ ],
+ "insights": [
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أذربيجان | الإجمالي: 8.48 مليون ريال في يناير 2026، مقابل 0.47 (+1,710%) في ديسمبر 2025.",
+   "text_en": "Azerbaijan | Total: 8.48 million SAR in January 2026, versus 0.47 (+1,710%) in December 2025.",
+   "numbers": {
+    "value": 8.4846935,
+    "period": "2026-01",
+    "prev_value": 0.46874,
+    "prev_period": "2025-12",
+    "prev_diff": 8.0159535,
+    "prev_pct": 1710.1065622733
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 8.4846935,
+     "cell": "6.1!R81C3"
+    },
+    {
+     "period": "2025-12",
+     "value": 0.46874,
+     "cell": "6.1!R139C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "أذربيجان | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-001",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | لدائن ومطاط ومصنوعاتها: 620.83 مليون ريال في يناير 2026، مقابل 941.06 (-34.03%) في ديسمبر 2025.",
+   "text_en": "China | Plastics, rubber and their articles: 620.83 million SAR in January 2026, versus 941.06 (-34.03%) in December 2025.",
+   "numbers": {
+    "value": 620.83334354,
+    "period": "2026-01",
+    "prev_value": 941.058083,
+    "prev_period": "2025-12",
+    "prev_diff": -320.22473946,
+    "prev_pct": -34.0281588613
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 620.83334354,
+     "cell": "6.1!R9C10"
+    },
+    {
+     "period": "2025-12",
+     "value": 941.058083,
+     "cell": "6.1!R9C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "الصين | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-002",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "العراق | الإجمالي: 5.94 مليون ريال في يناير 2026، مقابل 1.6 (+270.22%) في ديسمبر 2025.",
+   "text_en": "Iraq | Total: 5.94 million SAR in January 2026, versus 1.6 (+270.22%) in December 2025.",
+   "numbers": {
+    "value": 5.94111054,
+    "period": "2026-01",
+    "prev_value": 1.604756,
+    "prev_period": "2025-12",
+    "prev_diff": 4.33635454,
+    "prev_pct": 270.2189329717
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 5.94111054,
+     "cell": "6.2!R99C3"
+    },
+    {
+     "period": "2025-12",
+     "value": 1.604756,
+     "cell": "6.2!R119C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "العراق | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-003",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصين | مواد نسجية ومصنوعاتها: 1,288 مليون ريال في يناير 2026، مقابل 1,145 (+12.41%) في ديسمبر 2025.",
+   "text_en": "China | Textiles and their articles: 1,288 million SAR in January 2026, versus 1,145 (+12.41%) in December 2025.",
+   "numbers": {
+    "value": 1287.53914216,
+    "period": "2026-01",
+    "prev_value": 1145.402761,
+    "prev_period": "2025-12",
+    "prev_diff": 142.13638116,
+    "prev_pct": 12.409292696
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 1287.53914216,
+     "cell": "6.2!R7C14"
+    },
+    {
+     "period": "2025-12",
+     "value": 1145.402761,
+     "cell": "6.2!R7C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "الصين | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-004",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "مصر | لدائن ومطاط ومصنوعاتها: 465.28 مليون ريال في يناير 2026، مقابل 327.56 (+42.05%) في ديسمبر 2025.",
+   "text_en": "Egypt | Plastics, rubber and their articles: 465.28 million SAR in January 2026, versus 327.56 (+42.05%) in December 2025.",
+   "numbers": {
+    "value": 465.2841251,
+    "period": "2026-01",
+    "prev_value": 327.560396,
+    "prev_period": "2025-12",
+    "prev_diff": 137.7237291,
+    "prev_pct": 42.0452932594
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 465.2841251,
+     "cell": "6.1!R12C10"
+    },
+    {
+     "period": "2025-12",
+     "value": 327.560396,
+     "cell": "6.1!R12C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "مصر | لدائن ومطاط ومصنوعاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-005",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "باراغواي | الإجمالي: 4.15 مليون ريال في يناير 2026، مقابل 68.68 (-93.96%) في ديسمبر 2025.",
+   "text_en": "Paraguay | Total: 4.15 million SAR in January 2026, versus 68.68 (-93.96%) in December 2025.",
+   "numbers": {
+    "value": 4.14704016,
+    "period": "2026-01",
+    "prev_value": 68.67704,
+    "prev_period": "2025-12",
+    "prev_diff": -64.52999984,
+    "prev_pct": -93.9615333451
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 4.14704016,
+     "cell": "6.2!R107C3"
+    },
+    {
+     "period": "2025-12",
+     "value": 68.67704,
+     "cell": "6.2!R69C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "باراغواي | الإجمالي",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-006",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "التشيك | الإجمالي: 1.86 مليون ريال في يناير 2026، مقابل 25.71 (-92.77%) في ديسمبر 2025.",
+   "text_en": "Czech Republic | Total: 1.86 million SAR in January 2026, versus 25.71 (-92.77%) in December 2025.",
+   "numbers": {
+    "value": 1.85827945,
+    "period": "2026-01",
+    "prev_value": 25.710336,
+    "prev_period": "2025-12",
+    "prev_diff": -23.85205655,
+    "prev_pct": -92.7722475117
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 1.85827945,
+     "cell": "6.1!R121C3"
+    },
+    {
+     "period": "2025-12",
+     "value": 25.710336,
+     "cell": "6.1!R62C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "التشيك | الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-007",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "المملكة المتحدة | مواد نسجية ومصنوعاتها: 27.74 مليون ريال في يناير 2026، مقابل 41.18 (-32.64%) في ديسمبر 2025.",
+   "text_en": "United Kingdom | Textiles and their articles: 27.74 million SAR in January 2026, versus 41.18 (-32.64%) in December 2025.",
+   "numbers": {
+    "value": 27.73897143,
+    "period": "2026-01",
+    "prev_value": 41.182416,
+    "prev_period": "2025-12",
+    "prev_diff": -13.44344457,
+    "prev_pct": -32.643652014
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 27.73897143,
+     "cell": "6.2!R18C14"
+    },
+    {
+     "period": "2025-12",
+     "value": 41.182416,
+     "cell": "6.2!R18C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "المملكة المتحدة | مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-008",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: الأعلى بين 5 بنود هو غيانا (2.49 مليون ريال) والأدنى هو النيجر (0.74 مليون ريال) في يناير 2026.",
+   "text_en": "Total: Highest of 5 items is Guyana (2.49 million SAR), lowest is Niger (0.74 million SAR) in January 2026.",
+   "numbers": {
+    "items": 5,
+    "highest": 2.4914487,
+    "lowest": 0.73906091,
+    "period": "2026-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 2.4914487,
+     "cell": "6.1!R110C3"
+    },
+    {
+     "period": "2026-01",
+     "value": 0.73906091,
+     "cell": "6.1!R137C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "الإجمالي",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-009",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الحيوانات ومنتجاتها: الأعلى بين 5 بنود هو بنما (0.73 مليون ريال) والأدنى هو طاجاكستان (0 مليون ريال) في يناير 2026.",
+   "text_en": "Animals and their products: Highest of 5 items is Panama (0.73 million SAR), lowest is Tajikistan (0 million SAR) in January 2026.",
+   "numbers": {
+    "items": 5,
+    "highest": 0.729,
+    "lowest": 0.0,
+    "period": "2026-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 0.729,
+     "cell": "6.1!R113C4"
+    },
+    {
+     "period": "2026-01",
+     "value": 0.0,
+     "cell": "6.1!R123C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "الحيوانات ومنتجاتها",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-010",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-1",
+   "sheet": "6.1",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تحف فنية وقطع أثرية: الأعلى بين 5 بنود هو النيجر (0 مليون ريال) والأدنى هو غيانا (0 مليون ريال) في يناير 2026.",
+   "text_en": "Works of arts and antiqes: Highest of 5 items is Niger (0 million SAR), lowest is Guyana (0 million SAR) in January 2026.",
+   "numbers": {
+    "items": 5,
+    "highest": 0.0005,
+    "lowest": 0.0,
+    "period": "2026-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 0.0005,
+     "cell": "6.1!R137C24"
+    },
+    {
+     "period": "2026-01",
+     "value": 0.0,
+     "cell": "6.1!R110C24"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "تحف فنية وقطع أثرية",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Non-oil exports (include re-exports) by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-011",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها: الأعلى بين 3 بنود هو جامايكا (5.68 مليون ريال) والأدنى هو طاجاكستان (0 مليون ريال) في يناير 2026.",
+   "text_en": "Machinery and mechanical appliances, electrical equipment, parts thereof: Highest of 3 items is Jamaica (5.68 million SAR), lowest is Tajikistan (0 million SAR) in January 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 5.67824709,
+    "lowest": 0.0,
+    "period": "2026-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 5.67824709,
+     "cell": "6.2!R100C19"
+    },
+    {
+     "period": "2026-01",
+     "value": 0.0,
+     "cell": "6.2!R123C19"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-012",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "عربات، طائرات، بواخر، ومعدات نقل مماثلة: الأعلى بين 3 بنود هو موناكو (0 مليون ريال) والأدنى هو طاجاكستان (0 مليون ريال) في يناير 2026.",
+   "text_en": "Vehicles, alrcraft, vessels and associated transport equipment: Highest of 3 items is Monaco (0 million SAR), lowest is Tajikistan (0 million SAR) in January 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.0031881,
+    "lowest": 0.0,
+    "period": "2026-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 0.0031881,
+     "cell": "6.2!R124C20"
+    },
+    {
+     "period": "2026-01",
+     "value": 0.0,
+     "cell": "6.2!R123C20"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "عربات، طائرات، بواخر، ومعدات نقل مماثلة",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-013",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "international-trade-in-goods_6-2",
+   "sheet": "6.2",
+   "period": "2026-01",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "مواد نسجية ومصنوعاتها: الأعلى بين 3 بنود هو موناكو (0 مليون ريال) والأدنى هو جامايكا (0 مليون ريال) في يناير 2026.",
+   "text_en": "Textiles and their articles: Highest of 3 items is Monaco (0 million SAR), lowest is Jamaica (0 million SAR) in January 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.00023938,
+    "lowest": 0.0,
+    "period": "2026-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-01",
+     "value": 0.00023938,
+     "cell": "6.2!R124C14"
+    },
+    {
+     "period": "2026-01",
+     "value": 0.0,
+     "cell": "6.2!R100C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
+   "series_label": "مواد نسجية ومصنوعاتها",
+   "table_title": "الواردات حسب الدول والأقسام الرئيسة في شهر يناير 2026*م، القيمة بالمليون ريال Imports by main section in January 2026*, value in SAR million الدولة Country",
+   "id": "12851950-014",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية السلعية لشهر يناير 2026",
+ "title_en": "International Trade in goods, January 2026",
+ "release_date": "2026-03-26",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T04:09:40+00:00"
+}

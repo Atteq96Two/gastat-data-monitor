@@ -1,13 +1,65 @@
 {
  "publication_id": "21717650",
  "datasets": 1,
- "insight_count": 0,
- "headline_ids": [],
- "insights": [],
+ "insight_count": 1,
+ "headline_ids": [
+  "21717650-001"
+ ],
+ "insights": [
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "foreign-direct-investment_sheet",
+   "sheet": "نتائج تدفقات الاستثمار الأجنبي ",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "التدفقات الخارجة: 3,164 مليون ريال في الربع الثاني 2026، مقابل 4,450 (-28.89%) في الربع الأول 2026، ومقابل 3,082 (+2.66%) في الربع الثاني 2025.",
+   "text_en": "Outflows: 3,164 million SAR in Q2 2026, versus 4,450 (-28.89%) in Q1 2026, and versus 3,082 (+2.66%) in Q2 2025.",
+   "numbers": {
+    "value": 3164.3694775433,
+    "period": "2026-Q2",
+    "prev_value": 4449.6668971279,
+    "prev_period": "2026-Q1",
+    "prev_diff": -1285.2974195846,
+    "prev_pct": -28.8852502738,
+    "yoy_value": 3082.3132590128,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 82.0562185305,
+    "yoy_pct": 2.6621634998,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 3164.3694775433,
+     "cell": "نتائج تدفقات الاستثمار الأجنبي !R10C15"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 4449.6668971279,
+     "cell": "نتائج تدفقات الاستثمار الأجنبي !R10C14"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 3082.3132590128,
+     "cell": "نتائج تدفقات الاستثمار الأجنبي !R10C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Foreign+Direct+Investment%2C+Q2+of+2026.xlsx/58cc402a-6465-a388-9995-75a2e9627616",
+   "series_label": "التدفقات الخارجة",
+   "table_title": "تدفقات الاستثمار الأجنبي المباشر الربعي لعام 2026 * Quarterly ( in flow , out flow , net inflow ) FDI 2026* (مليون ريال سعودي) (Million SAR)",
+   "id": "21717650-001",
+   "headline": true
+  }
+ ],
  "title_ar": "الاستثمار الأجنبي المباشر للربع الثاني لعام 2026",
  "title_en": "Foreign Direct Investment, Q2 of 2026",
  "release_date": "2026-09-30",
  "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
  "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
- "generated_at": "2026-11-19T13:45:18+00:00"
+ "generated_at": "2026-11-30T04:19:45+00:00"
 }

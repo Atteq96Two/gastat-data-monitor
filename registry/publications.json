@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:14:56+00:00",
+ "generated_at": "2026-11-30T04:19:45+00:00",
  "count": 173,
  "publications": [
   {
@@ -113,15 +113,15 @@
      "sha256": "1b438452bd6f9d61a09867c9571c7d94ce9dad0196000a4d276184f28132b441"
     }
    ],
-   "status": "processed_with_quarantine",
-   "processed_at": "2026-11-26T18:01:01+00:00",
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
    "tables": {
-    "held": 15,
-    "pass": 17,
-    "quarantined_new_layout": 1
+    "held": 5,
+    "pass": 28
    },
-   "values_added": 16158,
-   "values_revised": 327
+   "values_added": 18233,
+   "values_revised": 956,
+   "seed": true
   },
   {
    "publication_id": 28143661,
@@ -918,12 +918,12 @@
    ],
    "seed": true,
    "status": "processed",
-   "processed_at": "2026-11-19T13:45:18+00:00",
+   "processed_at": "2026-11-30T04:09:40+00:00",
    "tables": {
-    "held": 15,
-    "pass": 15
+    "held": 4,
+    "pass": 26
    },
-   "values_added": 0,
+   "values_added": 43153,
    "values_revised": 0
   },
   {
@@ -1635,12 +1635,12 @@
    ],
    "seed": true,
    "status": "processed",
-   "processed_at": "2026-11-19T13:45:18+00:00",
+   "processed_at": "2026-11-30T04:19:45+00:00",
    "tables": {
     "skipped_navigation": 1,
     "pass": 1
    },
-   "values_added": 0,
+   "values_added": 42,
    "values_revised": 0
   },
   {
@@ -1779,8 +1779,21 @@
      "name": "ITR Jul 2026.xlsx",
      "size_bytes": 2134163,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jul+2026.xlsx/4cd729e2-a62f-9b94-b06a-23f5f66c54ec",
-     "sha256": null
+     "sha256": "0eceeda68037d856b8cea5bb668649de0f811538a0835a5d3a3a6f8599b334fd"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 26,
+    "pass": 2
+   },
+   "values_added": 5456,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -2210,8 +2223,21 @@
      "name": "ITR Jun 2026 (1).xlsx",
      "size_bytes": 2086271,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Jun+2026+%281%29.xlsx/bf3b7e30-b6f2-ecc7-465e-429af46862ec",
-     "sha256": null
+     "sha256": "afd4c7c08b22998c9e1a1005c6c1715de9bf54cffeea10152e9b3110be504907"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 26,
+    "pass": 2
+   },
+   "values_added": 5720,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -2635,8 +2661,21 @@
      "name": "ITR May2026 (1).xlsx",
      "size_bytes": 907642,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+May2026+%281%29.xlsx/e1affba8-361d-e781-c3ef-5eb18ee0c3e8",
-     "sha256": null
+     "sha256": "18c8ec75337f4fef1b8f5118752c11b8b4d48291233fc2178a744ecd64a8c8fc"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 18,
+    "pass": 2
+   },
+   "values_added": 5368,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -3266,8 +3305,21 @@
      "name": "ITR Apr2026 (1).xlsx",
      "size_bytes": 893319,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Apr2026.xlsx/cf3e2dc3-d045-e52f-9d6e-7bcd6ddf8822",
-     "sha256": null
+     "sha256": "7d6a42414525a8b90ee1f88b094e011a5cd6942527cfc22eb7dc2a8a4fcaf91c"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 18,
+    "pass": 2
+   },
+   "values_added": 5566,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -3901,8 +3953,21 @@
      "name": "ITR_Mar2026_(1).xlsx_fixed_14528870",
      "size_bytes": 880797,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Mar2026_%281%29.xlsx_fixed_14528870/e594fd7d-159e-05fc-b9fb-ee56ffdee555",
-     "sha256": null
+     "sha256": "07df82c918053c9223319aeb0ddabe57231ff19da9a826ae20a402e7f5178e32"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 17,
+    "pass": 2
+   },
+   "values_added": 5324,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -4289,8 +4354,21 @@
      "name": "ITR_Feb2026_(1).xlsx_fixed_13769964",
      "size_bytes": 715343,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Feb2026_%281%29.xlsx_fixed_13769964/d96ac971-6779-fd9a-3ea0-5776ec64042b",
-     "sha256": null
+     "sha256": "550e10d279434ba881fcc23daef4064de9500e3d623e853ac7df6ca461d6ccd8"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 18,
+    "pass": 2
+   },
+   "values_added": 5588,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -4885,8 +4963,21 @@
      "name": "ITR_Jan_2026_(1).xlsx_fixed_12851899",
      "size_bytes": 762997,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Jan_2026_%281%29.xlsx_fixed_12851899/1f15bd79-0c82-1810-bdb4-a47cd6795745",
-     "sha256": null
+     "sha256": "faf6936cd8535931fb538daa145bf997e5038054d632211b51567e0bd534c664"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 18,
+    "pass": 2
+   },
+   "values_added": 5676,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -5343,8 +5434,21 @@
      "name": "ITR_Dec_2025.xlsx_fixed_11961234",
      "size_bytes": 748633,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Dec_2025.xlsx_fixed_11961234/a479ec58-3c5b-3fce-6586-67b5acd1d79c",
-     "sha256": null
+     "sha256": "088f444c7a26228e09db4a5f9007181cfb5384324b26ad5e10911d73f183a59c"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 18,
+    "pass": 2
+   },
+   "values_added": 5852,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {
@@ -5660,8 +5764,21 @@
      "name": "ITR_Nov2025_(1).xlsx_fixed_11071605",
      "size_bytes": 751033,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Nov2025_%281%29.xlsx_fixed_11071605/522bf15b-29f3-f9f3-1418-2e67eae4d52f",
-     "sha256": null
+     "sha256": "667e4f23f81106c737941432d326062a6cceff976ac7a3f18edd4d31fe5d44b7"
     }
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-11-30T04:09:40+00:00",
+   "tables": {
+    "skipped_backfill": 18,
+    "pass": 2
+   },
+   "values_added": 5676,
+   "values_revised": 0,
+   "only_sheets": [
+    "6.1",
+    "6.2"
    ]
   },
   {

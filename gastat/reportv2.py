@@ -292,6 +292,95 @@ def build_avg_headline(spec, rep):
     return s
 
 
+# ---------------------------------------------------------------- Trade: exports, imports and net by item and period
+MONTH_RX = re.compile(r"^\d{4}-\d{2}$")
+
+
+def _trade_frame(ds, c, flows=True):
+    df = R.load(ds)
+    df = df[df["measure_type"] == "level"]
+    if c.get("exclude"):
+        df = df[~df["row_label_ar"].str.contains(c["exclude"], regex=True)]
+    return df.sort_values(["_ord", "release_date"])
+
+
+def _src(df):
+    r = df.iloc[-1]
+    return dict(file=r["source_file_url"], sheet=str(r["sheet"]), release=str(r["release_date"]))
+
+
+def trade_rows(c):
+    """Exports, imports (SAR million) of every item of a trade table, aligned to its periods (months, quarters, years)."""
+    df = _trade_frame(c["dataset"], c)
+    xr, mr = re.compile(c.get("exports_re", "^صادرات")), re.compile(c.get("imports_re", "^واردات"))
+    df = df.assign(_flow=df["col_label_ar"].map(lambda t: "x" if xr.search(t) else ("m" if mr.search(t) else None))).dropna(subset=["_flow"])
+    df = df.drop_duplicates(["block", "row_label_ar", "_flow", "period"], keep="last")
+    periods = sorted(df["period"].unique(), key=lambda p: R.I.ordinal(p)[0])
+    pidx = {p: i for i, p in enumerate(periods)}
+    groups = c.get("groups") or {}
+    rows = {}
+    for blk, lab, fl, per, val in zip(df["block"], df["row_label_ar"], df["_flow"], df["period"], df["value"]):
+        rows.setdefault((blk, lab), dict(x=[None] * len(periods), m=[None] * len(periods)))[fl][pidx[per]] = round(float(val), 1)
+    out, glabels = [], []
+    total_rx = re.compile(c.get("total_re", r"^(الإجمالي|المجموع)( العام)?$"))
+    for (blk, lab), v in rows.items():
+        label = R.clean_label(lab).strip(" :")
+        g = groups.get(str(blk))
+        if c.get("group_re"):
+            m = re.match(c["group_re"], lab)
+            if m:
+                g, label = m.group(1).strip(), m.group(2).strip()
+        if g is not None and g not in glabels:
+            glabels.append(g)
+        out.append(dict(label=label, g=glabels.index(g) if g is not None else None, total=bool(total_rx.search(label)), x=v["x"], m=v["m"]))
+    return dict(periods=periods, groups=glabels, rows=out), df
+
+
+def _default_month(periods):
+    return next(p for p in reversed(periods) if MONTH_RX.match(p))
+
+
+def trade_matrix(c, spec):
+    data, df = trade_rows(c)
+    name = f"{spec['id']}.{c['key']}.json"
+    R.webdata.jdump(R.WEB / "reports" / name, dict(data, default=_default_month(data["periods"]), unit="مليون ريال"))
+    return [common(c, dict(kind="trade_matrix", src=f"data/reports/{name}", period=_default_month(data["periods"]), scale=1, source=_src(df)))]
+
+
+def net_bars(c, spec):
+    data, df = trade_rows(c)
+    per = _default_month(data["periods"]); i = data["periods"].index(per)
+    items = [r for r in data["rows"] if not r["total"] and r["x"][i] is not None and r["m"][i] is not None]
+    top = sorted(items, key=lambda r: -(r["x"][i] + r["m"][i]))[: c.get("top", 10)]
+    bars = [dict(label=r["label"], value=R.sig((r["x"][i] - r["m"][i]) / 1000), weight=None) for r in top]
+    bars.sort(key=lambda b: -b["value"])
+    return [common(c, dict(kind="bars", bars=bars, period=per, scale=1, computed=True, source=_src(df)))]
+
+
+def trade_cs(c, spec):
+    """Non-oil exports and imports by country and main section (sheets 6.1 and 6.2), one month per edition: the 30 biggest partners of each section and month."""
+    dx, dm = _trade_frame(c["exports_dataset"], c), _trade_frame(c["imports_dataset"], c)
+    dx, dm = [d[d["period"].map(lambda p: bool(MONTH_RX.match(p)))].drop_duplicates(["row_label_ar", "col_label_ar", "period"], keep="last") for d in (dx, dm)]
+    colno = lambda cell: int(re.search(r"C(\d+)$", cell).group(1))     # noqa: E731
+    sections = [s for s, _ in sorted(((s, colno(cc)) for s, cc in zip(dx["col_label_ar"], dx["source_cell"])), key=lambda t: t[1])]
+    sections = list(dict.fromkeys(sections))
+    periods = sorted(set(dx["period"]) | set(dm["period"]), key=lambda p: R.I.ordinal(p)[0])
+    x = {(a, b, p): v for a, b, p, v in zip(dx["col_label_ar"], dx["row_label_ar"], dx["period"], dx["value"])}
+    m = {(a, b, p): v for a, b, p, v in zip(dm["col_label_ar"], dm["row_label_ar"], dm["period"], dm["value"])}
+    countries = sorted({k[1] for k in x} | {k[1] for k in m})
+    data = {}
+    for si, sec in enumerate(sections):
+        for pi, per in enumerate(periods):
+            lst = [(ct, x.get((sec, ct, per)) or 0.0, m.get((sec, ct, per)) or 0.0) for ct in countries]
+            lst = [t for t in lst if t[1] or t[2]]
+            lst.sort(key=lambda t: -(t[1] + t[2]))
+            if lst:
+                data[f"{si}|{pi}"] = [[R.clean_label(ct), round(a, 1), round(b, 1)] for ct, a, b in lst[:30]]
+    name = f"{spec['id']}.{c['key']}.json"
+    R.webdata.jdump(R.WEB / "reports" / name, dict(periods=periods, sections=[R.clean_label(s) for s in sections], data=data, default=periods[-1], unit="مليون ريال"))
+    return [common(c, dict(kind="trade_cs", src=f"data/reports/{name}", period=periods[-1], scale=1, source=_src(dx)))]
+
+
 # ---------------------------------------------------------------- assembly
 def make(c, spec):
     k = c["kind"]
@@ -303,6 +392,12 @@ def make(c, spec):
         return [bars_filter(c)]
     if k == "cpi_tree":
         return cpi_tree(c)
+    if k == "trade_matrix":
+        return trade_matrix(c, spec)
+    if k == "net_bars":
+        return net_bars(c, spec)
+    if k == "trade_cs":
+        return trade_cs(c, spec)
     d = _avg_frame(spec["avg"]) if k.startswith("avg_") else None
     if k == "avg_updown":
         return [avg_updown(dict(c, **spec["avg"]), d)]
