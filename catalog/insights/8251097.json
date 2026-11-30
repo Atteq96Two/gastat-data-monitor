@@ -1,0 +1,229 @@
+{
+ "publication_id": "8251097",
+ "datasets": 2,
+ "insight_count": 6,
+ "headline_ids": [
+  "8251097-001",
+  "8251097-002",
+  "8251097-004",
+  "8251097-005"
+ ],
+ "insights": [
+  {
+   "kind": "cross_section",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إجمالي المرافق المرخصة: الأعلى بين 13 بنداً هو مكة المكرمة (1,974) والأدنى هو الحدود الشمالية (38) في الربع الثاني 2025.",
+   "text_en": "إجمالي المرافق المرخصة: Highest of 13 items is مكة المكرمة (1,974), lowest is الحدود الشمالية (38) in Q2 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 1974.0,
+    "lowest": 38.0,
+    "period": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 1974.0,
+     "cell": "2.1!R6C5"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 38.0,
+     "cell": "2.1!R13C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q2_2025_AR_%283%29.xlsx_fixed_8778009/dcc1b9b1-8d3e-0a63-5af1-6d4e639361b8",
+   "series_label": "إجمالي المرافق المرخصة",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثاني لعام 2025 جدول 2.1",
+   "id": "8251097-001",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد الشقق المخدومة ومرافق الضيافة الأخرى: الأعلى بين 13 بنداً هو الرياض (861) والأدنى هو الحدود الشمالية (24) في الربع الثاني 2025.",
+   "text_en": "عدد الشقق المخدومة ومرافق الضيافة الأخرى: Highest of 13 items is الرياض (861), lowest is الحدود الشمالية (24) in Q2 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 861.0,
+    "lowest": 24.0,
+    "period": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 861.0,
+     "cell": "2.1!R5C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 24.0,
+     "cell": "2.1!R13C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q2_2025_AR_%283%29.xlsx_fixed_8778009/dcc1b9b1-8d3e-0a63-5af1-6d4e639361b8",
+   "series_label": "عدد الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثاني لعام 2025 جدول 2.1",
+   "id": "8251097-002",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد الفنادق: الأعلى بين 13 بنداً هو مكة المكرمة (1,409) والأدنى هو الجوف (11) في الربع الثاني 2025.",
+   "text_en": "عدد الفنادق: Highest of 13 items is مكة المكرمة (1,409), lowest is الجوف (11) in Q2 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 1409.0,
+    "lowest": 11.0,
+    "period": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 1409.0,
+     "cell": "2.1!R6C3"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 11.0,
+     "cell": "2.1!R17C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q2_2025_AR_%283%29.xlsx_fixed_8778009/dcc1b9b1-8d3e-0a63-5af1-6d4e639361b8",
+   "series_label": "عدد الفنادق",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثاني لعام 2025 جدول 2.1",
+   "id": "8251097-003",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إجمالي الغرف المتاحة: الأعلى بين 13 بنداً هو مكة المكرمة (348,879) والأدنى هو الحدود الشمالية (1,562) في الربع الثاني 2025.",
+   "text_en": "إجمالي الغرف المتاحة: Highest of 13 items is مكة المكرمة (348,879), lowest is الحدود الشمالية (1,562) in Q2 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 348879.0,
+    "lowest": 1562.0,
+    "period": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 348879.0,
+     "cell": "2.2!R6C5"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 1562.0,
+     "cell": "2.2!R13C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q2_2025_AR_%283%29.xlsx_fixed_8778009/dcc1b9b1-8d3e-0a63-5af1-6d4e639361b8",
+   "series_label": "إجمالي الغرف المتاحة",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثاني لعام 2025 جدول 2.2",
+   "id": "8251097-004",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى: الأعلى بين 13 بنداً هو الرياض (25,856) والأدنى هو الحدود الشمالية (685) في الربع الثاني 2025.",
+   "text_en": "عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى: Highest of 13 items is الرياض (25,856), lowest is الحدود الشمالية (685) in Q2 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 25856.0,
+    "lowest": 685.0,
+    "period": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 25856.0,
+     "cell": "2.2!R5C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 685.0,
+     "cell": "2.2!R13C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q2_2025_AR_%283%29.xlsx_fixed_8778009/dcc1b9b1-8d3e-0a63-5af1-6d4e639361b8",
+   "series_label": "عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثاني لعام 2025 جدول 2.2",
+   "id": "8251097-005",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد الغرف المتاحة في الفنادق: الأعلى بين 13 بنداً هو مكة المكرمة (326,066) والأدنى هو الباحة (445) في الربع الثاني 2025.",
+   "text_en": "عدد الغرف المتاحة في الفنادق: Highest of 13 items is مكة المكرمة (326,066), lowest is الباحة (445) in Q2 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 326066.0,
+    "lowest": 445.0,
+    "period": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 326066.0,
+     "cell": "2.2!R6C3"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 445.0,
+     "cell": "2.2!R16C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q2_2025_AR_%283%29.xlsx_fixed_8778009/dcc1b9b1-8d3e-0a63-5af1-6d4e639361b8",
+   "series_label": "عدد الغرف المتاحة في الفنادق",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثاني لعام 2025 جدول 2.2",
+   "id": "8251097-006",
+   "headline": false
+  }
+ ],
+ "title_ar": "إحصاءات المنشآت السياحية للربع الثاني 2025",
+ "title_en": "Tourism Establishments Statistics – Q2 of 2025",
+ "release_date": "2025-10-30",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-11-30T13:09:19+00:00"
+}

@@ -12,7 +12,7 @@ All alerts come from the address configured in the repository secrets and start 
 | Collector run failed | One run crashed. The next run retries on its own. | Do nothing unless it repeats three times in a row. |
 
 ## Revisions
-When GASTAT republishes a file with changed numbers, the old and new values are written to `registry/revisions.jsonl`. Nothing is overwritten silently.
+When GASTAT republishes a file with changed numbers, the old and new values are written to `registry/revisions.parquet`. Nothing is overwritten silently.
 
 ## Secrets (set once, by you)
 `GMAIL_USER`, `GMAIL_APP_PASSWORD` and `ALERT_TO` in the repository secrets. The recipient is a secret because this repository is public.

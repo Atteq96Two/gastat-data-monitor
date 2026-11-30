@@ -58,7 +58,7 @@ Tourism and labour quarterly tables that share a layout with a held table are al
 - **Backfill.** Sheet 6.1/6.2 now has 11 monthly periods (Nov 2025 to Sep 2026): the 9 earlier editions released in 2026 contribute only these two sheets (`only_sheets` on the publication); ingestion now runs oldest edition first so the newest numbers win.
 - **Extractor.** `matrix` reader for month-by-item sheets (12.x, 13.x), `unknown_as`, quantities in thousand tonnes via `col_overrides`.
 - **Sources.** `_glossary.yaml` gained FDI and trade entries quoted from GASTAT's methodology; the price and quantity indices are not defined by GASTAT and the page says so.
-- **Revisions log.** Backfilling editions produced real edition-to-edition revisions of past months: 29,170 rows (9.0 MB) after removing duplicates. Parquet would be the natural next step if the size matters.
+- **Revisions log.** Backfilling editions produced real edition-to-edition revisions of past months: 29,170 rows (9.0 MB) after removing duplicates. Moved to Parquet on 2026-11-30 (`registry/revisions.parquet`, 0.36 MB, identical rows).
 
 ## Round 2, batch 4 (2026-11-30): Labour, Confidence, Tourism
 

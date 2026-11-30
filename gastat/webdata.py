@@ -162,7 +162,8 @@ def build_quality(pubs, cat):
     for f in (ROOT / "recipes").glob("*.yaml"):
         rec[yaml.safe_load(f.read_text(encoding="utf-8")).get("status", "draft")] += 1
     q = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "quarantine").glob("*.json")}
-    revs = [json.loads(x) for x in (ROOT / "registry" / "revisions.jsonl").read_text(encoding="utf-8").splitlines()] if (ROOT / "registry" / "revisions.jsonl").exists() else []
+    from gastat.store import read_revisions
+    revs = read_revisions()
     ver = load(ROOT / "registry" / "verification.json", {})
     per = collections.defaultdict(lambda: dict(datasets=0, values=0))
     for d in cat:

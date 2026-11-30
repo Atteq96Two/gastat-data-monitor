@@ -1,5 +1,5 @@
 fingerprint: ffe0743ba65e
-status: pending_review
+status: reviewed
 first_seen:
   publication_id: 10556774
   sheet: '2.1'
@@ -21,3 +21,11 @@ title_sample: عدد مرافق الضيافة السياحية المرخصة �
   للربع الثالث لعام 2025 جدول 2.1
 validation_on_first_run: pass
 notes: []
+# 2025 editions name the three columns shorter than 2026 editions; map them to the 2026 names so one series spans all five quarters (sheet columns C, D, E = 0-based 2, 3, 4; in the 2025 files C is hotels and D serviced apartments, the reverse of 2026 - checked against the original headers)
+col_overrides:
+- {sheet: '2.1', col: 2, col_ar: عدد الفنادق}
+- {sheet: '2.1', col: 3, col_ar: عدد الشقق المخدومة ومرافق الضيافة الأخرى}
+- {sheet: '2.1', col: 4, col_ar: إجمالي المرافق المرخصة}
+- {sheet: '2.2', col: 2, col_ar: عدد الغرف المتاحة في الفنادق}
+- {sheet: '2.2', col: 3, col_ar: عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى}
+- {sheet: '2.2', col: 4, col_ar: إجمالي الغرف المتاحة}

@@ -5,11 +5,10 @@ group: tourism
 frequency: quarterly
 description_ar: إشغال الفنادق وعدد المرافق والمشتغلين في السياحة
 headline:
-  label_ar: معدل إشغال الغرف في الفنادق
-  unit_ar: "%"
-  series: {dataset: tourism-establishments_1-2, block: 0, name: "^معدل الإشغال في الفنادق$", measure: rate, period_type: quarter, mul: 100}
-  change: {mode: pp, lag: 4}   # a seasonal series: compared with the same quarter last year, as the press release does
-  press_release_value: 51.0     # GASTAT press release, Q2 2026 (hotel room occupancy; -2.2 points on Q2 2025)
+  label_ar: عدد مرافق الضيافة السياحية المرخصة
+  unit_ar: "مرفق"
+  series: {dataset: tourism-establishments_1-1, block: 0, name: "^إجمالي المرافق المرخصة$", measure: level, period_type: quarter}
+  change: {mode: derived_pct, lag: 1}   # facility counts are not seasonal: compared with the previous quarter
 level1:
   kind: line
   title_ar: عدد مرافق الضيافة السياحية المرخصة
@@ -36,3 +35,36 @@ level2:
     explain: [tourism_employees]
     series:
       - {label_ar: إجمالي المشتغلين, dataset: tourism-establishments_1-5, block: 0, name: "^إجمالي المشتغلين$", measure: level, period_type: quarter}
+level3:
+  - kind: line
+    tab: الفنادق حسب المنطقة
+    title_ar: عدد الفنادق المرخصة حسب المنطقة الإدارية
+    unit_ar: "فندق"
+    why_ar: "كم فندقاً مرخصاً في الرياض وفي المناطق الأخرى؟ اختر حتى ست مناطق للمقارنة، ربعياً من الربع الثاني 2025."
+    note_ar: "لا تنشر الهيئة عدد المرافق المرخصة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده، لذلك السلسلة خمسة أرباع فقط."
+    explain: [tourism_def]
+    pick:
+      dataset: tourism-establishments_2-1
+      block: 0
+      measure: level
+      period_type: quarter
+      name: "^(?!الإجمالي).* \\| عدد الفنادق$"
+      label_re: "^(.*?) \\|"
+      min_points: 5
+      default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+  - kind: line
+    tab: الغرف المتاحة في الفنادق
+    title_ar: عدد الغرف المتاحة في الفنادق المرخصة حسب المنطقة الإدارية
+    unit_ar: "غرفة"
+    why_ar: "هل تتسع الطاقة الفندقية في الرياض؟ الغرف المتاحة في الفنادق المرخصة لكل منطقة، ربعياً من الربع الثاني 2025."
+    note_ar: "لا تنشر الهيئة عدد الغرف المتاحة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده."
+    explain: [tourism_def]
+    pick:
+      dataset: tourism-establishments_2-2
+      block: 0
+      measure: level
+      period_type: quarter
+      name: "^(?!الإجمالي).* \\| عدد الغرف المتاحة في الفنادق$"
+      label_re: "^(.*?) \\|"
+      min_points: 5
+      default: [الرياض, مكة المكرمة, المنطقة الشرقية]

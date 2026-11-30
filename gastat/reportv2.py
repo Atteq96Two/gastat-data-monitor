@@ -121,7 +121,11 @@ def bars_chart(c):
         if _key(lab) in wm:
             b["weight"] = round(wm[_key(lab)], 2)
         bars.append(b)
-    bars.sort(key=lambda b: -b["value"])
+    if it.get("order"):    # fixed order given in the spec (labels not listed go last)
+        pos = {l: i for i, l in enumerate(it["order"])}
+        bars.sort(key=lambda b: pos.get(b["label"], len(pos)))
+    else:
+        bars.sort(key=lambda b: -b["value"])
     lp = g.iloc[-1]
     return common(c, dict(kind="bars", bars=bars, period=lp["period"], scale=1,
                           source=dict(file=lp["source_file_url"], sheet=str(R.load(it["dataset"])["sheet"].iloc[0]), release=str(lp["release_date"]))))

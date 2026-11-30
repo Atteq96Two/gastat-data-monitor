@@ -387,6 +387,7 @@ function line(host, series, colors, o) {
     let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${(series[0] && series[0].label) || ''}">`;
     for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 && y0 < 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t, dec)}</text>`;
     for (const i of xt) s += `<text x="${X(i)}" y="${H - 4}" text-anchor="${i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}">${xl(i)}</text>`;
+    const ends = [];
     series.forEach((sr, k) => {
       const col = colors[k % colors.length]; let dpath = '', pen = false;
       for (const [p, v] of sr.points) { if (v == null) { pen = false; continue; } dpath += (pen ? 'L' : 'M') + X(idx.get(p)).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true; }
@@ -394,9 +395,15 @@ function line(host, series, colors, o) {
       const lp = [...sr.points].reverse().find(p => p[1] != null);
       if (lp) {
         s += `<circle cx="${X(idx.get(lp[0]))}" cy="${Y(lp[1])}" r="4.5" style="fill:${col};stroke:var(--surface)" stroke-width="2"/>`;
-        if (series.length <= 4 && !compact) s += `<text x="${X(idx.get(lp[0])) + 9}" y="${Y(lp[1]) + 4}" style="fill:var(--ink);font-size:12px;font-weight:500">${fmt(lp[1], decimalsFor(o.unit))}</text>`;
+        if (series.length <= 4 && !compact) ends.push({ x: X(idx.get(lp[0])) + 9, y: Y(lp[1]), t: fmt(lp[1], decimalsFor(o.unit)) });
       }
     });
+    // end-of-line value labels: spread them so close values never overlap (min 14px apart, kept inside the plot)
+    ends.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+    const over = ends.length ? ends[ends.length - 1].y - (H - B) : 0;
+    if (over > 0) { for (const e of ends) e.y -= over; for (let i = ends.length - 2; i >= 0; i--) if (ends[i + 1].y - ends[i].y < 14) ends[i].y = ends[i + 1].y - 14; }
+    for (const e of ends) s += `<text x="${e.x}" y="${e.y + 4}" style="fill:var(--ink);font-size:12px;font-weight:500">${e.t}</text>`;
     for (const ev of (o.events || [])) { const k = idx.get(ev.period); if (k == null) continue;
       s += `<line x1="${X(k)}" x2="${X(k)}" y1="${T}" y2="${H - B}" style="stroke:var(--ink-3)" stroke-width="1" stroke-dasharray="2 3"/><path d="M${X(k) - 5} ${H - B} L${X(k) + 5} ${H - B} L${X(k)} ${H - B - 8}Z" style="fill:var(--ink-2)"><title>${ev.label_ar}</title></path>`; }
     s += `<line class="cx" y1="${T}" y2="${H - B}" style="stroke:var(--ink-3)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/><g class="dots"></g>`;

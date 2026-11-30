@@ -3,6 +3,7 @@ import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W = ROOT / "web" / "data"
 fails = []
+HEADLINE_EXEMPT = {'ppi', 'ipi', 'avgprices'}   # headline = standard annual-change reading (index levels are charted); avgprices level 1 is an up/down count
 def check(c, m):
     if not c:
         fails.append(m); print("FAIL", m)
@@ -45,6 +46,10 @@ for rid in ids:
             check(all("=100" not in x["label"] for x in b["bars"]), f"{rid}: no base-year text in bar labels")
         if b["kind"] == "bars_filter":
             check(all("=100" not in x["label"] for g in b["groups"].values() for x in g), f"{rid}: no base-year text in bar labels")
+    # the card headline is the latest value of the level-1 chart (exceptions: cards whose headline is the standard YoY reading of an index, or whose level 1 is not a series)
+    if rid not in HEADLINE_EXEMPT and r["level1"]["kind"] == "line":
+        last = [s_["points"][-1][1] for s_ in r["level1"]["series"] if s_["points"]]
+        check(any(abs(r["headline"]["value"] - v) < 1e-6 * max(1, abs(v)) + 1e-9 for v in last), f"{rid}: headline equals the latest value of the level 1 chart")
     pr = r["headline"].get("press_release_value")
     if pr is not None:
         check(abs(round(r["headline"]["value"], 1) - pr) <= 0.051, f"{rid}: headline equals the GASTAT press release")

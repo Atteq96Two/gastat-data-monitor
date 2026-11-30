@@ -5,11 +5,11 @@ group: labour
 frequency: quarterly
 description_ar: البطالة والمشاركة والتوظيف من مسح القوى العاملة
 headline:
-  label_ar: معدل البطالة، إجمالي السكان
+  label_ar: معدل البطالة بين السعوديين
   unit_ar: "%"
-  series: {dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
+  series: {dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}
   change: {mode: pp}
-  press_release_value: 3.0      # GASTAT press release, Q2 2026 (total population); Saudis 6.5% shown in level 1
+  press_release_value: 6.5      # GASTAT press release, Q2 2026 (Saudis); same series as level 1
 level1:
   kind: line
   title_ar: معدل البطالة بين السعوديين
@@ -47,6 +47,7 @@ level2:
         - ["^الشباب", "الشباب (15-24)"]
         - ["^الأفراد في سن العمل الأساسي", "الأفراد في سن العمل الأساسي (25-54)"]
         - ["^السكان في سن العمل", "السكان في سن العمل (15 فأكثر)"]
+      order: ["الشباب (15-24)", "الأفراد في سن العمل الأساسي (25-54)", "السكان في سن العمل (15 فأكثر)"]
 level3:
   - kind: line
     tab: مدة التعطل

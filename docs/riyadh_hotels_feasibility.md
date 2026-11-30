@@ -24,3 +24,7 @@ Nothing was changed for this study: GASTAT's listing and a few of its files were
 
 ## Recommendation
 Do A first (cheap, answers the question for the period it can be answered). Do B only if hotel occupancy in Riyadh is useful on its own. Do not promise C. Nothing is started; say which option, if any.
+
+
+## Outcome (2026-11-30): option A done
+Owner chose A. Registered the Q2 2025 edition (id 8251097) and ingested tables 2.1 (facilities) and 2.2 (available rooms) from the five editions Q2 2025 to Q2 2026 (older editions contribute only those two sheets). The 2025 files order the columns hotels, serviced apartments, total, the reverse of the 2026 files and with shorter names; the recipe `ffe0743ba65e` maps them to the 2026 names (checked against the Excel header). Riyadh licensed hotels: 219, 234, 247, 256, 261 (Q2 2025 to Q2 2026). Shown as two level-3 tabs on the tourism card. Option B is postponed by the owner.

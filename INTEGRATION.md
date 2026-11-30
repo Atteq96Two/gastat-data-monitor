@@ -16,7 +16,7 @@ The same files are served by the Vercel site (`https://gastat-data-monitor-web.v
 | `catalog/series/<dataset_id>.parquet` | The numbers, one compressed Parquet file per table (long format: one row per series and period; 4.8 MB for all 159 tables). Columns: `s` (series number), `label`, `label_en`, `measure` (index, level, rate, share, weight, distribution...), `unit`, `unit_text`, `unit_ok`, `base` (comparison period of a published rate), `total`, `cell` (first cell, with sheet), `period`, `value`, `cellref` (the cell in GASTAT's Excel file for this value, `R9C48`), `sheet`, `title_ar`. Read it with `pandas.read_parquet`, or with `gastat.seriesio.read(path)` which returns the old shape (`periods` sorted, `series[]` with `values`/`cells` aligned to `periods`, `None` = no value). Replaces the former JSON files (48 MB). |
 | `data/<domain>/<dataset_id>.parquet` | The full tidy table, if you need every column (period, unit, scale, source cell, release date). Parquet is the only stored format; the former CSV mirrors were removed on 2026-11-30 (nothing downstream read them; `table_url_csv` is gone from verdict output, use `table_url_parquet`). Export a CSV on demand with `pandas.read_parquet(path).to_csv(...)`. |
 | `catalog/insights/<publication_id>.json` | Computed headline numbers of a release (useful for "what is new" stories, not needed for verdicts). |
-| `registry/revisions.jsonl` | Every value GASTAT changed after publishing it (old value, new value). Check it when a verdict is old. |
+| `registry/revisions.parquet` | Every value GASTAT changed after publishing it (old value, new value). Parquet, one row per change (columns: dataset_id, period, row, col, old_value, new_value, old_release, new_release, recorded_at); it replaced `revisions.jsonl` on 2026-11-30. Check it when a verdict is old. |
 
 **Coverage today:** the 13 core reports (`gastat/scope.py`): latest edition of each, plus the 2026 editions of Average Prices. Annual reports and everything else are registered only (owner's decision). Earlier releases (January to October 2026) are registered as titles only until the backfill is approved. A claim about an older period gets `insufficient_data`, never a guess.
 
@@ -92,7 +92,7 @@ Always show the source line. `data_as_of` is the release date, so a verdict can 
 ## 6. Timing and change
 
 - GASTAT publishes in the morning (Riyadh). The monitor checks every 15 minutes from 08:45 to 12:00 on release days and hourly otherwise, and rebuilds the catalog and series files after each new release. Check `generated_at` in `catalog/catalog.json`.
-- GASTAT sometimes republishes a file with changed values. Such changes are never silent: they are appended to `registry/revisions.jsonl` (old and new value). When a stored verdict is older than the newest `generated_at`, re-check it.
+- GASTAT sometimes republishes a file with changed values. Such changes are never silent: they are appended to `registry/revisions.parquet` (old and new value). When a stored verdict is older than the newest `generated_at`, re-check it.
 - `freshness.status` of a table: `current` (inside its cycle), `scheduled` (next release is on GASTAT's calendar), `overdue` (a full cycle plus 10 days passed without a release in the registry).
 - Known open issues (a source inconsistency, unit text, naming) are listed in `registry/known_issues.json` and on the quality page.
 

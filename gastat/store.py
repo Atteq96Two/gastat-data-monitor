@@ -57,10 +57,27 @@ def merge_dataset(domain, dataset_id, rows, run_ts):
     return added, len(revisions), unchanged, revisions
 
 
+REV_PATH = ROOT / "registry" / "revisions.parquet"
+REV_COLS = ["dataset_id", "period", "row", "col", "old_value", "new_value", "old_release", "new_release", "recorded_at"]
+
+
+def read_revisions():
+    """Every value GASTAT changed after publishing it, as a list of dicts (empty if none)."""
+    if not REV_PATH.exists():
+        return []
+    import pandas as pd
+    return pd.read_parquet(REV_PATH).to_dict("records")
+
+
 def append_revisions(revs):
     if not revs:
         return
-    p = ROOT / "registry" / "revisions.jsonl"
-    with open(p, "a", encoding="utf-8") as f:
-        for r in revs:
-            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    import pandas as pd
+    new = pd.DataFrame([{k: r.get(k) for k in REV_COLS} for r in revs], columns=REV_COLS)
+    old = pd.read_parquet(REV_PATH) if REV_PATH.exists() else new.iloc[0:0]
+    out = pd.concat([old, new], ignore_index=True)
+    out[["old_value", "new_value"]] = out[["old_value", "new_value"]].astype("float64")
+    for c in REV_COLS:
+        if c not in ("old_value", "new_value"):
+            out[c] = out[c].fillna("").astype(str)
+    out.to_parquet(REV_PATH, compression="zstd", compression_level=19, index=False)

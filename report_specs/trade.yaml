@@ -9,7 +9,7 @@ headline:
   unit_ar: "مليار ريال"
   series: {dataset: international-trade-in-goods_1-1, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month, div: 1000}
   change: {mode: published, lag: 12, basis_ar: "عن الشهر نفسه من العام السابق", series: {dataset: international-trade-in-goods_1-1, block: 0, name: "^الصادرات السلعية \\| سنوي$", measure: rate, period_type: month}}
-  press_release_change: 14.2    # GASTAT press release, September 2026 (annual change in goods exports; August was -11.5)
+  press_release_change: 14.2    # GASTAT press release, September 2026: exports +14.2% y/y (build asserts it); imports -4.3% and surplus +74.5% also match the plotted values; ratio of non-oil exports to imports 38.3% matches sheet 8
 level1:
   kind: line
   title_ar: الصادرات والواردات والميزان التجاري

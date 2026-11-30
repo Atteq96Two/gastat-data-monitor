@@ -350,12 +350,9 @@ def build_for_publication(pid, pub=None):
         insights += ds_ins
     # revisions of already published values
     revs = []
-    rp = ROOT / "registry" / "revisions.jsonl"
-    if rp.exists() and pub:
-        for line in rp.read_text(encoding="utf-8").splitlines():
-            r = json.loads(line)
-            if r.get("new_release") == pub["release_date"] and r["dataset_id"] in ds_ids:
-                revs.append(r)
+    if pub:
+        from gastat.store import read_revisions
+        revs = [r for r in read_revisions() if r.get("new_release") == pub["release_date"] and r["dataset_id"] in ds_ids]
     if revs:
         by = {}
         for r in revs:
