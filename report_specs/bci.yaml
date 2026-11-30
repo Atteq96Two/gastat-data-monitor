@@ -1,3 +1,4 @@
+schema: 2
 id: bci
 name_ar: مؤشر ثقة الأعمال
 group: confidence
@@ -10,16 +11,20 @@ headline:
   change: {mode: published, lag: 1, basis_ar: "عن الشهر السابق", unit: "%", series: {dataset: business-confidence-index-for_3, name: "^مؤشر ثقة الأعمال العام$", measure: rate, period_type: month}}
   press_release_value: 55.5     # GASTAT press release, October 2026
 level1:
-  title_ar: المؤشر العام، شهرياً
-  unit_ar: نقطة
-  series:
-    - {label_ar: المؤشر العام, dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}
-level2:
-  title_ar: القطاعات
   kind: line
+  title_ar: مؤشر ثقة الأعمال
   unit_ar: نقطة
+  why_ar: "هل تتفاءل الشركات أم تتشاءم؟ المؤشر شهري منذ 2023 على مقياس 0 إلى 100: 50 محايد، وما فوقه تفاؤل وما دونه تشاؤم."
+  explain: [bci_def, bci_scale]
   series:
-    - {label_ar: التشييد, dataset: business-confidence-index-for_2, name: "قطاع التشييد", measure: index, period_type: month}
-    - {label_ar: الخدمات, dataset: business-confidence-index-for_2, name: "قطاع الخدمات", measure: index, period_type: month}
-    - {label_ar: الصناعة, dataset: business-confidence-index-for_2, name: "قطاع الصناعة", measure: index, period_type: month}
-level3: []
+    - {label_ar: مؤشر ثقة الأعمال, dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}
+level2:
+  - kind: line
+    title_ar: القطاعات الثلاثة
+    unit_ar: نقطة
+    why_ar: "أي القطاعات أكثر تفاؤلاً؟ المؤشر لقطاعات الصناعة والخدمات والتشييد على المقياس نفسه، إلى جانب المؤشر الكلي."
+    series:
+      - {label_ar: الصناعة, dataset: business-confidence-index-for_2, name: "قطاع الصناعة", measure: index, period_type: month}
+      - {label_ar: الخدمات, dataset: business-confidence-index-for_2, name: "قطاع الخدمات", measure: index, period_type: month}
+      - {label_ar: التشييد, dataset: business-confidence-index-for_2, name: "قطاع التشييد", measure: index, period_type: month}
+      - {label_ar: المؤشر الكلي, dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}

@@ -378,7 +378,8 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
         lv["quarter"] = ""
         if (recipe or {}).get("row_period_labels") and not lv["year"]:     # a row label such as "الربع الأول 2021": the row is that quarter
             QN0 = {"الاول": 1, "الثاني": 2, "الثالث": 3, "الرابع": 4}
-            m_ = re.fullmatch(r"(?:الربع|البرع)\s*(الاول|الثاني|الثالث|الرابع)\s*((?:19|20)\d\d)", norm(lab_ar).replace("االث", "الث"))
+            first_ = norm(lv["label_ar"][0]).strip().replace("االث", "الث") if lv["label_ar"] else ""     # a stray value in another label column must not hide the quarter
+            m_ = re.fullmatch(r"(?:الربع|البرع)\s*(الاول|الثاني|الثالث|الرابع)\s*((?:19|20)\d\d)", first_)
             if m_:
                 lv["year"], lv["quarter"], lab_ar = m_.group(2), str(QN0[m_.group(1)]), ""
         if lv["year"] and not lv["month"] and not lv["quarter"]:     # a quarter row inside a year (Q1 .. Q4, الربع الأول ..): its own period, never the year's

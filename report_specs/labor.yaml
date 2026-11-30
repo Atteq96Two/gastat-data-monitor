@@ -1,3 +1,4 @@
+schema: 2
 id: labor
 name_ar: إحصاءات سوق العمل
 group: labour
@@ -8,40 +9,94 @@ headline:
   unit_ar: "%"
   series: {dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
   change: {mode: pp}
-  press_release_value: 3.0      # GASTAT press release, Q2 2026 (total population); Saudis 6.5% shown in level 2
+  press_release_value: 3.0      # GASTAT press release, Q2 2026 (total population); Saudis 6.5% shown in level 1
 level1:
-  title_ar: معدل البطالة، إجمالي السكان
-  unit_ar: "%"
-  series:
-    - {label_ar: إجمالي السكان, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
-level2:
-  title_ar: معدل البطالة حسب الجنسية
   kind: line
+  title_ar: معدل البطالة بين السعوديين
   unit_ar: "%"
+  why_ar: "هل ترتفع البطالة بين السعوديين أم تنخفض؟ الخط هو نسبة المتعطلين إلى قوة العمل من السعوديين، ربعياً منذ 2021."
+  explain: [labor_unemployment]
   series:
     - {label_ar: السعوديون, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}
-    - {label_ar: غير السعوديين, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / غير السعوديين / الإجمالي$", measure: rate, period_type: quarter}
-    - {label_ar: إجمالي السكان, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
-level3:
-  - title_ar: معدل البطالة للسعوديين حسب الجنس
-    kind: line
+level2:
+  - kind: line
+    title_ar: "معدل البطالة: السعوديون وغير السعوديين"
     unit_ar: "%"
+    why_ar: "هل البطالة مشكلة السعوديين وحدهم؟ المعدل لكل من السعوديين وغير السعوديين وإجمالي السكان على المقياس نفسه."
     series:
-      - {label_ar: الإناث, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / السعوديين / الاناث$", measure: rate, period_type: quarter}
-      - {label_ar: الذكور, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / السعوديين / الذكور$", measure: rate, period_type: quarter}
-  - title_ar: معدل المشتغلين من السكان في سن العمل
-    kind: line
+      - {label_ar: السعوديون, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}
+      - {label_ar: غير السعوديين, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / غير السعوديين / الإجمالي$", measure: rate, period_type: quarter}
+      - {label_ar: إجمالي السكان, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
+  - kind: bars
+    title_ar: معدل البطالة بين السعوديين حسب المنطقة الإدارية
     unit_ar: "%"
+    why_ar: "أين البطالة أعلى؟ معدل البطالة بين السعوديين في كل منطقة إدارية في آخر ربع."
+    items: {dataset: labor-market-statistics_2-4, block: 0, name: "^(?!الإجمالي).* \\| الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter, label_re: "^(.*?) \\|"}
+  - kind: bars
+    title_ar: معدل البطالة بين السعوديين حسب الفئة العمرية
+    unit_ar: "%"
+    why_ar: "من الأكثر تأثراً بالبطالة: الشباب أم من هم في سن العمل الأساسي؟ فئات الهيئة بأسمائها، لآخر ربع."
+    explain: [labor_duration]
+    items:
+      dataset: labor-market-statistics_2-2
+      block: 0
+      name: "^(الشباب / 15-24|الأفراد في سن العمل الأساسي / 25-54|السكان في سن العمل / \\+15) \\| الجنسية / السعوديين / الإجمالي$"
+      measure: rate
+      period_type: quarter
+      label_map:
+        - ["^الشباب", "الشباب (15-24)"]
+        - ["^الأفراد في سن العمل الأساسي", "الأفراد في سن العمل الأساسي (25-54)"]
+        - ["^السكان في سن العمل", "السكان في سن العمل (15 فأكثر)"]
+level3:
+  - kind: line
+    tab: مدة التعطل
+    title_ar: توزيع المتعطلين حسب مدة التعطل (الإجمالي)
+    unit_ar: "% من المتعطلين"
+    why_ar: "هل يطول التعطل؟ حصة المتعطلين الذين مدتهم أقل من 12 شهراً، و12 شهراً فأكثر، والبادئين في المستقبل، من إجمالي المتعطلين."
+    explain: [labor_duration]
+    series:
+      - {label_ar: أقل من 12 شهراً, dataset: labor-market-statistics_2-8, block: 0, name: "^المتعطلون اقل من12 شهر / الجنسية / الإجمالي$", measure: distribution, period_type: quarter}
+      - {label_ar: 12 شهراً فأكثر, dataset: labor-market-statistics_2-8, block: 0, name: "^المتعطلون 12 شهر واكثر / الجنسية / الإجمالي$", measure: distribution, period_type: quarter}
+      - {label_ar: البادئون في المستقبل, dataset: labor-market-statistics_2-8, block: 0, name: "^المتعطلون البادئون في المستقبل / الجنسية / الإجمالي$", measure: distribution, period_type: quarter}
+  - kind: bars
+    tab: المستوى التعليمي
+    title_ar: معدل البطالة بين السعوديين حسب المستوى التعليمي
+    unit_ar: "%"
+    why_ar: "هل يحمي التعليم من البطالة؟ معدل البطالة بين السعوديين لكل مستوى تعليمي في آخر ربع."
+    items:
+      dataset: labor-market-statistics_2-3
+      block: 0
+      name: "^(تعليم الطفولة المبكرة|تعليم ابتدائي|تعليم متوسط|تعليم ثانوي|دبلوم مشارك|دبلوم متوسط|بكالوريوس أو ما يعادلها|ماجستير أو ما يعادلها|دكتوراه) \\| الجنسية / السعوديين / الإجمالي$"
+      measure: rate
+      period_type: quarter
+      label_re: "^(.*?) \\|"
+  - kind: bars
+    tab: مجال الدراسة
+    title_ar: معدل البطالة بين السعوديين حسب مجال الدراسة (الدبلوم فأعلى)
+    unit_ar: "%"
+    why_ar: "أي مجالات الدراسة أعلى بطالة؟ معدل البطالة بين السعوديين لكل مجال دراسي في آخر ربع."
+    items:
+      dataset: labor-market-statistics_2-3
+      block: 1
+      name: "^(الأعمال والإدارة والقانون|التعليم|الخدمات|الزراعة والحراجة ومصائد الأسماك والبيطرة|الصحة والرفاه|العلوم الاجتماعية والصحافة والإعلام|العلوم الطبيعية والرياضيات والإحصاء|الفنون والعلوم الإنسانية|الهندسة والتصنيع والبناء|تقنية الاتصالات والمعلومات|برامج غير معروفة) \\| الجنسية / السعوديين / الإجمالي$"
+      measure: rate
+      period_type: quarter
+      label_re: "^(.*?) \\|"
+  - kind: line
+    tab: نسبة المشتغلين إلى السكان
+    title_ar: معدل المشتغلين من السكان في سن العمل
+    unit_ar: "%"
+    why_ar: "كم من السكان في سن العمل يعملون فعلاً؟ نسبة المشتغلين إلى السكان 15 سنة فأكثر؛ ما تبقى ليس كله متعطلاً."
+    explain: [labor_epr]
     series:
       - {label_ar: السعوديون, dataset: labor-market-statistics_4-1, block: 0, name: "^الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}
       - {label_ar: إجمالي السكان, dataset: labor-market-statistics_4-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
-  - title_ar: معدل المشاركة في القوى العاملة
-    kind: line
+  - kind: line
+    tab: المشاركة في القوى العاملة
+    title_ar: معدل المشاركة في القوى العاملة
     unit_ar: "%"
+    why_ar: "كم من السكان في سن العمل في سوق العمل (يعمل أو يبحث عن عمل)؟ نسبة قوة العمل إلى السكان 15 سنة فأكثر."
+    explain: [labor_participation]
     series:
       - {label_ar: السعوديون, dataset: labor-market-statistics_5-1, block: 0, name: "^الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}
       - {label_ar: إجمالي السكان, dataset: labor-market-statistics_5-1, block: 0, name: "^الجنسية / الإجمالي$", measure: rate, period_type: quarter}
-  - title_ar: معدل البطالة للسعوديين حسب الفئة العمرية، الربع الأخير
-    kind: bars
-    unit_ar: "%"
-    items: {dataset: labor-market-statistics_2-2, block: 0, name: "\\| الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}

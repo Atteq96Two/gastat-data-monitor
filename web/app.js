@@ -23,7 +23,7 @@ const pshort = p => {
 const dlabel = iso => { if (!iso) return null; const [y, m, d] = iso.split('-'); return `${+d} ${MONTHS[+m - 1]} ${y}`; };
 const shortUnit = u => !u ? '' : u.startsWith('%') ? '%' : u.startsWith('نقطة مئوية') ? ' نقطة مئوية' : ' ' + u.split(' لكل ')[0];
 const cardUnit = u => !u ? '' : u === '%' ? '%' : u.split(' لكل ')[0];
-const decimalsFor = u => (u && /ريال/.test(u)) ? 2 : 1;
+const decimalsFor = u => (u && /مرفق|مشتغل/.test(u)) ? 0 : (u && /ريال/.test(u)) ? 2 : 1;      // counts are whole numbers
 const ARROW = {
   up: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2l5 8H2z" fill="currentColor"/></svg>',
   down: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 12L2 4h10z" fill="currentColor"/></svg>',
@@ -191,7 +191,7 @@ function chart2(c) {
   for (const x of c.explain || []) {
     const e = el('details', 'explain');
     const qs = x.quotes || (x.quote ? [x.quote] : []);
-    e.innerHTML = `<summary>${x.term_ar}</summary><p>${x.text_ar}</p>${x.undefined ? '<p class="q">لا يوجد تعريف منشور لدى الهيئة في المصدر المرفق.</p>' : qs.map(q => `<p class="q">من منهجية الهيئة: «${q}»</p>`).join('')}<p class="s"><a href="${x.url}" target="_blank" rel="noopener">${x.source_ar}</a></p>`;
+    e.innerHTML = `<summary>${x.term_ar}</summary><p>${x.text_ar}</p>${x.undefined ? '<p class="q">لا يوجد تعريف منشور لدى الهيئة في المصدر المرفق.</p>' : ''}${qs.map(q => `<p class="q">من منهجية الهيئة: «${q}»</p>`).join('')}<p class="s"><a href="${x.url}" target="_blank" rel="noopener">${x.source_ar}</a></p>`;
     d.append(e);
   }
   d.append(srcLine(c.source));

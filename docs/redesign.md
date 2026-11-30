@@ -59,3 +59,11 @@ Tourism and labour quarterly tables that share a layout with a held table are al
 - **Extractor.** `matrix` reader for month-by-item sheets (12.x, 13.x), `unknown_as`, quantities in thousand tonnes via `col_overrides`.
 - **Sources.** `_glossary.yaml` gained FDI and trade entries quoted from GASTAT's methodology; the price and quantity indices are not defined by GASTAT and the page says so.
 - **Revisions log.** Backfilling editions produced real edition-to-edition revisions of past months: 29,170 rows (9.0 MB) after removing duplicates. Parquet would be the natural next step if the size matters.
+
+## Round 2, batch 4 (2026-11-30): Labour, Confidence, Tourism
+
+- **Labour.** Level 1 Saudi unemployment (quarterly from 2021). Level 2: Saudi vs non-Saudi, Saudi unemployment by region, and by age category with GASTAT's own labels (youth 15-24, prime working age 25-54, working age 15+). Level 3 tabs: unemployment duration (total only, sheet 2.8: 18 quarters from 2022), education level and field of study (2.3), employment-to-population ratio and participation. No gender breakdowns. The "no educational certificate" bar was left out, as the brief says no certificates.
+- **Extractor fix.** A stray number in another label column hid the quarter of one row of sheet 2.8 (Q4 2024); fixed in the `row_period_labels` reader.
+- **Business and consumer confidence.** General index and sectors; the consumer card is now "مؤشر ثقة المستهلك" everywhere. Explanations are quoted from GASTAT's business confidence methodology and from the consumer confidence release (GASTAT has no separate methodology report for it).
+- **Tourism.** Level 1 licensed facilities (hotels, serviced apartments, total), level 2 occupancy and total employees. No level 3: the region tables hold a single quarter, so there is no series to draw (see docs/riyadh_hotels_feasibility.md).
+- **Not defined by GASTAT (said on the page):** the age category ranges, the unemployment duration categories, how the business confidence index is computed (formula).
