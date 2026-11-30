@@ -1,4 +1,4 @@
-"""Dataset storage: one Parquet file per dataset (plus a CSV mirror for small ones). Revisions are logged, never silent."""
+"""Dataset storage: one Parquet file per dataset. Revisions are logged, never silent."""
 import json, pathlib, datetime as dt
 import pandas as pd
 
@@ -52,11 +52,8 @@ def merge_dataset(domain, dataset_id, rows, run_ts):
         out, added, unchanged = new, len(new), 0
     out = out.sort_values(["sheet", "block", "period", "row_code", "row_label_ar", "col_code", "col_label_ar"], kind="stable")
     out.to_parquet(path, compression="zstd", index=False)
-    csv = path.with_suffix(".csv")
-    if path.stat().st_size * 6 < CSV_MAX_BYTES:   # small dataset: keep a CSV mirror for easy reading
-        out.to_csv(csv, index=False, encoding="utf-8-sig")
-    elif csv.exists():
-        csv.unlink()
+    # Parquet is the only stored format for series (the former CSV mirrors were 13 times larger and nothing reads them)
+    path.with_suffix(".csv").unlink(missing_ok=True)
     return added, len(revisions), unchanged, revisions
 
 

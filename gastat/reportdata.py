@@ -114,6 +114,21 @@ def source_of(s, ds):
     return dict(file=s["file"], sheet=sheet, release=s["release"])
 
 
+BASIS = {("monthly", 1): "عن الشهر السابق", ("monthly", 12): "عن الشهر نفسه من العام السابق",
+         ("quarterly", 1): "عن الربع السابق", ("quarterly", 4): "عن الربع نفسه من العام السابق"}
+
+
+def basis_of(spec, ch):
+    """The comparison an arrow stands for, in words. Computed changes name their lag; a published change must say its basis in the spec."""
+    if ch.get("basis_ar"):
+        return ch["basis_ar"]
+    if ch["mode"] in ("pp", "derived_pct"):
+        b = BASIS.get((spec["frequency"], ch.get("lag", 1)))
+        if b:
+            return b
+    raise ValueError(f"{spec['id']}: the headline change needs basis_ar (what the arrow compares with)")
+
+
 def fill_headline(spec, rep):
     """Headline value, change and its press-release assertions; returns the headline series."""
     rid = spec["id"]
@@ -148,7 +163,18 @@ def fill_headline(spec, rep):
     prc = h.get("press_release_change")
     if prc is not None and abs(round(change["value"], 1) - prc) > 0.051:
         raise AssertionError(f"{rid}: change {change['value']:.3f} does not match the GASTAT press release ({prc})")
+    change["basis"] = basis_of(spec, ch)
+    also = []
+    for a in h.get("also") or []:
+        cs2 = to_series(select(a["series"]))
+        assert cs2["points"][-1][0] == last_p, "published change is for another period"
+        v2 = cs2["points"][-1][1]
+        if a.get("press_release_change") is not None and abs(round(v2, 1) - a["press_release_change"]) > 0.051:
+            raise AssertionError(f"{rid}: {a['basis_ar']} change {v2:.3f} does not match the GASTAT press release ({a['press_release_change']})")
+        also.append(dict(value=v2, unit="%", kind="pct", basis=a["basis_ar"]))
     rep["headline"] = dict(label=h["label_ar"], value=last_v, unit=h["unit_ar"], period=last_p, change=change, direction=direction(change["value"]), press_release_value=pr)
+    if also:
+        rep["headline"]["also"] = also
     ds_main = (h.get("series") or h["derived_yoy_of"])["dataset"]
     rep["period"] = last_p
     rep["release_date"] = hs["release"]

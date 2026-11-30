@@ -133,7 +133,7 @@ def evaluate(d, s, x, claim, as_of):
                                  f"{period_label(want, 'en')} {metric}: data says {round(val, 4)}" + (f", claim says {claim['claimed']}" if claim.get("claimed") is not None else "") + (f", direction {claim['direction']}" if claim.get("direction") else ""),
                                  computed=round(val, 6), tolerance=tol, data_as_of=d["release_date"], latest_period=last, period=want, metric=metric,
                                  evidence=ev, dataset_id=d["dataset_id"], series=x["label"], unit=x["unit_text"] or x["unit"],
-                                 table_url_csv=d.get("csv_url"), table_url_parquet=d.get("parquet_url"))
+                                 table_url_parquet=d.get("parquet_url"))
 
 
 def check_claim(claim, root=ROOT):

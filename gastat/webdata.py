@@ -113,8 +113,7 @@ def build_datasets(pubs):
                     release_date=pub["release_date"], sheet=raw["sheet"].iloc[0], title_ar=ttl_ar or pub["title_ar"], title_en=ttl_en,
                     period_type=sorted(df["period_type"].unique().tolist()), first_period=periods[0], last_period=periods[-1], periods=len(periods),
                     series=len(series), values=int(len(raw)), measure_types=mts, units=sorted({s["unit_text"] for s in series if s["unit_text"]}),
-                    keywords=labels[:30], parquet=f"data/{pub['domain_id']}/{ds}.parquet", parquet_url=RAW + f"data/{pub['domain_id']}/{ds}.parquet",
-                    csv_url=(RAW + f"data/{pub['domain_id']}/{ds}.csv") if f.with_suffix(".csv").exists() else None)
+                    keywords=labels[:30], parquet=f"data/{pub['domain_id']}/{ds}.parquet", parquet_url=RAW + f"data/{pub['domain_id']}/{ds}.parquet")
         cat.append(item)
         search[ds] = labels[:400]
         seriesio.write(WEB / "series" / f"{ds}.parquet", ds, item["title_ar"], raw["sheet"].iloc[0], periods, series)

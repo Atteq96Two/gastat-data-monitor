@@ -9,14 +9,15 @@ const MINUS = '−';
 const SERIES_VARS = ['--s1','--s2','--s3','--s4','--s5','--s6'];
 const fmt = (v, d = 1) => v == null || isNaN(v) ? '–' : (v < 0 && Math.abs(v) >= Math.pow(10, -d) / 2 ? MINUS : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
 const ltr = s => `<bdi dir="ltr">${s}</bdi>`;
+const RLM = '\u200f';
 const plabel = p => {
   if (/^\d{4}-\d{2}$/.test(p)) return MONTHS[+p.slice(5) - 1] + ' ' + p.slice(0, 4);
   const q = /^(\d{4})-Q(\d)$/.exec(p); if (q) return 'الربع ' + QN[q[2] - 1] + ' ' + q[1];
   return p;
 };
 const pshort = p => {
-  if (/^\d{4}-\d{2}$/.test(p)) return SHORT[+p.slice(5) - 1] + ' ' + p.slice(2, 4);
-  const q = /^(\d{4})-Q(\d)$/.exec(p); if (q) return 'ر' + q[2] + ' ' + q[1].slice(2);
+  if (/^\d{4}-\d{2}$/.test(p)) return SHORT[+p.slice(5) - 1] + RLM + ' ' + p.slice(0, 4);
+  const q = /^(\d{4})-Q(\d)$/.exec(p); if (q) return 'ر' + q[2] + RLM + ' ' + q[1];
   return p;
 };
 const dlabel = iso => { if (!iso) return null; const [y, m, d] = iso.split('-'); return `${+d} ${MONTHS[+m - 1]} ${y}`; };
@@ -28,12 +29,13 @@ const ARROW = {
   down: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 12L2 4h10z" fill="currentColor"/></svg>',
   flat: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 };
-const deltaHTML = (h) => {
-  const c = h.change; const dir = h.direction;
+const dirOf = v => v == null || Math.abs(v) < 0.005 ? 'flat' : v > 0 ? 'up' : 'down';
+const deltaFrom = (c, dir) => {
   const word = dir === 'up' ? 'ارتفاع' : dir === 'down' ? 'انخفاض' : 'دون تغيّر';
   const unit = c.kind === 'pp' ? 'نقطة مئوية' : '%';
-  return `<span class="delta" title="${c.ref ? 'مقارنة بـ ' + plabel(c.ref) : 'مقارنة بالفترة السابقة'}">${ARROW[dir]}<span aria-label="${word}">${ltr(fmt(Math.abs(c.value), 2))}</span><span class="u">${unit}</span></span>`;
+  return `<span class="delta" title="${c.ref ? 'مقارنة بـ ' + plabel(c.ref) : ''}">${ARROW[dir]}<span aria-label="${word}">${ltr(fmt(Math.abs(c.value), 2))}</span><span class="u">${unit}</span>${c.basis ? `<span class="basis">${c.basis}</span>` : ''}</span>`;
 };
+const deltaHTML = (h, all) => deltaFrom(h.change, h.direction) + (all ? (h.also || []).map(a => deltaFrom(a, dirOf(a.value))).join('') : '');
 
 /* ------------------------------------------------------------ home */
 let HOME = null;
@@ -119,7 +121,7 @@ function render(rep, body) {
   body.innerHTML = '';
   const head = el('div', 'rep-head');
   head.innerHTML = `<h2 id="sheet-title">${rep.name_ar}</h2>
-    <div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h)}</div>`;
+    <div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h, true)}</div>`;
   body.append(head);
   body.append(chartBlock(rep.level1, rep, 'line', [ 'var(--accent)' ]));
   if (rep.level2) body.append(chartBlock(rep.level2, rep, rep.level2.kind));
@@ -141,7 +143,7 @@ function render2(rep, body) {
   body.innerHTML = '';
   const head = el('div', 'rep-head');
   head.innerHTML = `<h2 id="sheet-title">${rep.name_ar}</h2>
-    <div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h)}</div>`;
+    <div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h, true)}</div>`;
   body.append(head);
   body.append(chart2(rep.level1));
   for (const c of rep.level2 || []) body.append(chart2(c));
@@ -195,7 +197,8 @@ const colorOf = i => `var(${SERIES_VARS[i]})`;
 function fixedLine(d, c) {
   const cols = c.series.map((_, i) => colorOf(i % 6));
   if (c.series.length > 1) d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols));
-  const host = el('div', 'plot'); d.append(host); line(host, c.series, cols, { unit: c.unit });
+  const host = el('div', 'plot'); d.append(host); line(host, c.series, cols, { unit: c.unit, events: c.events });
+  if (c.events) d.append(el('p', 'events', c.events.map(e => `<span>▲ ${plabel(e.period)}: ${e.label_ar} (<a href="${e.url}" target="_blank" rel="noopener">${e.source_ar}</a>)</span>`).join('')));
 }
 function pickLine(d, c) {
   const slots = Array(6).fill(null), chosen = [];
@@ -220,7 +223,7 @@ function barsFilter(d, c) {
   const sel = el('select', 'pick'); sel.setAttribute('aria-label', 'القسم');
   for (const f of c.filters) { const o = el('option', null, f); o.value = f; if (f === c.default) o.selected = true; sel.append(o); }
   const box = el('div');
-  const draw = () => { box.innerHTML = ''; bars(box, { bars: c.groups[sel.value] }); };
+  const draw = () => { box.innerHTML = ''; bars(box, { bars: c.groups[sel.value], base: c.base }); };
   sel.addEventListener('change', draw); d.append(sel, box); draw();
 }
 function chg(v) { return v == null ? '<span class="na">–</span>' : `<span class="chg">${v > 0.005 ? ARROW.up : v < -0.005 ? ARROW.down : ARROW.flat}${ltr(fmt(Math.abs(v), 2))}</span>`; }
@@ -338,6 +341,8 @@ function line(host, series, colors, o) {
         if (series.length <= 4 && !compact) s += `<text x="${X(idx.get(lp[0])) + 9}" y="${Y(lp[1]) + 4}" style="fill:var(--ink);font-size:12px;font-weight:500">${fmt(lp[1], decimalsFor(o.unit))}</text>`;
       }
     });
+    for (const ev of (o.events || [])) { const k = idx.get(ev.period); if (k == null) continue;
+      s += `<line x1="${X(k)}" x2="${X(k)}" y1="${T}" y2="${H - B}" style="stroke:var(--ink-3)" stroke-width="1" stroke-dasharray="2 3"/><path d="M${X(k) - 5} ${H - B} L${X(k) + 5} ${H - B} L${X(k)} ${H - B - 8}Z" style="fill:var(--ink-2)"><title>${ev.label_ar}</title></path>`; }
     s += `<line class="cx" y1="${T}" y2="${H - B}" style="stroke:var(--ink-3)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/><g class="dots"></g>`;
     s += `<rect class="hit" x="${L}" y="0" width="${W - L}" height="${H}" fill="transparent"/></svg><div class="ptip" hidden></div>`;
     host.innerHTML = s;
@@ -362,11 +367,13 @@ function line(host, series, colors, o) {
 }
 
 function bars(d, c) {
-  const vs = c.bars.map(b => b.value), mn = Math.min(0, ...vs), mx = Math.max(0, ...vs), rg = (mx - mn) || 1, z = -mn / rg * 100;
-  const dec = Math.max(...vs.map(Math.abs)) < 1 ? 2 : 1;
+  const base = c.base || 0;                                  // bars grow from the base value (e.g. 100 for an index), so small gaps stay visible
+  const vs = c.bars.map(b => b.value - base), mn = Math.min(0, ...vs), mx = Math.max(0, ...vs), rg = (mx - mn) || 1, z = -mn / rg * 100;
+  const dec = Math.max(...c.bars.map(b => Math.abs(b.value))) < 1 ? 2 : 1;
+  if (base) d.append(el('div', 'basenote', 'الأعمدة تقاس من ' + ltr(fmt(base, 0)) + ' (سنة الأساس): كلما طال العمود زاد الارتفاع عن سنة الأساس.'));
   const w = el('div', 'bars');
   for (const b of c.bars) {
-    const len = Math.abs(b.value) / rg * 100, left = b.value >= 0 ? z : z - len;
+    const bv = b.value - base, len = Math.abs(bv) / rg * 100, left = bv >= 0 ? z : z - len;
     const r = el('div', 'bar');
     r.innerHTML = `<span class="l">${b.label}${b.weight != null ? `<small>الوزن ${ltr(fmt(b.weight, 1) + '%')}</small>` : ''}</span><span class="t" style="--z:${z}%"><span class="f" style="left:${left}%;width:${Math.max(len, .4)}%"></span></span><span class="v">${fmt(b.value, dec)}</span>`;
     w.append(r);

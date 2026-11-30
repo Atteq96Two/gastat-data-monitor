@@ -17,6 +17,9 @@ level1:
   unit_ar: "% على أساس سنوي"
   why_ar: "هل ترتفع الأسعار أسرع أم أبطأ مما كانت؟ الخط يقيس ارتفاع الرقم القياسي العام عن الشهر نفسه من العام السابق، شهراً بعد شهر."
   explain: [cpi_def]
+  events:
+    - {period: "2018-01", label_ar: "بدء تطبيق ضريبة القيمة المضافة بنسبة 5%", source_ar: هيئة الزكاة والضريبة والجمارك, url: "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx"}
+    - {period: "2020-07", label_ar: "رفع ضريبة القيمة المضافة إلى 15%", source_ar: هيئة الزكاة والضريبة والجمارك, url: "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx"}
   series:
     - {label_ar: التضخم السنوي, dataset: consumer-price-index_5-2, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
 level2:
@@ -52,6 +55,7 @@ level2:
     unit_ar: "الرقم القياسي (2023 = 100)"
     why_ar: "كيف يقارن قسم معيّن بين المناطق هذا الشهر؟ اختر القسم لترى الرقم القياسي لكل منطقة."
     explain: [cpi_ref_year]
+    base: 100
     filter_bars:
       dataset: consumer-price-index_3-1
       block: 0

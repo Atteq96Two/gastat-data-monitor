@@ -58,6 +58,10 @@ def common(c, extra=None):
     d = dict(title=c["title_ar"], kind=c["kind"], unit=c.get("unit_ar", ""), why=c["why_ar"], explain=gloss(c.get("explain")), note=c.get("note_ar", ""))
     if c.get("tab"):
         d["tab"] = c["tab"]
+    if c.get("events"):
+        d["events"] = c["events"]
+    if c.get("base") is not None:
+        d["base"] = c["base"]
     d.update(extra or {})
     return d
 
@@ -282,7 +286,7 @@ def build_avg_headline(spec, rep):
     assert ch["period"] == s["points"][-1][0], "published monthly change is for another period"
     cv = R.sig(ch["value"])
     rep["headline"] = dict(label=h["label_ar"], value=s["points"][-1][1], unit=it["unit_ar"], period=s["points"][-1][0],
-                           change=dict(value=cv, unit="%", kind="pct", ref=None), direction=R.direction(cv), press_release_value=None)
+                           change=dict(value=cv, unit="%", kind="pct", ref=None, basis="عن الشهر السابق"), direction=R.direction(cv), press_release_value=None)
     rep["period"] = s["points"][-1][0]; rep["release_date"] = s["release"]
     rep["source"] = R.source_of(s, spec["dataset"])
     return s
