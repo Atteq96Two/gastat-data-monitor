@@ -13,7 +13,7 @@ level1:
   kind: line
   title_ar: عدد مرافق الضيافة السياحية المرخصة
   unit_ar: "مرفق"
-  why_ar: "هل يتسع عرض الإيواء السياحي؟ عدد الفنادق والشقق المخدومة ومرافق الضيافة الأخرى المرخصة، ربعياً منذ 2024."
+  why_ar: "هل يتسع عرض الإيواء السياحي؟ عدد الفنادق والشقق المخدومة ومرافق الضيافة الأخرى المرخصة، ربعياً."
   explain: [tourism_def]
   series:
     - {label_ar: الفنادق, dataset: tourism-establishments_1-1, block: 0, name: "^عدد الفنادق$", measure: level, period_type: quarter}
@@ -23,7 +23,7 @@ level2:
   - kind: line
     title_ar: معدل إشغال الغرف
     unit_ar: "%"
-    why_ar: "هل تمتلئ الغرف؟ معدل إشغال الغرف في الفنادق وفي الشقق المخدومة ومرافق الضيافة الأخرى، ربعياً منذ 2023؛ للإشغال موسمية، فقارنه بالربع نفسه من العام السابق."
+    why_ar: "هل تمتلئ الغرف؟ معدل إشغال الغرف في الفنادق وفي الشقق المخدومة ومرافق الضيافة الأخرى، ربعياً؛ للإشغال موسمية، فقارنه بالربع نفسه من العام السابق."
     explain: [tourism_def]
     series:
       - {label_ar: الفنادق, dataset: tourism-establishments_1-2, block: 0, name: "^معدل الإشغال في الفنادق$", measure: rate, period_type: quarter, mul: 100}
@@ -31,7 +31,7 @@ level2:
   - kind: line
     title_ar: إجمالي المشتغلين في الأنشطة السياحية
     unit_ar: "مشتغل"
-    why_ar: "هل ينمو التوظيف في السياحة؟ إجمالي المشتغلين السعوديين وغير السعوديين، ربعياً منذ 2023."
+    why_ar: "هل ينمو التوظيف في السياحة؟ إجمالي المشتغلين السعوديين وغير السعوديين، ربعياً."
     explain: [tourism_employees]
     series:
       - {label_ar: إجمالي المشتغلين, dataset: tourism-establishments_1-5, block: 0, name: "^إجمالي المشتغلين$", measure: level, period_type: quarter}

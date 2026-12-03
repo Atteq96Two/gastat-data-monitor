@@ -14,7 +14,7 @@ level1:
   kind: line
   title_ar: الصادرات والواردات والميزان التجاري
   unit_ar: "مليار ريال"
-  why_ar: "هل تبيع المملكة للعالم أكثر مما تشتري؟ الخطوط شهرية منذ 2017؛ الميزان التجاري هو الصادرات ناقص الواردات."
+  why_ar: "هل تبيع المملكة للعالم أكثر مما تشتري؟ الخطوط شهرية؛ الميزان التجاري هو الصادرات ناقص الواردات."
   explain: [trade_balance]
   series:
     - {label_ar: الصادرات, dataset: international-trade-in-goods_1-1, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month, div: 1000}
@@ -24,7 +24,7 @@ level2:
   - kind: line
     title_ar: "الصادرات الوطنية: النفطية وغير النفطية، وإعادة التصدير"
     unit_ar: "مليار ريال"
-    why_ar: "ماذا تبيع المملكة للخارج؟ إجمالي الصادرات مقسوم إلى نفطية وغير نفطية (وطنية) وإعادة تصدير، شهرياً منذ 2017."
+    why_ar: "ماذا تبيع المملكة للخارج؟ إجمالي الصادرات مقسوم إلى نفطية وغير نفطية (وطنية) وإعادة تصدير، شهرياً."
     explain: [trade_exports]
     series:
       - {label_ar: الصادرات البترولية, dataset: international-trade-in-goods_1-2, block: 0, name: "^الصادرات البترولية$", measure: level, period_type: month, div: 1000}
@@ -45,7 +45,7 @@ level2:
     series:
       - {label_ar: النسبة, dataset: international-trade-in-goods_8, block: 0, name: "^نسبة الصادرات غير البترولية", measure: ratio, period_type: month}
 level3:
-  - {kind: trade_matrix, key: sections, tab: الأقسام السلعية, title_ar: "الصادرات والواردات حسب الأقسام السلعية", unit_ar: "مليون ريال", why_ar: "أي السلع أكبر صادراً وواردة؟ لكل قسم من أقسام النظام المنسق: الصادرات والواردات والصافي، لأي شهر أو ربع أو سنة منذ 2025.", dataset: international-trade-in-goods_2}
+  - {kind: trade_matrix, key: sections, tab: الأقسام السلعية, title_ar: "الصادرات والواردات حسب الأقسام السلعية", unit_ar: "مليون ريال", why_ar: "أي السلع أكبر صادراً وواردة؟ لكل قسم من أقسام النظام المنسق: الصادرات والواردات والصافي، لأي شهر أو ربع أو سنة.", dataset: international-trade-in-goods_2}
   - {kind: trade_matrix, key: groups, tab: مجموعات الدول, title_ar: "الصادرات والواردات حسب مجموعات الدول", unit_ar: "مليون ريال", why_ar: "مع أي المناطق والتكتلات (الخليج، الاتحاد الأوروبي، أوبك...) نتاجر؟ الصادرات والواردات والصافي لكل مجموعة.", explain: [trade_countries], dataset: international-trade-in-goods_3, groups: {"0": المجموعات الجغرافية, "1": التكتلات والمنظمات}}
   - {kind: trade_matrix, key: countries, tab: الدول, title_ar: "الصادرات والواردات حسب الدولة", unit_ar: "مليون ريال", why_ar: "مع أي دولة نتاجر وبكم؟ لكل دولة: الصادرات والواردات والصافي، مرتبة بحجم التبادل.", explain: [trade_countries], dataset: international-trade-in-goods_4}
   - {kind: trade_matrix, key: ports, tab: وسيلة النقل والمنافذ, title_ar: "الصادرات غير البترولية والواردات حسب وسيلة النقل والمنفذ الجمركي", unit_ar: "مليون ريال", why_ar: "من أين تدخل السلع وتخرج؟ جواً وبحراً وبراً، ثم المنفذ الجمركي (الصادرات هنا غير بترولية وتشمل إعادة التصدير).", dataset: international-trade-in-goods_5, group_re: "^(بحري|بري|جوي) / (.+)$"}

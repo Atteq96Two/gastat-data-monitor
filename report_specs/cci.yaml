@@ -14,7 +14,7 @@ level1:
   kind: line
   title_ar: مؤشر ثقة المستهلك
   unit_ar: "نقطة"
-  why_ar: "هل المستهلكون متفائلون أم متشائمون؟ المؤشر شهري منذ 2025: 100 حياد، وما فوقه تفاؤل وما دونه تشاؤم."
+  why_ar: "هل المستهلكون متفائلون أم متشائمون؟ المؤشر شهري: 100 حياد، وما فوقه تفاؤل وما دونه تشاؤم."
   explain: [cci_def]
   series:
     - {label_ar: مؤشر ثقة المستهلك, dataset: consumer-confidence-index_time-serise, name: "المؤشر العام", measure: index, period_type: month}

@@ -14,7 +14,7 @@ level1:
   kind: line
   title_ar: مؤشر ثقة الأعمال
   unit_ar: نقطة
-  why_ar: "هل تتفاءل الشركات أم تتشاءم؟ المؤشر شهري منذ 2023 على مقياس 0 إلى 100: 50 محايد، وما فوقه تفاؤل وما دونه تشاؤم."
+  why_ar: "هل تتفاءل الشركات أم تتشاءم؟ المؤشر شهري على مقياس 0 إلى 100: 50 محايد، وما فوقه تفاؤل وما دونه تشاؤم."
   explain: [bci_def, bci_scale]
   series:
     - {label_ar: مؤشر ثقة الأعمال, dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}

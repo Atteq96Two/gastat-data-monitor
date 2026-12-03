@@ -14,7 +14,7 @@ level1:
   kind: line
   title_ar: معدل البطالة بين السعوديين
   unit_ar: "%"
-  why_ar: "هل ترتفع البطالة بين السعوديين أم تنخفض؟ الخط هو نسبة المتعطلين إلى قوة العمل من السعوديين، ربعياً منذ 2021."
+  why_ar: "هل ترتفع البطالة بين السعوديين أم تنخفض؟ الخط هو نسبة المتعطلين إلى قوة العمل من السعوديين، ربعياً."
   explain: [labor_unemployment]
   series:
     - {label_ar: السعوديون, dataset: labor-market-statistics_2-1, block: 0, name: "^الجنسية / السعوديين / الإجمالي$", measure: rate, period_type: quarter}

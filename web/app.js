@@ -3,7 +3,6 @@
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 const MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-const SHORT = ['ينا','فبر','مار','أبر','ماي','يون','يول','أغس','سبت','أكت','نوف','ديس'];
 const QN = ['الأول','الثاني','الثالث','الرابع'];
 const MINUS = '−';
 const SERIES_VARS = ['--s1','--s2','--s3','--s4','--s5','--s6'];
@@ -16,7 +15,7 @@ const plabel = p => {
   return p;
 };
 const pshort = p => {
-  if (/^\d{4}-\d{2}$/.test(p)) return SHORT[+p.slice(5) - 1] + RLM + ' ' + p.slice(0, 4);
+  if (/^\d{4}-\d{2}$/.test(p)) return '\u200e' + (+p.slice(5)) + '/' + p.slice(0, 4) + '\u200e';   // 9/2025: a numeric month never reads as another word (the 3-letter cuts did)
   const q = /^(\d{4})-Q(\d)$/.exec(p); if (q) return 'ر' + q[2] + RLM + ' ' + q[1];
   return p;
 };
@@ -504,7 +503,7 @@ function avgPicker(d, c) {
     let cur = data.divisions[0].label, q = '', shown = null;
     const divs = el('div', 'chips'); divs.setAttribute('role', 'group'); divs.setAttribute('aria-label', 'المجموعة');
     const search = el('input', 'pick'); search.type = 'search'; search.placeholder = 'ابحث عن منتج…'; search.setAttribute('aria-label', 'ابحث عن منتج');
-    const list = el('div', 'plist'), sel = el('div', 'chips'), host = el('div', 'plot'), unitnote = el('p', 'note'), cmp = el('p', 'rebnote');
+    const list = el('div', 'plist'), sel = el('div', 'chips'), host = el('div', 'plot'), unitnote = el('p', 'note'), cmp = el('p', 'cmplabel');
     const rb = rangeBar([{ points: P.map(p => [p, 1]) }], 'ريال', () => redraw(), 3);       // opens on All: from January 2025
     const exp = el('button', 'xbtn', 'تنزيل Excel'); exp.type = 'button';
     const redraw = () => {
@@ -528,7 +527,7 @@ function avgPicker(d, c) {
       const series = its.map(it => ({ label: it.label + ' (' + it.unit + ')', points: P.map((p, i) => [p, it.prices[i], null, it.breaks.includes(i)]) }));
       let view = lastN(series, rb.st.n), rebased = null;
       shown = { its, price: view, first: null, rebased: null };
-      if (its.length >= 2) { const r = rebaseAt(view); rebased = r.series; shown.first = r.first; shown.rebased = r.series; view = r.series; cmp.textContent = `مقارنة: 100 = ${plabel(r.first)}`; }
+      if (its.length >= 2) { const r = rebaseAt(view); rebased = r.series; shown.first = r.first; shown.rebased = r.series; view = r.series; cmp.innerHTML = `مقارنة: 100 = ${plabel(r.first)}<small>الأرقام معاد أساسها، وليست أرقام الهيئة؛ الريال في التلميح</small>`; }
       else cmp.textContent = 'السعر بالريال';
       unitnote.innerHTML = its.some(it => it.breaks.length) ? '⚠ تغيّرت وحدة أحد المنتجات في الفترة، فانقطع خطه عند التغيير ولم نصل الوحدتين القديمة والجديدة.' : '';
       line(host, view, its.map(it => colorOf(slots.indexOf(it.key))), { unit: its.length >= 2 ? 'معاد الأساس إلى 100' : 'ريال', force: true, tipUnit: its.length >= 2 ? '' : ' ريال', official: 'السعر', officialUnit: ' ريال' }); host._redraw = redraw;
@@ -546,7 +545,9 @@ function avgPicker(d, c) {
         rows2.push([], [`معاد الأساس: 100 = ${plabel(shown.first)} (حساب هذا الموقع على أرقام الهيئة، وليس رقم الهيئة)`]);
         sheets.push({ name: 'معاد الأساس', rows: rows2 });
       }
-      const a = el('a'); a.href = URL.createObjectURL(xlsxBlob(sheets)); a.download = 'متوسطات-أسعار-السلع-والخدمات.xlsx'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      // ASCII file name: browsers keep the .xlsx extension with it (the Arabic one was saved as "download" by headless Chromium)
+      const a = el('a'); a.href = URL.createObjectURL(xlsxBlob(sheets)); a.download = `gastat-average-prices-${per[per.length - 1] || 'export'}.xlsx`;
+      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     });
     for (const dv of data.divisions) { const b = el('button', 'chip', `<span>${dv.label}</span>`); b.type = 'button'; b.dataset.d = dv.label; b.addEventListener('click', () => { cur = dv.label; q = ''; search.value = ''; redraw(); }); divs.append(b); }
     search.addEventListener('input', () => { q = search.value.trim(); redraw(); });
