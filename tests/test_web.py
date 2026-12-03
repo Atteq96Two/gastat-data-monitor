@@ -42,7 +42,7 @@ for rid in ids:
         if b["kind"] == "line" and "مليار" in b.get("unit", ""):
             check(max(abs(v) for s_ in b["series"] for _, v in s_["points"] if v is not None) >= 0.5, f"{rid}: '{b['title']}' values are in billions, not scaled down twice")
         if b.get("rebase"):
-            check(b.get("rebase_from") and b.get("breaks"), f"{rid}: '{b['title']}' is rebased, so it names its default start and the methodology break")
+            check(b.get("breaks"), f"{rid}: '{b['title']}' is rebased, so it carries the methodology break to warn about")
             check(any("معاد الأساس" in (x.get("term_ar", "")) for x in b.get("explain", [])), f"{rid}: '{b['title']}' explains the rebasing")
         if b["kind"] == "avg_picker":
             check((ROOT / "web" / b["src"]).exists(), f"{rid}: '{b['title']}' has its data file")

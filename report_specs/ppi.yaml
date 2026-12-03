@@ -146,17 +146,18 @@ charts:
           name: "^(?!الرقم القياسي العام|ج / |د / |هـ / )"
           min_points: 20
         weights: {dataset: producer-price-index-for_2-1}
-  - kind: line
-    title_ar: التغير السنوي لأنشطة الصناعة التحويلية عبر الزمن
-    unit_ar: "% على أساس سنوي"
-    why_ar: "هل تتسارع أسعار صناعة بعينها أم تتباطأ؟ اختر حتى ستة أنشطة فرعية، منذ أول فترة تتيحها أرقام الهيئة (2024)."
-    explain: [ppi_weight]
-    pick:
-      dataset: producer-price-index-for_2-3
-      block: 0
-      measure: rate
-      period_type: month
-      exclude: "^(الرقم القياسي العام|ج / |د / |هـ / )"
-      min_points: 20
-      weights: {dataset: producer-price-index-for_2-1}
-      default: [صنع المنتجات النفطية المكررة, صُنع المواد الكيميائية والمنتجات الكيميائية, صُنع المنتجات الغذائية]
+      - kind: line
+        tab: عبر الزمن
+        title_ar: التغير السنوي لأنشطة الصناعة التحويلية عبر الزمن
+        unit_ar: "% على أساس سنوي"
+        why_ar: "هل تتسارع أسعار صناعة بعينها أم تتباطأ؟ اختر حتى ستة أنشطة فرعية، منذ أول فترة تتيحها أرقام الهيئة (2024)."
+        explain: [ppi_weight]
+        pick:
+          dataset: producer-price-index-for_2-3
+          block: 0
+          measure: rate
+          period_type: month
+          exclude: "^(الرقم القياسي العام|ج / |د / |هـ / )"
+          min_points: 20
+          weights: {dataset: producer-price-index-for_2-1}
+          default: [صنع المنتجات النفطية المكررة, صُنع المواد الكيميائية والمنتجات الكيميائية, صُنع المنتجات الغذائية]

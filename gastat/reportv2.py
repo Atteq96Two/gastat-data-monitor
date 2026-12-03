@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -500,6 +500,22 @@ def cpi_contrib(c):
                           source=R.source_of(ref, c["annual"]["dataset"])))
 
 
+def cpi_tree_sections(c):
+    """One collapsible section per spending division (its groups and items), with one change column only: year on year (`measure: yoy`) or month on month (`mom`)."""
+    tabs = cpi_tree(c)
+    keep, drop = ("change", "change2") if c["measure"] == "yoy" else ("change2", "change")
+    secs = []
+    for t in tabs:
+        cols = {k: v for k, v in t["columns"].items() if k != drop}
+        if keep == "change2":
+            cols = {("change" if k == "change2" else k): v for k, v in cols.items()}
+        rows = [{k: v for k, v in r.items() if k != drop and not (keep == "change2" and k == "change")} for r in t["rows"]]
+        if keep == "change2":
+            rows = [dict({k: v for k, v in r.items() if k != "change2"}, change=r.get("change2")) for r in rows]
+        secs.append(dict(label=t["tab"], columns=cols, rows=rows))
+    return [common(c, dict(kind="table_sections", sections=secs, period=tabs[0]["period"], scale=1, source=tabs[0]["source"]))]
+
+
 def cpi_tree_filter(c):
     tabs = cpi_tree(c)
     return [common(c, dict(kind="table_filter", filters=[t["tab"] for t in tabs], default=tabs[0]["tab"],
@@ -519,6 +535,8 @@ def make(c, spec):
         return cpi_tree(c)
     if k == "cpi_tree_filter":
         return cpi_tree_filter(c)
+    if k == "tree_sections":
+        return cpi_tree_sections(c)
     if k == "bars_period":
         return [bars_period(c)]
     if k == "cpi_contrib":

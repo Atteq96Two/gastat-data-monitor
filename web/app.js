@@ -200,7 +200,7 @@ function tabs(box, charts) {
 function chart2(c) {
   const d = el('div', 'chart');
   d.append(el('h4', null, c.title));
-  const meta = ['table', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'trade_matrix', 'trade_cs'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
+  const meta = ['table', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'table_sections', 'trade_matrix', 'trade_cs'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
   d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${meta}${plabel(c.period)}`));
   if (c.kind === 'line') c.selectable ? pickLine(d, c) : fixedLine(d, c);
   else if (c.kind === 'bars') bars(d, c);
@@ -212,6 +212,7 @@ function chart2(c) {
   else if (c.kind === 'bars_period') barsPeriod(d, c);
   else if (c.kind === 'waterfall') waterfall(d, c);
   else if (c.kind === 'table_filter') tableFilter(d, c);
+  else if (c.kind === 'table_sections') tableSections(d, c);
   else if (c.kind === 'avg_picker') avgPicker(d, c);
   d.append(el('p', 'why', c.why));
   if (c.note) d.append(el('p', 'note', c.note));
@@ -226,47 +227,125 @@ function chart2(c) {
   if (c.details && c.details.length) d.append(detailsControl(c.details));
   return d;
 }
+/* ------------------------------------------------------------ period buttons, rebasing, monotone curves, a plain .xlsx writer (no library) */
+const RANGE_LABELS = ['سنة', 'سنتان', '5 سنوات', 'الكل'];
+const RANGE_N = { M: [12, 24, 60, 0], Q: [4, 8, 20, 0] };
+const kindOf = series => { const p = series.find(x => x.points.length); const f = p && p.points[0][0]; return /-Q\d$/.test(f) ? 'Q' : /^\d{4}-\d{2}$/.test(f) ? 'M' : null; };
+const isChange = u => /شهري|ربعي/.test(u || '');          // month-on-month and quarter-on-quarter change charts open on 2 years, every other chart on 5
+function rangeBar(series, unit, onchange, def) {
+  const k = kindOf(series), st = { n: 0 };
+  if (!k) return { bar: null, st };
+  const bar = el('div', 'range'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'الفترة المعروضة');
+  const first = def != null ? def : isChange(unit) ? 1 : 2; st.n = RANGE_N[k][first];
+  RANGE_LABELS.forEach((t, i) => {
+    const b = el('button', null, t); b.type = 'button'; b.setAttribute('aria-pressed', String(i === first));
+    b.addEventListener('click', () => { st.n = RANGE_N[k][i]; [...bar.children].forEach((x, j) => x.setAttribute('aria-pressed', String(j === i))); onchange(); });
+    bar.append(b);
+  });
+  return { bar, st };
+}
+const lastN = (series, n) => {
+  if (!n) return series;
+  const keep = new Set([...new Set(series.flatMap(x => x.points.map(p => p[0])))].sort().slice(-n));
+  return series.map(x => ({ ...x, points: x.points.filter(p => keep.has(p[0])) }));
+};
+const rebaseAt = series => {           // 100 at the first period in view (each line starts from its own first value there)
+  const first = [...new Set(series.flatMap(x => x.points.filter(p => p[1] != null).map(p => p[0])))].sort()[0];
+  const out = series.map(x => { const b = x.points.find(p => p[1] != null); return b && b[1] ? { ...x, points: x.points.map(p => p[1] == null ? p : [p[0], p[1] / b[1] * 100, p[1], p[3]]) } : null; }).filter(Boolean);
+  return { first, series: out };
+};
+function monoPath(pts) {             // monotone cubic (Fritsch-Carlson): smooth, never overshoots the data points
+  const n = pts.length, f = v => v.toFixed(1);
+  if (n === 1) return `M${f(pts[0][0])} ${f(pts[0][1])}`;
+  if (n === 2) return `M${f(pts[0][0])} ${f(pts[0][1])}L${f(pts[1][0])} ${f(pts[1][1])}`;
+  const dx = [], m = [], t = [];
+  for (let i = 0; i < n - 1; i++) { dx[i] = pts[i + 1][0] - pts[i][0]; m[i] = (pts[i + 1][1] - pts[i][1]) / dx[i]; }
+  t[0] = m[0]; t[n - 1] = m[n - 2];
+  for (let i = 1; i < n - 1; i++) t[i] = m[i - 1] * m[i] <= 0 ? 0 : (m[i - 1] + m[i]) / 2;
+  for (let i = 0; i < n - 1; i++) {
+    if (m[i] === 0) { t[i] = t[i + 1] = 0; continue; }
+    const a = t[i] / m[i], b = t[i + 1] / m[i], h = a * a + b * b;
+    if (h > 9) { const k = 3 / Math.sqrt(h); t[i] = k * a * m[i]; t[i + 1] = k * b * m[i]; }
+  }
+  let d = `M${f(pts[0][0])} ${f(pts[0][1])}`;
+  for (let i = 0; i < n - 1; i++) d += `C${f(pts[i][0] + dx[i] / 3)} ${f(pts[i][1] + t[i] * dx[i] / 3)} ${f(pts[i + 1][0] - dx[i] / 3)} ${f(pts[i + 1][1] - t[i + 1] * dx[i] / 3)} ${f(pts[i + 1][0])} ${f(pts[i + 1][1])}`;
+  return d;
+}
+const crcT = (() => { const t = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = b => { let c = 0xFFFFFFFF; for (const x of b) c = crcT[(c ^ x) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function zipStore(files) {
+  const enc = new TextEncoder(), parts = [], cd = []; let off = 0;
+  const u16 = n => [n & 255, (n >> 8) & 255], u32 = n => [n & 255, (n >>> 8) & 255, (n >>> 16) & 255, (n >>> 24) & 255];
+  for (const [name, text] of files) {
+    const nm = enc.encode(name), data = enc.encode(text), crc = crc32(data);
+    const lh = new Uint8Array([0x50, 0x4b, 3, 4, ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(nm.length), ...u16(0)]);
+    parts.push(lh, nm, data);
+    cd.push(new Uint8Array([0x50, 0x4b, 1, 2, ...u16(20), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(nm.length), ...u16(0), ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), nm);
+    off += lh.length + nm.length + data.length;
+  }
+  const cdLen = cd.reduce((a, b) => a + b.length, 0);
+  const end = new Uint8Array([0x50, 0x4b, 5, 6, 0, 0, 0, 0, ...u16(files.length), ...u16(files.length), ...u32(cdLen), ...u32(off), 0, 0]);
+  return new Blob([...parts, ...cd, end], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+}
+function xlsxBlob(sheets) {            // sheets: [{ name, rows: [[cell...]] }]; strings and numbers, right-to-left, bold header row
+  const xesc = t => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  const col = i => { let r = ''; i++; while (i) { const m = (i - 1) % 26; r = String.fromCharCode(65 + m) + r; i = Math.floor((i - 1) / 26); } return r; };
+  const sheetXml = rows => `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView rightToLeft="1" workbookViewId="0"/></sheetViews><cols><col min="1" max="1" width="40" customWidth="1"/><col min="2" max="2" width="14" customWidth="1"/><col min="3" max="60" width="12" customWidth="1"/></cols><sheetData>` +
+    rows.map((r, ri) => `<row r="${ri + 1}">` + r.map((v, ci) => v == null || v === '' ? '' : typeof v === 'number' ? `<c r="${col(ci)}${ri + 1}"><v>${v}</v></c>` : `<c r="${col(ci)}${ri + 1}" t="inlineStr"${ri === 0 ? ' s="1"' : ''}><is><t xml:space="preserve">${xesc(v)}</t></is></c>`).join('') + '</row>').join('') + '</sheetData></worksheet>';
+  const files = [
+    ['[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`],
+    ['_rels/.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
+    ['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheets.map((x, i) => `<sheet name="${xesc(x.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>`],
+    ['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
+    ['xl/styles.xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'],
+    ...sheets.map((x, i) => [`xl/worksheets/sheet${i + 1}.xml`, sheetXml(x.rows)])
+  ];
+  return zipStore(files);
+}
 const colorOf = i => `var(${SERIES_VARS[i]})`;
 function fixedLine(d, c) {
   const cols = c.series.map((_, i) => colorOf(i % 6));
-  if (c.series.length > 1) d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols));
-  const host = el('div', 'plot'); d.append(host); line(host, c.series, cols, { unit: c.unit, events: c.events });
+  const host = el('div', 'plot');
+  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.events, force: true, emph: c.emphasis }); host._redraw = draw; };
+  const rb = rangeBar(c.series, c.unit, draw);
+  if (rb.bar) d.append(rb.bar);
+  if (c.series.length > 1) d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.emphasis));
+  d.append(host); draw();
+  if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
   if (c.events) d.append(el('p', 'events', c.events.map(e => `<span>▲ ${plabel(e.period)}: ${e.label_ar} (<a href="${e.url}" target="_blank" rel="noopener">${e.source_ar}</a>)</span>`).join('')));
 }
 function pickLine(d, c) {
   const slots = Array(6).fill(null), chosen = [];
-  let startSel = null, warn = null;
-  if (c.rebase) {
-    const all = [...new Set(c.series.flatMap(s => s.points.map(p => p[0])))].sort();
-    startSel = el('select', 'pick'); startSel.setAttribute('aria-label', 'بداية الفترة');
-    all.slice(0, -1).reverse().forEach(p => { const o = el('option', null, plabel(p)); o.value = p; if (p === c.rebase_from) o.selected = true; startSel.append(o); });
-    const row = el('div', 'selrow'); row.append(el('label', 'lbl', 'بداية الفترة (تساوي 100): '), startSel);
-    d.append(row, el('p', 'rebnote', 'معاد الأساس إلى 100 في بداية الفترة، ليس رقم الهيئة'));
-    warn = el('div', 'warn'); warn.setAttribute('role', 'status'); warn.hidden = true; d.append(warn);
-  }
   const take = l => { let i = slots.indexOf(null); if (i < 0) { const old = chosen.shift(); i = slots.indexOf(old); slots[i] = null; } slots[i] = l; chosen.push(l); };
   c.default.slice(0, 6).forEach(take);
+  const rb = rangeBar(c.series, c.unit, () => draw());
+  if (rb.bar) d.append(rb.bar);
+  let rebTxt = null, warn = null, chg = null;
+  if (c.rebase) { rebTxt = el('p', 'rebnote'); warn = el('div', 'warn'); warn.setAttribute('role', 'status'); warn.hidden = true; d.append(rebTxt, warn); }
   const chips = el('div', 'chips'); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', 'اختر حتى ستة خطوط');
   const host = el('div', 'plot');
+  if (c.rebase) chg = el('div', 'chgbox');
   const draw = () => {
     chips.querySelectorAll('button').forEach(b => { const l = b.dataset.l, i = slots.indexOf(l); b.setAttribute('aria-pressed', String(i >= 0)); b.querySelector('i').style.background = i >= 0 ? colorOf(i) : 'transparent'; });
-    let sel = chosen.map(l => c.series.find(s => s.label === l)).filter(Boolean);
-    if (startSel) {
-      const start = startSel.value, last = c.series[0].points[c.series[0].points.length - 1][0];
-      sel = sel.map(s => { const b = s.points.find(p => p[0] === start); return b && b[1] ? { ...s, points: s.points.filter(p => p[0] >= start && p[1] != null).map(p => [p[0], p[1] / b[1] * 100, p[1]]) } : null; }).filter(Boolean);
-      const hit = (c.breaks || []).filter(b => start < b.period && b.period <= last);
+    let view = lastN(chosen.map(l => c.series.find(s => s.label === l)).filter(Boolean), rb.st.n);
+    if (c.rebase) {
+      const r = rebaseAt(view), per = [...new Set(c.series.flatMap(s => s.points.map(p => p[0])))].sort(), lastP = per[per.length - 1];
+      rebTxt.textContent = `مقارنة: 100 = ${plabel(r.first)} · معاد الأساس إلى 100 في بداية الفترة، ليس رقم الهيئة`;
+      const hit = (c.breaks || []).filter(b => r.first < b.period && b.period <= lastP);
       warn.hidden = !hit.length; warn.innerHTML = hit.map(b => `⚠ ${b.text_ar} <a href="${b.url}" target="_blank" rel="noopener">${b.source_ar}</a>`).join('<br>');
+      view = r.series;
+      const all = rebaseAt(lastN(c.series, rb.st.n)).series.map(s => { const lp = [...s.points].reverse().find(p => p[1] != null); return { label: s.label, value: lp[1] - 100, weight: s.weight }; }).sort((a, b) => b.value - a.value);
+      chg.innerHTML = ''; chg.append(el('h5', null, 'ما الذي ارتفع وما الذي انخفض خلال الفترة (%)')); bars(chg, { bars: all });
     }
-    if (!sel.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
-    line(host, sel, sel.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: startSel ? '' : null }); host._redraw = draw;
+    if (!view.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
+    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: c.rebase ? '' : null }); host._redraw = draw;
   };
   for (const s of c.series) {
     const b = el('button', 'chip', `<i></i><span>${s.label}</span>${s.weight != null ? `<small>الوزن ${ltr(fmt(s.weight, 1) + '%')}</small>` : ''}`); b.type = 'button'; b.dataset.l = s.label;
     b.addEventListener('click', () => { const i = chosen.indexOf(s.label); if (i >= 0) { if (chosen.length === 1) return; chosen.splice(i, 1); slots[slots.indexOf(s.label)] = null; } else take(s.label); draw(); });
     chips.append(b);
   }
-  if (startSel) startSel.addEventListener('change', draw);
-  d.append(chips, host); host._redraw = draw; draw();
+  d.append(chips, host); if (chg) d.append(chg); host._redraw = draw; draw();
   if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
 }
 function barsFilter(d, c) {
@@ -370,7 +449,21 @@ function barsPeriod(d, c) {
   };
   sel.addEventListener('change', draw); d.append(sel, box); draw();
 }
+function contribCompare(d, c) {
+  const last = c.default, ly = (+last.slice(0, 4) - 1) + last.slice(4);
+  const sel = periodSelect(c.periods, c.periods.includes(ly) ? ly : c.periods[0]), box = el('div');
+  d.append(el('p', 'rebnote', c.periods.includes(ly) ? 'آخر شهر بجانب الشهر نفسه من العام الماضي' : 'الشهر نفسه من العام الماضي غير متاح بعد، فنقارن بشهر تختاره (الافتراضي: أول شهر يمكن حسابه)'), sel, box);
+  const draw = () => {
+    const a = new Map(c.data[last]), b = new Map(c.data[sel.value]);
+    let h = `<table class="tbl"><thead><tr><th class="l">القسم</th><th>${plabel(last)}</th><th>${plabel(sel.value)}</th><th>الفرق</th></tr></thead><tbody>`;
+    for (const [l, v] of c.data[last]) { const w = b.get(l); h += `<tr><td class="l">${l}</td><td>${ltr(fmt(v, 2))}</td><td>${ltr(fmt(w, 2))}</td><td>${w == null ? '' : ltr(fmt(v - w, 2))}</td></tr>`; }
+    h += `<tr class="lv1"><td class="l">التضخم السنوي (المجموع)</td><td>${ltr(fmt(c.totals[last], 2))}</td><td>${ltr(fmt(c.totals[sel.value], 2))}</td><td>${ltr(fmt(c.totals[last] - c.totals[sel.value], 2))}</td></tr></tbody></table>`;
+    box.innerHTML = '<div class="tblwrap">' + h + '</div>';
+  };
+  sel.addEventListener('change', draw); draw();
+}
 function waterfall(d, c) {
+  if (c.compare) return contribCompare(d, c);
   const box = el('div'); let sel = null;
   if (c.picker) { sel = periodSelect(c.periods, c.default); d.append(sel); }
   d.append(box);
@@ -392,6 +485,12 @@ function tableFilter(d, c) {
   const draw = () => { box.innerHTML = ''; table(box, c.tables[sel.value]); };
   sel.addEventListener('change', draw); d.append(sel, box); draw();
 }
+function tableSections(d, c) {
+  c.sections.forEach((sec, i) => {
+    const det = el('details', 'sec'); if (i === 0) det.open = true;
+    det.append(el('summary', null, sec.label)); const box = el('div'); det.append(box); table(box, sec); d.append(det);
+  });
+}
 function avgPicker(d, c) {
   const box = el('div'); box.append(el('p', 'note', 'جارٍ التحميل…')); d.append(box);
   getJson(c.src).then(data => {
@@ -402,10 +501,12 @@ function avgPicker(d, c) {
     const take = k => { let i = slots.indexOf(null); if (i < 0) { const old = chosen.shift(); i = slots.indexOf(old); slots[i] = null; } slots[i] = k; chosen.push(k); };
     for (const lab of data.default || []) { const it = all.find(x => x.label === lab); if (it) take(it.key); }
     if (!chosen.length) take(all[0].key);
-    let cur = data.divisions[0].label, q = '';
+    let cur = data.divisions[0].label, q = '', shown = null;
     const divs = el('div', 'chips'); divs.setAttribute('role', 'group'); divs.setAttribute('aria-label', 'المجموعة');
     const search = el('input', 'pick'); search.type = 'search'; search.placeholder = 'ابحث عن منتج…'; search.setAttribute('aria-label', 'ابحث عن منتج');
-    const list = el('div', 'plist'), sel = el('div', 'chips'), host = el('div', 'plot'), unitnote = el('p', 'note');
+    const list = el('div', 'plist'), sel = el('div', 'chips'), host = el('div', 'plot'), unitnote = el('p', 'note'), cmp = el('p', 'rebnote');
+    const rb = rangeBar([{ points: P.map(p => [p, 1]) }], 'ريال', () => redraw(), 3);       // opens on All: from January 2025
+    const exp = el('button', 'xbtn', 'تنزيل Excel'); exp.type = 'button';
     const redraw = () => {
       divs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(!q && b.dataset.d === cur)));
       list.innerHTML = '';
@@ -425,13 +526,34 @@ function avgPicker(d, c) {
       its.forEach(it => { const i = slots.indexOf(it.key); const b = el('button', 'chip', `<i style="background:${colorOf(i)}"></i><span>${it.label}</span><small>${it.unit}</small><span aria-hidden="true">×</span>`); b.type = 'button'; b.setAttribute('aria-pressed', 'true'); b.setAttribute('aria-label', 'أزل ' + it.label);
         b.addEventListener('click', () => { if (chosen.length === 1) return; chosen.splice(chosen.indexOf(it.key), 1); slots[i] = null; redraw(); }); sel.append(b); });
       const series = its.map(it => ({ label: it.label + ' (' + it.unit + ')', points: P.map((p, i) => [p, it.prices[i], null, it.breaks.includes(i)]) }));
+      let view = lastN(series, rb.st.n), rebased = null;
+      shown = { its, price: view, first: null, rebased: null };
+      if (its.length >= 2) { const r = rebaseAt(view); rebased = r.series; shown.first = r.first; shown.rebased = r.series; view = r.series; cmp.textContent = `مقارنة: 100 = ${plabel(r.first)}`; }
+      else cmp.textContent = 'السعر بالريال';
       unitnote.innerHTML = its.some(it => it.breaks.length) ? '⚠ تغيّرت وحدة أحد المنتجات في الفترة، فانقطع خطه عند التغيير ولم نصل الوحدتين القديمة والجديدة.' : '';
-      line(host, series, its.map(it => colorOf(slots.indexOf(it.key))), { unit: 'ريال', force: true, tipUnit: ' ريال' }); host._redraw = redraw;
+      line(host, view, its.map(it => colorOf(slots.indexOf(it.key))), { unit: its.length >= 2 ? 'معاد الأساس إلى 100' : 'ريال', force: true, tipUnit: its.length >= 2 ? '' : ' ريال', official: 'السعر', officialUnit: ' ريال' }); host._redraw = redraw;
     };
+    exp.addEventListener('click', () => {
+      if (!shown) return;
+      const per = [...new Set(shown.price.flatMap(s => s.points.map(p => p[0])))].sort(), head = ['المنتج', 'الوحدة', ...per.map(plabel)];
+      const val = (s, p, k) => { const f = s.points.find(x => x[0] === p); return f && f[k] != null ? +f[k].toFixed(2) : ''; };
+      const rows1 = [head, ...shown.its.map((it, i) => [it.label, it.unit, ...per.map(p => val(shown.price[i], p, 1))])];
+      rows1.push([], ['المصدر: الهيئة العامة للإحصاء، متوسطات أسعار السلع والخدمات (ريال سعودي)']);
+      const sheets = [{ name: 'الأسعار (ريال)', rows: rows1 }];
+      if (shown.rebased && shown.rebased.length) {
+        const byLabel = new Map(shown.rebased.map(s => [s.label, s]));
+        const rows2 = [head, ...shown.its.map((it, i) => { const s = byLabel.get(shown.price[i].label); return [it.label, it.unit, ...per.map(p => s ? val(s, p, 1) : '')]; })];
+        rows2.push([], [`معاد الأساس: 100 = ${plabel(shown.first)} (حساب هذا الموقع على أرقام الهيئة، وليس رقم الهيئة)`]);
+        sheets.push({ name: 'معاد الأساس', rows: rows2 });
+      }
+      const a = el('a'); a.href = URL.createObjectURL(xlsxBlob(sheets)); a.download = 'متوسطات-أسعار-السلع-والخدمات.xlsx'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    });
     for (const dv of data.divisions) { const b = el('button', 'chip', `<span>${dv.label}</span>`); b.type = 'button'; b.dataset.d = dv.label; b.addEventListener('click', () => { cur = dv.label; q = ''; search.value = ''; redraw(); }); divs.append(b); }
     search.addEventListener('input', () => { q = search.value.trim(); redraw(); });
-    box.append(divs, search, list, el('p', 'rebnote', 'اختر حتى ستة منتجات؛ تظهر هنا أسعارها بالريال بوحدة كل منها.'), sel, host, unitnote);
+    const top = el('div', 'selrow'); if (rb.bar) top.append(rb.bar); top.append(exp);
+    box.append(divs, search, list, el('p', 'rebnote', 'اختر حتى ستة منتجات؛ منتج واحد يظهر سعره بالريال، واثنان فأكثر تظهر معاد الأساس إلى 100.'), sel, top, cmp, host, unitnote);
     host._redraw = redraw; redraw();
+    if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) redraw(); }).observe(host);
   }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الأسعار.</p>'; });
 }
 
@@ -448,10 +570,11 @@ function chartBlock(c, rep, kind, colors) {
   d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${kind === 'line' || kind === 'small_multiples' ? 'حتى ' : 'الفترة: '}${plabel(c.period)}`));
   if (kind === 'line') {
     if (c.series.length > 1) d.append(legend(c.series, colors || SERIES_VARS.map(v => `var(${v})`)));
-    let series = c.series;
-    const long = series[0].points.length > 48 && series.length > 1;   // several lines over a decade are unreadable: show the last 36 periods
-    if (long) { series = series.map(s => ({ ...s, points: s.points.slice(-36) })); d.querySelector('.meta').textContent += ' · آخر 36 ' + (/^\d{4}-\d{2}$/.test(series[0].points[0][0]) ? 'شهراً' : 'فترة'); }
-    const host = el('div', 'plot'); d.append(host); line(host, series, colors || SERIES_VARS.map(v => `var(${v})`), { unit: c.unit });
+    const host = el('div', 'plot'), cols = colors || SERIES_VARS.map(v => `var(${v})`);
+    const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, force: true }); host._redraw = draw; };
+    const rb = rangeBar(c.series, c.unit, draw); if (rb.bar) d.insertBefore(rb.bar, d.querySelector('.legend'));
+    d.append(host); draw();
+    if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
   } else if (kind === 'small_multiples') {
     const g = el('div', 'multi');
     for (const s of c.series) {
@@ -470,9 +593,9 @@ function srcLine(s) {
   r.innerHTML = `<span>المصدر: الهيئة العامة للإحصاء</span>` + (s && s.file ? `<a href="${s.file}" target="_blank" rel="noopener">ملف الإكسل الأصلي${s.sheet ? ' (ورقة ' + s.sheet + ')' : ''}</a>` : '') + (s && s.release ? `<span>نُشر ${dlabel(s.release)}</span>` : '');
   return r;
 }
-function legend(series, colors) {
+function legend(series, colors, emph) {
   const l = el('div', 'legend');
-  series.forEach((s, i) => l.append(el('span', null, `<i style="background:${colors[i % colors.length]}"></i>${s.label}`)));
+  series.forEach((s, i) => l.append(el('span', null, `<i style="background:${colors[i % colors.length]};${emph != null && emph !== i ? 'opacity:.55' : ''}"></i>${s.label}`)));
   return l;
 }
 
@@ -509,9 +632,12 @@ function line(host, series, colors, o) {
     for (const i of xt) s += `<text x="${X(i)}" y="${H - 4}" text-anchor="${i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}">${xl(i)}</text>`;
     const ends = [];
     series.forEach((sr, k) => {
-      const col = colors[k % colors.length]; let dpath = '', pen = false;
-      for (const pt_ of sr.points) { const p = pt_[0], v = pt_[1]; if (v == null) { pen = false; continue; } if (pt_[3]) pen = false; dpath += (pen ? 'L' : 'M') + X(idx.get(p)).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true; }
-      s += `<path d="${dpath}" fill="none" style="stroke:${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+      const col = colors[k % colors.length]; let dpath = '', seg = [];
+      const flush = () => { if (seg.length) dpath += monoPath(seg); seg = []; };
+      for (const pt_ of sr.points) { const p = pt_[0], v = pt_[1]; if (v == null) { flush(); continue; } if (pt_[3]) flush(); seg.push([X(idx.get(p)), Y(v)]); }
+      flush();
+      const strong = o.emph == null || o.emph === k;
+      s += `<path d="${dpath}" fill="none" style="stroke:${col}" stroke-width="${o.emph != null ? (strong ? 3.2 : 1.6) : 2}" stroke-opacity="${strong ? 1 : .55}" stroke-linejoin="round" stroke-linecap="round"/>`;
       const lp = [...sr.points].reverse().find(p => p[1] != null);
       if (lp) {
         s += `<circle cx="${X(idx.get(lp[0]))}" cy="${Y(lp[1])}" r="4.5" style="fill:${col};stroke:var(--surface)" stroke-width="2"/>`;
@@ -537,7 +663,7 @@ function line(host, series, colors, o) {
       let rows = '', dd = '';
       series.forEach((sr, k) => { const f = sr.points.find(p => p[0] === periods[i]); if (!f || f[1] == null) return; const col = colors[k % colors.length];
         dd += `<circle cx="${X(i)}" cy="${Y(f[1])}" r="4" style="fill:${col};stroke:var(--surface)" stroke-width="2"/>`;
-        rows += `<div class="r"><span><i style="background:${col}"></i>${series.length > 1 ? sr.label : ''}</span><span class="n">${f[2] != null ? ltr(fmt(f[1], 1)) + ' <small>(الرسمي ' + ltr(fmt(f[2], 2)) + ')</small>' : ltr(fmt(f[1], 2) + shortUnit(o.tipUnit != null ? o.tipUnit : o.unit))}${f[3] ? ' <small>⚠ تغيّرت الوحدة</small>' : ''}</span></div>`; });
+        rows += `<div class="r"><span><i style="background:${col}"></i>${series.length > 1 ? sr.label : ''}</span><span class="n">${f[2] != null ? ltr(fmt(f[1], 1)) + ' <small>(' + (o.official || 'الرسمي') + ' ' + ltr(fmt(f[2], 2) + (o.officialUnit || '')) + ')</small>' : ltr(fmt(f[1], 2) + shortUnit(o.tipUnit != null ? o.tipUnit : o.unit))}${f[3] ? ' <small>⚠ تغيّرت الوحدة</small>' : ''}</span></div>`; });
       dots.innerHTML = dd; pt.innerHTML = `<div class="p">${plabel(periods[i])}</div>${rows}`; pt.hidden = false;
       const sx = X(i) * (r.width / W), tw = pt.offsetWidth; pt.style.left = Math.max(0, Math.min(r.width - tw, sx + 12 + tw > r.width ? sx - tw - 12 : sx + 12)) + 'px'; pt.style.top = '0px';
     };
