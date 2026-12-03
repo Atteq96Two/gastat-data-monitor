@@ -101,23 +101,37 @@ charts:
           weights: {dataset: wholesale-price-index_sheet}
           default: [الرقم القياسي العام, الركازات والمعادن]
   - kind: line
-    title_ar: التغير السنوي لأسعار المنتجين حسب الأبواب الرئيسة
-    unit_ar: "% على أساس سنوي"
-    why_ar: "أي الأبواب يدفع أسعار المنتجين؟ تغير كل باب من الأبواب الثلاثة عن الشهر نفسه من العام الماضي؛ الوزن بجانب الباب هو حصته في الرقم العام."
-    explain: [ppi_weight]
+    title_ar: الأرقام القياسية لأسعار المنتجين حسب الأبواب الرئيسة
+    unit_ar: "الرقم القياسي (2023 = 100)"
+    why_ar: "كم ارتفع مستوى أسعار كل باب منذ سنة الأساس؟ الرقم العام والأبواب الثلاثة بالأرقام الرسمية كما في الشكل 2 من نشرة الهيئة؛ الوزن بجانب الباب هو حصته في الرقم العام."
+    explain: [ppi_weight, ppi_base]
+    emphasis: 0
     series:
-      - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-3, name: "^ج / الصناعة التحويلية$", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
-      - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-3, name: "^د / إمدادات الكهرباء", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
-      - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-3, name: "^هـ / إمدادات المياه", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
-  - kind: line
-    title_ar: التغير الشهري لأسعار المنتجين حسب الأبواب الرئيسة
-    unit_ar: "% على أساس شهري"
-    why_ar: "أي الأبواب تحرّك هذا الشهر؟ تغير كل باب عن الشهر السابق؛ الوزن بجانب الباب هو حصته في الرقم العام."
-    explain: [ppi_weight]
-    series:
-      - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-4, name: "^ج / الصناعة التحويلية$", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
-      - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-4, name: "^د / إمدادات الكهرباء", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
-      - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-4, name: "^هـ / إمدادات المياه", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
+      - {label_ar: الرقم العام, dataset: producer-price-index-for_2-2, name: "^الرقم القياسي العام$", measure: index, period_type: month}
+      - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-2, name: "^ج / الصناعة التحويلية$", measure: index, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
+      - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-2, name: "^د / إمدادات الكهرباء", measure: index, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
+      - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-2, name: "^هـ / إمدادات المياه", measure: index, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
+    details:
+      - kind: line
+        tab: التغير السنوي للأبواب
+        title_ar: التغير السنوي لأسعار المنتجين حسب الأبواب الرئيسة
+        unit_ar: "% على أساس سنوي"
+        why_ar: "أي الأبواب يدفع أسعار المنتجين؟ تغير كل باب عن الشهر نفسه من العام الماضي؛ الوزن بجانب الباب هو حصته في الرقم العام."
+        explain: [ppi_weight]
+        series:
+          - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-3, name: "^ج / الصناعة التحويلية$", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
+          - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-3, name: "^د / إمدادات الكهرباء", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
+          - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-3, name: "^هـ / إمدادات المياه", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
+      - kind: line
+        tab: التغير الشهري للأبواب
+        title_ar: التغير الشهري لأسعار المنتجين حسب الأبواب الرئيسة
+        unit_ar: "% على أساس شهري"
+        why_ar: "أي الأبواب تحرّك هذا الشهر؟ تغير كل باب عن الشهر السابق؛ الوزن بجانب الباب هو حصته في الرقم العام."
+        explain: [ppi_weight]
+        series:
+          - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-4, name: "^ج / الصناعة التحويلية$", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
+          - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-4, name: "^د / إمدادات الكهرباء", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
+          - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-4, name: "^هـ / إمدادات المياه", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
   - kind: bars
     title_ar: التغير السنوي لأنشطة الصناعة التحويلية، آخر شهر
     unit_ar: "% على أساس سنوي"
