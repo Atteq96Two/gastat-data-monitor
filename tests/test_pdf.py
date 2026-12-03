@@ -1,0 +1,111 @@
+"""Release test: every figure the price cards show at the top of the page must appear in GASTAT's own PDF bulletin of the same edition.
+Run after a release:  python3 -I tests/test_pdf.py        (needs `pdftotext`, from poppler; downloads the bulletin once into cache/pdf/)
+
+What is checked, per card (the charts that follow the bulletin, not their details):
+  CPI, PPI, REI  the headline and its arrow; the last value of every plotted line; every bar; the five contribution groups of the CPI.
+  Average Prices every item's price in the latest month, the month before and the same month a year earlier (the three price columns of the bulletin).
+A figure is found when its absolute value, rounded to the bulletin's decimals, is one of the numbers printed in the PDF (signs are drawn
+in many ways in the Arabic PDF text, so the sign is not compared). A missing PDF or `pdftotext` skips the card with a warning; it never passes silently as ok.
+"""
+import json, pathlib, re, subprocess, sys, urllib.request
+from decimal import Decimal, ROUND_HALF_UP
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+W = ROOT / "web" / "data"
+CACHE = ROOT / "cache" / "pdf"
+fails, skips = [], []
+FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)"}
+
+
+def check(c, m):
+    if not c:
+        fails.append(m); print("FAIL", m)
+
+
+def pdf_numbers(rid, release):
+    reg = json.loads((ROOT / "registry" / "publications.json").read_text(encoding="utf-8"))["publications"]
+    pub = next((p for p in reg if p["release_date"] == release and re.search(FAMILY[rid], p.get("title_en", ""))), None)
+    if not pub:
+        return None, "no registered edition for the release date"
+    f = next((x for x in pub["files"] if x["type"] == "pdf"), None)
+    if not f:
+        return None, "the edition has no PDF"
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / f"{pub['publication_id']}.pdf"
+    if not path.exists():
+        try:
+            req = urllib.request.Request(f["url"], headers={"User-Agent": "gastat-data-monitor"})
+            path.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+        except Exception as e:                      # noqa: BLE001
+            return None, f"download failed: {e}"
+    try:
+        txt = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True, check=True).stdout
+    except Exception as e:                          # noqa: BLE001
+        return None, f"pdftotext failed: {e}"
+    txt = re.sub("[‎‏‪-‮]", "", txt)
+    return set(re.findall(r"\d+(?:\.\d+)?", txt)), pub["title_en"]
+
+
+def shown(v, d):
+    q = Decimal(str(abs(v))).quantize(Decimal(1).scaleb(-d), rounding=ROUND_HALF_UP)
+    return f"{q:.{d}f}"
+
+
+def has(nums, v, d=1):
+    return v is None or shown(v, d) in nums or (d == 1 and shown(v, 0) in nums and float(shown(v, 1)) == int(float(shown(v, 0))))
+
+
+def figures(r):
+    """(label, value, decimals) for everything shown at the top of a bulletin-style card."""
+    out = []
+    h = r["headline"]
+    if h:
+        out += [("headline", h["value"], 1), ("headline arrow", h["change"]["value"], 1)]
+    for c in r["charts"]:
+        t = c["title"]
+        if c["kind"] == "line" and not c.get("selectable"):
+            if c["unit"].startswith("الرقم القياسي ("):
+                continue        # index levels: the bulletin prints changes, not levels (the REI level chart is the owner's addition); they are checked against the Excel by gastat/verify.py
+            for s in c["series"]:
+                out.append((f"{t} / {s['label']}", s["points"][-1][1], 1))
+        elif c["kind"] == "bars":
+            out += [(f"{t} / {b['label']}", b["value"], 1) for b in c["bars"]]
+        elif c["kind"] == "waterfall":
+            out.append((f"{t} / total", c["totals"][c["default"]], 1))
+    return out
+
+
+def cpi_groups(r):
+    wf = next(c for c in r["charts"] if c["kind"] == "waterfall" and not c.get("picker"))
+    v = dict(wf["data"][wf["default"]])
+    pick = {"food": "الأغذية والمشروبات", "housing": "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", "transport": "النقل", "personal care": "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى"}
+    out = [(f"contribution of {k}", v[n], 1) for k, n in pick.items()]
+    out.append(("contribution of the other divisions", sum(v.values()) - sum(v[n] for n in pick.values()), 1))
+    return out
+
+
+for rid in ("cpi", "ppi", "rei", "avgprices"):
+    r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
+    nums, why = pdf_numbers(rid, r["release_date"])
+    if nums is None:
+        skips.append(rid); print("SKIP", rid, "-", why); continue
+    items = figures(r) if rid != "avgprices" else []
+    if rid == "cpi":
+        items += cpi_groups(r)
+    if rid == "avgprices":
+        pk = json.loads((W / "reports" / "avgprices.picker.json").read_text(encoding="utf-8"))
+        P = pk["periods"]; last = P.index(r["period"])
+        cols = [last, last - 1, P.index(f"{int(r['period'][:4]) - 1}-{r['period'][5:]}")]
+        for dv in pk["divisions"]:
+            for g in dv["groups"]:
+                for it in g["items"]:
+                    for i in cols:
+                        # a price changes hands between editions only by revision; a changed unit is not compared
+                        items.append((f"{it['label']} / {P[i]}", it["prices"][i], 1))   # the bulletin prints prices with one decimal
+        check(pk["count"] == len({it["label"] for dv in pk["divisions"] for g in dv["groups"] for it in g["items"] if it["prices"][last] is not None}), "avgprices: card count equals the items priced in the latest month")
+    bad = [(lab, v) for lab, v, d in items if not has(nums, v, d)]
+    for lab, v in bad:
+        check(False, f"{rid}: {lab} = {v} is not printed in the PDF bulletin ({why})")
+    print("ok  " if not bad else "BAD ", rid, f"{len(items) - len(bad)}/{len(items)} figures found in:", why)
+print("failures:", len(fails), "| skipped:", skips)
+sys.exit(1 if fails else 0)

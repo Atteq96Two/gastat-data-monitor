@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:09:19+00:00",
+ "generated_at": "2026-12-03T04:41:32+00:00",
  "count": 176,
  "publications": [
   {
@@ -6141,8 +6141,19 @@
      "sha256": "693510666fec7b681cf8d419d2aaaa9796247891cec52e1bdf3ae1ea5d9bd478"
     }
    ],
-   "status": "out_of_scope",
-   "note": "December 2025 edition has an annual 2025 layout; the 2026 editions carry the series"
+   "status": "processed",
+   "note": "December 2025 edition has an annual 2025 layout; the 2026 editions carry the series",
+   "seed": true,
+   "only_sheets": [
+    "1"
+   ],
+   "processed_at": "2026-12-03T04:41:32+00:00",
+   "tables": {
+    "skipped_backfill": 6,
+    "pass": 1
+   },
+   "values_added": 845,
+   "values_revised": 0
   },
   {
    "publication_id": 10736339,

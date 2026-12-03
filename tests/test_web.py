@@ -3,7 +3,7 @@ import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W = ROOT / "web" / "data"
 fails = []
-HEADLINE_EXEMPT = {'ppi', 'ipi', 'avgprices'}   # headline = standard annual-change reading (index levels are charted); avgprices level 1 is an up/down count
+HEADLINE_EXEMPT = {'ipi', 'rei'}   # headline = the annual change GASTAT leads with, while the first chart plots index levels
 def check(c, m):
     if not c:
         fails.append(m); print("FAIL", m)
@@ -17,21 +17,37 @@ for rid in ids:
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     check(1 <= r["levels"] <= 3, f"{rid}: at most 3 levels")
     check(len(r["description_ar"].split()) <= 10, f"{rid}: description of 10 words or fewer")
-    v2 = r.get("schema") == 2
-    l2 = r.get("level2") or []
-    l2 = l2 if isinstance(l2, list) else [l2]
-    blocks = [r["level1"]] + l2 + r.get("level3", [])
-    if v2:
+    v3 = r.get("schema") == 3
+    v2 = r.get("schema") in (2, 3)
+    if v3:
+        # price cards: charts in the order of GASTAT's bulletin, each may hold details (tabs) under it; the page never says "level"
+        blocks = list(r["charts"]) + [x for c in r["charts"] for x in c.get("details", [])]
+        check(all(x.get("tab") for c in r["charts"] for x in c.get("details", [])), f"{rid}: every detail is a tab")
+        check(all(not x.get("details") for c in r["charts"] for x in c.get("details", [])), f"{rid}: details do not nest")
+        first = r["charts"][0]
+    else:
+        l2 = r.get("level2") or []
+        l2 = l2 if isinstance(l2, list) else [l2]
+        blocks = [r["level1"]] + l2 + r.get("level3", [])
+        first = r["level1"]
+    if v2 and not v3:
         check(len(l2) <= 3, f"{rid}: level 2 has at most 3 charts")
         check(all(b.get("tab") for b in r.get("level3", [])), f"{rid}: every level-3 chart is a tab")
     for b in blocks:
         check(b.get("source", {}).get("file", "").startswith("http"), f"{rid}: '{b['title']}' has a source link")
-        check((bool(b.get("unit")) or b["kind"] == "table") and b.get("period"), f"{rid}: '{b['title']}' shows unit and period")
+        check((bool(b.get("unit")) or b["kind"] in ("table", "table_filter")) and b.get("period"), f"{rid}: '{b['title']}' shows unit and period")
         if v2:
             check(bool(b.get("why")), f"{rid}: '{b['title']}' has its why-this-chart caption")
             check(all(x.get("url", "").startswith("http") and (x.get("quote") or x.get("quotes") or x.get("undefined")) for x in b.get("explain", [])), f"{rid}: '{b['title']}' explanations quote and link GASTAT")
         if b["kind"] == "line" and "مليار" in b.get("unit", ""):
             check(max(abs(v) for s_ in b["series"] for _, v in s_["points"] if v is not None) >= 0.5, f"{rid}: '{b['title']}' values are in billions, not scaled down twice")
+        if b.get("rebase"):
+            check(b.get("rebase_from") and b.get("breaks"), f"{rid}: '{b['title']}' is rebased, so it names its default start and the methodology break")
+            check(any("معاد الأساس" in (x.get("term_ar", "")) for x in b.get("explain", [])), f"{rid}: '{b['title']}' explains the rebasing")
+        if b["kind"] == "avg_picker":
+            check((ROOT / "web" / b["src"]).exists(), f"{rid}: '{b['title']}' has its data file")
+        if b["kind"] in ("bars_period", "waterfall"):
+            check(b["default"] in (b.get("periods") or []), f"{rid}: '{b['title']}' default period exists")
         if b["kind"] in ("line", "small_multiples"):
             shown = len(b.get("default") or b["series"]) if b.get("selectable") else len(b["series"])
             check(shown <= 6, f"{rid}: '{b['title']}' shows at most 6 series")
@@ -47,9 +63,13 @@ for rid in ids:
         if b["kind"] == "bars_filter":
             check(all("=100" not in x["label"] for g in b["groups"].values() for x in g), f"{rid}: no base-year text in bar labels")
     # the card headline is the latest value of the level-1 chart (exceptions: cards whose headline is the standard YoY reading of an index, or whose level 1 is not a series)
-    if rid not in HEADLINE_EXEMPT and r["level1"]["kind"] == "line":
-        last = [s_["points"][-1][1] for s_ in r["level1"]["series"] if s_["points"]]
+    if r["headline"] is None:
+        check(rid == "avgprices" and r.get("card_face"), f"{rid}: only Average Prices has no headline number (GASTAT publishes no overall index)")
+    if r["headline"] is not None and rid not in HEADLINE_EXEMPT and first["kind"] == "line":
+        last = [s_["points"][-1][1] for s_ in first["series"] if s_["points"]]
         check(any(abs(r["headline"]["value"] - v) < 1e-6 * max(1, abs(v)) + 1e-9 for v in last), f"{rid}: headline equals the latest value of the level 1 chart")
+    if r["headline"] is None:
+        print("ok  ", rid, "levels", r["levels"], "face", r["card_face"]); continue
     pr = r["headline"].get("press_release_value")
     if pr is not None:
         check(abs(round(r["headline"]["value"], 1) - pr) <= 0.051, f"{rid}: headline equals the GASTAT press release")

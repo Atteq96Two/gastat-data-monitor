@@ -1,4 +1,4 @@
-schema: 2
+schema: 3
 differs: prices
 id: cpi
 name_ar: الرقم القياسي لأسعار المستهلك
@@ -9,66 +9,205 @@ headline:
   label_ar: التضخم السنوي
   unit_ar: "%"
   series: {dataset: consumer-price-index_5-2, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
-  change: {mode: pp}
-  press_release_value: 1.7      # GASTAT press release, October 2026
-level1:
-  kind: line
-  title_ar: التضخم السنوي منذ 2014
-  unit_ar: "% على أساس سنوي"
-  why_ar: "هل ترتفع الأسعار أسرع أم أبطأ مما كانت؟ الخط يقيس ارتفاع الرقم القياسي العام عن الشهر نفسه من العام السابق، شهراً بعد شهر."
-  explain: [cpi_def]
-  events:
-    - {period: "2018-01", label_ar: "بدء تطبيق ضريبة القيمة المضافة بنسبة 5%", source_ar: هيئة الزكاة والضريبة والجمارك, url: "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx"}
-    - {period: "2020-07", label_ar: "رفع ضريبة القيمة المضافة إلى 15%", source_ar: هيئة الزكاة والضريبة والجمارك, url: "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx"}
-  series:
-    - {label_ar: التضخم السنوي, dataset: consumer-price-index_5-2, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
-level2:
+  change: {mode: rate_series, basis_ar: "التغير الشهري، عن الشهر السابق", series: {dataset: consumer-price-index_5-3, name: "^الرقم القياسي العام$", measure: rate, period_type: month}}
+  press_release_value: 1.7      # GASTAT bulletin, October 2026: annual inflation 1.7%
+  press_release_change: 0.1     # GASTAT bulletin, October 2026: monthly change +0.1%
+charts:
   - kind: line
-    title_ar: الأسعار في المناطق الإدارية
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "هل ارتفعت الأسعار في الرياض أكثر من غيرها؟ لكل منطقة رقم قياسي بسنة أساس واحدة، فالخطوط تقارن مقدار ارتفاع الأسعار في كل منطقة، لا مستوى الأسعار نفسه."
-    explain: [cpi_ref_year]
-    pick:
-      dataset: consumer-price-index_4-1
-      block: 0
-      measure: index
-      period_type: month
-      label_re: "/ (.+)$"
-      default: [الرياض, مكة المكرمة, المنطقة الشرقية]
-      min_points: 100
+    title_ar: التضخم السنوي للرقم القياسي العام
+    unit_ar: "% على أساس سنوي"
+    why_ar: "هل ترتفع الأسعار أسرع أم أبطأ مما كانت؟ الخط يقيس ارتفاع الرقم القياسي العام عن الشهر نفسه من العام السابق، شهراً بعد شهر، منذ 2014."
+    explain: [cpi_def]
+    events:
+      - {period: "2018-01", label_ar: "بدء تطبيق ضريبة القيمة المضافة بنسبة 5%", source_ar: هيئة الزكاة والضريبة والجمارك, url: "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx"}
+      - {period: "2020-07", label_ar: "رفع ضريبة القيمة المضافة إلى 15%", source_ar: هيئة الزكاة والضريبة والجمارك, url: "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx"}
+    series:
+      - {label_ar: التضخم السنوي, dataset: consumer-price-index_5-2, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
+    details:
+      - kind: line
+        tab: التضخم السنوي حسب القسم
+        title_ar: التضخم السنوي لكل قسم من أقسام الإنفاق
+        unit_ar: "% على أساس سنوي"
+        why_ar: "أي الأقسام يدفع التضخم؟ اختر حتى ستة أقسام؛ الوزن بجانب كل قسم هو حصته من إنفاق الأسرة."
+        explain: [cpi_weight]
+        pick:
+          dataset: consumer-price-index_5-2
+          block: 0
+          measure: rate
+          period_type: month
+          min_points: 100
+          names: &divisions [الأغذية والمشروبات, التبغ, الملابس والأحذية, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل, الصحة, النقل, المعلومات والاتصالات, الترفيه والرياضة والثقافة, خدمات التعليم, المطاعم وخدمات الإقامة, التأمين والخدمات المالية, "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى"]
+          weights: {dataset: consumer-price-index_1-1}
+          default: [الأغذية والمشروبات, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", النقل]
+      - kind: line
+        tab: التضخم السنوي حسب المنطقة
+        title_ar: التضخم السنوي في المناطق الإدارية
+        unit_ar: "% على أساس سنوي"
+        why_ar: "هل التضخم في الرياض مثله في غيرها؟ اختر حتى ست مناطق؛ كل خط معدل التغير السنوي لرقم المنطقة القياسي."
+        pick:
+          dataset: consumer-price-index_4-2
+          block: 0
+          measure: rate
+          period_type: month
+          exclude: "^المتوسط"
+          min_points: 100
+          default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+      - kind: line
+        tab: الأرقام القياسية للمناطق
+        title_ar: الرقم القياسي في المناطق الإدارية، معاد الأساس
+        unit_ar: "معاد الأساس إلى 100 في بداية الفترة"
+        why_ar: "أي منطقة ارتفعت أسعارها أكثر منذ تاريخ تختاره؟ اختر بداية الفترة فتبدأ كل المناطق من 100. أرقام الهيئة الرسمية تظهر عند التمرير على الخط."
+        explain: [rebased_index, cpi_ref_year]
+        rebase: true
+        rebase_from: "2025-08"
+        breaks:
+          - {period: "2025-08", text_ar: "تغيّرت منهجية الرقم القياسي لأسعار المستهلك في أغسطس 2025 (سلة وأوزان وتغطية جغرافية محدّثة)، فالمقارنة عبر هذا التاريخ تتأثر بالمنهجية لا بالأسعار وحدها.", url: "https://www.stats.gov.sa/documents/20117/2435267/CPI-Oct+2026-AR.pdf/c0380e68-eb62-a5d4-644a-7c639c39ad56", source_ar: "نشرة الرقم القياسي لأسعار المستهلك، أكتوبر 2026، قسم المنهجية والجودة"}
+        pick:
+          dataset: consumer-price-index_4-1
+          block: 0
+          measure: index
+          period_type: month
+          exclude: "^المتوسط"
+          label_re: "/ (.+)$"
+          min_points: 100
+          default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+      - kind: line
+        tab: الأرقام القياسية (المستويات)
+        title_ar: الرقم القياسي لكل قسم، المستويات الرسمية
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كم ارتفع مستوى الأسعار في كل قسم منذ سنة الأساس؟ هذه الأرقام الرسمية كما نشرتها الهيئة، دون أي إعادة أساس."
+        explain: [cpi_ref_year, cpi_weight]
+        pick:
+          dataset: consumer-price-index_5-1
+          block: 0
+          measure: index
+          period_type: month
+          min_points: 100
+          names: [الرقم القياسي العام, الأغذية والمشروبات, التبغ, الملابس والأحذية, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل, الصحة, النقل, المعلومات والاتصالات, الترفيه والرياضة والثقافة, خدمات التعليم, المطاعم وخدمات الإقامة, التأمين والخدمات المالية, "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى"]
+          weights: {dataset: consumer-price-index_1-1}
+          default: [الرقم القياسي العام, الأغذية والمشروبات, النقل]
   - kind: line
-    title_ar: الأسعار حسب أقسام الإنفاق
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "أي بنود الإنفاق ارتفعت أسعارها أكثر؟ الوزن بجانب كل قسم هو حصته من إنفاق الأسرة، فالقسم الأكبر وزناً يؤثر أكثر في الرقم العام."
+    title_ar: التغير الشهري للرقم القياسي العام
+    unit_ar: "% على أساس شهري"
+    why_ar: "هل ارتفعت الأسعار هذا الشهر عن الشهر الماضي؟ كل نقطة هي تغير الرقم القياسي العام عن الشهر السابق، منذ 2013."
+    explain: [cpi_def]
+    series:
+      - {label_ar: التغير الشهري, dataset: consumer-price-index_5-3, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
+    details:
+      - kind: line
+        tab: التغير الشهري حسب القسم
+        title_ar: التغير الشهري لكل قسم من أقسام الإنفاق
+        unit_ar: "% على أساس شهري"
+        why_ar: "أي الأقسام تحرّك هذا الشهر؟ اختر حتى ستة أقسام؛ الوزن بجانب كل قسم هو حصته من إنفاق الأسرة."
+        explain: [cpi_weight]
+        pick:
+          dataset: consumer-price-index_5-3
+          block: 0
+          measure: rate
+          period_type: month
+          min_points: 100
+          names: *divisions
+          weights: {dataset: consumer-price-index_1-1}
+          default: [الأغذية والمشروبات, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", النقل]
+  - kind: bars
+    title_ar: التغير السنوي لأسعار المستهلك حسب الأقسام
+    unit_ar: "% على أساس سنوي"
+    why_ar: "أي الأقسام ارتفعت أسعارها وأيها انخفضت عن الشهر نفسه من العام الماضي؟ الوزن بجانب كل قسم هو حصته من إنفاق الأسرة."
     explain: [cpi_weight]
-    pick:
-      dataset: consumer-price-index_5-1
+    items:
+      dataset: consumer-price-index_5-2
       block: 0
-      measure: index
+      measure: rate
       period_type: month
+      name: "^(الأغذية والمشروبات|التبغ|الملابس والأحذية|السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى|الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل|الصحة|النقل|المعلومات والاتصالات|الترفيه والرياضة والثقافة|خدمات التعليم|المطاعم وخدمات الإقامة|التأمين والخدمات المالية|العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى)$"
       min_points: 100
-      names: [الأغذية والمشروبات, التبغ, الملابس والأحذية, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل, الصحة, النقل, المعلومات والاتصالات, الترفيه والرياضة والثقافة, خدمات التعليم, المطاعم وخدمات الإقامة, التأمين والخدمات المالية, "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى"]
-      weights: {dataset: consumer-price-index_1-1}
-      default: [الأغذية والمشروبات, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", النقل]
-  - kind: bars_filter
-    title_ar: المناطق وأقسام الإنفاق، آخر شهر
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "كيف يقارن قسم معيّن بين المناطق هذا الشهر؟ اختر القسم لترى الرقم القياسي لكل منطقة."
-    explain: [cpi_ref_year]
-    base: 100
-    filter_bars:
-      dataset: consumer-price-index_3-1
-      block: 0
-      measure: index
-      period_type: month
-      filter_re: "^(.*?) \\|"
-      label_re: "/ (.+)$"
-      default: الرقم القياسي العام
-      filters: [الرقم القياسي العام, الأغذية والمشروبات, التبغ, الملابس والأحذية, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل, الصحة, النقل, المعلومات والاتصالات, الترفيه والرياضة والثقافة, خدمات التعليم, المطاعم وخدمات الإقامة, التأمين والخدمات المالية, "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى"]
-level3:
-  - kind: cpi_tree
-    dataset: consumer-price-index_2-1
-    title_ar: القسم ومجموعاته وبنوده
-    unit_ar: ""
-    why_ar: "ما الذي ارتفع وما الذي انخفض داخل القسم؟ لكل مجموعة وبند: وزنه ومستوى رقمه القياسي والتغير عن الشهر نفسه من العام السابق وعن الشهر السابق."
+    weights: {dataset: consumer-price-index_1-1}
+    details:
+      - kind: bars_period
+        tab: اختر شهراً
+        title_ar: التغير السنوي حسب الأقسام في الشهر الذي تختاره
+        unit_ar: "% على أساس سنوي"
+        why_ar: "كيف كانت الأقسام في شهر آخر؟ اختر الشهر لترى التغير السنوي لكل قسم، منذ 2014."
+        explain: [cpi_weight]
+        items:
+          dataset: consumer-price-index_5-2
+          block: 0
+          measure: rate
+          period_type: month
+          name: "^(الأغذية والمشروبات|التبغ|الملابس والأحذية|السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى|الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل|الصحة|النقل|المعلومات والاتصالات|الترفيه والرياضة والثقافة|خدمات التعليم|المطاعم وخدمات الإقامة|التأمين والخدمات المالية|العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى)$"
+          min_points: 100
+        weights: {dataset: consumer-price-index_1-1}
+      - kind: cpi_tree_filter
+        tab: القسم ومجموعاته وبنوده
+        dataset: consumer-price-index_2-1
+        title_ar: القسم ومجموعاته وبنوده
+        unit_ar: ""
+        why_ar: "ما الذي ارتفع وما الذي انخفض داخل القسم؟ اختر قسماً لترى مجموعاته وبنوده: وزن كل منها ومستوى رقمه القياسي والتغير عن الشهر نفسه من العام السابق وعن الشهر السابق."
+        explain: [cpi_weight]
+      - kind: bars_filter
+        tab: المنطقة والقسم
+        title_ar: التغير السنوي حسب المنطقة والقسم، آخر شهر
+        unit_ar: "% على أساس سنوي"
+        why_ar: "كيف يختلف قسم معيّن بين المناطق؟ اختر القسم لترى التغير السنوي في كل منطقة هذا الشهر."
+        filter_bars:
+          dataset: consumer-price-index_3-2
+          block: 0
+          measure: rate
+          period_type: month
+          filter_re: "^(.*?) \\|"
+          label_re: "\\| (.+)$"
+          default: الرقم القياسي العام
+          filters: [الرقم القياسي العام, الأغذية والمشروبات, التبغ, الملابس والأحذية, "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى", الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل, الصحة, النقل, المعلومات والاتصالات, الترفيه والرياضة والثقافة, خدمات التعليم, المطاعم وخدمات الإقامة, التأمين والخدمات المالية, "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى"]
+  - kind: bars
+    title_ar: التغير الشهري لأسعار المستهلك حسب الأقسام
+    unit_ar: "% على أساس شهري"
+    why_ar: "أي الأقسام ارتفعت أسعارها وأيها انخفضت هذا الشهر عن الشهر الماضي؟ الوزن بجانب كل قسم هو حصته من إنفاق الأسرة."
     explain: [cpi_weight]
+    items:
+      dataset: consumer-price-index_5-3
+      block: 0
+      measure: rate
+      period_type: month
+      name: "^(الأغذية والمشروبات|التبغ|الملابس والأحذية|السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى|الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل|الصحة|النقل|المعلومات والاتصالات|الترفيه والرياضة والثقافة|خدمات التعليم|المطاعم وخدمات الإقامة|التأمين والخدمات المالية|العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى)$"
+      min_points: 100
+    weights: {dataset: consumer-price-index_1-1}
+    details:
+      - kind: bars_period
+        tab: اختر شهراً
+        title_ar: التغير الشهري حسب الأقسام في الشهر الذي تختاره
+        unit_ar: "% على أساس شهري"
+        why_ar: "كيف كانت الأقسام في شهر آخر؟ اختر الشهر لترى التغير الشهري لكل قسم، منذ 2013."
+        explain: [cpi_weight]
+        items:
+          dataset: consumer-price-index_5-3
+          block: 0
+          measure: rate
+          period_type: month
+          name: "^(الأغذية والمشروبات|التبغ|الملابس والأحذية|السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى|الأثاث والأجهزة المنزلية والصيانة الدورية للمنزل|الصحة|النقل|المعلومات والاتصالات|الترفيه والرياضة والثقافة|خدمات التعليم|المطاعم وخدمات الإقامة|التأمين والخدمات المالية|العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى)$"
+          min_points: 100
+        weights: {dataset: consumer-price-index_1-1}
+  - kind: cpi_contrib
+    title_ar: مساهمة الأقسام في معدل التضخم السنوي
+    unit_ar: "نقطة مئوية"
+    why_ar: "أي الأقسام صنع التضخم؟ مساهمة كل قسم بالنقاط المئوية في التضخم السنوي، ومجموعها هو التضخم الكلي."
+    note_ar: "مشتقة من أوزان الهيئة وليست رقماً منشوراً بذاته، وتُحسب فقط للأشهر التي يقع شهرها المقابل من العام الماضي داخل المنهجية الحالية (من أغسطس 2025)."
+    explain: [cpi_contribution, cpi_weight]
+    link: "2025-08"
+    index: {dataset: consumer-price-index_5-1, measure: index, period_type: month}
+    annual: {dataset: consumer-price-index_5-2, measure: rate, period_type: month, name_exact: الرقم القياسي العام}
+    weights: {dataset: consumer-price-index_1-1}
+    divisions: *divisions
+    details:
+      - kind: cpi_contrib
+        tab: اختر شهراً
+        picker: true
+        title_ar: مساهمة الأقسام في التضخم السنوي في الشهر الذي تختاره
+        unit_ar: "نقطة مئوية"
+        why_ar: "كيف كانت المساهمات في شهر آخر؟ اختر الشهر (من أغسطس 2026، أول شهر يمكن مقارنته بشهر من المنهجية الحالية)."
+        note_ar: "مشتقة من أوزان الهيئة وليست رقماً منشوراً بذاته."
+        explain: [cpi_contribution]
+        link: "2025-08"
+        index: {dataset: consumer-price-index_5-1, measure: index, period_type: month}
+        annual: {dataset: consumer-price-index_5-2, measure: rate, period_type: month, name_exact: الرقم القياسي العام}
+        weights: {dataset: consumer-price-index_1-1}
+        divisions: *divisions

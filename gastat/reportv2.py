@@ -62,6 +62,9 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
+    for k in ("rebase", "rebase_from", "breaks", "picker"):
+        if c.get(k) is not None:
+            d[k] = c[k]
     d.update(extra or {})
     return d
 
@@ -296,6 +299,61 @@ def build_avg_headline(spec, rep):
     return s
 
 
+def _unit_key(u):
+    return re.sub(r"\s", "", str(u or "")).lower().replace("m²", "m2").replace("m³", "m3")
+
+
+def avg_picker(c, spec, rep):
+    """Average Prices: every item's price in riyals, month by month from `since`, grouped as GASTAT's sheet groups them (division, then group).
+    Each month's price comes from the newest edition that carries it. A change of unit between two months breaks the line: old and new units are never joined."""
+    a = spec["avg"]
+    d = _avg_frame(a)
+    d = d[(d["measure_type"] == "level") & (d["period"] >= c["since"])]
+    d = d.sort_values(["_ord", "release_date"]).drop_duplicates(["row_label_ar", "period"], keep="last")
+    periods = sorted(d["period"].unique(), key=lambda p: R.I.ordinal(p)[0])
+    pidx = {p: i for i, p in enumerate(periods)}
+    order = []
+    for m in a["division_map"]:
+        if m["division"] not in order:
+            order.append(m["division"])
+    divs = {}
+    for item, g in d.groupby("row_label_ar", sort=False):
+        div, grp = g["_div"].iloc[0], R.clean_label(g["row_group"].iloc[0])
+        prices, units, breaks = [None] * len(periods), [None] * len(periods), []
+        for per, v, u in zip(g["period"], g["value"], g["row_unit"]):
+            prices[pidx[per]] = R.sig(v); units[pidx[per]] = _unit_key(u)
+        last_u = None
+        for i, u in enumerate(units):
+            if u is None:
+                continue
+            if last_u is not None and u != last_u:
+                breaks.append(i)
+            last_u = u
+        unit_now = str(g.sort_values("_ord")["row_unit"].iloc[-1] or "").strip()
+        divs.setdefault(div, {}).setdefault(grp, []).append(dict(label=R.clean_label(item), unit=unit_now, prices=prices, breaks=breaks))
+    out = []
+    for dv in order:
+        if dv in divs:
+            out.append(dict(label=dv, groups=[dict(label=gl, items=its) for gl, its in divs[dv].items()]))
+    last = periods[-1]
+    n_items = int(d[d["period"] == last]["row_label_ar"].nunique())
+    ref = d[d["period"] == last].iloc[0]
+    src = dict(file=ref["source_file_url"], sheet=str(ref["sheet"]), release=str(ref["release_date"]))
+    name = f"{spec['id']}.picker.json"
+    labels = [it["label"] for dv in out for g in dv["groups"] for it in g["items"]]
+    default = []
+    for rx in c.get("default_re", []):
+        m = next((l for l in labels if re.search(rx, l)), None)
+        assert m, f"avg picker: default '{rx}' matches no item"
+        default.append(m)
+    R.webdata.jdump(R.WEB / "reports" / name, dict(periods=periods, divisions=out, unit="ريال", count=n_items, default=default))
+    rep["period"] = last
+    rep["release_date"] = src["release"]
+    rep["source"] = src
+    rep["card_face"] = dict(period=last, count=n_items)
+    return common(c, dict(kind="avg_picker", src=f"data/reports/{name}", period=last, scale=1, count=n_items, source=src))
+
+
 # ---------------------------------------------------------------- Trade: exports, imports and net by item and period
 MONTH_RX = re.compile(r"^\d{4}-\d{2}$")
 
@@ -385,6 +443,69 @@ def trade_cs(c, spec):
     return [common(c, dict(kind="trade_cs", src=f"data/reports/{name}", period=periods[-1], scale=1, source=_src(dx)))]
 
 
+# ---------------------------------------------------------------- round 3A: price cards
+def _months_back(p, n):
+    y, m = int(p[:4]), int(p[5:7]) - n
+    while m < 1:
+        y, m = y - 1, m + 12
+    return f"{y}-{m:02d}"
+
+
+def bars_period(c):
+    """The same bars for every period of a table, with a period picker (e.g. annual change of each spending division in any month)."""
+    it = c["items"]
+    wm = weight_map(c["weights"]) if c.get("weights") else {}
+    pairs = R.many(it, it.get("min_points", 1))
+    periods = sorted({p for _, g in pairs for p in g["period"]}, key=lambda p: R.I.ordinal(p)[0])
+    f = it.get("mul", 1) / it.get("div", 1)
+    items = []
+    for name, g in pairs:
+        g = g.sort_values(["_ord", "release_date"]).drop_duplicates("period", keep="last")
+        v = dict(zip(g["period"], g["value"]))
+        lab = label_of(name, it)
+        d = dict(label=lab, values=[R.sig(v[p] * f) if p in v else None for p in periods])
+        if _key(lab) in wm:
+            d["weight"] = round(wm[_key(lab)], 2)
+        items.append(d)
+    last = g.iloc[-1]
+    return common(c, dict(kind="bars_period", periods=periods, items=items, default=periods[-1], period=periods[-1], scale=1,
+                          source=dict(file=last["source_file_url"], sheet=str(R.load(it["dataset"])["sheet"].iloc[0]), release=str(last["release_date"]))))
+
+
+def cpi_contrib(c):
+    """Contribution of each spending division to annual inflation, in percentage points, for months whose year-ago month lies inside the current methodology.
+    Derived, not published: each division's weighted price rise since the year-ago month, taken relative to the link month (start of the current methodology),
+    as a share of the whole basket, scaled so that the parts add up to the published annual inflation."""
+    link = c["link"]
+    wm = weight_map(c["weights"])
+    def series(sel, name):
+        return dict(R.to_series(R.select(dict(sel, name="^" + re.escape(name) + "$")), name)["points"])
+    S = {n: series(c["index"], n) for n in c["divisions"]}
+    ann = series(c["annual"], c["annual"]["name_exact"])
+    W = {n: wm[_key(n)] for n in c["divisions"]}
+    periods = [p for p in sorted(ann) if p in S[c["divisions"][0]] and _months_back(p, 12) >= link and all(_months_back(p, 12) in S[n] and p in S[n] for n in c["divisions"])]
+    data, totals, parts = {}, {}, {}
+    for t in periods:
+        t0 = _months_back(t, 12)
+        den = sum(W[n] * S[n][t0] / S[n][link] for n in W)
+        f = {n: W[n] * (S[n][t] - S[n][t0]) / S[n][link] / den * 100 for n in W}
+        sf = sum(f.values())
+        assert abs(sf - ann[t]) < 0.25, f"cpi contributions: shares add to {sf:.3f} but published annual inflation is {ann[t]:.3f} in {t}"
+        k = ann[t] / sf
+        data[t] = sorted(([n, round(f[n] * k, 3)] for n in W), key=lambda x: -x[1])
+        totals[t] = round(ann[t], 3)
+    d = c["index"]
+    ref = R.to_series(R.select(dict(c["annual"], name="^" + re.escape(c["annual"]["name_exact"]) + "$")))
+    return common(c, dict(kind="waterfall", periods=periods, data=data, totals=totals, default=periods[-1], period=periods[-1], scale=1,
+                          source=R.source_of(ref, c["annual"]["dataset"])))
+
+
+def cpi_tree_filter(c):
+    tabs = cpi_tree(c)
+    return [common(c, dict(kind="table_filter", filters=[t["tab"] for t in tabs], default=tabs[0]["tab"],
+                           tables={t["tab"]: dict(columns=t["columns"], rows=t["rows"]) for t in tabs}, period=tabs[0]["period"], scale=1, source=tabs[0]["source"]))]
+
+
 # ---------------------------------------------------------------- assembly
 def make(c, spec):
     k = c["kind"]
@@ -396,6 +517,12 @@ def make(c, spec):
         return [bars_filter(c)]
     if k == "cpi_tree":
         return cpi_tree(c)
+    if k == "cpi_tree_filter":
+        return cpi_tree_filter(c)
+    if k == "bars_period":
+        return [bars_period(c)]
+    if k == "cpi_contrib":
+        return [cpi_contrib(c)]
     if k == "trade_matrix":
         return trade_matrix(c, spec)
     if k == "net_bars":
@@ -412,7 +539,40 @@ def make(c, spec):
     raise ValueError(f"unknown chart kind {k}")
 
 
+def build3(spec, rep, fresh):
+    """Round 3A (price cards): the charts follow GASTAT's PDF in order; each chart may carry `details` (what the Excel adds), shown under it on demand."""
+    if spec.get("headline"):
+        R.fill_headline(spec, rep)
+    else:
+        rep["headline"] = None
+    rep["schema"] = 3
+    charts = []
+    for c in spec["charts"]:
+        made = [avg_picker(c, spec, rep)] if c["kind"] == "avg_picker" else make(c, spec)
+        assert len(made) == 1, f"{spec['id']}: '{c['title_ar']}' builds {len(made)} charts"
+        ch = made[0]
+        if c.get("details"):
+            ch["details"] = [x for d in c["details"] for x in make(d, spec)]
+            assert all(x.get("tab") for x in ch["details"]), f"{spec['id']}: every detail needs a tab label"
+        charts.append(ch)
+    rep["charts"] = charts
+    rep["levels"] = 3 if any(c.get("details") for c in charts) else 2
+    if spec.get("differs"):
+        rep["differs"] = _differs(spec)
+    rep["freshness"] = fresh
+    return rep
+
+
+def _differs(spec):
+    dd = yaml.safe_load((R.SPECS / "_differs.yaml").read_text(encoding="utf-8"))[spec["differs"]]
+    return dict(title_ar=dd["title_ar"], items=[
+        dict(name_ar=it["name_ar"], self=it["id"] == spec["id"], text_ar=" ".join(GLOSS[g]["text_ar"] for g in it["gloss"]),
+             source_ar=GLOSS[it["gloss"][0]]["source_ar"], url=GLOSS[it["gloss"][0]]["url"]) for it in dd["items"]])
+
+
 def build(spec, rep, fresh):
+    if spec["schema"] == 3:
+        return build3(spec, rep, fresh)
     if spec["id"] == "avgprices":
         build_avg_headline(dict(spec, dataset=spec["avg"]["dataset"], items=spec["avg"]["items"]), rep)
     else:

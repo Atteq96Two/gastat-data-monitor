@@ -67,7 +67,18 @@ def select(sel):
         m &= df["_off"] == 12 if (df["period_type"] == "month").any() else df["_off"] == 4
     if sel.get("prev_base"):
         m &= df["_off"] == 1
-    return df[m]
+    return _parent_columns(df[m])
+
+
+def _parent_columns(d):
+    """A name can head two columns of one sheet (a spending division and the group of the same name below it). The first column is the higher level:
+    the one GASTAT's headline tables show. Picking the later one would silently plot the child."""
+    if d.empty:
+        return d
+    col = d["source_cell"].str.extract(r"C(\d+)$")[0].astype(float)
+    key = [d[k] for k in ("publication_id", "block", "_name", "period", "_off") if k in d]
+    low = col.groupby(key).transform("min")
+    return d[col.isna() | (col == low)]
 
 
 def to_series(d, label=None, merge=False):
@@ -161,6 +172,10 @@ def fill_headline(spec, rep):
     elif ch["mode"] == "derived_pct":      # percent change against the point `lag` periods back (1 = previous period, 4 = same quarter last year, 12 = same month last year)
         a, b = hs["points"][-1], hs["points"][-1 - ch["lag"]]
         change = dict(value=sig((a[1] / b[1] - 1) * 100), unit="%", kind="pct", ref=b[0])
+    elif ch["mode"] == "rate_series":      # the arrow is a change rate GASTAT publishes as a series (e.g. the monthly change of the general index)
+        cs = to_series(select(ch["series"]))
+        assert cs["points"][-1][0] == last_p, "published change is for another period"
+        change = dict(value=cs["points"][-1][1], unit="%", kind="pct", ref=cs["points"][-2][0])
     else:
         cs = to_series(select(ch["series"]))
         assert cs["points"][-1][0] == last_p, "published change is for another period"
@@ -194,7 +209,7 @@ def fill_headline(spec, rep):
 def build_report(spec, fresh):
     rid = spec["id"]
     rep = dict(id=rid, name_ar=spec["name_ar"], group=spec["group"], frequency=spec["frequency"], description_ar=spec["description_ar"], source_ar=SOURCE_AR)
-    if spec.get("schema") == 2:
+    if spec.get("schema") in (2, 3):
         from gastat import reportv2
         return reportv2.build(spec, rep, fresh)
     if rid == "avgprices":
@@ -329,8 +344,9 @@ def main():
         rep["new"] = (today - rel).days <= 7
         webdata.jdump(out_dir / f"{rep['id']}.json", rep)
         hl = rep["headline"]
+        face = rep.get("card_face")
         cards.append(dict(id=rep["id"], name_ar=rep["name_ar"], group=rep["group"], description_ar=rep["description_ar"], frequency=rep["frequency"],
-                          headline=hl, period=rep["period"], release_date=rep["release_date"], next_release=fresh["next_release"], new=rep["new"],
+                          headline=hl, face=face, period=rep["period"], release_date=rep["release_date"], next_release=fresh["next_release"], new=rep["new"],
                           stale=fresh["status"] == "overdue", levels=rep["levels"]))
     home = dict(generated_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), source_ar=SOURCE_AR,
                 groups=[dict(id=g, name_ar=n, cards=[c for c in cards if c["group"] == g]) for g, n in GROUPS if any(c["group"] == g for c in cards)])

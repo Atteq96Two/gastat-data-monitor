@@ -1,4 +1,4 @@
-schema: 2
+schema: 3
 differs: prices
 id: rei
 name_ar: الرقم القياسي لأسعار العقارات
@@ -6,57 +6,154 @@ group: prices
 frequency: quarterly
 description_ar: تغير أسعار العقارات السكنية والتجارية والزراعية
 headline:
-  label_ar: الرقم القياسي العام (2023=100)
-  unit_ar: "نقطة"
-  series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / المؤشر$", measure: index, period_type: quarter}
-  change: {mode: published, lag: 1, basis_ar: "عن الربع السابق", series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر الربعي$", measure: rate, period_type: quarter}}
-  also:
-    - {basis_ar: "عن الربع نفسه من العام السابق", lag: 4, press_release_change: 1.2, series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر السنوي$", measure: rate, period_type: quarter}}   # GASTAT press release, Q3 2026: +1.2% on the same quarter last year
-level1:
-  kind: line
-  title_ar: الرقم القياسي العام لأسعار العقارات
-  unit_ar: "الرقم القياسي (2023 = 100)"
-  why_ar: "هل ترتفع أسعار العقارات؟ الخط هو الرقم القياسي العام ربع السنوي منذ 2021، فصعوده يعني ارتفاع أسعار الصفقات المسجلة."
-  explain: [repi_def, repi_unit]
-  series:
-    - {label_ar: الرقم القياسي العام, dataset: real-estate-price-index_2, name: "^الأرقام القياسية / المؤشر$", measure: index, period_type: quarter}
-level2:
+  label_ar: التغير السنوي للرقم القياسي العام
+  unit_ar: "%"
+  series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر السنوي$", measure: rate, period_type: quarter}
+  change: {mode: rate_series, basis_ar: "التغير الربعي، عن الربع السابق", series: {dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر الربعي$", measure: rate, period_type: quarter}}
+  press_release_value: 1.2      # GASTAT bulletin, Q3 2026: +1.2% on the same quarter last year
+  press_release_change: -1.2    # GASTAT bulletin, Q3 2026: -1.2% on the previous quarter
+charts:
   - kind: line
-    title_ar: القطاعات وأنواع العقار
+    title_ar: الرقم القياسي العام وقطاعاته الثلاثة
     unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "أي قطاع أو نوع عقار ارتفع أكثر؟ اختر حتى ستة خطوط من القطاعات الثلاثة وأنواعها؛ الوزن هو حصة الصنف من قيمة الصفقات."
+    why_ar: "هل ترتفع أسعار العقارات؟ الرقم العام والقطاعات السكني والتجاري والزراعي، ربع سنوياً منذ 2021، بالأرقام الرسمية. الوزن بجانب كل قطاع هو حصته من قيمة الصفقات."
+    explain: [repi_def, repi_unit, repi_weight]
+    series:
+      - {label_ar: الرقم العام, dataset: real-estate-price-index_2, name: "^الأرقام القياسية / المؤشر$", measure: index, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: الرقم القياسي العام}}
+      - {label_ar: السكني, dataset: real-estate-price-index_2, name: "^السكني / جملة السكني / المؤشر$", measure: index, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: سكني}}
+      - {label_ar: التجاري, dataset: real-estate-price-index_2, name: "^التجاري / جملة التجاري / المؤشر$", measure: index, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: تجاري}}
+      - {label_ar: الزراعي, dataset: real-estate-price-index_2, name: "^الزراعي / جملة الزراعي / المؤشر$", measure: index, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: زراعي}}
+    details:
+      - kind: line
+        tab: المستويات حسب نوع العقار
+        title_ar: الرقم القياسي حسب نوع العقار
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "أي نوع عقار ارتفع أكثر؟ اختر حتى ستة أنواع من السكني (أرض، شقة، دور، فيلا) والتجاري (أرض، عمارة، معرض ومحل) والزراعي؛ الوزن هو حصة الصنف من قيمة الصفقات. الأرقام الرسمية."
+        explain: [repi_weight]
+        pick:
+          dataset: real-estate-price-index_2
+          block: 0
+          measure: index
+          period_type: quarter
+          exclude: "^(الأرقام القياسية|المتوسط السنوي)"
+          min_points: 15
+          label_map: &types
+            - ["^السكني / جملة", "السكني"]
+            - ["^التجاري / جملة", "التجاري"]
+            - ["^الزراعي / جملة", "الزراعي"]
+            - ["^السكني / شقة", "شقة"]
+            - ["^السكني / فيلا", "فيلا"]
+            - ["^السكني / دور", "دور"]
+            - ["^السكني / قطعة أرض", "أرض سكنية"]
+            - ["^التجاري / عمارة", "عمارة"]
+            - ["^التجاري / قطعة أرض", "أرض تجارية"]
+            - ["^التجاري / معرض", "معرض / محل"]
+            - ["^الزراعي / أراض", "أرض زراعية"]
+          weights: {dataset: real-estate-price-index_1, alias: {"السكني": "سكني", "التجاري": "تجاري", "الزراعي": "زراعي", "أرض سكنية": "قطعة أرض سكنية", "أرض تجارية": "قطعة أرض تجارية"}}
+          default: [السكني, التجاري, الزراعي]
+      - kind: line
+        tab: المناطق، معاد الأساس
+        title_ar: الرقم القياسي في المناطق الإدارية، معاد الأساس
+        unit_ar: "معاد الأساس إلى 100 في بداية الفترة"
+        why_ar: "أي منطقة ارتفعت أسعار عقاراتها أكثر منذ ربع تختاره؟ اختر بداية الفترة فتبدأ كل المناطق من 100. أرقام الهيئة الرسمية تظهر عند التمرير على الخط."
+        explain: [rebased_index, repi_unit]
+        rebase: true
+        rebase_from: "2024-Q3"
+        breaks:
+          - {period: "2024-Q3", text_ar: "اعتمدت الهيئة منهجية محدّثة للرقم القياسي لأسعار العقارات ونشرت البيانات وفقها ابتداءً من الربع الثالث 2024، فالمقارنة عبر هذا التاريخ تتأثر بالمنهجية لا بالأسعار وحدها.", url: "https://www.stats.gov.sa/documents/20117/2435267/REPI+Q3+2026+AR.pdf/fe37b219-67d0-ad22-2b72-19fe3adb82c0", source_ar: "نشرة الرقم القياسي لأسعار العقارات، الربع الثالث 2026، قسم المنهجية والجودة"}
+        pick:
+          dataset: real-estate-price-index_3
+          block: 0
+          measure: index
+          period_type: quarter
+          exclude: "^(الأرقام القياسية|المتوسط السنوي)"
+          label_re: "^(.+?) / المؤشر$"
+          min_points: 15
+          default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+      - kind: line
+        tab: المناطق، المستويات الرسمية
+        title_ar: الرقم القياسي في المناطق الإدارية، المستويات الرسمية
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كيف تقارن مستويات أرقام المناطق؟ الأرقام الرسمية كما نشرتها الهيئة، لكل منطقة سنة أساس واحدة، فالخطوط تقارن الارتفاع لا مستوى الأسعار."
+        explain: [repi_unit]
+        pick:
+          dataset: real-estate-price-index_3
+          block: 0
+          measure: index
+          period_type: quarter
+          exclude: "^(الأرقام القياسية|المتوسط السنوي)"
+          label_re: "^(.+?) / المؤشر$"
+          min_points: 15
+          default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+  - kind: line
+    title_ar: التغير السنوي حسب القطاع
+    unit_ar: "% على أساس سنوي"
+    why_ar: "أي القطاعات ارتفعت أسعارها وأيها انخفضت عن الربع نفسه من العام الماضي؟ الرقم العام والقطاعات الثلاثة، ربع سنوياً."
     explain: [repi_weight]
-    pick:
-      dataset: real-estate-price-index_2
-      block: 0
-      measure: index
-      period_type: quarter
-      exclude: "^(الأرقام القياسية|المتوسط السنوي)"
-      min_points: 15
-      label_map:
-        - ["^السكني / جملة", "السكني"]
-        - ["^التجاري / جملة", "التجاري"]
-        - ["^الزراعي / جملة", "الزراعي"]
-        - ["^السكني / شقة", "شقة"]
-        - ["^السكني / فيلا", "فيلا"]
-        - ["^السكني / دور", "دور"]
-        - ["^السكني / قطعة أرض", "أرض سكنية"]
-        - ["^التجاري / عمارة", "عمارة"]
-        - ["^التجاري / قطعة أرض", "أرض تجارية"]
-        - ["^التجاري / معرض", "معرض / محل"]
-        - ["^الزراعي / أراض", "أرض زراعية"]
-      weights: {dataset: real-estate-price-index_1, alias: {"السكني": "سكني", "التجاري": "تجاري", "الزراعي": "زراعي", "أرض سكنية": "قطعة أرض سكنية", "أرض تجارية": "قطعة أرض تجارية"}}
-      default: [السكني, التجاري, الزراعي]
+    series:
+      - {label_ar: الرقم العام, dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر السنوي$", measure: rate, period_type: quarter}
+      - {label_ar: السكني, dataset: real-estate-price-index_2, name: "^السكني / جملة السكني / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: سكني}}
+      - {label_ar: التجاري, dataset: real-estate-price-index_2, name: "^التجاري / جملة التجاري / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: تجاري}}
+      - {label_ar: الزراعي, dataset: real-estate-price-index_2, name: "^الزراعي / جملة الزراعي / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: زراعي}}
+    details:
+      - kind: line
+        tab: التغير الربعي حسب القطاع
+        title_ar: التغير الربعي حسب القطاع
+        unit_ar: "% على أساس ربعي"
+        why_ar: "هل ارتفعت أسعار القطاع هذا الربع عن الربع الماضي؟ التغير الربعي للرقم العام وللقطاعات."
+        series:
+          - {label_ar: الرقم العام, dataset: real-estate-price-index_2, name: "^الأرقام القياسية / التغيّر الربعي$", measure: rate, period_type: quarter}
+          - {label_ar: السكني, dataset: real-estate-price-index_2, name: "^السكني / جملة السكني / التغيّر الربعي$", measure: rate, period_type: quarter}
+          - {label_ar: التجاري, dataset: real-estate-price-index_2, name: "^التجاري / جملة التجاري / التغيّر الربعي$", measure: rate, period_type: quarter}
+          - {label_ar: الزراعي, dataset: real-estate-price-index_2, name: "^الزراعي / جملة الزراعي / التغيّر الربعي$", measure: rate, period_type: quarter}
   - kind: line
-    title_ar: الأسعار في المناطق الإدارية
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "كيف تختلف حركة الأسعار بين المناطق؟ لكل منطقة رقم قياسي بسنة أساس واحدة، فالخطوط تقارن الارتفاع لا المستوى."
-    pick:
+    title_ar: التغير السنوي للعقارات السكنية حسب النوع
+    unit_ar: "% على أساس سنوي"
+    why_ar: "أي أنواع العقار السكني ارتفعت أسعارها وأيها انخفضت؟ الأرض السكنية والشقق والأدوار والفلل عن الربع نفسه من العام الماضي."
+    explain: [repi_weight]
+    series:
+      - {label_ar: أرض سكنية, dataset: real-estate-price-index_2, name: "^السكني / قطعة أرض سكنية / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: قطعة أرض سكنية}}
+      - {label_ar: شقة, dataset: real-estate-price-index_2, name: "^السكني / شقة / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: شقة}}
+      - {label_ar: دور, dataset: real-estate-price-index_2, name: "^السكني / دور / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: دور}}
+      - {label_ar: فيلا, dataset: real-estate-price-index_2, name: "^السكني / فيلا / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: فيلا}}
+    details:
+      - kind: line
+        tab: التجاري والزراعي
+        title_ar: التغير السنوي للعقارات التجارية والزراعية حسب النوع
+        unit_ar: "% على أساس سنوي"
+        why_ar: "وماذا عن التجاري والزراعي؟ الأرض التجارية والعمائر والمعارض والمحلات والأراضي الزراعية، عن الربع نفسه من العام الماضي (في الإكسل فقط وليس في نشرة الهيئة)."
+        explain: [repi_weight]
+        series:
+          - {label_ar: أرض تجارية, dataset: real-estate-price-index_2, name: "^التجاري / قطعة أرض تجارية / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: قطعة أرض تجارية}}
+          - {label_ar: عمارة, dataset: real-estate-price-index_2, name: "^التجاري / عمارة / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: عمارة}}
+          - {label_ar: معرض / محل, dataset: real-estate-price-index_2, name: "^التجاري / معرض / محل / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: معرض / محل}}
+          - {label_ar: أرض زراعية, dataset: real-estate-price-index_2, name: "^الزراعي / أراض زراعية / التغيّر السنوي$", measure: rate, period_type: quarter, weight_of: {dataset: real-estate-price-index_1, label: أرض زراعية}}
+  - kind: bars
+    title_ar: التغير السنوي حسب المنطقة الإدارية، آخر ربع
+    unit_ar: "% على أساس سنوي"
+    why_ar: "أين ارتفعت الأسعار وأين انخفضت؟ التغير السنوي للرقم القياسي في كل منطقة إدارية عن الربع نفسه من العام الماضي."
+    explain: [repi_unit]
+    items:
       dataset: real-estate-price-index_3
       block: 0
-      measure: index
+      measure: rate
       period_type: quarter
+      name: "/ التغيّر السنوي$"
       exclude: "^(الأرقام القياسية|المتوسط السنوي)"
-      label_re: "^(.+?) / المؤشر$"
-      min_points: 15
-      default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+      label_re: "^(.+?) / التغيّر السنوي$"
+      min_points: 10
+    details:
+      - kind: bars_period
+        tab: اختر ربعاً
+        title_ar: التغير السنوي حسب المنطقة في الربع الذي تختاره
+        unit_ar: "% على أساس سنوي"
+        why_ar: "كيف كانت المناطق في ربع آخر؟ اختر الربع لترى التغير السنوي في كل منطقة."
+        items:
+          dataset: real-estate-price-index_3
+          block: 0
+          measure: rate
+          period_type: quarter
+          name: "/ التغيّر السنوي$"
+          exclude: "^(الأرقام القياسية|المتوسط السنوي)"
+          label_re: "^(.+?) / التغيّر السنوي$"
+          min_points: 10

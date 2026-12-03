@@ -60,13 +60,13 @@ async function init() {
 }
 
 function card(c, gid) {
-  const h = c.headline;
+  const h = c.headline || { label: plabel(c.face.period), value: c.face.count, unit: 'سلعة وخدمة' };
   const d = el('div', 'card g-' + gid);
   d.tabIndex = 0; d.setAttribute('role', 'button'); d.dataset.id = c.id;
-  d.setAttribute('aria-label', `${c.name_ar}: ${h.label} ${fmt(h.value, decimalsFor(h.unit))} ${cardUnit(h.unit)}`);
+  d.setAttribute('aria-label', `${c.name_ar}: ${h.label} ${fmt(h.value, c.headline ? decimalsFor(h.unit) : 0)} ${cardUnit(h.unit)}`);
   d.innerHTML = `<h3>${c.name_ar}</h3>
-    <div class="read"><span class="lab">${h.label}</span><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small>${cardUnit(h.unit)}</small></span></div>
-    ${deltaHTML(h)}
+    <div class="read"><span class="lab">${h.label}</span><span class="val">${ltr(fmt(h.value, c.headline ? decimalsFor(h.unit) : 0))}<small>${cardUnit(h.unit)}</small></span></div>
+    ${c.headline ? deltaHTML(h) : ''}
     ${c.new ? '<span class="badge">جديد</span>' : ''}
     ${c.stale ? '<span class="stale"><i></i>قد تكون البيانات متأخرة</span>' : ''}
     <button class="info" aria-label="معلومات عن التقرير"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg></button>`;
@@ -117,6 +117,7 @@ const route = () => { const id = location.hash.slice(1); if (id && HOME.groups.s
 addEventListener('hashchange', () => { if (!location.hash) closeReport(); else route(); });
 
 function render(rep, body) {
+  if (rep.schema === 3) return render3(rep, body);
   if (rep.schema === 2) return render2(rep, body);
   const h = rep.headline;
   body.innerHTML = '';
@@ -160,6 +161,28 @@ function render2(rep, body) {
   }
   if (rep.differs) body.append(differs(rep.differs));
 }
+/* ------------------------------------------------------------ schema 3 (price cards): charts in the order of GASTAT's bulletin; "تفاصيل" under a chart opens what the Excel adds */
+function render3(rep, body) {
+  const h = rep.headline;
+  body.innerHTML = '';
+  const head = el('div', 'rep-head');
+  head.innerHTML = h
+    ? `<h2 id="sheet-title">${rep.name_ar}</h2><div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h, true)}</div>`
+    : `<h2 id="sheet-title">${rep.name_ar}</h2><div class="hl"><span class="val">${ltr(rep.card_face.count)}<small class="lab"> سلعة وخدمة</small></span><span class="lab">${plabel(rep.card_face.period)}</span></div>`;
+  body.append(head);
+  for (const c of rep.charts) body.append(chart2(c));
+  if (rep.differs) body.append(differs(rep.differs));
+  if (/[?&]details=1/.test(location.search)) body.querySelectorAll('.dmore > button').forEach(b => b.click());   // review aid: open every details panel
+}
+function detailsControl(list) {
+  const wrap = el('div', 'dmore'), btn = el('button', null, 'تفاصيل'), box = el('div', 'l3'); box.hidden = true;
+  btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
+  btn.addEventListener('click', () => {
+    const open = box.hidden; box.hidden = !open; btn.textContent = open ? 'إخفاء التفاصيل' : 'تفاصيل'; btn.setAttribute('aria-expanded', String(open));
+    if (open && !box.childElementCount) tabs(box, list); else if (open) box.querySelectorAll('.plot').forEach(p => p._redraw && p._redraw());
+  });
+  wrap.append(btn, box); return wrap;
+}
 function tabs(box, charts) {
   const bar = el('div', 'tabs'); bar.setAttribute('role', 'tablist');
   const panel = el('div', 'panel'); panel.setAttribute('role', 'tabpanel');
@@ -171,12 +194,13 @@ function tabs(box, charts) {
     panel.querySelectorAll('.plot').forEach(p => p._redraw && p._redraw());
   };
   charts.forEach((c, i) => { const b = el('button', 'tab', c.tab || c.title); b.setAttribute('role', 'tab'); b.addEventListener('click', () => show(i)); bar.append(b); });
-  box.append(bar, panel); show(0);
+  if (charts.length > 1) box.append(bar);
+  box.append(panel); show(0);
 }
 function chart2(c) {
   const d = el('div', 'chart');
   d.append(el('h4', null, c.title));
-  const meta = ['table', 'updown', 'bars', 'bars_filter', 'trade_matrix', 'trade_cs'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
+  const meta = ['table', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'trade_matrix', 'trade_cs'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
   d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${meta}${plabel(c.period)}`));
   if (c.kind === 'line') c.selectable ? pickLine(d, c) : fixedLine(d, c);
   else if (c.kind === 'bars') bars(d, c);
@@ -185,6 +209,10 @@ function chart2(c) {
   else if (c.kind === 'updown') updown(d, c);
   else if (c.kind === 'trade_matrix') tradeMatrix(d, c);
   else if (c.kind === 'trade_cs') tradeCs(d, c);
+  else if (c.kind === 'bars_period') barsPeriod(d, c);
+  else if (c.kind === 'waterfall') waterfall(d, c);
+  else if (c.kind === 'table_filter') tableFilter(d, c);
+  else if (c.kind === 'avg_picker') avgPicker(d, c);
   d.append(el('p', 'why', c.why));
   if (c.note) d.append(el('p', 'note', c.note));
   if (c.computed) d.append(el('p', 'note', 'الأرقام هنا محسوبة من نسب الهيئة المنشورة، وليست رقماً منشوراً بذاته.'));
@@ -195,6 +223,7 @@ function chart2(c) {
     d.append(e);
   }
   d.append(srcLine(c.source));
+  if (c.details && c.details.length) d.append(detailsControl(c.details));
   return d;
 }
 const colorOf = i => `var(${SERIES_VARS[i]})`;
@@ -206,20 +235,37 @@ function fixedLine(d, c) {
 }
 function pickLine(d, c) {
   const slots = Array(6).fill(null), chosen = [];
+  let startSel = null, warn = null;
+  if (c.rebase) {
+    const all = [...new Set(c.series.flatMap(s => s.points.map(p => p[0])))].sort();
+    startSel = el('select', 'pick'); startSel.setAttribute('aria-label', 'بداية الفترة');
+    all.slice(0, -1).reverse().forEach(p => { const o = el('option', null, plabel(p)); o.value = p; if (p === c.rebase_from) o.selected = true; startSel.append(o); });
+    const row = el('div', 'selrow'); row.append(el('label', 'lbl', 'بداية الفترة (تساوي 100): '), startSel);
+    d.append(row, el('p', 'rebnote', 'معاد الأساس إلى 100 في بداية الفترة، ليس رقم الهيئة'));
+    warn = el('div', 'warn'); warn.setAttribute('role', 'status'); warn.hidden = true; d.append(warn);
+  }
   const take = l => { let i = slots.indexOf(null); if (i < 0) { const old = chosen.shift(); i = slots.indexOf(old); slots[i] = null; } slots[i] = l; chosen.push(l); };
   c.default.slice(0, 6).forEach(take);
   const chips = el('div', 'chips'); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', 'اختر حتى ستة خطوط');
   const host = el('div', 'plot');
   const draw = () => {
     chips.querySelectorAll('button').forEach(b => { const l = b.dataset.l, i = slots.indexOf(l); b.setAttribute('aria-pressed', String(i >= 0)); b.querySelector('i').style.background = i >= 0 ? colorOf(i) : 'transparent'; });
-    const sel = chosen.map(l => c.series.find(s => s.label === l)).filter(Boolean);
-    line(host, sel, sel.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true }); host._redraw = draw;
+    let sel = chosen.map(l => c.series.find(s => s.label === l)).filter(Boolean);
+    if (startSel) {
+      const start = startSel.value, last = c.series[0].points[c.series[0].points.length - 1][0];
+      sel = sel.map(s => { const b = s.points.find(p => p[0] === start); return b && b[1] ? { ...s, points: s.points.filter(p => p[0] >= start && p[1] != null).map(p => [p[0], p[1] / b[1] * 100, p[1]]) } : null; }).filter(Boolean);
+      const hit = (c.breaks || []).filter(b => start < b.period && b.period <= last);
+      warn.hidden = !hit.length; warn.innerHTML = hit.map(b => `⚠ ${b.text_ar} <a href="${b.url}" target="_blank" rel="noopener">${b.source_ar}</a>`).join('<br>');
+    }
+    if (!sel.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
+    line(host, sel, sel.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: startSel ? '' : null }); host._redraw = draw;
   };
   for (const s of c.series) {
     const b = el('button', 'chip', `<i></i><span>${s.label}</span>${s.weight != null ? `<small>الوزن ${ltr(fmt(s.weight, 1) + '%')}</small>` : ''}`); b.type = 'button'; b.dataset.l = s.label;
     b.addEventListener('click', () => { const i = chosen.indexOf(s.label); if (i >= 0) { if (chosen.length === 1) return; chosen.splice(i, 1); slots[slots.indexOf(s.label)] = null; } else take(s.label); draw(); });
     chips.append(b);
   }
+  if (startSel) startSel.addEventListener('change', draw);
   d.append(chips, host); host._redraw = draw; draw();
   if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
 }
@@ -315,6 +361,80 @@ function tradeCs(d, c) {
   }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الجدول.</p>'; });
 }
 
+function barsPeriod(d, c) {
+  const sel = periodSelect(c.periods, c.default), box = el('div');
+  const draw = () => {
+    const i = c.periods.indexOf(sel.value);
+    const bs = c.items.filter(it => it.values[i] != null).map(it => ({ label: it.label, value: it.values[i], weight: it.weight })).sort((a, b) => b.value - a.value);
+    box.innerHTML = ''; if (bs.length) bars(box, { bars: bs }); else box.append(el('p', 'empty', 'لا توجد بيانات لهذه الفترة.'));
+  };
+  sel.addEventListener('change', draw); d.append(sel, box); draw();
+}
+function waterfall(d, c) {
+  const box = el('div'); let sel = null;
+  if (c.picker) { sel = periodSelect(c.periods, c.default); d.append(sel); }
+  d.append(box);
+  const draw = () => {
+    const p = sel ? sel.value : c.default, rows = c.data[p], total = c.totals[p];
+    let cum = 0; const segs = rows.map(([l, v]) => { const a = cum; cum += v; return { l, v, a, b: cum }; });
+    const lo = Math.min(0, ...segs.map(s => Math.min(s.a, s.b))), hi = Math.max(total, ...segs.map(s => Math.max(s.a, s.b))), rg = (hi - lo) || 1, pos = x => (x - lo) / rg * 100;
+    let h = '<div class="wf">';
+    for (const s of segs) h += `<div class="wfr"><span class="l">${s.l}</span><span class="t"><span class="f" style="left:${pos(Math.min(s.a, s.b))}%;width:${Math.max(Math.abs(s.b - s.a) / rg * 100, .5)}%"></span></span><span class="v">${ltr(fmt(s.v, 2))}</span></div>`;
+    h += `<div class="wfr tot"><span class="l">التضخم السنوي (المجموع)</span><span class="t"><span class="f" style="left:${pos(0)}%;width:${Math.max(total / rg * 100, .5)}%"></span></span><span class="v">${ltr(fmt(total, 2))}</span></div></div>`;
+    box.innerHTML = h;
+  };
+  if (sel) sel.addEventListener('change', draw);
+  draw();
+}
+function tableFilter(d, c) {
+  const sel = el('select', 'pick'); sel.setAttribute('aria-label', 'القسم'); const box = el('div');
+  for (const f of c.filters) { const o = el('option', null, f); o.value = f; if (f === c.default) o.selected = true; sel.append(o); }
+  const draw = () => { box.innerHTML = ''; table(box, c.tables[sel.value]); };
+  sel.addEventListener('change', draw); d.append(sel, box); draw();
+}
+function avgPicker(d, c) {
+  const box = el('div'); box.append(el('p', 'note', 'جارٍ التحميل…')); d.append(box);
+  getJson(c.src).then(data => {
+    box.innerHTML = '';
+    const P = data.periods, all = [];
+    data.divisions.forEach(dv => dv.groups.forEach(g => g.items.forEach(it => all.push({ ...it, div: dv.label, grp: g.label, key: dv.label + '|' + g.label + '|' + it.label }))));
+    const slots = Array(6).fill(null), chosen = [];
+    const take = k => { let i = slots.indexOf(null); if (i < 0) { const old = chosen.shift(); i = slots.indexOf(old); slots[i] = null; } slots[i] = k; chosen.push(k); };
+    for (const lab of data.default || []) { const it = all.find(x => x.label === lab); if (it) take(it.key); }
+    if (!chosen.length) take(all[0].key);
+    let cur = data.divisions[0].label, q = '';
+    const divs = el('div', 'chips'); divs.setAttribute('role', 'group'); divs.setAttribute('aria-label', 'المجموعة');
+    const search = el('input', 'pick'); search.type = 'search'; search.placeholder = 'ابحث عن منتج…'; search.setAttribute('aria-label', 'ابحث عن منتج');
+    const list = el('div', 'plist'), sel = el('div', 'chips'), host = el('div', 'plot'), unitnote = el('p', 'note');
+    const redraw = () => {
+      divs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(!q && b.dataset.d === cur)));
+      list.innerHTML = '';
+      const vis = all.filter(it => q ? it.label.includes(q) : it.div === cur);
+      if (!vis.length) list.append(el('p', 'empty', 'لا نتائج.'));
+      let lastG = null;
+      for (const it of vis) {
+        if (it.grp !== lastG) { lastG = it.grp; list.append(el('h5', null, it.grp + (q ? ' · ' + it.div : ''))); }
+        const last = [...it.prices].reverse().find(v => v != null);
+        const b = el('button', 'pitem', `<span class="n">${it.label}</span><small>${it.unit}</small><span class="p">${ltr(fmt(last, 2))}</span>`); b.type = 'button';
+        b.setAttribute('aria-pressed', String(chosen.includes(it.key)));
+        b.addEventListener('click', () => { const i = chosen.indexOf(it.key); if (i >= 0) { if (chosen.length === 1) return; chosen.splice(i, 1); slots[slots.indexOf(it.key)] = null; } else take(it.key); redraw(); });
+        list.append(b);
+      }
+      const its = chosen.map(k => all.find(x => x.key === k));
+      sel.innerHTML = '';
+      its.forEach(it => { const i = slots.indexOf(it.key); const b = el('button', 'chip', `<i style="background:${colorOf(i)}"></i><span>${it.label}</span><small>${it.unit}</small><span aria-hidden="true">×</span>`); b.type = 'button'; b.setAttribute('aria-pressed', 'true'); b.setAttribute('aria-label', 'أزل ' + it.label);
+        b.addEventListener('click', () => { if (chosen.length === 1) return; chosen.splice(chosen.indexOf(it.key), 1); slots[i] = null; redraw(); }); sel.append(b); });
+      const series = its.map(it => ({ label: it.label + ' (' + it.unit + ')', points: P.map((p, i) => [p, it.prices[i], null, it.breaks.includes(i)]) }));
+      unitnote.innerHTML = its.some(it => it.breaks.length) ? '⚠ تغيّرت وحدة أحد المنتجات في الفترة، فانقطع خطه عند التغيير ولم نصل الوحدتين القديمة والجديدة.' : '';
+      line(host, series, its.map(it => colorOf(slots.indexOf(it.key))), { unit: 'ريال', force: true, tipUnit: ' ريال' }); host._redraw = redraw;
+    };
+    for (const dv of data.divisions) { const b = el('button', 'chip', `<span>${dv.label}</span>`); b.type = 'button'; b.dataset.d = dv.label; b.addEventListener('click', () => { cur = dv.label; q = ''; search.value = ''; redraw(); }); divs.append(b); }
+    search.addEventListener('input', () => { q = search.value.trim(); redraw(); });
+    box.append(divs, search, list, el('p', 'rebnote', 'اختر حتى ستة منتجات؛ تظهر هنا أسعارها بالريال بوحدة كل منها.'), sel, host, unitnote);
+    host._redraw = redraw; redraw();
+  }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الأسعار.</p>'; });
+}
+
 function differs(x) {
   const s = el('section', 'differs'); s.append(el('h3', null, x.title_ar));
   const g = el('div', 'dgrid');
@@ -390,7 +510,7 @@ function line(host, series, colors, o) {
     const ends = [];
     series.forEach((sr, k) => {
       const col = colors[k % colors.length]; let dpath = '', pen = false;
-      for (const [p, v] of sr.points) { if (v == null) { pen = false; continue; } dpath += (pen ? 'L' : 'M') + X(idx.get(p)).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true; }
+      for (const pt_ of sr.points) { const p = pt_[0], v = pt_[1]; if (v == null) { pen = false; continue; } if (pt_[3]) pen = false; dpath += (pen ? 'L' : 'M') + X(idx.get(p)).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true; }
       s += `<path d="${dpath}" fill="none" style="stroke:${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
       const lp = [...sr.points].reverse().find(p => p[1] != null);
       if (lp) {
@@ -417,7 +537,7 @@ function line(host, series, colors, o) {
       let rows = '', dd = '';
       series.forEach((sr, k) => { const f = sr.points.find(p => p[0] === periods[i]); if (!f || f[1] == null) return; const col = colors[k % colors.length];
         dd += `<circle cx="${X(i)}" cy="${Y(f[1])}" r="4" style="fill:${col};stroke:var(--surface)" stroke-width="2"/>`;
-        rows += `<div class="r"><span><i style="background:${col}"></i>${series.length > 1 ? sr.label : ''}</span><span class="n">${ltr(fmt(f[1], 2) + shortUnit(o.unit))}</span></div>`; });
+        rows += `<div class="r"><span><i style="background:${col}"></i>${series.length > 1 ? sr.label : ''}</span><span class="n">${f[2] != null ? ltr(fmt(f[1], 1)) + ' <small>(الرسمي ' + ltr(fmt(f[2], 2)) + ')</small>' : ltr(fmt(f[1], 2) + shortUnit(o.tipUnit != null ? o.tipUnit : o.unit))}${f[3] ? ' <small>⚠ تغيّرت الوحدة</small>' : ''}</span></div>`; });
       dots.innerHTML = dd; pt.innerHTML = `<div class="p">${plabel(periods[i])}</div>${rows}`; pt.hidden = false;
       const sx = X(i) * (r.width / W), tw = pt.offsetWidth; pt.style.left = Math.max(0, Math.min(r.width - tw, sx + 12 + tw > r.width ? sx - tw - 12 : sx + 12)) + 'px'; pt.style.top = '0px';
     };

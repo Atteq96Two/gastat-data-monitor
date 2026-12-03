@@ -1,4 +1,4 @@
-schema: 2
+schema: 3
 differs: prices
 id: ppi
 name_ar: الرقم القياسي لأسعار المنتجين
@@ -9,57 +9,154 @@ headline:
   label_ar: التغير السنوي لأسعار المنتجين
   unit_ar: "%"
   series: {dataset: producer-price-index-for_2-3, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
-  change: {mode: pp}
-  press_release_value: 6.6      # GASTAT press release, September 2026 (oil-inclusive 21.52 is the oil activities line; see level 2)
-level1:
-  kind: line
-  title_ar: الرقم القياسي العام لأسعار المنتجين
-  unit_ar: "الرقم القياسي (2023 = 100)"
-  why_ar: "هل ارتفعت أسعار المنتجين منذ 2023؟ الخط هو الرقم القياسي العام نفسه، فصعوده يعني ارتفاع أسعار البيع عند باب المصنع."
-  explain: [ppi_def, ppi_base, ppi_exfactory, ppi_early]
-  series:
-    - {label_ar: الرقم القياسي العام, dataset: producer-price-index-for_2-2, name: "^الرقم القياسي العام$", measure: index, period_type: month}
-level2:
+  change: {mode: rate_series, basis_ar: "التغير الشهري، عن الشهر السابق", series: {dataset: producer-price-index-for_2-4, name: "^الرقم القياسي العام$", measure: rate, period_type: month}}
+  press_release_value: 6.6      # GASTAT bulletin, September 2026: annual change +6.6%
+  press_release_change: 1.7     # GASTAT bulletin, September 2026: monthly change +1.7%
+charts:
   - kind: line
-    title_ar: الأنشطة النفطية وغير النفطية
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "هل يتحرك النفط وحده؟ نفصل الرقم العام إلى الأنشطة النفطية وغير النفطية؛ الوزن بجانب كل منهما هو مساهمته في الرقم العام."
+    title_ar: التغير السنوي للرقم القياسي العام لأسعار المنتجين
+    unit_ar: "% على أساس سنوي"
+    why_ar: "هل ترتفع أسعار المنتجين أسرع أم أبطأ مما كانت؟ الخط هو تغير الرقم القياسي العام عن الشهر نفسه من العام السابق، منذ 2024 (أول فترة تسمح بها أرقام الهيئة)."
+    explain: [ppi_def, ppi_base, ppi_exfactory, ppi_early]
+    series:
+      - {label_ar: التغير السنوي, dataset: producer-price-index-for_2-3, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
+    details:
+      - kind: line
+        tab: النفطية وغير النفطية
+        title_ar: "التغير السنوي: الأنشطة النفطية وغير النفطية"
+        unit_ar: "% على أساس سنوي"
+        why_ar: "هل يتحرك النفط وحده؟ نفصل الرقم العام إلى الأنشطة النفطية وغير النفطية؛ الوزن بجانب كل منهما هو مساهمته في الرقم العام. هذا الجدول في الإكسل فقط وليس في نشرة الهيئة."
+        explain: [ppi_weight]
+        pick:
+          dataset: producer-price-index-for_3-3
+          block: 0
+          measure: rate
+          period_type: month
+          min_points: 20
+          label_map: [["^الرقم القياسي حسب", "الرقم العام"]]
+          weights: {dataset: producer-price-index-for_3-1, alias: {"الرقم العام": "الرقم القياسي حسب الأنشطة النفطية وغير النفطية"}}
+          default: [الأنشطة النفطية, الأنشطة غير النفطية, الرقم العام]
+      - kind: line
+        tab: الأرقام القياسية، النفطية وغير النفطية
+        title_ar: "الرقم القياسي: الأنشطة النفطية وغير النفطية"
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كم ارتفع مستوى أسعار كل مجموعة منذ سنة الأساس؟ الأرقام الرسمية كما نشرتها الهيئة."
+        explain: [ppi_weight, ppi_base]
+        pick:
+          dataset: producer-price-index-for_3-2
+          block: 0
+          measure: index
+          period_type: month
+          min_points: 20
+          label_map: [["^الرقم القياسي حسب", "الرقم العام"]]
+          weights: {dataset: producer-price-index-for_3-1, alias: {"الرقم العام": "الرقم القياسي حسب الأنشطة النفطية وغير النفطية"}}
+          default: [الأنشطة النفطية, الأنشطة غير النفطية, الرقم العام]
+      - kind: line
+        tab: الأرقام القياسية، الأنشطة الصناعية
+        title_ar: الرقم القياسي لكل نشاط اقتصادي
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "أي الأنشطة ارتفعت أسعارها؟ اختر حتى ستة أنشطة؛ الوزن بجانب كل نشاط هو مساهمته في الإنتاج الوطني في سنة الأساس."
+        explain: [ppi_weight, ppi_base]
+        pick:
+          dataset: producer-price-index-for_2-2
+          block: 0
+          measure: index
+          period_type: month
+          min_points: 20
+          weights: {dataset: producer-price-index-for_2-1}
+  - kind: line
+    title_ar: التغير الشهري للرقم القياسي العام لأسعار المنتجين
+    unit_ar: "% على أساس شهري"
+    why_ar: "هل ارتفعت أسعار المنتجين هذا الشهر عن الشهر الماضي؟ كل نقطة هي تغير الرقم القياسي العام عن الشهر السابق، منذ فبراير 2023."
+    explain: [ppi_def]
+    series:
+      - {label_ar: التغير الشهري, dataset: producer-price-index-for_2-4, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
+    details:
+      - kind: line
+        tab: أسعار الجملة، المستويات
+        title_ar: الرقم القياسي لأسعار الجملة
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كيف تغيرت أسعار الجملة؟ يُنشر هذا الرقم مستقلاً عن أسعار المنتجين ومن أبوابه الرئيسة؛ الوزن النسبي بجانب كل باب."
+        pick: &wpi
+          dataset: wholesale-price-index_3-1
+          block: 0
+          measure: index
+          period_type: month
+          min_points: 100
+          names: [الرقم القياسي العام, الرقم القياسي للطاقة, الركازات والمعادن, المجموع دون الطاقة, المنتجات الغذائية والمشروبات والتبغ والمنسوجات, المنتجات المعدنية والآلات والمعدات, "سلع اخرى قابلة للنقل،فيما عدا المنتجات المعدنية والآلات", منتجات الزراعة وصيد الأسماك]
+          weights: {dataset: wholesale-price-index_sheet}
+          default: [الرقم القياسي العام, الركازات والمعادن]
+      - kind: line
+        tab: أسعار الجملة، التغير السنوي
+        title_ar: "أسعار الجملة: التغير السنوي"
+        unit_ar: "% على أساس سنوي"
+        why_ar: "هل ترتفع أسعار الجملة أسرع من أسعار المنتجين؟ التغير عن الشهر نفسه من العام السابق لكل باب."
+        pick:
+          dataset: wholesale-price-index_3-3
+          block: 0
+          measure: rate
+          period_type: month
+          min_points: 100
+          names: [الرقم القياسي العام, الرقم القياسي للطاقة, الركازات والمعادن, المجموع دون الطاقة, المنتجات الغذائية والمشروبات والتبغ والمنسوجات, المنتجات المعدنية والآلات والمعدات, "سلع اخرى قابلة للنقل،فيما عدا المنتجات المعدنية والآلات", منتجات الزراعة وصيد الأسماك]
+          weights: {dataset: wholesale-price-index_sheet}
+          default: [الرقم القياسي العام, الركازات والمعادن]
+  - kind: line
+    title_ar: التغير السنوي لأسعار المنتجين حسب الأبواب الرئيسة
+    unit_ar: "% على أساس سنوي"
+    why_ar: "أي الأبواب يدفع أسعار المنتجين؟ تغير كل باب من الأبواب الثلاثة عن الشهر نفسه من العام الماضي؛ الوزن بجانب الباب هو حصته في الرقم العام."
     explain: [ppi_weight]
-    pick:
-      dataset: producer-price-index-for_3-2
+    series:
+      - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-3, name: "^ج / الصناعة التحويلية$", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
+      - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-3, name: "^د / إمدادات الكهرباء", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
+      - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-3, name: "^هـ / إمدادات المياه", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
+  - kind: line
+    title_ar: التغير الشهري لأسعار المنتجين حسب الأبواب الرئيسة
+    unit_ar: "% على أساس شهري"
+    why_ar: "أي الأبواب تحرّك هذا الشهر؟ تغير كل باب عن الشهر السابق؛ الوزن بجانب الباب هو حصته في الرقم العام."
+    explain: [ppi_weight]
+    series:
+      - {label_ar: الصناعة التحويلية, dataset: producer-price-index-for_2-4, name: "^ج / الصناعة التحويلية$", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: الصناعة التحويلية}}
+      - {label_ar: إمدادات الكهرباء والغاز والبخار وتكييف الهواء, dataset: producer-price-index-for_2-4, name: "^د / إمدادات الكهرباء", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات الكهرباء والغاز والبخار وتكييف الهواء}}
+      - {label_ar: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات, dataset: producer-price-index-for_2-4, name: "^هـ / إمدادات المياه", measure: rate, period_type: month, weight_of: {dataset: producer-price-index-for_1-1, label: إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات}}
+  - kind: bars
+    title_ar: التغير السنوي لأنشطة الصناعة التحويلية، آخر شهر
+    unit_ar: "% على أساس سنوي"
+    why_ar: "أي الصناعات ارتفعت أسعارها وأيها انخفضت عن الشهر نفسه من العام الماضي؟ الأنشطة الفرعية للصناعة التحويلية كما في نشرة الهيئة."
+    explain: [ppi_weight]
+    items:
+      dataset: producer-price-index-for_2-3
       block: 0
-      measure: index
+      measure: rate
       period_type: month
+      name: "^(?!الرقم القياسي العام|ج / |د / |هـ / )"
+      label_re: "^(.+)$"
       min_points: 20
-      names: [الأنشطة النفطية, الأنشطة غير النفطية, الرقم القياسي حسب الأنشطة النفطية وغير النفطية]
-      label_map: [["^الرقم القياسي حسب", "الرقم العام"]]
-      weights: {dataset: producer-price-index-for_3-1, alias: {"الرقم العام": "الرقم القياسي حسب الأنشطة النفطية وغير النفطية"}}
-      default: [الأنشطة النفطية, الأنشطة غير النفطية, الرقم العام]
-level3:
+    weights: {dataset: producer-price-index-for_2-1}
+    details:
+      - kind: bars_period
+        tab: اختر شهراً
+        title_ar: التغير السنوي لأنشطة الصناعة التحويلية في الشهر الذي تختاره
+        unit_ar: "% على أساس سنوي"
+        why_ar: "كيف كانت الصناعات في شهر آخر؟ اختر الشهر لترى ما ارتفع وما انخفض، منذ 2024."
+        items:
+          dataset: producer-price-index-for_2-3
+          block: 0
+          measure: rate
+          period_type: month
+          name: "^(?!الرقم القياسي العام|ج / |د / |هـ / )"
+          min_points: 20
+        weights: {dataset: producer-price-index-for_2-1}
   - kind: line
-    tab: الأنشطة الصناعية
-    title_ar: الأنشطة الاقتصادية، الرقم القياسي من 2023
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "أي الأنشطة ارتفعت أسعارها؟ اختر حتى ستة أنشطة؛ الوزن بجانب كل نشاط هو مساهمته في الإنتاج الوطني في سنة الأساس."
+    title_ar: التغير السنوي لأنشطة الصناعة التحويلية عبر الزمن
+    unit_ar: "% على أساس سنوي"
+    why_ar: "هل تتسارع أسعار صناعة بعينها أم تتباطأ؟ اختر حتى ستة أنشطة فرعية، منذ أول فترة تتيحها أرقام الهيئة (2024)."
     explain: [ppi_weight]
     pick:
-      dataset: producer-price-index-for_2-2
+      dataset: producer-price-index-for_2-3
       block: 0
-      measure: index
+      measure: rate
       period_type: month
+      exclude: "^(الرقم القياسي العام|ج / |د / |هـ / )"
       min_points: 20
       weights: {dataset: producer-price-index-for_2-1}
-  - kind: line
-    tab: أسعار الجملة
-    title_ar: الرقم القياسي لأسعار الجملة
-    unit_ar: "الرقم القياسي (2023 = 100)"
-    why_ar: "كيف تغيرت أسعار الجملة؟ تُنشر مستقلة عن أسعار المنتجين ومن بابها الرئيسة؛ الوزن النسبي بجانب كل باب."
-    pick:
-      dataset: wholesale-price-index_3-1
-      block: 0
-      measure: index
-      period_type: month
-      min_points: 100
-      names: [الرقم القياسي العام, الرقم القياسي للطاقة, الركازات والمعادن, المجموع دون الطاقة, المنتجات الغذائية والمشروبات والتبغ والمنسوجات, المنتجات المعدنية والآلات والمعدات, "سلع اخرى قابلة للنقل،فيما عدا المنتجات المعدنية والآلات", منتجات الزراعة وصيد الأسماك]
-      weights: {dataset: wholesale-price-index_sheet}
-      default: [الرقم القياسي العام, الركازات والمعادن]
+      default: [صنع المنتجات النفطية المكررة, صُنع المواد الكيميائية والمنتجات الكيميائية, صُنع المنتجات الغذائية]

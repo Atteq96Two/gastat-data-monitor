@@ -1,0 +1,33 @@
+fingerprint: 1a2ccb37aaf5
+status: reviewed
+first_seen:
+  publication_id: 10763609
+  sheet: '1'
+  release_date: '2026-01-15'
+label_roles:
+- level
+- label_ar
+- unit
+- unit
+- label_en
+- level
+header_level_types:
+- ar
+- en
+- ar
+- en
+- year
+value_columns: 5
+measure_types:
+- level
+- rate
+units:
+- percent
+scales:
+- 1
+period_sources:
+- header
+title_sample: متوسطات الأسعار والتغيرات الشهرية و السنوية في المملكة Average Prices
+  and Monthly & Annual Changes in the Kingdom Averag
+validation_on_first_run: pass
+notes: []
