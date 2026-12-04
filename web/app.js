@@ -222,8 +222,15 @@ function chart2(c) {
   else if (c.kind === 'bars_pair') barsPair(d, c);
   const xr = el('div', 'xrow'); xr.append(xButton('تنزيل Excel', ex => ex.downloadChart(c, xctx()))); d.append(xr);
   d.append(el('p', 'why', c.why));
-  if (c.note) d.append(el('p', 'note', c.note));
-  if (c.computed) d.append(el('p', 'note', typeof c.computed === 'string' ? c.computed : 'الأرقام هنا محسوبة من نسب الهيئة المنشورة، وليست رقماً منشوراً بذاته.'));
+  const compText = c.computed ? (typeof c.computed === 'string' ? c.computed : 'الأرقام هنا محسوبة من نسب الهيئة المنشورة، وليست رقماً منشوراً بذاته.') : '';
+  if (c.fold_notes) {            // the question stays; the notes, the method line and the marker's source go into one collapsible
+    const fn = el('details', 'explain notes'), ev = (c.events || []).map(e => `<span>▲ ${plabel(e.period)}: ${e.label_ar} (<a href="${e.url}" target="_blank" rel="noopener">${e.source_ar}</a>)</span>`).join('');
+    fn.innerHTML = `<summary>ملاحظات</summary>${c.note ? `<p class="note">${c.note}</p>` : ''}${compText ? `<p class="note">${compText}</p>` : ''}${ev ? `<p class="events">${ev}</p>` : ''}`;
+    d.append(fn);
+  } else {
+    if (c.note) d.append(el('p', 'note', c.note));
+    if (compText) d.append(el('p', 'note', compText));
+  }
   for (const x of c.explain || []) {
     const e = el('details', 'explain');
     const qs = x.quotes || (x.quote ? [x.quote] : []);
@@ -239,14 +246,21 @@ const RANGE_LABELS = ['سنة', 'سنتان', '5 سنوات', 'الكل'];
 const RANGE_N = { M: [12, 24, 60, 0], Q: [4, 8, 20, 0] };
 const kindOf = series => { const p = series.find(x => x.points.length); const f = p && p.points[0][0]; return /-Q\d$/.test(f) ? 'Q' : /^\d{4}-\d{2}$/.test(f) ? 'M' : null; };
 const isChange = u => /شهري|ربعي/.test(u || '');          // month-on-month and quarter-on-quarter change charts open on 2 years, every other chart on 5
-function rangeBar(series, unit, onchange, def) {
+function rangeBar(series, unit, onchange, def, custom) {
   const k = kindOf(series), st = { n: 0 };
   if (!k) return { bar: null, st };
+  const total = new Set(series.flatMap(x => x.points.map(p => p[0]))).size;
+  let opts = custom ? custom.map(r => [r.label, r.n]) : RANGE_LABELS.map((t, i) => [t, RANGE_N[k][i]]);
+  let first = custom ? 0 : (def != null ? def : isChange(unit) ? 1 : 2);
+  opts = opts.map((o, i) => ({ t: o[0], n: o[1], i }));
+  const all = opts[opts.length - 1];
+  const shown = opts.filter(o => !o.n || o.n < total);         // a button whose window is the whole history is the same as "الكل": hide it
+  if (!shown.some(o => o.i === first)) first = all.i;
+  const cur = opts[first]; st.n = cur.n;
   const bar = el('div', 'range'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'الفترة المعروضة');
-  const first = def != null ? def : isChange(unit) ? 1 : 2; st.n = RANGE_N[k][first];
-  RANGE_LABELS.forEach((t, i) => {
-    const b = el('button', null, t); b.type = 'button'; b.setAttribute('aria-pressed', String(i === first));
-    b.addEventListener('click', () => { st.n = RANGE_N[k][i]; [...bar.children].forEach((x, j) => x.setAttribute('aria-pressed', String(j === i))); onchange(); });
+  shown.forEach(o => {
+    const b = el('button', null, o.t); b.type = 'button'; b.setAttribute('aria-pressed', String(o.i === first));
+    b.addEventListener('click', () => { st.n = o.n; [...bar.children].forEach(x => x.setAttribute('aria-pressed', String(x === b))); onchange(); });
     bar.append(b);
   });
   return { bar, st };
@@ -283,7 +297,7 @@ const seriesColors = c => c.series.map((_, i) => c.neutral && c.emphasis === i ?
 function fixedLine(d, c) {
   const cols = seriesColors(c);
   const host = el('div', 'plot');
-  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.events, force: true, emph: c.emphasis }); host._redraw = draw; };
+  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, emph: c.emphasis, straight: c.straight, extremes: c.straight && c.series.length === 1 }); host._redraw = draw; };
   const rb = rangeBar(c.series, c.unit, draw, c.default_range);
   if (rb.bar) d.append(rb.bar);
   if (c.series.length > 1) d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.emphasis));
@@ -320,7 +334,7 @@ function pickLine(d, c) {
       chg.innerHTML = ''; chg.append(el('h5', null, 'ما الذي ارتفع وما الذي انخفض خلال الفترة (%)')); bars(chg, { bars: all });
     }
     if (!view.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
-    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي' }); host._redraw = draw;
+    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي', straight: c.straight }); host._redraw = draw;
   };
   for (const s of c.series) {
     const b = el('button', 'chip', `<i></i><span>${s.label}</span>${s.weight != null ? `<small>الوزن ${ltr(fmt(s.weight, 1) + '%')}</small>` : ''}`); b.type = 'button'; b.dataset.l = s.label;
@@ -622,12 +636,17 @@ function line(host, series, colors, o) {
     const ends = [];
     series.forEach((sr, k) => {
       const col = colors[k % colors.length]; let dpath = '', seg = [];
-      const flush = () => { if (seg.length) dpath += monoPath(seg); seg = []; };
+      const flush = () => { if (seg.length) dpath += o.straight ? 'M' + seg.map(q => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L') : monoPath(seg); seg = []; };
       for (const pt_ of sr.points) { const p = pt_[0], v = pt_[1]; if (v == null) { flush(); continue; } if (pt_[3]) flush(); seg.push([X(idx.get(p)), Y(v)]); }
       flush();
       const strong = o.emph == null || o.emph === k;
       s += `<path d="${dpath}" fill="none" style="stroke:${col}" stroke-width="${o.emph != null ? (strong ? 3.2 : 1.6) : 2}" stroke-opacity="${strong ? 1 : .55}" stroke-linejoin="round" stroke-linecap="round"/>`;
       const lp = [...sr.points].reverse().find(p => p[1] != null);
+      if (o.straight && n <= 60) for (const q of sr.points) if (q[1] != null && q !== lp) s += `<circle cx="${X(idx.get(q[0]))}" cy="${Y(q[1])}" r="${n > 30 ? 2.2 : 3}" style="fill:${col};stroke:var(--surface)" stroke-width="1.5"/>`;
+      if (o.extremes && k === 0) {          // value labels on the lowest and highest point of the window (the latest point has its own label)
+        const vv = sr.points.filter(q => q[1] != null), hi = vv.reduce((a, b) => b[1] > a[1] ? b : a), lo = vv.reduce((a, b) => b[1] < a[1] ? b : a);
+        for (const [q, up] of [[hi, true], [lo, false]]) if (q !== lp && !(hi === lo)) s += `<text x="${X(idx.get(q[0]))}" y="${Y(q[1]) + (up ? -9 : 17)}" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-weight:600">${fmt(q[1], decimalsFor(o.unit))}</text>`;
+      }
       if (lp) {
         s += `<circle cx="${X(idx.get(lp[0]))}" cy="${Y(lp[1])}" r="4.5" style="fill:${col};stroke:var(--surface)" stroke-width="2"/>`;
         if (series.length <= 4 && !compact) ends.push({ x: X(idx.get(lp[0])) + 9, y: Y(lp[1]), t: fmt(lp[1], decimalsFor(o.unit)) });
@@ -720,27 +739,35 @@ function barsGroup(host, series, cols, o) {
   };
   hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move); hit.addEventListener('pointerleave', () => { pt.hidden = true; });
 }
-function panels(d, c) {            // two panels on one time axis: the index (line) above, its year-on-year change (bars) below. Never a dual-axis chart.
+function panels(d, c) {            // two panels on one time axis: the index (line, straight segments) above, its year-on-year change (bars) below. Never a dual-axis chart.
   const top = el('div', 'plot'), bot = el('div', 'plot'), cap = el('div', 'meta', 'التغير السنوي (% على أساس سنوي)');
+  const firstYoy = c.series2[0].points.filter(p => p[1] != null).map(p => p[0]).sort()[0];       // the shared axis starts at the first month that has both values: no empty year
+  const s1 = c.series.map(x => ({ ...x, points: x.points.filter(p => !firstYoy || p[0] >= firstYoy) })), s2 = c.series2.map(x => ({ ...x, points: x.points.filter(p => p[1] != null && (!firstYoy || p[0] >= firstYoy)) }));
   const draw = () => {
-    const v1 = lastN(c.series, rb.st.n), per = new Set(v1[0].points.map(p => p[0])), v2 = lastN(c.series2, rb.st.n)[0].points.filter(p => per.has(p[0]));
-    line(top, v1, [colorOf(0)], { unit: c.unit, events: c.events, force: true, hideX: true }); top._redraw = draw;
-    colBars(bot, v2, [...per].sort()); bot._redraw = draw;
+    const v1 = lastN(s1, rb.st.n), per = new Set(v1[0].points.map(p => p[0])), v2 = lastN(s2, rb.st.n)[0].points.filter(p => per.has(p[0]));
+    line(top, v1, [colorOf(0)], { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, hideX: true, straight: c.straight, extremes: c.straight }); top._redraw = draw;
+    colBars(bot, v2, [...per].sort(), c.straight); bot._redraw = draw;
   };
-  const rb = rangeBar(c.series, c.unit, draw);
+  const rb = rangeBar(s1, c.unit, draw, null, c.ranges);
   if (rb.bar) d.append(rb.bar);
   d.append(top, cap, bot); draw();
   if (window.ResizeObserver) new ResizeObserver(() => { if (top.clientWidth) draw(); }).observe(top);
-  if (c.events) d.append(el('p', 'events', c.events.map(e => `<span>▲ ${plabel(e.period)}: ${e.label_ar} (<a href="${e.url}" target="_blank" rel="noopener">${e.source_ar}</a>)</span>`).join('')));
+  if (c.events && !c.fold_notes) d.append(el('p', 'events', c.events.map(e => `<span>▲ ${plabel(e.period)}: ${e.label_ar} (<a href="${e.url}" target="_blank" rel="noopener">${e.source_ar}</a>)</span>`).join('')));
 }
-function colBars(host, pts, periods) {       // same left/right margins as line() with one series, so both panels share the time axis
-  const W = Math.max(240, host.clientWidth || 600), H = W < 520 ? 130 : 150, L = 44, R = 52, T = 8, B = 24, n = periods.length;
-  const vals = pts.map(p => p[1]), ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 3), y0 = ticks[0], y1 = ticks[ticks.length - 1];
+function colBars(host, pts, periods, neutral) {       // same left/right margins as line() with one series, so both panels share the time axis
+  const W = Math.max(240, host.clientWidth || 600), H = W < 520 ? 140 : 160, L = 44, R = 52, T = 16, B = 24, n = periods.length;
+  const vals = pts.map(p => p[1]), ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), neutral ? 5 : 3), y0 = ticks[0], y1 = ticks[ticks.length - 1];
   const X = i => L + (n === 1 ? (W - L - R) / 2 : i / (n - 1) * (W - L - R)), Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B), bw = Math.max(2, Math.min(22, (W - L - R) / Math.max(1, n - 1) * .62));
   const dec = (y1 - y0) / (ticks.length - 1) % 1 ? 1 : 0, idx = new Map(periods.map((p, i) => [p, i]));
+  const slot = (W - L - R) / Math.max(1, n - 1), labelAll = neutral && slot >= 30 && n <= 16;     // a value on every bar when they fit (the 13-month view), otherwise on the latest, lowest and highest only
+  const last = pts[pts.length - 1], hi = pts.reduce((a, b) => b[1] > a[1] ? b : a, pts[0]), lo = pts.reduce((a, b) => b[1] < a[1] ? b : a, pts[0]);
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="التغير السنوي" style="direction:ltr;display:block">`;
   for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, dec)}</text>`;
-  for (const [p, v] of pts) { const i = idx.get(p), y = Math.min(Y(v), Y(0)); s += `<rect x="${X(i) - bw / 2}" y="${y}" width="${bw}" height="${Math.max(1, Math.abs(Y(v) - Y(0)))}" rx="2" style="fill:${colorOf(1)}"><title>${plabel(p)}: ${fmt(v, 1)}%</title></rect>`; }
+  for (const q of pts) {
+    const [p, v] = q, i = idx.get(p), y = Math.min(Y(v), Y(0)), isLast = q === last, fill = neutral ? (isLast ? 'var(--ink)' : 'var(--ink-3)') : colorOf(1);
+    s += `<rect x="${X(i) - bw / 2}" y="${y}" width="${bw}" height="${Math.max(1, Math.abs(Y(v) - Y(0)))}" rx="2" style="fill:${fill}"><title>${plabel(p)}: ${fmt(v, 1)}%</title></rect>`;
+    if (neutral && (labelAll || isLast || q === hi || q === lo)) s += `<text x="${X(i)}" y="${v >= 0 ? y - 4 : y + Math.max(1, Math.abs(Y(v) - Y(0))) + 12}" text-anchor="middle" style="fill:var(--ink);font-size:10.5px;font-weight:${isLast ? 700 : 500}">${fmt(v, 1)}</text>`;
+  }
   const want = Math.min(n, W < 520 ? 4 : 6), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
   for (const i of xs) s += `<text x="${X(i)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
   host.innerHTML = s + '</svg>';

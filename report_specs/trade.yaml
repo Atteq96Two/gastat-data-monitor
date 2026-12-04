@@ -12,6 +12,7 @@ headline:
   press_release_change: 14.2    # GASTAT press release, September 2026: exports +14.2% y/y (build asserts it); imports -4.3% and surplus +74.5% also match the plotted values; ratio of non-oil exports to imports 38.3% matches sheet 8
 level1:
   kind: line
+  straight: true
   title_ar: الصادرات والواردات والميزان التجاري
   unit_ar: "مليار ريال"
   why_ar: "هل تبيع المملكة للعالم أكثر مما تشتري؟ الخطوط شهرية؛ الميزان التجاري هو الصادرات ناقص الواردات."
@@ -22,6 +23,7 @@ level1:
     - {label_ar: الميزان التجاري, dataset: international-trade-in-goods_1-1, block: 0, name: "^الميزان التجاري السلعي$", measure: level, period_type: month, div: 1000}
 level2:
   - kind: line
+    straight: true
     title_ar: "الصادرات الوطنية: النفطية وغير النفطية، وإعادة التصدير"
     unit_ar: "مليار ريال"
     why_ar: "ماذا تبيع المملكة للخارج؟ إجمالي الصادرات مقسوم إلى نفطية وغير نفطية (وطنية) وإعادة تصدير، شهرياً."
@@ -39,6 +41,7 @@ level2:
     dataset: international-trade-in-goods_4
     top: 10
   - kind: line
+    straight: true
     title_ar: نسبة الصادرات غير البترولية إلى الواردات
     unit_ar: "%"
     why_ar: "هل تغطي الصادرات غير النفطية فاتورة الواردات؟ النسبة بين الصادرات غير البترولية (شاملة إعادة التصدير) والواردات، شهرياً."
@@ -55,6 +58,7 @@ level3:
   - {kind: trade_matrix, key: hightech, tab: المنتجات عالية التقنية, title_ar: "الصادرات والواردات حسب المنتجات عالية التقنية", unit_ar: "مليون ريال", why_ar: "كم نستورد ونصدّر من المنتجات عالية التقنية؟ حسب تصنيف المنتجات عالية التقنية.", dataset: international-trade-in-goods_7-5}
   - {kind: trade_matrix, key: food, tab: الأغذية ومكوناتها, title_ar: "الصادرات والواردات حسب فئات الأغذية", unit_ar: "مليون ريال", why_ar: "ما الأغذية التي نستوردها ونصدّرها؟ حسب فئات الأغذية ومكوناتها.", dataset: international-trade-in-goods_7-8, exclude: "^نسبة"}
   - kind: line
+    straight: true
     tab: الكميات (ألف طن)
     compare_levels: true
     breaks: []
@@ -67,6 +71,7 @@ level3:
       - {label_ar: الصادرات, dataset: international-trade-in-goods_10, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month}
       - {label_ar: الواردات, dataset: international-trade-in-goods_10, block: 0, name: "^الواردات السلعية$", measure: level, period_type: month}
   - kind: line
+    straight: true
     tab: كميات الصادرات (مؤشر)
     compare_levels: true
     breaks: []
@@ -82,6 +87,7 @@ level3:
       min_points: 20
       default: [الرقم القياسي لمتوسط الكمية حسب الأقسام الرئيسية, الرقم القياسي لكميات الصادرات غير المعدنية, المنتجات المعدنية]
   - kind: line
+    straight: true
     tab: أسعار الصادرات (مؤشر)
     compare_levels: true
     breaks: []
