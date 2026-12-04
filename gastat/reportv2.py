@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -106,7 +106,8 @@ def line_chart(c):
     for x, s in zip(c["series"], series):
         if x.get("weight_of"):
             s["weight"] = round(weight_map(x["weight_of"]).get(_key(x["weight_of"]["label"])), 2)
-    return common(c, dict(kind="line", series=series, period=series[0]["points"][-1][0], scale=1, source=R.source_of(series[0], c["series"][0]["dataset"])))
+    extra = dict(selectable=True, default=c.get("default") or [series[0]["label"]]) if c.get("selectable") else {}
+    return common(c, dict(kind="line", series=series, period=series[0]["points"][-1][0], scale=1, source=R.source_of(series[0], c["series"][0]["dataset"]), **extra))
 
 
 def bars_chart(c):
@@ -616,8 +617,12 @@ def contrib_bars(c):
 def bars_pair(c):
     """Two bars per category (year on year and quarter on quarter), sorted by the first measure, as in the bulletin's activity and spending figures."""
     A, B, rows, ser_a, ser_b = c["a"], c["b"], [], {}, {}
+    tot = {k: dict(R.ser(dict(X, name=c["share_of"]))["points"]) for k, X in (("a", A), ("b", B))} if c.get("share_of") else None   # shares: each value over the table's total row
     for pat, lab in c["names"]:
         sa, sb = R.ser(dict(A, name=pat), lab), R.ser(dict(B, name=pat), lab)
+        if tot:
+            sa = dict(sa, points=[[p, R.sig(v / tot["a"][p] * 100)] for p, v in sa["points"] if p in tot["a"]])
+            sb = dict(sb, points=[[p, R.sig(v / tot["b"][p] * 100)] for p, v in sb["points"] if p in tot["b"]])
         ser_a[lab], ser_b[lab] = sa["points"], sb["points"]
         pa, pb = sa["points"][-1], sb["points"][-1]
         assert pa[0] == pb[0], f"{c['title_ar']}: {lab} ends in different periods"
@@ -704,6 +709,8 @@ def ipi_chart(c, spec):
         o, n = idx["الأنشطة النفطية"], idx["الأنشطة غير النفطية"]
         ser = [dict(label="الأنشطة النفطية", points=_pts(o), weight=round(w["الأنشطة النفطية"], 2)), dict(label="الأنشطة غير النفطية", points=_pts(n), weight=round(w["الأنشطة غير النفطية"], 2))]
         d = dict(base, series=ser, kind="gbars" if what == "oil_bars" else "line", neutral=False)
+        if what == "oil_lines" and c.get("compare_levels"):
+            d.update(selectable=True, default=[ser[0]["label"]])
         if what == "oil_bars":
             d["default_n"] = c.get("default_n", 13)
         else:
@@ -722,7 +729,7 @@ def ipi_chart(c, spec):
 # ---------------------------------------------------------------- Excel export support: English file-name slugs, and the full history behind snapshot charts
 REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
                "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
-               "tourism": "tourism-accommodation", "bci": "business-confidence", "cci": "consumer-confidence"}
+               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "bci": "business-confidence", "cci": "consumer-confidence"}
 SLUG_WORDS = [("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
               ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
               ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),
@@ -769,6 +776,25 @@ def _hist(pairs_by_label, f=1.0):
 
 
 
+def share_bars(c):
+    """Shares of a total (the PDF's donut charts): the named rows over the table's total row, and the rest of the total as the last bar. Computed from GASTAT's own figures."""
+    X = c["data"]
+    tot = dict(R.ser(dict(X, name=c["share_of"]))["points"])
+    rows = {lab: dict(R.ser(dict(X, name=pat), lab)["points"]) for pat, lab in c["names"]}
+    periods = sorted(p for p in tot if all(p in r for r in rows.values()))
+    last = periods[-1]
+    def shares(p):
+        v = {lab: r[p] / tot[p] * 100 for lab, r in rows.items()}
+        v[c["rest_label"]] = 100 - sum(v.values())
+        return v
+    sl = shares(last)
+    bars = [dict(label=k, value=R.sig(v)) for k, v in sl.items()]
+    hist = dict(periods=periods, rows=[dict(label=k, values=[R.sig(shares(p)[k]) for p in periods]) for k in sl])
+    src = R.ser(dict(X, name=c["share_of"]))
+    return common(c, dict(kind="bars", bars=bars, history=hist, period=last, scale=1, computed=True, source=R.source_of(src, X["dataset"])))
+
+
+
 def make(c, spec):
     k = c["kind"]
     if k == "line":
@@ -793,6 +819,8 @@ def make(c, spec):
         return [contrib_bars(c)]
     if k == "bars_pair":
         return [bars_pair(c)]
+    if k == "share_bars":
+        return [share_bars(c)]
     if k == "ipi":
         return [ipi_chart(c, spec)]
     if k == "trade_matrix":

@@ -1,0 +1,29 @@
+fingerprint: d33b5683b2f4
+status: reviewed
+unit: SAR
+first_seen:
+  publication_id: 12974710
+  sheet: Export-الصادرات
+  release_date: '2026-03-30'
+label_roles:
+- code
+- label_ar
+- label_en
+- code
+header_level_types:
+- year
+- quarter
+value_columns: 12
+measure_types:
+- level
+units:
+- SAR
+scales:
+- 1000000.0
+period_sources:
+- header
+title_sample: الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade
+  in Services Exports by Type of Service ( مليون mi
+validation_on_first_run: review
+notes:
+- "Reviewed 2026-12-04 against the Q2 2026 workbook: columns A code, B Arabic service name, C to P the quarters (year row above the quarter row, newest first), Q English name, R code; values in million SAR; some cells hold numbers as text."

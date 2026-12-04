@@ -1,0 +1,854 @@
+{
+ "publication_id": "21688140",
+ "datasets": 3,
+ "insight_count": 17,
+ "headline_ids": [
+  "21688140-001",
+  "21688140-002",
+  "21688140-003",
+  "21688140-004",
+  "21688140-007",
+  "21688140-010"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: -61,316 مليون ريال في الربع الثاني 2026، مقابل -40,124 (+52.82%) في الربع الأول 2026، ومقابل -68,702 (-10.75%) في الربع الثاني 2025.",
+   "text_en": "Total: -61,316 million SAR in Q2 2026, versus -40,124 (+52.82%) in Q1 2026, and versus -68,702 (-10.75%) in Q2 2025.",
+   "numbers": {
+    "value": -61316.1880509351,
+    "period": "2026-Q2",
+    "prev_value": -40124.1763647136,
+    "prev_period": "2026-Q1",
+    "prev_diff": -21192.0116862215,
+    "prev_pct": 52.816066537,
+    "yoy_value": -68702.0575967177,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 7385.8695457826,
+    "yoy_pct": -10.7505798285,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": -61316.1880509351,
+     "cell": "Trade Balance - الميزان التجاري!R54C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": -40124.1763647136,
+     "cell": "Trade Balance - الميزان التجاري!R54C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": -68702.0575967177,
+     "cell": "Trade Balance - الميزان التجاري!R54C7"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الإجمالي",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "21688140-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: 59,531 مليون ريال في الربع الثاني 2026، مقابل 71,303 (-16.51%) في الربع الأول 2026، ومقابل 59,990 (-0.76%) في الربع الثاني 2025.",
+   "text_en": "Total: 59,531 million SAR in Q2 2026, versus 71,303 (-16.51%) in Q1 2026, and versus 59,990 (-0.76%) in Q2 2025.",
+   "numbers": {
+    "value": 59531.0940695923,
+    "period": "2026-Q2",
+    "prev_value": 71303.4556647925,
+    "prev_period": "2026-Q1",
+    "prev_diff": -11772.3615952002,
+    "prev_pct": -16.5102258866,
+    "yoy_value": 59989.7327916082,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": -458.6387220159,
+    "yoy_pct": -0.7645286963,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 59531.0940695923,
+     "cell": "Export-الصادرات!R55C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 71303.4556647925,
+     "cell": "Export-الصادرات!R55C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 59989.7327916082,
+     "cell": "Export-الصادرات!R55C7"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الإجمالي",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "21688140-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: 120,847 مليون ريال في الربع الثاني 2026، مقابل 111,428 (+8.45%) في الربع الأول 2026، ومقابل 128,692 (-6.1%) في الربع الثاني 2025.",
+   "text_en": "Total: 120,847 million SAR in Q2 2026, versus 111,428 (+8.45%) in Q1 2026, and versus 128,692 (-6.1%) in Q2 2025.",
+   "numbers": {
+    "value": 120847.2821205274,
+    "period": "2026-Q2",
+    "prev_value": 111427.6320295061,
+    "prev_period": "2026-Q1",
+    "prev_diff": 9419.6500910214,
+    "prev_pct": 8.4536034011,
+    "yoy_value": 128691.790388326,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": -7844.5082677985,
+    "yoy_pct": -6.0955778485,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 120847.2821205274,
+     "cell": "Import-الواردات!R55C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 111427.6320295061,
+     "cell": "Import-الواردات!R55C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 128691.790388326,
+     "cell": "Import-الواردات!R55C7"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الإجمالي",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "21688140-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الشخصية الأخرى: 6.62 مليون ريال في الربع الثاني 2026، مقابل -15.02 (-144.06%) في الربع الأول 2026، ومقابل -78.64 (-108.41%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Other personal: 6.62 million SAR in Q2 2026, versus -15.02 (-144.06%) in Q1 2026, and versus -78.64 (-108.41%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 6.6166730875,
+    "period": "2026-Q2",
+    "prev_value": -15.0173246654,
+    "prev_period": "2026-Q1",
+    "prev_diff": 21.6339977529,
+    "prev_pct": -144.0602652934,
+    "yoy_value": -78.6356463361,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 85.2523194236,
+    "yoy_pct": -108.4143431075,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 6.6166730875,
+     "cell": "Trade Balance - الميزان التجاري!R44C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": -15.0173246654,
+     "cell": "Trade Balance - الميزان التجاري!R44C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": -78.6356463361,
+     "cell": "Trade Balance - الميزان التجاري!R44C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الشخصية الأخرى",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "21688140-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "شحن البضائع: -403.26 مليون ريال في الربع الثاني 2026، مقابل -961.05 (-58.04%) في الربع الأول 2026، ومقابل -1,147 (-64.84%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Freight: -403.26 million SAR in Q2 2026, versus -961.05 (-58.04%) in Q1 2026, and versus -1,147 (-64.84%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": -403.2559107057,
+    "period": "2026-Q2",
+    "prev_value": -961.0529515679,
+    "prev_period": "2026-Q1",
+    "prev_diff": 557.7970408622,
+    "prev_pct": -58.0401985085,
+    "yoy_value": -1146.8990240499,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 743.6431133442,
+    "yoy_pct": -64.8394582043,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": -403.2559107057,
+     "cell": "Trade Balance - الميزان التجاري!R15C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": -961.0529515679,
+     "cell": "Trade Balance - الميزان التجاري!R15C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": -1146.8990240499,
+     "cell": "Trade Balance - الميزان التجاري!R15C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "شحن البضائع",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "21688140-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "البحث والتطوير: -4,563 مليون ريال في الربع الثاني 2026، مقابل -3,662 (+24.6%) في الربع الأول 2026، ومقابل -3,642 (+25.29%) في الربع الثاني 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Research and Development services: -4,563 million SAR in Q2 2026, versus -3,662 (+24.6%) in Q1 2026, and versus -3,642 (+25.29%) in Q2 2025, the lowest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": -4562.9737416021,
+    "period": "2026-Q2",
+    "prev_value": -3661.9560379413,
+    "prev_period": "2026-Q1",
+    "prev_diff": -901.0177036608,
+    "prev_pct": 24.604820329,
+    "yoy_value": -3641.8000369081,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": -921.173704694,
+    "yoy_pct": 25.2944614026,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": -4562.9737416021,
+     "cell": "Trade Balance - الميزان التجاري!R26C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": -3661.9560379413,
+     "cell": "Trade Balance - الميزان التجاري!R26C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": -3641.8000369081,
+     "cell": "Trade Balance - الميزان التجاري!R26C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "البحث والتطوير",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "21688140-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "البحث والتطوير: 5,003 مليون ريال في الربع الثاني 2026، مقابل 4,150 (+20.54%) في الربع الأول 2026، ومقابل 4,013 (+24.68%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Research and Development services: 5,003 million SAR in Q2 2026, versus 4,150 (+20.54%) in Q1 2026, and versus 4,013 (+24.68%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 5003.019,
+    "period": "2026-Q2",
+    "prev_value": 4150.4381443906,
+    "prev_period": "2026-Q1",
+    "prev_diff": 852.5808556094,
+    "prev_pct": 20.5419482462,
+    "yoy_value": 4012.7312763704,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 990.2877236296,
+    "yoy_pct": 24.6786454269,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 5003.019,
+     "cell": "Import-الواردات!R27C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 4150.4381443906,
+     "cell": "Import-الواردات!R27C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 4012.7312763704,
+     "cell": "Import-الواردات!R27C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "البحث والتطوير",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "21688140-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "شحن البضائع: 1,736 مليون ريال في الربع الثاني 2026، مقابل 2,173 (-20.09%) في الربع الأول 2026، ومقابل 2,295 (-24.34%) في الربع الثاني 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Freight: 1,736 million SAR in Q2 2026, versus 2,173 (-20.09%) in Q1 2026, and versus 2,295 (-24.34%) in Q2 2025, the lowest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 1736.105092,
+    "period": "2026-Q2",
+    "prev_value": 2172.65220729,
+    "prev_period": "2026-Q1",
+    "prev_diff": -436.54711529,
+    "prev_pct": -20.0928208309,
+    "yoy_value": 2294.566140271,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": -558.461048271,
+    "yoy_pct": -24.3384158107,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 1736.105092,
+     "cell": "Import-الواردات!R16C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 2172.65220729,
+     "cell": "Import-الواردات!R16C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 2294.566140271,
+     "cell": "Import-الواردات!R16C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "شحن البضائع",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "21688140-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "وسائل النقل الأخرى بما في ذلك الخدمات البريدية و التوصيل السريع: 3,682 مليون ريال في الربع الثاني 2026، مقابل 3,074 (+19.8%) في الربع الأول 2026، ومقابل 3,629 (+1.47%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Other transport modes including postal and courier services: 3,682 million SAR in Q2 2026, versus 3,074 (+19.8%) in Q1 2026, and versus 3,629 (+1.47%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 3682.476,
+    "period": "2026-Q2",
+    "prev_value": 3073.7657080745,
+    "prev_period": "2026-Q1",
+    "prev_diff": 608.7102919255,
+    "prev_pct": 19.8034056508,
+    "yoy_value": 3629.2447669573,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 53.2312330427,
+    "yoy_pct": 1.4667303106,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 3682.476,
+     "cell": "Import-الواردات!R22C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 3073.7657080745,
+     "cell": "Import-الواردات!R22C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 3629.2447669573,
+     "cell": "Import-الواردات!R22C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "وسائل النقل الأخرى بما في ذلك الخدمات البريدية و التوصيل السريع",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "21688140-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الصحية: 321.19 مليون ريال في الربع الثاني 2026، مقابل 284.42 (+12.93%) في الربع الأول 2026، ومقابل 222.57 (+44.31%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Health: 321.19 million SAR in Q2 2026, versus 284.42 (+12.93%) in Q1 2026, and versus 222.57 (+44.31%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 321.1905209247,
+    "period": "2026-Q2",
+    "prev_value": 284.4169262041,
+    "prev_period": "2026-Q1",
+    "prev_diff": 36.7735947206,
+    "prev_pct": 12.92946774,
+    "yoy_value": 222.5686203808,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 98.6219005439,
+    "yoy_pct": 44.3107839619,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 321.1905209247,
+     "cell": "Export-الصادرات!R43C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 284.4169262041,
+     "cell": "Export-الصادرات!R43C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 222.5686203808,
+     "cell": "Export-الصادرات!R43C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الصحية",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "21688140-010",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الشخصية والثقافية وترفيهية الأخرى: 718.43 مليون ريال في الربع الثاني 2026، مقابل 645.55 (+11.29%) في الربع الأول 2026، ومقابل 491.6 (+46.14%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Other personal, cultural, and recreational: 718.43 million SAR in Q2 2026, versus 645.55 (+11.29%) in Q1 2026, and versus 491.6 (+46.14%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 718.4345948698,
+    "period": "2026-Q2",
+    "prev_value": 645.5479025179,
+    "prev_period": "2026-Q1",
+    "prev_diff": 72.886692352,
+    "prev_pct": 11.2906713921,
+    "yoy_value": 491.5994313684,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 226.8351635014,
+    "yoy_pct": 46.142275403,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 718.4345948698,
+     "cell": "Export-الصادرات!R42C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 645.5479025179,
+     "cell": "Export-الصادرات!R42C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 491.5994313684,
+     "cell": "Export-الصادرات!R42C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الشخصية والثقافية وترفيهية الأخرى",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "21688140-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الشخصية الأخرى: 183.75 مليون ريال في الربع الثاني 2026، مقابل 166.55 (+10.33%) في الربع الأول 2026، ومقابل 81 (+126.86%) في الربع الثاني 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Other personal: 183.75 million SAR in Q2 2026, versus 166.55 (+10.33%) in Q1 2026, and versus 81 (+126.86%) in Q2 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 183.7516730875,
+    "period": "2026-Q2",
+    "prev_value": 166.5469755341,
+    "prev_period": "2026-Q1",
+    "prev_diff": 17.2046975534,
+    "prev_pct": 10.3302371588,
+    "yoy_value": 80.9995732898,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 102.7520997977,
+    "yoy_pct": 126.8551124709,
+    "history_start": "2023-Q1",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 183.7516730875,
+     "cell": "Export-الصادرات!R45C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 166.5469755341,
+     "cell": "Export-الصادرات!R45C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 80.9995732898,
+     "cell": "Export-الصادرات!R45C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الشخصية الأخرى",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "21688140-012",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أخرى: -103.75 مليون ريال في الربع الثاني 2026، مقابل 8.81 (-1,277%) في الربع الأول 2026، ومقابل -169.49 (-38.79%) في الربع الثاني 2025.",
+   "text_en": "Other: -103.75 million SAR in Q2 2026, versus 8.81 (-1,277%) in Q1 2026, and versus -169.49 (-38.79%) in Q2 2025.",
+   "numbers": {
+    "value": -103.7461762889,
+    "period": "2026-Q2",
+    "prev_value": 8.8137886919,
+    "prev_period": "2026-Q1",
+    "prev_diff": -112.5599649808,
+    "prev_pct": -1277.0894437706,
+    "yoy_value": -169.4934661284,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 65.7472898395,
+    "yoy_pct": -38.7904568485,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": -103.7461762889,
+     "cell": "Trade Balance - الميزان التجاري!R16C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 8.8137886919,
+     "cell": "Trade Balance - الميزان التجاري!R16C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": -169.4934661284,
+     "cell": "Trade Balance - الميزان التجاري!R16C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "أخرى",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "21688140-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الركاب: -181.05 مليون ريال في الربع الثاني 2026، مقابل -52.29 (+246.21%) في الربع الأول 2026، ومقابل -407.92 (-55.62%) في الربع الثاني 2025.",
+   "text_en": "Passengers: -181.05 million SAR in Q2 2026, versus -52.29 (+246.21%) in Q1 2026, and versus -407.92 (-55.62%) in Q2 2025.",
+   "numbers": {
+    "value": -181.0528266714,
+    "period": "2026-Q2",
+    "prev_value": -52.2949986381,
+    "prev_period": "2026-Q1",
+    "prev_diff": -128.7578280333,
+    "prev_pct": 246.2144208556,
+    "yoy_value": -407.9247429505,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 226.8719162791,
+    "yoy_pct": -55.6161204241,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": -181.0528266714,
+     "cell": "Trade Balance - الميزان التجاري!R10C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": -52.2949986381,
+     "cell": "Trade Balance - الميزان التجاري!R10C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": -407.9247429505,
+     "cell": "Trade Balance - الميزان التجاري!R10C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "الركاب",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "21688140-014",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أخرى: 1,694 مليون ريال في الربع الثاني 2026، مقابل 1,107 (+53%) في الربع الأول 2026، ومقابل 1,186 (+42.78%) في الربع الثاني 2025.",
+   "text_en": "Other: 1,694 million SAR in Q2 2026, versus 1,107 (+53%) in Q1 2026, and versus 1,186 (+42.78%) in Q2 2025.",
+   "numbers": {
+    "value": 1693.9,
+    "period": "2026-Q2",
+    "prev_value": 1107.1323561337,
+    "prev_period": "2026-Q1",
+    "prev_diff": 586.7676438663,
+    "prev_pct": 52.9988705158,
+    "yoy_value": 1186.4072505963,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 507.4927494037,
+    "yoy_pct": 42.7755940592,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 1693.9,
+     "cell": "Import-الواردات!R21C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 1107.1323561337,
+     "cell": "Import-الواردات!R21C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 1186.4072505963,
+     "cell": "Import-الواردات!R21C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "أخرى",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "21688140-015",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أخرى: 516.5 مليون ريال في الربع الثاني 2026، مقابل 347.7 (+48.55%) في الربع الأول 2026، ومقابل 311.94 (+65.58%) في الربع الثاني 2025.",
+   "text_en": "Other: 516.5 million SAR in Q2 2026, versus 347.7 (+48.55%) in Q1 2026, and versus 311.94 (+65.58%) in Q2 2025.",
+   "numbers": {
+    "value": 516.5038445411,
+    "period": "2026-Q2",
+    "prev_value": 347.6953921467,
+    "prev_period": "2026-Q1",
+    "prev_diff": 168.8084523944,
+    "prev_pct": 48.5506728611,
+    "yoy_value": 311.9389564054,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 204.5648881357,
+    "yoy_pct": 65.5784998748,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 516.5038445411,
+     "cell": "Export-الصادرات!R21C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 347.6953921467,
+     "cell": "Export-الصادرات!R21C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 311.9389564054,
+     "cell": "Export-الصادرات!R21C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "أخرى",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "21688140-016",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q2",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "خدمات الحكومية: 1,825 مليون ريال في الربع الثاني 2026، مقابل 2,615 (-30.2%) في الربع الأول 2026، ومقابل 1,622 (+12.55%) في الربع الثاني 2025.",
+   "text_en": "Government services: 1,825 million SAR in Q2 2026, versus 2,615 (-30.2%) in Q1 2026, and versus 1,622 (+12.55%) in Q2 2025.",
+   "numbers": {
+    "value": 1825.2694104454,
+    "period": "2026-Q2",
+    "prev_value": 2615.0,
+    "prev_period": "2026-Q1",
+    "prev_diff": -789.7305895546,
+    "prev_pct": -30.2000225451,
+    "yoy_value": 1621.7817442862,
+    "yoy_period": "2025-Q2",
+    "yoy_diff": 203.4876661593,
+    "yoy_pct": 12.5471671436,
+    "history_observations": 14,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q2",
+     "value": 1825.2694104454,
+     "cell": "Export-الصادرات!R33C3"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 2615.0,
+     "cell": "Export-الصادرات!R33C4"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 1621.7817442862,
+     "cell": "Export-الصادرات!R33C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
+   "series_label": "خدمات الحكومية",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "21688140-017",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية في الخدمات للربع الثاني 2026",
+ "title_en": "International Trade in Services, Q2 2026",
+ "release_date": "2026-09-29",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-04T08:16:02+00:00"
+}

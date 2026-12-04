@@ -42,10 +42,12 @@ charts:
           default: [الأنشطة النفطية, الأنشطة غير النفطية, الرقم العام]
       - kind: line
         tab: الأرقام القياسية، النفطية وغير النفطية
+        compare_levels: true
+        breaks: []
         title_ar: "الرقم القياسي: الأنشطة النفطية وغير النفطية"
         unit_ar: "الرقم القياسي (2023 = 100)"
         why_ar: "كم ارتفع مستوى أسعار كل مجموعة منذ سنة الأساس؟ الأرقام الرسمية كما نشرتها الهيئة."
-        explain: [ppi_weight, ppi_base]
+        explain: [rebased_index, ppi_weight, ppi_base]
         pick:
           dataset: producer-price-index-for_3-2
           block: 0
@@ -57,10 +59,12 @@ charts:
           default: [الأنشطة النفطية, الأنشطة غير النفطية, الرقم العام]
       - kind: line
         tab: الأرقام القياسية، الأنشطة الصناعية
+        compare_levels: true
+        breaks: []
         title_ar: الرقم القياسي لكل نشاط اقتصادي
         unit_ar: "الرقم القياسي (2023 = 100)"
         why_ar: "أي الأنشطة ارتفعت أسعارها؟ اختر حتى ستة أنشطة؛ الوزن بجانب كل نشاط هو مساهمته في الإنتاج الوطني في سنة الأساس."
-        explain: [ppi_weight, ppi_base]
+        explain: [rebased_index, ppi_weight, ppi_base]
         pick:
           dataset: producer-price-index-for_2-2
           block: 0
@@ -133,6 +137,9 @@ charts:
     details:
       - kind: line
         tab: أسعار الجملة، المستويات
+        compare_levels: true
+        explain: [rebased_index]
+        breaks: []
         title_ar: الرقم القياسي لأسعار الجملة
         unit_ar: "الرقم القياسي (2023 = 100)"
         why_ar: "كيف تغيرت أسعار الجملة؟ يُنشر هذا الرقم مستقلاً عن أسعار المنتجين ومن أبوابه الرئيسة؛ الوزن النسبي بجانب كل باب."

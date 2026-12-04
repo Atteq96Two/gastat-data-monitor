@@ -54,9 +54,9 @@ function info(c, ctx, extra = []) {
 const H = {};
 H.line = H.gbars = (c, st, ctx) => {
   let ser = c.series, sel = [];
-  if (c.selectable) { const want = (st && st.chosen) || c.default; ser = want.map(l => c.series.find(s => s.label === l)).filter(Boolean); sel = [['الخطوط المختارة', ser.map(s => s.label).join('، ')]]; }
+  if (c.selectable) { const want = (st && st.chosen) || (c.compare_levels ? c.default.slice(0, 1) : c.default); ser = want.map(l => c.series.find(s => s.label === l)).filter(Boolean); sel = [['الخطوط المختارة', ser.map(s => s.label).join('، ')]]; }
   const out = [{ title: c.title, rows: [...seriesRows(ser.map(s => ({ ...s, label: s.weight != null ? `${s.label} (الوزن ${s.weight}%)` : s.label }))), ...info(c, ctx, sel)] }];
-  if (c.rebase && c.selectable) {
+  if ((c.rebase || (c.compare_levels && ser.length >= 2)) && c.selectable) {
     const n = st && st.n != null ? st.n : ctx.defaultN(c, c.series), r = ctx.rebaseAt(ctx.lastN(ser, n));
     out.push({ title: c.title + ' معاد الأساس', rows: [...seriesRows(r.series.map(s => ({ label: s.label, points: s.points.map(p => [p[0], p[1]]) }))), ...info(c, ctx, [...sel, ['الأساس', `100 = ${ctx.plabel(r.first)} (أول فترة ظاهرة، وتتغير بتغيير الفترة المعروضة)`], ['تنبيه', REBASE_NOTE]])] });
   }

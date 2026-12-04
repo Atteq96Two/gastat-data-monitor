@@ -13,7 +13,7 @@ except ImportError:
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci"]
+IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci", "tis"]
 fails = []
 
 
@@ -63,6 +63,21 @@ script = r"""<script>
     for (let round = 0; round < 3; round++) {
       for (const t of [...document.querySelectorAll('#overlay .tab')]) { t.click(); await sleep(500); openMore(); await sleep(300); await sweep(); }
     }
+  }
+  // scenario: GDP expenditure, real values: government consumption added to private consumption -> rebased sheet follows
+  location.hash = ''; await sleep(100); location.hash = '#gdp_na'; await until(() => document.querySelectorAll('#overlay .xbtn').length > 1); await sleep(1200);
+  document.querySelectorAll('#overlay .dmore > button').forEach(b => { if (b.getAttribute('aria-expanded') !== 'true') b.click(); }); await sleep(400);
+  const tabs = [...document.querySelectorAll('#overlay .tab')].filter(t => t.textContent.includes('الإنفاق التفصيلي، حقيقي'));
+  if (tabs.length) {
+    tabs[0].click(); await sleep(600);
+    const chips = [...document.querySelectorAll('#overlay .chip')];
+    const gov = chips.find(ch => ch.textContent.includes('الإنفاق الاستهلاكي النهائي الحكومي')), priv = chips.find(ch => ch.textContent.includes('الإنفاق الاستهلاكي النهائي الخاص'));
+    const chart = gov.closest('.chart'); const before = chart.querySelector('.cmphint') ? chart.querySelector('.cmphint').textContent : '';
+    gov.click(); await sleep(400);
+    const lab = chart.querySelector('.cmplabel') ? chart.querySelector('.cmplabel').textContent : '';
+    blob = null; const dl = new Promise(r => { resolveDl = r; }); chart.querySelector('.xbtn').click();
+    const name = await Promise.race([dl, sleep(30000).then(() => null)]);
+    out.push({ card: 'gdp_na', i: 999, scenario: 'two', before: before, label: lab, file: name || '', b64: name && blob ? await b64(blob) : '' }); flush();
   }
   flush('DONE');
 })();
@@ -133,6 +148,19 @@ def info_ok(rows, c, label):
 
 
 checked, detail_files, table_files = {}, 0, 0
+for o in [x for x in out if x.get("scenario") == "two"]:
+    wb = openpyxl.load_workbook(io.BytesIO(base64.b64decode(o["b64"]))) if o["b64"] else None
+    check(wb is not None, "scenario: the two-line export was downloaded")
+    if wb:
+        check("مقارنة: 100 =" in o["label"] and "ليست أرقام الهيئة" in o["label"], f"scenario: the comparison label and note are on the chart ({o['label'][:60]})")
+        check("الأرقام الرسمية" in o["before"], "scenario: with one line selected the chart says it shows official values")
+        check(len(wb.sheetnames) == 2, "scenario: two lines export an official sheet and a rebased sheet")
+        h1, d1 = table(grid(wb[wb.sheetnames[0]])); h2, d2 = table(grid(wb[wb.sheetnames[1]]))
+        check(len(h1) == 3 and len(h2) == 3, "scenario: both selected lines are columns")
+        check(all(same(v, 100) for v in d2[0][1:]), "scenario: both rebased lines start at 100")
+        check(len(d1) > len(d2) > 8, f"scenario: the official sheet holds every period ({len(d1)}), the rebased one from the first visible period ({len(d2)})")
+        check(10 < d1[-1][1] < 5000, f"scenario: official values are SAR billions ({d1[-1][1]})")
+out = [x for x in out if x.get("scenario") != "two"]
 for o in out:
     rep = REPS[o["card"]]; label = f"{o['card']}#{o['i']} {o['file']}"
     if o.get("error") or not o["b64"]:
@@ -162,7 +190,8 @@ for o in out:
             check(len(s["points"]) == sum(1 for v in col.values() if v is not None), f"{label}: series '{s['label']}' exports all {len(s['points'])} periods")
             check(all(same(col.get(p), v) for p, v in s["points"]), f"{label}: series '{s['label']}' values equal the chart")
     elif k == "line":
-        want = [s for s in c["series"] if s["label"] in c["default"]]
+        dflt = c["default"][:1] if c.get("compare_levels") else c["default"]       # a levels-comparison chart opens on its main series only
+        want = [s for s in c["series"] if s["label"] in dflt]
         for s in want:
             j = next((i for i, h in enumerate(head) if h and str(h).startswith(s["label"])), None)
             check(j is not None, f"{label}: selected line '{s['label']}' is a column")
@@ -170,6 +199,8 @@ for o in out:
                 col = {r[0]: r[j] for r in data}
                 check(all(same(col.get(p), v) for p, v in s["points"]), f"{label}: '{s['label']}' values equal the chart, every period")
         check(len(head) == len(want) + 1, f"{label}: only the selected lines are exported")
+        if c.get("compare_levels"):
+            check(len(wb.sheetnames) == 1 and len(want) == 1, f"{label}: one selected line exports official values only (no rebased sheet)")
         if c.get("rebase"):
             check(len(wb.sheetnames) == 2, f"{label}: a second sheet holds the rebased values")
             rb = grid(wb[wb.sheetnames[1]]); h2, d2 = table(rb)

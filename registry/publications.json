@@ -1,7 +1,44 @@
 {
- "generated_at": "2026-12-03T04:41:32+00:00",
- "count": 176,
+ "generated_at": "2026-12-04T08:16:02+00:00",
+ "count": 177,
  "publications": [
+  {
+   "publication_id": 28254126,
+   "slug": "non-profit-organization-statistics-2025",
+   "title_ar": "إحصاءات منظمات القطاع غير الربحي 2025",
+   "title_en": "Non-Profit Organization Statistics 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات منظمات القطاع غير الربحي"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-03",
+   "published_at_utc": "2026-12-03T05:37:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "NPO 2025 AR.pdf",
+     "size_bytes": 145517,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/NPO+2025+AR.pdf/8f2f58f2-d815-5c54-ea55-9012d322dda2",
+     "version": "version=1.0&t=1796207802959",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Non-profit Tables- 2025-AR-EN (1).xlsx",
+     "size_bytes": 189180,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Non-profit+Tables-+2025-AR-EN+%281%29.xlsx/0a132a07-a134-94eb-41dc-4c5268f11cf4",
+     "version": "version=1.0&t=1796207821125",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28236288,
    "slug": "business-demography-statistics-2025-1",
@@ -1791,10 +1828,18 @@
      "name": "International Trade in Services Q2 2026.xlsx",
      "size_bytes": 309960,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q2+2026.xlsx/c945d607-8a57-e2c1-2430-e3c9abed1685",
-     "sha256": null
+     "sha256": "904be1b28efe7c8180d325fda2bb670394c273db48e41c44cda7a35e38d8885c"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-04T08:16:02+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 3
+   },
+   "values_added": 150,
+   "values_revised": 0
   },
   {
    "publication_id": 21454941,
@@ -3348,10 +3393,18 @@
      "name": "International Trade in Services Q1 2026.xlsx",
      "size_bytes": 307958,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q1+2026.xlsx/bfa2d796-921f-5df9-0bb7-d2093d24eafb",
-     "sha256": null
+     "sha256": "3b10ca92f76f518e39972aa6b33e4c45aa28212bab92a3df74eac7d8114dab85"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-04T08:16:02+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 3
+   },
+   "values_added": 150,
+   "values_revised": 0
   },
   {
    "publication_id": 16922435,
@@ -5011,10 +5064,18 @@
      "name": "International Trade in Services Q4 2025.xlsx",
      "size_bytes": 305439,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+Q4+2025.xlsx/7f6a142d-be75-5978-c2eb-a6adeb182ee9",
-     "sha256": null
+     "sha256": "6b0c8ee186fa55faf887b52cc10a0092d9bdae9a77a857f2a5c730853c8cad16"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-04T08:16:02+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 3
+   },
+   "values_added": 1800,
+   "values_revised": 0
   },
   {
    "publication_id": 12851950,

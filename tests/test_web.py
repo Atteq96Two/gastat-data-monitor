@@ -44,7 +44,7 @@ for rid in ids:
             check(all(x.get("url", "").startswith("http") and (x.get("quote") or x.get("quotes") or x.get("undefined")) for x in b.get("explain", [])), f"{rid}: '{b['title']}' explanations quote and link GASTAT")
         if b["kind"] == "line" and "مليار" in b.get("unit", ""):
             check(max(abs(v) for s_ in b["series"] for _, v in s_["points"] if v is not None) >= 0.5, f"{rid}: '{b['title']}' values are in billions, not scaled down twice")
-        if b.get("rebase"):
+        if b.get("rebase") or b.get("compare_levels"):
             check(isinstance(b.get("breaks"), list), f"{rid}: '{b['title']}' is rebased, so it declares its methodology breaks (an empty list when GASTAT documents none)")
             check(any("معاد الأساس" in (x.get("term_ar", "")) for x in b.get("explain", [])), f"{rid}: '{b['title']}' explains the rebasing")
         if b["kind"] == "avg_picker":

@@ -38,11 +38,13 @@ level2:
 level3:
   - kind: line
     tab: الفنادق حسب المنطقة
+    compare_levels: true
+    breaks: []
     title_ar: عدد الفنادق المرخصة حسب المنطقة الإدارية
     unit_ar: "فندق"
     why_ar: "كم فندقاً مرخصاً في الرياض وفي المناطق الأخرى؟ اختر حتى ست مناطق للمقارنة، ربعياً من الربع الثاني 2025."
     note_ar: "لا تنشر الهيئة عدد المرافق المرخصة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده، لذلك السلسلة خمسة أرباع فقط."
-    explain: [tourism_def]
+    explain: [rebased_index, tourism_def]
     pick:
       dataset: tourism-establishments_2-1
       block: 0
@@ -54,11 +56,13 @@ level3:
       default: [الرياض, مكة المكرمة, المنطقة الشرقية]
   - kind: line
     tab: الغرف المتاحة في الفنادق
+    compare_levels: true
+    breaks: []
     title_ar: عدد الغرف المتاحة في الفنادق المرخصة حسب المنطقة الإدارية
     unit_ar: "غرفة"
     why_ar: "هل تتسع الطاقة الفندقية في الرياض؟ الغرف المتاحة في الفنادق المرخصة لكل منطقة، ربعياً من الربع الثاني 2025."
     note_ar: "لا تنشر الهيئة عدد الغرف المتاحة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده."
-    explain: [tourism_def]
+    explain: [rebased_index, tourism_def]
     pick:
       dataset: tourism-establishments_2-2
       block: 0

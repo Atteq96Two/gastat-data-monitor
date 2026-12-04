@@ -220,3 +220,6 @@ details.sec .tblwrap{padding:4px 6px}
 .xrow{display:flex;margin:6px 0 0}.xrow .xbtn{font-size:12.5px;padding:3px 12px;margin-inline-start:0}
 .rep-head .xbtn{margin-top:10px;align-self:flex-start}
 .xbtn:disabled{opacity:.6;cursor:wait}
+
+/* levels comparison on the details charts */
+.cmpwrap{margin:4px 0 2px}.cmphint{color:var(--ink-3);font-size:12.5px}

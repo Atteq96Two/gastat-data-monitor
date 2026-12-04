@@ -1,6 +1,15 @@
 {
- "generated_at": "2026-12-03T04:41:32+00:00",
+ "generated_at": "2026-12-04T08:16:02+00:00",
  "releases": [
+  {
+   "publication_id": 28254126,
+   "title_ar": "إحصاءات منظمات القطاع غير الربحي 2025",
+   "title_en": "Non-Profit Organization Statistics 2025",
+   "release_date": "2026-12-03",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
   {
    "publication_id": 28236288,
    "title_ar": "إحصاءات ديموغرافية الأعمال 2025",
@@ -260,15 +269,6 @@
    "release_date": "2026-10-21",
    "domain": "Environmental and Spatial Statistics",
    "reference_period": "2025",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 25731951,
-   "title_ar": "إحصاءات مؤشرات الأعمال قصيرة المدى لشهر أغسطس 2026",
-   "title_en": "Short-Term Business Indicators Statistics- August 2026",
-   "release_date": "2026-10-20",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-08",
    "status": "out_of_scope"
   }
  ]

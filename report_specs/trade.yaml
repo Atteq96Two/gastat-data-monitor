@@ -56,19 +56,24 @@ level3:
   - {kind: trade_matrix, key: food, tab: الأغذية ومكوناتها, title_ar: "الصادرات والواردات حسب فئات الأغذية", unit_ar: "مليون ريال", why_ar: "ما الأغذية التي نستوردها ونصدّرها؟ حسب فئات الأغذية ومكوناتها.", dataset: international-trade-in-goods_7-8, exclude: "^نسبة"}
   - kind: line
     tab: الكميات (ألف طن)
+    compare_levels: true
+    breaks: []
+    selectable: true
     title_ar: كميات الصادرات والواردات
     unit_ar: "ألف طن"
     why_ar: "هل تغيّرت الكميات أم الأسعار؟ الكمية بالوزن الصافي شهرياً؛ إن انخفضت القيمة والكمية ثابتة فالسعر هو السبب، وإن انخفضتا معاً فالمبيعات نفسها قلّت."
-    explain: [trade_quantity]
+    explain: [rebased_index, trade_quantity]
     series:
       - {label_ar: الصادرات, dataset: international-trade-in-goods_10, block: 0, name: "^الصادرات السلعية$", measure: level, period_type: month}
       - {label_ar: الواردات, dataset: international-trade-in-goods_10, block: 0, name: "^الواردات السلعية$", measure: level, period_type: month}
   - kind: line
     tab: كميات الصادرات (مؤشر)
+    compare_levels: true
+    breaks: []
     title_ar: الرقم القياسي لمتوسط كمية الصادرات حسب الأقسام
     unit_ar: "الرقم القياسي (2023 = 100)"
     why_ar: "هل نصدّر كميات أكبر من كل قسم؟ المؤشر يفصل الكمية عن السعر: اختر حتى ستة أقسام."
-    explain: [trade_indices, trade_quantity]
+    explain: [rebased_index, trade_indices, trade_quantity]
     pick:
       dataset: international-trade-in-goods_12-2
       block: 0
@@ -78,10 +83,12 @@ level3:
       default: [الرقم القياسي لمتوسط الكمية حسب الأقسام الرئيسية, الرقم القياسي لكميات الصادرات غير المعدنية, المنتجات المعدنية]
   - kind: line
     tab: أسعار الصادرات (مؤشر)
+    compare_levels: true
+    breaks: []
     title_ar: الرقم القياسي لمتوسط سعر الصادرات حسب الأقسام
     unit_ar: "الرقم القياسي (2023 = 100)"
     why_ar: "هل ارتفعت أسعار ما نصدّره؟ مؤشر متوسط السعر لكل قسم؛ قارنه بمؤشر الكمية لتعرف أيهما غيّر القيمة."
-    explain: [trade_indices]
+    explain: [rebased_index, trade_indices]
     pick:
       dataset: international-trade-in-goods_12-1
       block: 0

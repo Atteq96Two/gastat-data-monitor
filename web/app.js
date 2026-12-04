@@ -295,29 +295,32 @@ function fixedLine(d, c) {
 function pickLine(d, c) {
   const slots = Array(6).fill(null), chosen = [];
   const take = l => { let i = slots.indexOf(null); if (i < 0) { const old = chosen.shift(); i = slots.indexOf(old); slots[i] = null; } slots[i] = l; chosen.push(l); };
-  c.default.slice(0, 6).forEach(take);
+  const cmp = !!c.compare_levels;      // levels comparison: one line = official values, two or more = all rebased to 100 at the first visible period (the Average Prices behaviour)
+  (cmp ? c.default.slice(0, 1) : c.default.slice(0, 6)).forEach(take);
+  const isReb = () => !!c.rebase || (cmp && chosen.length >= 2);
   const rb = rangeBar(c.series, c.unit, () => draw(), c.default_range), cur = { official: [], rebased: null, first: null };
   if (rb.bar) d.append(rb.bar);
   let rebTxt = null, warn = null, chg = null;
-  if (c.rebase) { rebTxt = el('p', 'rebnote'); warn = el('div', 'warn'); warn.setAttribute('role', 'status'); warn.hidden = true; d.append(rebTxt, warn); }
+  if (c.rebase || cmp) { rebTxt = el('div', 'cmpwrap'); warn = el('div', 'warn'); warn.setAttribute('role', 'status'); warn.hidden = true; d.append(rebTxt, warn); }
   const chips = el('div', 'chips'); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', 'اختر حتى ستة خطوط');
   const host = el('div', 'plot');
-  if (c.rebase) chg = el('div', 'chgbox');
+  if (c.rebase || cmp) chg = el('div', 'chgbox');
   const draw = () => {
     chips.querySelectorAll('button').forEach(b => { const l = b.dataset.l, i = slots.indexOf(l); b.setAttribute('aria-pressed', String(i >= 0)); b.querySelector('i').style.background = i >= 0 ? colorOf(i) : 'transparent'; });
     let view = lastN(chosen.map(l => c.series.find(s => s.label === l)).filter(Boolean), rb.st.n);
     cur.official = view; cur.rebased = null;
-    if (c.rebase) {
+    if (rebTxt && !isReb()) { rebTxt.innerHTML = `<small class="cmphint">${chosen.length === 1 ? 'الأرقام الرسمية. اختر خطاً ثانياً أو أكثر للمقارنة: تُعاد كلها إلى أساس 100 في أول فترة ظاهرة.' : ''}</small>`; warn.hidden = true; chg.hidden = true; }
+    if (isReb()) {
       const r = rebaseAt(view), per = [...new Set(c.series.flatMap(s => s.points.map(p => p[0])))].sort(), lastP = per[per.length - 1];
-      rebTxt.textContent = `مقارنة: 100 = ${plabel(r.first)} · معاد الأساس إلى 100 في بداية الفترة، ليس رقم الهيئة`;
+      rebTxt.innerHTML = `<span class="cmplabel">مقارنة: 100 = ${plabel(r.first)}<small>الأرقام المعاد أساسها ليست أرقام الهيئة</small></span>`; chg.hidden = false;
       const hit = (c.breaks || []).filter(b => r.first < b.period && b.period <= lastP);
       warn.hidden = !hit.length; warn.innerHTML = hit.map(b => `⚠ ${b.text_ar} <a href="${b.url}" target="_blank" rel="noopener">${b.source_ar}</a>`).join('<br>');
       view = r.series; cur.rebased = r.series; cur.first = r.first;
-      const all = rebaseAt(lastN(c.series, rb.st.n)).series.map(s => { const lp = [...s.points].reverse().find(p => p[1] != null); return { label: s.label, value: lp[1] - 100, weight: s.weight }; }).sort((a, b) => b.value - a.value);
+      const all = (cmp ? r.series : rebaseAt(lastN(c.series, rb.st.n)).series).map(s => { const lp = [...s.points].reverse().find(p => p[1] != null); return { label: s.label, value: lp[1] - 100, weight: s.weight }; }).sort((a, b) => b.value - a.value);
       chg.innerHTML = ''; chg.append(el('h5', null, 'ما الذي ارتفع وما الذي انخفض خلال الفترة (%)')); bars(chg, { bars: all });
     }
     if (!view.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
-    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: c.rebase ? '' : null }); host._redraw = draw;
+    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي' }); host._redraw = draw;
   };
   for (const s of c.series) {
     const b = el('button', 'chip', `<i></i><span>${s.label}</span>${s.weight != null ? `<small>الوزن ${ltr(fmt(s.weight, 1) + '%')}</small>` : ''}`); b.type = 'button'; b.dataset.l = s.label;

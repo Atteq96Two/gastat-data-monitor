@@ -129,7 +129,11 @@ def validate_table(rows, skip=()):
             if len(tot) != 1 or len(comp) < 2:
                 continue
             t = tot[0]["value"]
-            tops = [r for r in comp if len(r["row_code"]) <= min((len(x["row_code"]) for x in comp if x["row_code"]), default=0) or not r["row_code"]]
+            dotted = all(re.fullmatch(r"\d+(\.\d+)*", r["row_code"].split("|")[-1]) for r in comp if r["row_code"]) and any("." in r["row_code"] for r in comp)
+            if dotted:      # codes 1, 1.1, 1.2, 10, 11: the top level is every code without a dot (a length rule would drop 10 and 11)
+                tops = [r for r in comp if "." not in r["row_code"] or not r["row_code"]]
+            else:
+                tops = [r for r in comp if len(r["row_code"]) <= min((len(x["row_code"]) for x in comp if x["row_code"]), default=0) or not r["row_code"]]
             cands = [sum(r["value"] for r in comp), sum(r["value"] for r in tops) if tops else None]
             recon_n += 1
             if any(c is not None and close(c, t) for c in cands):

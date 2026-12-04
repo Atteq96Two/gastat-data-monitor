@@ -1,0 +1,117 @@
+schema: 3
+id: tis
+name_ar: التجارة الدولية في الخدمات
+group: trade
+frequency: quarterly
+description_ar: قيمة صادرات المملكة من الخدمات وارداتها
+headline:
+  label_ar: صادرات الخدمات
+  unit_ar: "مليار ريال"
+  series: {dataset: international-trade-in-services_export, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
+  change: {mode: derived_pct, lag: 1}
+  press_release_value: 59.5     # GASTAT bulletin, Q2 2026: services exports 59.5 billion SAR
+  press_release_change: -16.5   # GASTAT bulletin, Q2 2026: down 16.5% on the previous quarter
+charts:
+  - kind: gbars
+    title_ar: قيمة الصادرات والواردات من الخدمات
+    unit_ar: "مليار ريال"
+    why_ar: "هل تبيع المملكة خدمات للعالم أكثر مما تشتري؟ إجمالي الصادرات والواردات من الخدمات لكل ربع (الشكل 2 من نشرة الهيئة)؛ الميزان في التفاصيل."
+    note_ar: "حاشية جدول الهيئة: تم تحديث البيانات الربعية لعام 2025 بناءً على النتائج السنوية لعام 2025. لذلك تختلف أرقام 2025 هنا (من الجدول المحدّث) عن رسم النشرة بما لا يزيد على نحو 0.5 مليار ريال؛ أرقام 2026 تطابقه."
+    explain: [tis_method]
+    default_range: 1
+    series:
+      - {label_ar: الصادرات, dataset: international-trade-in-services_export, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
+      - {label_ar: الواردات, dataset: international-trade-in-services_import, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
+    details:
+      - kind: line
+        tab: الميزان التجاري للخدمات
+        title_ar: الميزان التجاري للخدمات
+        unit_ar: "مليار ريال"
+        why_ar: "هل تفيض التجارة في الخدمات أم تعجز؟ الميزان هو الصادرات ناقص الواردات كما تنشره الهيئة؛ السالب عجز."
+        series:
+          - {label_ar: الميزان التجاري, dataset: international-trade-in-services_trade-balance, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
+      - kind: line
+        tab: الصادرات حسب الفئة، مقارنة
+        title_ar: الصادرات حسب فئة الخدمات، الأرقام ومقارنتها
+        unit_ar: "مليار ريال"
+        why_ar: "أي فئات الصادرات ارتفعت؟ يفتح الرسم على إجمالي الصادرات؛ اختر فئة أو أكثر لترى قيمها الرسمية، وعند اختيار خطين فأكثر تُعاد كلها إلى 100 في أول ربع ظاهر."
+        explain: [rebased_index]
+        compare_levels: true
+        breaks: []
+        pick:
+          dataset: international-trade-in-services_export
+          block: 0
+          measure: level
+          period_type: quarter
+          div: 1000
+          min_points: 8
+          name: "^(الإجمالي|خدمات)"
+          label_map:
+            - ["^الإجمالي$", "إجمالي الصادرات"]
+            - ["^خدمات ", "خدمات "]
+          default: [إجمالي الصادرات]
+      - kind: line
+        tab: الواردات حسب الفئة، مقارنة
+        title_ar: الواردات حسب فئة الخدمات، الأرقام ومقارنتها
+        unit_ar: "مليار ريال"
+        why_ar: "أي فئات الواردات ارتفعت؟ يفتح الرسم على إجمالي الواردات؛ اختر فئة أو أكثر لترى قيمها الرسمية، وعند اختيار خطين فأكثر تُعاد كلها إلى 100 في أول ربع ظاهر."
+        explain: [rebased_index]
+        compare_levels: true
+        breaks: []
+        pick:
+          dataset: international-trade-in-services_import
+          block: 0
+          measure: level
+          period_type: quarter
+          div: 1000
+          min_points: 8
+          name: "^(الإجمالي|خدمات)"
+          label_map:
+            - ["^الإجمالي$", "إجمالي الواردات"]
+          default: [إجمالي الواردات]
+  - kind: bars
+    title_ar: قيمة الصادرات حسب فئات الخدمات
+    unit_ar: "مليار ريال"
+    why_ar: "ماذا تبيع المملكة من الخدمات؟ قيمة صادرات كل فئة خدمات في آخر ربع (الشكل 3 من النشرة)."
+    items:
+      dataset: international-trade-in-services_export
+      block: 0
+      measure: level
+      period_type: quarter
+      name: "^خدمات"
+      div: 1000
+      label_re: "^خدمات (.+)$"
+  - kind: bars
+    title_ar: قيمة الواردات حسب فئات الخدمات
+    unit_ar: "مليار ريال"
+    why_ar: "ماذا تشتري المملكة من الخدمات؟ قيمة واردات كل فئة خدمات في آخر ربع (الشكل 4 من النشرة)."
+    items:
+      dataset: international-trade-in-services_import
+      block: 0
+      measure: level
+      period_type: quarter
+      name: "^خدمات"
+      div: 1000
+      label_re: "^خدمات (.+)$"
+  - kind: share_bars
+    title_ar: التوزيع النسبي للصادرات حسب فئات الخدمات
+    unit_ar: "% من إجمالي الصادرات"
+    why_ar: "على أي الخدمات تعتمد المملكة في بيع خدماتها؟ حصة الفئات الكبرى من إجمالي صادرات الخدمات في آخر ربع (الشكل 1 من النشرة)؛ محسوبة من جدول الهيئة."
+    share_of: "^الإجمالي$"
+    data: {dataset: international-trade-in-services_export, block: 0, measure: level, period_type: quarter}
+    rest_label: خدمات أخرى
+    names:
+      - ["^خدمات السفر", السفر]
+      - ["^خدمات النقل", النقل]
+      - ["^خدمات الاتصالات والحاسوب", الاتصالات والحاسوب والمعلومات]
+  - kind: share_bars
+    title_ar: التوزيع النسبي للواردات حسب فئات الخدمات
+    unit_ar: "% من إجمالي الواردات"
+    why_ar: "على أي الخدمات تعتمد المملكة في شراء خدماتها؟ حصة الفئات الكبرى من إجمالي واردات الخدمات في آخر ربع (الشكل 1 من النشرة)؛ محسوبة من جدول الهيئة."
+    share_of: "^الإجمالي$"
+    data: {dataset: international-trade-in-services_import, block: 0, measure: level, period_type: quarter}
+    rest_label: خدمات أخرى
+    names:
+      - ["^خدمات النقل", النقل]
+      - ["^خدمات السفر", السفر]
+      - ["^خدمات الأعمال الأخرى", خدمات الأعمال الأخرى]
