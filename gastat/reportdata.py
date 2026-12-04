@@ -59,6 +59,8 @@ def select(sel):
         m &= df["period_type"] == sel["period_type"]
     if "name" in sel:
         m &= df["_name"].str.contains(sel["name"], regex=True)
+    if "col" in sel:        # one column of a sheet that holds several measures side by side (e.g. the yearly and the monthly change of one month)
+        m &= df["col_label_ar"].str.contains(sel["col"], regex=True)
     if "row" in sel:
         m &= df["row_label_ar"].str.contains(sel["row"], regex=True)
     if sel.get("exclude"):
@@ -175,7 +177,8 @@ def fill_headline(spec, rep):
     elif ch["mode"] == "rate_series":      # the arrow is a change rate GASTAT publishes as a series (e.g. the monthly change of the general index)
         cs = to_series(select(ch["series"]))
         assert cs["points"][-1][0] == last_p, "published change is for another period"
-        change = dict(value=cs["points"][-1][1], unit="%", kind="pct", ref=cs["points"][-2][0])
+        k = ch["series"].get("mul", 1) / ch["series"].get("div", 1)      # a sheet that stores the rate as a fraction says mul: 100
+        change = dict(value=sig(cs["points"][-1][1] * k), unit="%", kind="pct", ref=hs["points"][-2][0])
     else:
         cs = to_series(select(ch["series"]))
         assert cs["points"][-1][0] == last_p, "published change is for another period"

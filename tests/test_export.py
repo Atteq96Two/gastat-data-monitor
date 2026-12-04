@@ -1,0 +1,233 @@
+"""Excel export test: download from the charts of every card (top-level charts, the first chart inside each "تفاصيل", every table, and the whole-card workbook), open each .xlsx and
+compare its values with the data behind the chart.   Run: <python with openpyxl> -I tests/test_export.py     (needs Google Chrome; skips with a warning when it is not installed)
+
+The page is driven in headless Chrome by a temporary harness page (web/_xl_harness.html, removed afterwards) that clicks every "تنزيل Excel" button, captures the downloaded blob and hands it
+back as base64. A file is compared by the kind of chart it came from: every series, every period (all of them, not only the visible ones), the user's default selections, the rebased sheet and the info block.
+"""
+import base64, html, http.server, io, json, os, pathlib, re, subprocess, sys, threading
+try:
+    import openpyxl
+except ImportError:
+    print("SKIP: openpyxl is not installed"); sys.exit(0)
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+WEB = ROOT / "web"
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci"]
+fails = []
+
+
+def check(c, m):
+    if not c:
+        fails.append(m); print("FAIL", m)
+
+
+if not os.path.exists(CHROME):
+    print("SKIP: Chrome not found"); sys.exit(0)
+
+LIVE = os.environ.get("GASTAT_URL", "").rstrip("/")      # e.g. GASTAT_URL=https://gastat-data-monitor-web.vercel.app : the live files are served through a local proxy, so the harness runs on them
+HARNESS = WEB / "_xl_harness.html"
+import urllib.request
+src = urllib.request.urlopen(urllib.request.Request(LIVE + "/", headers={"User-Agent": "gastat-export-test"})).read().decode("utf-8") if LIVE else (WEB / "index.html").read_text(encoding="utf-8")
+script = r"""<script>
+(async () => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms)), out = [];
+  const pre = document.createElement('pre'); pre.id = 'xlout'; document.body.append(pre);
+  const flush = extra => { pre.textContent = JSON.stringify(out) + (extra ? '\n' + extra : ''); };
+  addEventListener('error', e => flush('ERROR ' + e.message)); addEventListener('unhandledrejection', e => flush('REJECTED ' + (e.reason && e.reason.message)));
+  let blob = null, resolveDl = null;
+  const oc = URL.createObjectURL; URL.createObjectURL = b => { blob = b; return oc.call(URL, b); };
+  new MutationObserver(m => m.forEach(x => x.addedNodes.forEach(n => { if (n.tagName === 'A' && n.download && resolveDl) { const r = resolveDl; resolveDl = null; r(n.download); } }))).observe(document.body, { childList: true });
+  const b64 = bl => new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(bl); });
+  const until = async (f, n = 200) => { for (let k = 0; k < n; k++) { const v = f(); if (v) return v; await sleep(50); } return null; };
+  await sleep(500);
+  for (const id of %IDS%) {
+    location.hash = ''; await sleep(100); location.hash = '#' + id;
+    await until(() => document.querySelectorAll('#overlay .xbtn').length > 1);
+    await sleep(1200);                                   // lazy tables and pickers fetch their data
+    const openMore = () => document.querySelectorAll('#overlay .dmore > button, #overlay .more > button').forEach(b => { if (b.getAttribute('aria-expanded') !== 'true') b.click(); });
+    openMore(); await sleep(400);
+    const done = new Set(); let i = 0;
+    const sweep = async () => {
+      for (const b of [...document.querySelectorAll('#overlay .xbtn')]) {
+        if (done.has(b) || !b.isConnected) continue; done.add(b);
+        blob = null; const dl = new Promise(r => { resolveDl = r; });
+        b.click();
+        const name = await Promise.race([dl, sleep(30000).then(() => null)]);
+        if (name && blob) out.push({ card: id, i: i, label: b.textContent, file: name, b64: await b64(blob) });
+        else out.push({ card: id, i: i, label: b.textContent, file: '', b64: '', error: 'no download' });
+        i++; flush();
+      }
+    };
+    await sweep();
+    for (let round = 0; round < 3; round++) {
+      for (const t of [...document.querySelectorAll('#overlay .tab')]) { t.click(); await sleep(500); openMore(); await sleep(300); await sweep(); }
+    }
+  }
+  flush('DONE');
+})();
+</script></body>""".replace("%IDS%", json.dumps(IDS))
+HARNESS.write_text(src.replace("</body>", script), encoding="utf-8")
+try:
+    class Q(http.server.SimpleHTTPRequestHandler):
+        def __init__(s, *a, **k): super().__init__(*a, directory=str(WEB), **k)
+        def log_message(s, *a): pass
+        def do_GET(s):
+            if LIVE and not s.path.startswith("/_xl_harness"):
+                try:
+                    r = urllib.request.urlopen(urllib.request.Request(LIVE + s.path, headers={"User-Agent": "gastat-export-test", "Cache-Control": "no-cache"}), timeout=60)
+                    body = r.read(); s.send_response(200); s.send_header("Content-Type", r.headers.get("Content-Type", "application/octet-stream")); s.send_header("Content-Length", str(len(body))); s.end_headers(); s.wfile.write(body)
+                except Exception:
+                    s.send_error(404)
+                return
+            super().do_GET()
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 8767), Q)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    dom = subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--dump-dom", "--virtual-time-budget=1500000", "--window-size=1100,900", "http://127.0.0.1:8767/_xl_harness.html?details=1"],
+                         capture_output=True, text=True, timeout=900).stdout
+    srv.shutdown()
+finally:
+    HARNESS.unlink(missing_ok=True)
+m = re.search(r'<pre id="xlout">(.*?)</pre>', dom, re.S)
+check(m is not None, "the harness page produced no output")
+raw = html.unescape(m.group(1)) if m else "[]"
+check(raw.rstrip().endswith("DONE"), "the harness did not finish: " + raw[raw.find("\n") + 1:][:200] if "\n" in raw else "the harness did not finish")
+out = json.loads(raw.split("\n")[0])
+
+REPS = {i: json.loads((WEB / "data" / "reports" / f"{i}.json").read_text(encoding="utf-8")) for i in IDS}
+
+
+def charts_of(rep):
+    top = rep["charts"] if rep.get("schema") == 3 else ([rep["level1"]] if rep.get("level1") else []) + rep.get("level2", []) + rep.get("level3", [])
+    def walk(cs):
+        for c in cs:
+            yield c
+            yield from walk(c.get("details") or [])
+    return list(walk(top))
+
+
+def grid(ws):
+    return [[c for c in row] for row in ws.iter_rows(values_only=True)]
+
+
+def table(rows):
+    """header + data rows up to the first blank row (the info block follows it)."""
+    head = rows[0]; data = []
+    for r in rows[1:]:
+        if all(v is None for v in r):
+            break
+        data.append(r)
+    return head, data
+
+
+def same(a, b):
+    return a is None and b is None or (a is not None and b is not None and abs(float(a) - float(b)) < 1e-4)
+
+
+def info_ok(rows, c, label):
+    flat = {str(r[0]): r[1] for r in rows if r and r[0] is not None and len(r) > 1}
+    check(flat.get("العنوان") == c["title"], f"{label}: info block carries the chart title")
+    check("الهيئة العامة للإحصاء" in str(flat.get("المصدر", "")), f"{label}: info block names the source")
+    check(flat.get("تاريخ الإصدار"), f"{label}: info block has the release date")
+    check(flat.get("الوحدة") is not None, f"{label}: info block has the unit")
+
+
+checked, detail_files, table_files = {}, 0, 0
+for o in out:
+    rep = REPS[o["card"]]; label = f"{o['card']}#{o['i']} {o['file']}"
+    if o.get("error") or not o["b64"]:
+        check(False, f"{label}: no download happened"); continue
+    check(o["file"].endswith(".xlsx") and re.fullmatch(r"[A-Za-z0-9._-]+", o["file"]) is not None, f"{label}: ASCII .xlsx file name")
+    wb = openpyxl.load_workbook(io.BytesIO(base64.b64decode(o["b64"])))
+    check(all(len(n) <= 31 for n in wb.sheetnames), f"{label}: sheet names fit Excel's 31 characters")
+    if o["label"].startswith("تنزيل البطاقة"):
+        cs = charts_of(rep)
+        check(o["file"] == f"{rep['slug']}-card-{rep['period']}.xlsx", f"{label}: card file name")
+        check(len(wb.sheetnames) >= len(cs) // 2 + 1, f"{label}: one sheet per chart ({len(wb.sheetnames)} sheets for {len(cs)} charts)")
+        check(wb.sheetnames[0] == "عن البطاقة", f"{label}: first sheet describes the card")
+        checked.setdefault(o["card"], set()).add("card")
+        continue
+    stem = o["file"][len(rep["slug"]) + 1:-5]
+    c = next((c for c in charts_of(rep) if stem.startswith(c["slug"] + "-") and stem[len(c["slug"]) + 1:] == (c.get("period") or rep["period"])), None)
+    check(c is not None, f"{label}: file name is report-chart-latestperiod and matches a chart slug")
+    if c is None:
+        continue
+    rows = grid(wb[wb.sheetnames[0]]); head, data = table(rows)
+    info_ok(rows, c, label)
+    k = c["kind"]; checked.setdefault(o["card"], set()).add(k)
+    detail_files += bool(c.get("tab")); table_files += k in ("table_months", "table_sections", "trade_matrix", "trade_cs", "bars_filter")
+    if k in ("line", "gbars") and not c.get("selectable"):
+        for j, s in enumerate(c["series"], 1):
+            col = {r[0]: r[j] for r in data}
+            check(len(s["points"]) == sum(1 for v in col.values() if v is not None), f"{label}: series '{s['label']}' exports all {len(s['points'])} periods")
+            check(all(same(col.get(p), v) for p, v in s["points"]), f"{label}: series '{s['label']}' values equal the chart")
+    elif k == "line":
+        want = [s for s in c["series"] if s["label"] in c["default"]]
+        for s in want:
+            j = next((i for i, h in enumerate(head) if h and str(h).startswith(s["label"])), None)
+            check(j is not None, f"{label}: selected line '{s['label']}' is a column")
+            if j is not None:
+                col = {r[0]: r[j] for r in data}
+                check(all(same(col.get(p), v) for p, v in s["points"]), f"{label}: '{s['label']}' values equal the chart, every period")
+        check(len(head) == len(want) + 1, f"{label}: only the selected lines are exported")
+        if c.get("rebase"):
+            check(len(wb.sheetnames) == 2, f"{label}: a second sheet holds the rebased values")
+            rb = grid(wb[wb.sheetnames[1]]); h2, d2 = table(rb)
+            check(all(same(v, 100) for v in d2[0][1:] if v is not None), f"{label}: rebased values start at 100")
+            check(any("100 =" in str(r[1]) for r in rb if r and r[0] == "الأساس"), f"{label}: the base period is stated")
+            check(any("ليست أرقام الهيئة" in str(r[1]) for r in rb if r and len(r) > 1 and r[1]), f"{label}: the rebased note is there")
+    elif k == "panels":
+        for j, s in enumerate([c["series"][0], c["series2"][0]], 1):
+            col = {r[0]: r[j] for r in data}
+            check(all(same(col.get(p), v) for p, v in s["points"]), f"{label}: panel series {j} equals the chart")
+    elif k == "bars" and c.get("history"):
+        h = c["history"]
+        for j, r_ in enumerate(h["rows"], 1):
+            col = {r[0]: r[j] for r in data}
+            check(all(same(col.get(p), v) for p, v in zip(h["periods"], r_["values"]) if v is not None), f"{label}: '{r_['label']}' history equals the chart")
+        last = {r[0]: r for r in data}[c["period"]]
+        check(all(any(same(last[j], b["value"]) for j in range(1, len(last))) for b in c["bars"]), f"{label}: the bars of the latest period are in the sheet")
+    elif k == "bars_pair":
+        check(len(head) == 1 + 2 * len(c["bars"]), f"{label}: two columns per category")
+        last = {r[0]: r for r in data}[c["period"]]
+        check(all(any(same(last[j], b["value"]) for j in range(1, len(last))) and any(same(last[j], b["value2"]) for j in range(1, len(last))) for b in c["bars"]), f"{label}: both measures of the latest period equal the chart")
+    elif k == "table_months":
+        h = c["history"]; col = {r[0]: r for r in data}
+        check(len(data) == len(h["periods"]), f"{label}: every month exported ({len(data)} rows)")
+        t = grid(wb[wb.sheetnames[1]]); th, td = table(t)
+        check(len(td) == len(c["rows"]) and all(same(td[i][-2], r["yoy"]) and same(td[i][-1], r["mom"]) for i, r in enumerate(c["rows"])), f"{label}: the displayed table (year on year and month on month) equals the chart")
+    elif k == "bars_period":
+        col = {r[0]: r for r in data}
+        check(len(data) == len(c["periods"]), f"{label}: every period exported")
+        check(all(same(col[p][j + 1], it["values"][i]) for j, it in enumerate(c["items"]) for i, p in enumerate(c["periods"]) if it["values"][i] is not None), f"{label}: values equal the chart")
+    elif k == "waterfall":
+        check(len(data) == len(c["periods"]), f"{label}: every period exported")
+        p = c["default"]; row = {r[0]: r for r in data}[p]
+        check(same(row[-1], c["totals"][p]), f"{label}: total of {p} equals the chart")
+    elif k == "table_sections":
+        n = sum(len(s["rows"]) for s in c["sections"]); check(len(data) == n, f"{label}: every row of every section ({len(data)} vs {n})")
+    elif k == "bars_filter":
+        g = c["groups"][c["default"]]; check(len(data) == len(g) and all(same(data[i][1], b["value"]) for i, b in enumerate(g)), f"{label}: the selected section equals the chart")
+        check(len(wb.sheetnames) == 2, f"{label}: a second sheet holds every section")
+    elif k == "avg_picker":
+        pk = json.loads((WEB / "data" / "reports" / "avgprices.picker.json").read_text(encoding="utf-8"))
+        items = {it["label"]: it for dv in pk["divisions"] for g in dv["groups"] for it in g["items"]}
+        sel = [items[l] for l in pk["default"] if l in items]
+        check(len(data) == len(pk["periods"]) and len(head) == len(sel) + 1, f"{label}: all {len(pk['periods'])} months and the selected products only")
+        for j, it in enumerate(sel, 1):
+            check(all(same(r[j], it["prices"][i]) for i, r in enumerate(data)), f"{label}: prices of '{it['label']}' equal the picker data, every month")
+    elif k in ("trade_matrix", "trade_cs"):
+        check(len(data) > 3 and len(head) >= 3, f"{label}: {k} sheet has data ({len(data)} rows)")
+    elif k == "bars":
+        check(len(data) == len(c["bars"]), f"{label}: snapshot rows equal the chart")
+    else:
+        check(False, f"{label}: no comparison written for kind {k}")
+
+for cid in IDS:
+    got = checked.get(cid, set())
+    check("card" in got, f"{cid}: the whole-card workbook downloaded")
+    check(len(got - {"card"}) >= 1, f"{cid}: at least one chart was downloaded and compared ({sorted(got)})")
+check(detail_files >= 5, f"charts inside the details were downloaded and compared ({detail_files})")
+check(table_files >= 3, f"tables were downloaded and compared ({table_files})")
+print("files checked:", len(out), "| inside details:", detail_files, "| tables:", table_files, "| failures:", len(fails))
+sys.exit(1 if fails else 0)

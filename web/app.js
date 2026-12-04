@@ -116,6 +116,7 @@ const route = () => { const id = location.hash.slice(1); if (id && HOME.groups.s
 addEventListener('hashchange', () => { if (!location.hash) closeReport(); else route(); });
 
 function render(rep, body) {
+  CUR = rep;
   if (rep.schema === 3) return render3(rep, body);
   if (rep.schema === 2) return render2(rep, body);
   const h = rep.headline;
@@ -146,6 +147,7 @@ function render2(rep, body) {
   head.innerHTML = `<h2 id="sheet-title">${rep.name_ar}</h2>
     <div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h, true)}</div>`;
   body.append(head);
+  head.append(xButton('تنزيل البطاقة كاملة', ex => ex.downloadCard(rep, xctx(), [rep.level1, ...(rep.level2 || []), ...(rep.level3 || [])])));
   body.append(chart2(rep.level1));
   for (const c of rep.level2 || []) body.append(chart2(c));
   if (rep.level3 && rep.level3.length) {
@@ -169,6 +171,7 @@ function render3(rep, body) {
     ? `<h2 id="sheet-title">${rep.name_ar}</h2><div class="hl"><span class="val">${ltr(fmt(h.value, decimalsFor(h.unit)))}<small class="lab"> ${cardUnit(h.unit)}</small></span><span class="lab">${h.label} · ${plabel(h.period)}</span>${deltaHTML(h, true)}</div>`
     : `<h2 id="sheet-title">${rep.name_ar}</h2><div class="hl"><span class="val">${ltr(rep.card_face.count)}<small class="lab"> سلعة وخدمة</small></span><span class="lab">${plabel(rep.card_face.period)}</span></div>`;
   body.append(head);
+  head.append(xButton('تنزيل البطاقة كاملة', ex => ex.downloadCard(rep, xctx(), rep.charts)));
   for (const c of rep.charts) body.append(chart2(c));
   if (rep.differs) body.append(differs(rep.differs));
   if (/[?&]details=1/.test(location.search)) body.querySelectorAll('.dmore > button').forEach(b => b.click());   // review aid: open every details panel
@@ -217,6 +220,7 @@ function chart2(c) {
   else if (c.kind === 'panels') panels(d, c);
   else if (c.kind === 'table_months') tableMonths(d, c);
   else if (c.kind === 'bars_pair') barsPair(d, c);
+  const xr = el('div', 'xrow'); xr.append(xButton('تنزيل Excel', ex => ex.downloadChart(c, xctx()))); d.append(xr);
   d.append(el('p', 'why', c.why));
   if (c.note) d.append(el('p', 'note', c.note));
   if (c.computed) d.append(el('p', 'note', typeof c.computed === 'string' ? c.computed : 'الأرقام هنا محسوبة من نسب الهيئة المنشورة، وليست رقماً منشوراً بذاته.'));
@@ -274,37 +278,6 @@ function monoPath(pts) {             // monotone cubic (Fritsch-Carlson): smooth
   for (let i = 0; i < n - 1; i++) d += `C${f(pts[i][0] + dx[i] / 3)} ${f(pts[i][1] + t[i] * dx[i] / 3)} ${f(pts[i + 1][0] - dx[i] / 3)} ${f(pts[i + 1][1] - t[i + 1] * dx[i] / 3)} ${f(pts[i + 1][0])} ${f(pts[i + 1][1])}`;
   return d;
 }
-const crcT = (() => { const t = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
-const crc32 = b => { let c = 0xFFFFFFFF; for (const x of b) c = crcT[(c ^ x) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
-function zipStore(files) {
-  const enc = new TextEncoder(), parts = [], cd = []; let off = 0;
-  const u16 = n => [n & 255, (n >> 8) & 255], u32 = n => [n & 255, (n >>> 8) & 255, (n >>> 16) & 255, (n >>> 24) & 255];
-  for (const [name, text] of files) {
-    const nm = enc.encode(name), data = enc.encode(text), crc = crc32(data);
-    const lh = new Uint8Array([0x50, 0x4b, 3, 4, ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(nm.length), ...u16(0)]);
-    parts.push(lh, nm, data);
-    cd.push(new Uint8Array([0x50, 0x4b, 1, 2, ...u16(20), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(nm.length), ...u16(0), ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), nm);
-    off += lh.length + nm.length + data.length;
-  }
-  const cdLen = cd.reduce((a, b) => a + b.length, 0);
-  const end = new Uint8Array([0x50, 0x4b, 5, 6, 0, 0, 0, 0, ...u16(files.length), ...u16(files.length), ...u32(cdLen), ...u32(off), 0, 0]);
-  return new Blob([...parts, ...cd, end], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
-}
-function xlsxBlob(sheets) {            // sheets: [{ name, rows: [[cell...]] }]; strings and numbers, right-to-left, bold header row
-  const xesc = t => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-  const col = i => { let r = ''; i++; while (i) { const m = (i - 1) % 26; r = String.fromCharCode(65 + m) + r; i = Math.floor((i - 1) / 26); } return r; };
-  const sheetXml = rows => `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView rightToLeft="1" workbookViewId="0"/></sheetViews><cols><col min="1" max="1" width="40" customWidth="1"/><col min="2" max="2" width="14" customWidth="1"/><col min="3" max="60" width="12" customWidth="1"/></cols><sheetData>` +
-    rows.map((r, ri) => `<row r="${ri + 1}">` + r.map((v, ci) => v == null || v === '' ? '' : typeof v === 'number' ? `<c r="${col(ci)}${ri + 1}"><v>${v}</v></c>` : `<c r="${col(ci)}${ri + 1}" t="inlineStr"${ri === 0 ? ' s="1"' : ''}><is><t xml:space="preserve">${xesc(v)}</t></is></c>`).join('') + '</row>').join('') + '</sheetData></worksheet>';
-  const files = [
-    ['[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`],
-    ['_rels/.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
-    ['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheets.map((x, i) => `<sheet name="${xesc(x.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>`],
-    ['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
-    ['xl/styles.xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'],
-    ...sheets.map((x, i) => [`xl/worksheets/sheet${i + 1}.xml`, sheetXml(x.rows)])
-  ];
-  return zipStore(files);
-}
 const colorOf = i => `var(${SERIES_VARS[i]})`;
 const seriesColors = c => c.series.map((_, i) => c.neutral && c.emphasis === i ? 'var(--ink)' : colorOf(i % 6));   // GDP (the emphasised line) in the strong neutral colour, its components muted
 function fixedLine(d, c) {
@@ -351,18 +324,8 @@ function pickLine(d, c) {
     b.addEventListener('click', () => { const i = chosen.indexOf(s.label); if (i >= 0) { if (chosen.length === 1) return; chosen.splice(i, 1); slots[slots.indexOf(s.label)] = null; } else take(s.label); draw(); });
     chips.append(b);
   }
-  if (c.export) {
-    const x = el('button', 'xbtn', 'تنزيل Excel'); x.type = 'button';
-    x.addEventListener('click', () => {
-      const per = [...new Set(cur.official.flatMap(sr => sr.points.map(p => p[0])))].sort(), head = ['البند', ...per.map(plabel)];
-      const val = (sr, p, k) => { const f = sr && sr.points.find(q => q[0] === p); return f && f[k] != null ? +f[k].toFixed(3) : ''; };
-      const sheets = [{ name: 'الأرقام الرسمية', rows: [head, ...cur.official.map(sr => [sr.label, ...per.map(p => val(sr, p, 1))]), [], [`${c.title} · الوحدة: ${c.unit} · المصدر: الهيئة العامة للإحصاء`]] }];
-      if (cur.rebased) { const by = new Map(cur.rebased.map(sr => [sr.label, sr])); sheets.push({ name: 'معاد الأساس', rows: [head, ...cur.official.map(sr => [sr.label, ...per.map(p => val(by.get(sr.label), p, 1))]), [], [`معاد الأساس: 100 = ${plabel(cur.first)} (حساب هذا الموقع على أرقام الهيئة، وليس رقم الهيئة)`]] }); }
-      const a = el('a'); a.href = URL.createObjectURL(xlsxBlob(sheets)); a.download = `gastat-${(c.tab || c.title).replace(/[^A-Za-z0-9]+/g, '') || 'comparison'}-${per[per.length - 1] || 'export'}.xlsx`;
-      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-    });
-    d.append(chips, x, host);
-  } else d.append(chips, host);
+  d.append(chips, host);
+  XSTATE.set(c, () => ({ chosen: chosen.slice(), n: rb.st.n }));
   if (chg) d.append(chg); host._redraw = draw; draw();
   if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
 }
@@ -372,6 +335,7 @@ function barsFilter(d, c) {
   const box = el('div');
   const draw = () => { box.innerHTML = ''; bars(box, { bars: c.groups[sel.value], base: c.base }); };
   sel.addEventListener('change', draw); d.append(sel, box); draw();
+  XSTATE.set(c, () => ({ filter: sel.value }));
 }
 function chg(v) { return v == null ? '<span class="na">–</span>' : `<span class="chg">${v > 0.005 ? ARROW.up : v < -0.005 ? ARROW.down : ARROW.flat}${ltr(fmt(Math.abs(v), 2))}</span>`; }
 function spark(pp) {
@@ -408,6 +372,20 @@ function updown(d, c) {
 }
 const jsonCache = {};
 const getJson = u => jsonCache[u] || (jsonCache[u] = fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+const XSTATE = new WeakMap();      // chart object -> () => what the user has selected on it; read when its Excel button is clicked
+let CUR = null;                    // the report on screen
+let exLib = null;                  // export.js (the .xlsx writer and the data model of every chart) is fetched on the first download click only
+const loadEx = () => exLib || (exLib = new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'export.js'; s.onload = () => res(window.GastatExport); s.onerror = () => { exLib = null; rej(new Error('export.js')); }; document.head.append(s); }));
+const xctx = () => ({ rep: CUR, plabel, lastN, rebaseAt, getJson, state: c => (XSTATE.get(c) || (() => null))(), defaultN: (c, series) => (RANGE_N[kindOf(series)] || [0, 0, 0, 0])[c.default_range != null ? c.default_range : isChange(c.unit) ? 1 : 2] });
+function xButton(label, job) {
+  const b = el('button', 'xbtn', label); b.type = 'button';
+  b.addEventListener('click', async () => {
+    const t = b.textContent; b.disabled = true; b.textContent = 'جارٍ التجهيز…';
+    try { await job(await loadEx()); } catch (e) { b.textContent = 'تعذّر التنزيل'; setTimeout(() => { b.textContent = t; b.disabled = false; }, 2500); return; }
+    b.textContent = t; b.disabled = false;
+  });
+  return b;
+}
 const fnum = v => v == null ? '<span class="na">–</span>' : ltr(fmt(v, 0));
 function periodSelect(periods, def) {
   const sel = el('select', 'pick'); sel.setAttribute('aria-label', 'الفترة');
@@ -438,6 +416,7 @@ function tradeMatrix(d, c) {
       flowTable(wrap, data.rows.map(r => ({ label: r.label, g: r.g, total: r.total, x: r.x[i], m: r.m[i] })).filter(r => r.x != null || r.m != null), data.groups);
     };
     sel.addEventListener('change', draw); draw();
+    XSTATE.set(c, () => ({ period: sel.value }));
   }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الجدول.</p>'; });
 }
 function tradeCs(d, c) {
@@ -455,6 +434,7 @@ function tradeCs(d, c) {
       flowTable(wrap, rows, null);
     };
     secSel.addEventListener('change', draw); perSel.addEventListener('change', draw); draw();
+    XSTATE.set(c, () => ({ sec: +secSel.value, period: data.periods[+perSel.value] }));
   }).catch(() => { box.innerHTML = '<p class="empty">تعذّر تحميل الجدول.</p>'; });
 }
 
@@ -466,6 +446,7 @@ function barsPeriod(d, c) {
     box.innerHTML = ''; if (bs.length) bars(box, { bars: bs }); else box.append(el('p', 'empty', 'لا توجد بيانات لهذه الفترة.'));
   };
   sel.addEventListener('change', draw); d.append(sel, box); draw();
+  XSTATE.set(c, () => ({ period: sel.value }));
 }
 function contribCompare(d, c) {
   const last = c.default, ly = (+last.slice(0, 4) - 1) + last.slice(4);
@@ -479,6 +460,7 @@ function contribCompare(d, c) {
     box.innerHTML = '<div class="tblwrap">' + h + '</div>';
   };
   sel.addEventListener('change', draw); draw();
+  XSTATE.set(c, () => ({ period: sel.value }));
 }
 function waterfall(d, c) {
   if (c.compare) return contribCompare(d, c);
@@ -496,6 +478,7 @@ function waterfall(d, c) {
   };
   if (sel) sel.addEventListener('change', draw);
   draw();
+  XSTATE.set(c, () => ({ period: sel ? sel.value : c.default }));
 }
 function tableFilter(d, c) {
   const sel = el('select', 'pick'); sel.setAttribute('aria-label', 'القسم'); const box = el('div');
@@ -523,8 +506,8 @@ function avgPicker(d, c) {
     const divs = el('div', 'chips'); divs.setAttribute('role', 'group'); divs.setAttribute('aria-label', 'المجموعة');
     const search = el('input', 'pick'); search.type = 'search'; search.placeholder = 'ابحث عن منتج…'; search.setAttribute('aria-label', 'ابحث عن منتج');
     const list = el('div', 'plist'), sel = el('div', 'chips'), host = el('div', 'plot'), unitnote = el('p', 'note'), cmp = el('p', 'cmplabel');
+    XSTATE.set(c, () => ({ its: chosen.map(k => all.find(x => x.key === k)).filter(Boolean), n: rb.st.n }));
     const rb = rangeBar([{ points: P.map(p => [p, 1]) }], 'ريال', () => redraw(), 3);       // opens on All: from January 2025
-    const exp = el('button', 'xbtn', 'تنزيل Excel'); exp.type = 'button';
     const redraw = () => {
       divs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(!q && b.dataset.d === cur)));
       list.innerHTML = '';
@@ -551,26 +534,9 @@ function avgPicker(d, c) {
       unitnote.innerHTML = its.some(it => it.breaks.length) ? '⚠ تغيّرت وحدة أحد المنتجات في الفترة، فانقطع خطه عند التغيير ولم نصل الوحدتين القديمة والجديدة.' : '';
       line(host, view, its.map(it => colorOf(slots.indexOf(it.key))), { unit: its.length >= 2 ? 'معاد الأساس إلى 100' : 'ريال', force: true, tipUnit: its.length >= 2 ? '' : ' ريال', official: 'السعر', officialUnit: ' ريال' }); host._redraw = redraw;
     };
-    exp.addEventListener('click', () => {
-      if (!shown) return;
-      const per = [...new Set(shown.price.flatMap(s => s.points.map(p => p[0])))].sort(), head = ['المنتج', 'الوحدة', ...per.map(plabel)];
-      const val = (s, p, k) => { const f = s.points.find(x => x[0] === p); return f && f[k] != null ? +f[k].toFixed(2) : ''; };
-      const rows1 = [head, ...shown.its.map((it, i) => [it.label, it.unit, ...per.map(p => val(shown.price[i], p, 1))])];
-      rows1.push([], ['المصدر: الهيئة العامة للإحصاء، متوسطات أسعار السلع والخدمات (ريال سعودي)']);
-      const sheets = [{ name: 'الأسعار (ريال)', rows: rows1 }];
-      if (shown.rebased && shown.rebased.length) {
-        const byLabel = new Map(shown.rebased.map(s => [s.label, s]));
-        const rows2 = [head, ...shown.its.map((it, i) => { const s = byLabel.get(shown.price[i].label); return [it.label, it.unit, ...per.map(p => s ? val(s, p, 1) : '')]; })];
-        rows2.push([], [`معاد الأساس: 100 = ${plabel(shown.first)} (حساب هذا الموقع على أرقام الهيئة، وليس رقم الهيئة)`]);
-        sheets.push({ name: 'معاد الأساس', rows: rows2 });
-      }
-      // ASCII file name: browsers keep the .xlsx extension with it (the Arabic one was saved as "download" by headless Chromium)
-      const a = el('a'); a.href = URL.createObjectURL(xlsxBlob(sheets)); a.download = `gastat-average-prices-${per[per.length - 1] || 'export'}.xlsx`;
-      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-    });
     for (const dv of data.divisions) { const b = el('button', 'chip', `<span>${dv.label}</span>`); b.type = 'button'; b.dataset.d = dv.label; b.addEventListener('click', () => { cur = dv.label; q = ''; search.value = ''; redraw(); }); divs.append(b); }
     search.addEventListener('input', () => { q = search.value.trim(); redraw(); });
-    const top = el('div', 'selrow'); if (rb.bar) top.append(rb.bar); top.append(exp);
+    const top = el('div', 'selrow'); if (rb.bar) top.append(rb.bar); 
     box.append(divs, search, list, el('p', 'rebnote', 'اختر حتى ستة منتجات؛ منتج واحد يظهر سعره بالريال، واثنان فأكثر تظهر معاد الأساس إلى 100.'), sel, top, cmp, host, unitnote);
     host._redraw = redraw; redraw();
     if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) redraw(); }).observe(host);

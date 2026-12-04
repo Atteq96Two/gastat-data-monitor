@@ -17,6 +17,7 @@ fails, skips = [], []
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
           "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
+ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
 
 def check(c, m):
@@ -66,9 +67,7 @@ def figures(r):
     out = []
     h = r["headline"]
     if h:
-        out.append(("headline", h["value"], 1))
-        if r["id"] not in GROWTH:       # the growth bulletins print no arrow next to the headline
-            out.append(("headline arrow", h["change"]["value"], 1))
+        out += [("headline", h["value"], 1), ("headline arrow", h["change"]["value"], 1)]
     for c in r["charts"]:
         t = c["title"]
         if c["kind"] == "line" and not c.get("selectable"):
@@ -108,6 +107,8 @@ for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH:
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:
         skips.append(rid); print("SKIP", rid, "-", why); continue
+    if rid in ARROW:
+        check(abs(r["headline"]["change"]["value"] - ARROW[rid]) < 0.051 and "معدّل موسمياً" in r["headline"]["change"]["basis"] + ("معدّل موسمياً" if rid == "ipi" else ""), f"{rid}: the arrow is GASTAT's measure ({ARROW[rid]}), not a change of the yearly rate")
     items = figures(r) if rid != "avgprices" else []
     if rid == "cpi":
         items += cpi_groups(r)

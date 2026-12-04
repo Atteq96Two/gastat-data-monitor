@@ -215,3 +215,8 @@ details.sec .tblwrap{padding:4px 6px}
 .bar2 .f{position:absolute;top:1px;bottom:1px;border-radius:3px}.bar2 .f.a{background:var(--ink)}.bar2 .f.b{background:var(--s1);opacity:.6}
 .bar2 .v{font-variant-numeric:tabular-nums;direction:ltr;text-align:right;color:var(--ink);font-size:12.5px}
 @media (max-width:520px){.bar2{grid-template-columns:minmax(80px,40%) 1fr;font-size:12.5px}}
+
+/* Excel buttons: one under every chart and table, one for the whole card */
+.xrow{display:flex;margin:6px 0 0}.xrow .xbtn{font-size:12.5px;padding:3px 12px;margin-inline-start:0}
+.rep-head .xbtn{margin-top:10px;align-self:flex-start}
+.xbtn:disabled{opacity:.6;cursor:wait}

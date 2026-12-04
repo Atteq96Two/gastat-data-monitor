@@ -8,8 +8,9 @@ headline:
   label_ar: نمو الناتج المحلي الحقيقي
   unit_ar: "%"
   series: {dataset: gdp-flash_sheet, block: 0, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
-  change: {mode: pp}
+  change: {mode: rate_series, basis_ar: "عن الربع السابق، معدّل موسمياً", series: {dataset: gdp-flash_sheet, block: 2, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}}
   press_release_value: -3.8     # GASTAT press release, Q3 2026 (year on year)
+  press_release_change: 1.3     # GASTAT bulletin, Q3 2026: seasonally adjusted quarter-on-quarter growth +1.3%
 charts:
   - kind: gbars
     title_ar: "معدل نمو الناتج المحلي الإجمالي الحقيقي، على أساس سنوي"

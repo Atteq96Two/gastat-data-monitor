@@ -130,7 +130,12 @@ def bars_chart(c):
     else:
         bars.sort(key=lambda b: -b["value"])
     lp = g.iloc[-1]
-    return common(c, dict(kind="bars", bars=bars, period=lp["period"], scale=1,
+    hist = {}
+    for name, gg in pairs:
+        gg = gg.sort_values(["_ord", "release_date"]).drop_duplicates("period", keep="last")
+        hist[label_of(name, it)] = list(zip(gg["period"], gg["value"]))
+    hist = _hist({b["label"]: hist[b["label"]] for b in bars}, it.get("mul", 1) / it.get("div", 1))
+    return common(c, dict(kind="bars", bars=bars, history=hist, period=lp["period"], scale=1,
                           source=dict(file=lp["source_file_url"], sheet=str(R.load(it["dataset"])["sheet"].iloc[0]), release=str(lp["release_date"]))))
 
 
@@ -545,20 +550,22 @@ def contrib_bars(c):
     ssum, t = sum(b["value"] for b in bars), tot["points"][-1][1]
     assert abs(ssum - t) <= c.get("tol", 0.15), f"{c['title_ar']}: components add to {ssum:.2f}, GDP total is {t}"
     bars.append(dict(label=tot["label"], value=t, total=True, cell=tot["cell"]))
-    return common(c, dict(kind="bars", bars=bars, period=last, scale=1, sumcheck=dict(sum=round(ssum, 2), total=t),
+    hist = _hist({x["label"]: x["points"] for x in comps + [tot]})
+    return common(c, dict(kind="bars", bars=bars, history=hist, period=last, scale=1, sumcheck=dict(sum=round(ssum, 2), total=t),
                           source=R.source_of(tot, c["total"]["dataset"])))
 
 
 def bars_pair(c):
     """Two bars per category (year on year and quarter on quarter), sorted by the first measure, as in the bulletin's activity and spending figures."""
-    A, B, rows = c["a"], c["b"], []
+    A, B, rows, ser_a, ser_b = c["a"], c["b"], [], {}, {}
     for pat, lab in c["names"]:
         sa, sb = R.ser(dict(A, name=pat), lab), R.ser(dict(B, name=pat), lab)
+        ser_a[lab], ser_b[lab] = sa["points"], sb["points"]
         pa, pb = sa["points"][-1], sb["points"][-1]
         assert pa[0] == pb[0], f"{c['title_ar']}: {lab} ends in different periods"
         rows.append(dict(label=lab, value=pa[1], value2=pb[1]))
     rows.sort(key=lambda r: -r["value"])
-    return common(c, dict(kind="bars_pair", bars=rows, labels=[A["label_ar"], B["label_ar"]], period=pa[0], scale=1,
+    return common(c, dict(kind="bars_pair", bars=rows, history=dict(a=_hist(ser_a), b=_hist(ser_b)), labels=[A["label_ar"], B["label_ar"]], period=pa[0], scale=1,
                           source=R.source_of(sa, A["dataset"])))
 
 
@@ -628,11 +635,13 @@ def ipi_chart(c, spec):
             keys = [k for k in keys if k not in ("__manuf",) and k != IPI_MAN]
             keys.sort(key=lambda k: (k == "الأنشطة الاقتصادية الأخرى", -w[k]))     # as in the bulletin, the catch-all row comes last
             rows = [dict(label=k, weight=round(w[k], 2), vals=[R.sig(idx[k][p]) for p in ps], yoy=R.sig(_yoy(idx[k], last)), mom=R.sig(_mom(idx[k], last))) for k in keys]
-        return common(c, dict(base, kind="table_months", periods=ps, rows=rows, computed=IPI_NOTE))
+        hist = _hist({r["label"]: sorted(idx[next(k for lab, k in IPI_SEC if lab == r["label"])].items()) for r in rows} if what == "sections_table" else {r["label"]: sorted(idx[r["label"]].items()) for r in rows})
+        return common(c, dict(base, kind="table_months", periods=ps, rows=rows, history=hist, computed=IPI_NOTE))
     if what == "sections_yoy":
         bars = [dict(label=lab, value=R.sig(_yoy(idx[k], last)), weight=round(w[k], 2)) for lab, k in IPI_SEC]
         bars.sort(key=lambda b: -b["value"])
-        return common(c, dict(base, kind="bars", bars=bars, computed=IPI_NOTE))
+        hist = _hist({lab: [(p, _yoy(idx[k], p)) for p in sorted(idx[k]) if _yoy(idx[k], p) is not None] for lab, k in IPI_SEC})
+        return common(c, dict(base, kind="bars", bars=bars, history=hist, computed=IPI_NOTE))
     if what in ("oil_bars", "oil_lines"):
         o, n = idx["الأنشطة النفطية"], idx["الأنشطة غير النفطية"]
         ser = [dict(label="الأنشطة النفطية", points=_pts(o), weight=round(w["الأنشطة النفطية"], 2)), dict(label="الأنشطة غير النفطية", points=_pts(n), weight=round(w["الأنشطة غير النفطية"], 2))]
@@ -649,6 +658,56 @@ def ipi_chart(c, spec):
         ser = [dict(label=lab, points=_pts(idx[k]), weight=round(w[k], 2)) for lab, k in IPI_SEC]
         return common(c, dict(base, kind="line", series=ser, selectable=True, default=[s["label"] for s in ser], computed=IPI_NOTE))
     raise ValueError(f"unknown ipi chart {what}")
+
+
+
+# ---------------------------------------------------------------- Excel export support: English file-name slugs, and the full history behind snapshot charts
+REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
+               "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
+               "tourism": "tourism-accommodation", "bci": "business-confidence", "cci": "consumer-confidence"}
+SLUG_WORDS = [("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
+              ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
+              ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),
+              ("الرقم القياسي|الأرقام القياسية|بالرقم القياسي|مؤشر", "index"), ("الإنفاق", "expenditure"), ("الصادرات", "exports"), ("الواردات", "imports"),
+              ("الميزان", "trade-balance"), ("الدول|الشركاء|الدولة", "countries"), ("المنافذ|المنفذ", "ports"), ("وسيلة", "transport-mode"), ("الاستخدام|طبيعة", "use"),
+              ("البطالة|المتعطلين|التعطل", "unemployment"), ("المشتغلين|العاملة|المشاركة", "employment"), ("العمرية|الفئة|فئات", "age-groups"), ("الفنادق|الإيواء|الغرف|إشغال|الضيافة|مرافق", "accommodation"),
+              ("ثقة", "confidence"), ("الاستثمار|التدفقات|الداخلة|الخارجة", "investment"), ("العقار|العقارات|السكنية", "real-estate"), ("القطاعات|القطاع", "sectors"),
+              ("المناطق|المنطقة", "regions"), ("الأقسام|القسم|قسم", "divisions"), ("الأبواب", "sections"), ("الأنشطة|النشاط|أنشطة", "activities"), ("التحويلية", "manufacturing"),
+              ("الصناعة|الصناعي", "industry"), ("الجملة", "wholesale"), ("النفطية", "oil"), ("التضخم", "inflation"), ("متوسط", "average"), ("السلع|السلعي|المنتجات|السلعية", "goods"),
+              ("الكميات|كمية", "quantity"), ("التجارة", "trade"), ("سعر|الأسعار|أسعار", "prices"), ("الأربعة", "four-sections")]
+
+
+def _slug(c, idx):
+    text = " ".join(str(c.get(k) or "") for k in ("tab", "title", "unit"))
+    toks = []
+    for pat, tok in SLUG_WORDS:
+        if re.search(pat, text) and tok not in toks:
+            toks.append(tok)
+    return "-".join(toks[:4]) or f"chart-{idx}"
+
+
+def assign_slugs(rep, rid):
+    """A readable English slug on every chart and table (also inside the details) for the Excel file names; unique within the report."""
+    rep["slug"] = REPORT_SLUG[rid]
+    seen = {}
+
+    def one(c, idx):
+        base = _slug(c, idx)
+        n = seen.get(base, 0) + 1
+        seen[base] = n
+        c["slug"] = base if n == 1 else f"{base}-{n}"
+        for j, d in enumerate(c.get("details") or [], 1):
+            one(d, f"{idx}-{j}")
+    top = rep["charts"] if rep.get("schema") == 3 else ([rep["level1"]] if rep.get("level1") else []) + rep.get("level2", []) + rep.get("level3", [])
+    for i, c in enumerate(top, 1):
+        one(c, i)
+
+
+def _hist(pairs_by_label, f=1.0):
+    """{periods, rows:[{label, values}]}: every period a set of series shares (what a snapshot bars chart is the last column of)."""
+    periods = sorted({p for sr in pairs_by_label.values() for p, _ in sr}, key=lambda p: R.I.ordinal(p)[0])
+    rows = [dict(label=lab, values=[(R.sig(dict(sr).get(p) * f) if dict(sr).get(p) is not None else None) for p in periods]) for lab, sr in pairs_by_label.items()]
+    return dict(periods=periods, rows=rows)
 
 
 
@@ -715,6 +774,7 @@ def build3(spec, rep, fresh):
     if spec.get("differs"):
         rep["differs"] = _differs(spec)
     rep["freshness"] = fresh
+    assign_slugs(rep, spec["id"])
     return rep
 
 
@@ -747,4 +807,5 @@ def build(spec, rep, fresh):
             dict(name_ar=it["name_ar"], self=it["id"] == spec["id"], text_ar=" ".join(GLOSS[g]["text_ar"] for g in it["gloss"]),
                  source_ar=GLOSS[it["gloss"][0]]["source_ar"], url=GLOSS[it["gloss"][0]]["url"]) for it in dd["items"]])
     rep["freshness"] = fresh
+    assign_slugs(rep, spec["id"])
     return rep
