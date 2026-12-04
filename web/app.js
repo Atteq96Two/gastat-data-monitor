@@ -297,7 +297,7 @@ const seriesColors = c => c.series.map((_, i) => c.neutral && c.emphasis === i ?
 function fixedLine(d, c) {
   const cols = seriesColors(c);
   const host = el('div', 'plot');
-  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, emph: c.emphasis, straight: c.straight, extremes: c.straight && c.series.length === 1 }); host._redraw = draw; };
+  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, emph: c.emphasis, dots: c.dots }); host._redraw = draw; };
   const rb = rangeBar(c.series, c.unit, draw, c.default_range);
   if (rb.bar) d.append(rb.bar);
   if (c.series.length > 1) d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.emphasis));
@@ -334,7 +334,7 @@ function pickLine(d, c) {
       chg.innerHTML = ''; chg.append(el('h5', null, 'ما الذي ارتفع وما الذي انخفض خلال الفترة (%)')); bars(chg, { bars: all });
     }
     if (!view.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
-    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي', straight: c.straight }); host._redraw = draw;
+    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي', dots: c.dots }); host._redraw = draw;
   };
   for (const s of c.series) {
     const b = el('button', 'chip', `<i></i><span>${s.label}</span>${s.weight != null ? `<small>الوزن ${ltr(fmt(s.weight, 1) + '%')}</small>` : ''}`); b.type = 'button'; b.dataset.l = s.label;
@@ -636,13 +636,13 @@ function line(host, series, colors, o) {
     const ends = [];
     series.forEach((sr, k) => {
       const col = colors[k % colors.length]; let dpath = '', seg = [];
-      const flush = () => { if (seg.length) dpath += o.straight ? 'M' + seg.map(q => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L') : monoPath(seg); seg = []; };
+      const flush = () => { if (seg.length) dpath += monoPath(seg); seg = []; };
       for (const pt_ of sr.points) { const p = pt_[0], v = pt_[1]; if (v == null) { flush(); continue; } if (pt_[3]) flush(); seg.push([X(idx.get(p)), Y(v)]); }
       flush();
       const strong = o.emph == null || o.emph === k;
       s += `<path d="${dpath}" fill="none" style="stroke:${col}" stroke-width="${o.emph != null ? (strong ? 3.2 : 1.6) : 2}" stroke-opacity="${strong ? 1 : .55}" stroke-linejoin="round" stroke-linecap="round"/>`;
       const lp = [...sr.points].reverse().find(p => p[1] != null);
-      if (o.straight && n <= 60) for (const q of sr.points) if (q[1] != null && q !== lp) s += `<circle cx="${X(idx.get(q[0]))}" cy="${Y(q[1])}" r="${n > 30 ? 2.2 : 3}" style="fill:${col};stroke:var(--surface)" stroke-width="1.5"/>`;
+      if (o.dots && n <= 60) for (const q of sr.points) if (q[1] != null && q !== lp) s += `<circle cx="${X(idx.get(q[0]))}" cy="${Y(q[1])}" r="${n > 30 ? 2.2 : 3}" style="fill:${col};stroke:var(--surface)" stroke-width="1.5"/>`;
       if (o.extremes && k === 0) {          // value labels on the lowest and highest point of the window (the latest point has its own label)
         const vv = sr.points.filter(q => q[1] != null), hi = vv.reduce((a, b) => b[1] > a[1] ? b : a), lo = vv.reduce((a, b) => b[1] < a[1] ? b : a);
         for (const [q, up] of [[hi, true], [lo, false]]) if (q !== lp && !(hi === lo)) s += `<text x="${X(idx.get(q[0]))}" y="${Y(q[1]) + (up ? -9 : 17)}" text-anchor="middle" style="fill:var(--ink);font-size:11.5px;font-weight:600">${fmt(q[1], decimalsFor(o.unit))}</text>`;
@@ -739,38 +739,43 @@ function barsGroup(host, series, cols, o) {
   };
   hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move); hit.addEventListener('pointerleave', () => { pt.hidden = true; });
 }
-function panels(d, c) {            // two panels on one time axis: the index (line, straight segments) above, its year-on-year change (bars) below. Never a dual-axis chart.
-  const top = el('div', 'plot'), bot = el('div', 'plot'), cap = el('div', 'meta', 'التغير السنوي (% على أساس سنوي)');
-  const firstYoy = c.series2[0].points.filter(p => p[1] != null).map(p => p[0]).sort()[0];       // the shared axis starts at the first month that has both values: no empty year
-  const s1 = c.series.map(x => ({ ...x, points: x.points.filter(p => !firstYoy || p[0] >= firstYoy) })), s2 = c.series2.map(x => ({ ...x, points: x.points.filter(p => p[1] != null && (!firstYoy || p[0] >= firstYoy)) }));
+function panels(d, c) {            // IPI Figure 1 of the GASTAT bulletin, as drawn there: the index as columns on the left axis, the annual growth as a smooth line on the right axis (percent)
+  const host = el('div', 'plot'), firstYoy = c.series2[0].points.filter(p => p[1] != null).map(p => p[0]).sort()[0];
+  const s1 = c.series[0].points.filter(p => !firstYoy || p[0] >= firstYoy), g = new Map(c.series2[0].points.filter(p => p[1] != null).map(p => [p[0], p[1]]));
   const draw = () => {
-    const v1 = lastN(s1, rb.st.n), per = new Set(v1[0].points.map(p => p[0])), v2 = lastN(s2, rb.st.n)[0].points.filter(p => per.has(p[0]));
-    line(top, v1, [colorOf(0)], { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, hideX: true, straight: c.straight, extremes: c.straight }); top._redraw = draw;
-    colBars(bot, v2, [...per].sort(), c.straight); bot._redraw = draw;
+    const per = [...new Set(lastN([{ points: s1 }], rb.st.n)[0].points.map(p => p[0]))].sort(), idx = new Map(per.map((p, i) => [p, i])), n = per.length;
+    const ix = new Map(s1.map(p => [p[0], p[1]])), W = Math.max(280, host.clientWidth || 600), H = W < 520 ? 270 : 320, L = 44, R = 54, T = 14, B = 30;
+    const iv = per.map(p => ix.get(p)), gv = per.map(p => g.get(p)).filter(v => v != null);
+    const top = Math.ceil(Math.max(...iv) * 1.1 / 20) * 20, lt = []; for (let v = 0; v <= top; v += 20) lt.push(v);
+    const lo = Math.floor(Math.min(...gv, 0) / 5) * 5, hi = Math.ceil(Math.max(...gv, 0) * 1.15 / 5) * 5, rt = []; for (let v = lo; v <= hi; v += 5) rt.push(v);
+    const slot = (W - L - R) / n, X = i => L + slot * (i + .5), YL = v => T + (1 - v / top) * (H - T - B), YR = v => T + (1 - (v - lo) / (hi - lo)) * (H - T - B), bw = Math.max(3, Math.min(30, slot * .72));
+    let sv = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="الرقم القياسي العام ومعدلات النمو السنوية" style="direction:ltr;display:block">`;
+    for (const t of lt) sv += `<line x1="${L}" x2="${W - R}" y1="${YL(t)}" y2="${YL(t)}" style="stroke:var(--grid)" stroke-width="1"/><text x="${L - 6}" y="${YL(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, 0)}</text>`;
+    for (const t of rt) sv += `<text x="${W - R + 6}" y="${YR(t) + 4}" style="fill:var(--ink-3);font-size:11px">${fmt(t, 0)}%</text>`;
+    sv += `<line x1="${L}" x2="${W - R}" y1="${YR(0)}" y2="${YR(0)}" style="stroke:var(--ink-3)" stroke-width="1" stroke-dasharray="3 3" opacity=".6"/>`;
+    per.forEach((p, i) => { const v = ix.get(p), y = YL(v); sv += `<rect x="${X(i) - bw / 2}" y="${y}" width="${bw}" height="${YL(0) - y}" rx="2" style="fill:var(--ink-3)" opacity=".8"/>`; });
+    const step = slot < 44 ? Math.ceil(44 / slot) : 1, xs = per.map((_, i) => i).filter(i => (n - 1 - i) % step === 0);
+    for (const i of xs) sv += `<text x="${X(i)}" y="${H - B + 15}" text-anchor="middle" style="fill:var(--ink-3);font-size:11px">${pshort(per[i])}</text>`;
+    const pts = per.map((p, i) => g.has(p) ? [X(i), YR(g.get(p))] : null).filter(Boolean);
+    sv += `<path d="${monoPath(pts)}" fill="none" style="stroke:${colorOf(0)}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    if (n <= 60) for (const q of pts) sv += `<circle cx="${q[0]}" cy="${q[1]}" r="${n > 30 ? 2.2 : 3.2}" style="fill:${colorOf(0)};stroke:var(--surface)" stroke-width="1.5"/>`;
+    sv += `<line class="cx" y1="${T}" y2="${H - B}" style="stroke:var(--ink-3)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/><rect class="hit" x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent"/></svg><div class="ptip" hidden></div>`;
+    host.innerHTML = sv;
+    const svg = host.firstChild, hit = svg.querySelector('.hit'), cx = svg.querySelector('.cx'), pt = host.querySelector('.ptip');
+    const move = e => {
+      const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * (W / r.width), i = Math.max(0, Math.min(n - 1, Math.floor((px - L) / slot))), p = per[i];
+      cx.setAttribute('x1', X(i)); cx.setAttribute('x2', X(i)); cx.setAttribute('visibility', 'visible');
+      pt.innerHTML = `<div class="p">${plabel(p)}</div><div class="r"><span><i style="background:var(--ink-3)"></i>الرقم القياسي العام</span><span class="n">${ltr(fmt(ix.get(p), 1))}</span></div>${g.has(p) ? `<div class="r"><span><i style="background:${colorOf(0)}"></i>معدل النمو السنوي</span><span class="n">${ltr(fmt(g.get(p), 1) + '%')}</span></div>` : ''}`; pt.hidden = false;
+      const sx = X(i) * (r.width / W), tw = pt.offsetWidth; pt.style.left = Math.max(0, Math.min(r.width - tw, sx + 12 + tw > r.width ? sx - tw - 12 : sx + 12)) + 'px'; pt.style.top = '0px';
+    };
+    hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move); hit.addEventListener('pointerleave', () => { cx.setAttribute('visibility', 'hidden'); pt.hidden = true; });
+    host._redraw = draw;
   };
-  const rb = rangeBar(s1, c.unit, draw, null, c.ranges);
+  const rb = rangeBar([{ points: s1 }], c.unit, draw, null, c.ranges);
   if (rb.bar) d.append(rb.bar);
-  d.append(top, cap, bot); draw();
-  if (window.ResizeObserver) new ResizeObserver(() => { if (top.clientWidth) draw(); }).observe(top);
-  if (c.events && !c.fold_notes) d.append(el('p', 'events', c.events.map(e => `<span>▲ ${plabel(e.period)}: ${e.label_ar} (<a href="${e.url}" target="_blank" rel="noopener">${e.source_ar}</a>)</span>`).join('')));
-}
-function colBars(host, pts, periods, neutral) {       // same left/right margins as line() with one series, so both panels share the time axis
-  const W = Math.max(240, host.clientWidth || 600), H = W < 520 ? 140 : 160, L = 44, R = 52, T = 16, B = 24, n = periods.length;
-  const vals = pts.map(p => p[1]), ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), neutral ? 5 : 3), y0 = ticks[0], y1 = ticks[ticks.length - 1];
-  const X = i => L + (n === 1 ? (W - L - R) / 2 : i / (n - 1) * (W - L - R)), Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B), bw = Math.max(2, Math.min(22, (W - L - R) / Math.max(1, n - 1) * .62));
-  const dec = (y1 - y0) / (ticks.length - 1) % 1 ? 1 : 0, idx = new Map(periods.map((p, i) => [p, i]));
-  const slot = (W - L - R) / Math.max(1, n - 1), labelAll = neutral && slot >= 30 && n <= 16;     // a value on every bar when they fit (the 13-month view), otherwise on the latest, lowest and highest only
-  const last = pts[pts.length - 1], hi = pts.reduce((a, b) => b[1] > a[1] ? b : a, pts[0]), lo = pts.reduce((a, b) => b[1] < a[1] ? b : a, pts[0]);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="التغير السنوي" style="direction:ltr;display:block">`;
-  for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, dec)}</text>`;
-  for (const q of pts) {
-    const [p, v] = q, i = idx.get(p), y = Math.min(Y(v), Y(0)), isLast = q === last, fill = neutral ? (isLast ? 'var(--ink)' : 'var(--ink-3)') : colorOf(1);
-    s += `<rect x="${X(i) - bw / 2}" y="${y}" width="${bw}" height="${Math.max(1, Math.abs(Y(v) - Y(0)))}" rx="2" style="fill:${fill}"><title>${plabel(p)}: ${fmt(v, 1)}%</title></rect>`;
-    if (neutral && (labelAll || isLast || q === hi || q === lo)) s += `<text x="${i === 0 ? L + 1 : X(i)}" y="${v >= 0 ? y - 4 : y + Math.max(1, Math.abs(Y(v) - Y(0))) + 12}" text-anchor="${i === 0 ? 'start' : 'middle'}" style="fill:var(--ink);font-size:10.5px;font-weight:${isLast ? 700 : 500}">${fmt(v, 1)}</text>`;
-  }
-  const want = Math.min(n, W < 520 ? 4 : 6), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
-  for (const i of xs) s += `<text x="${X(i)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
-  host.innerHTML = s + '</svg>';
+  d.append(host); draw();
+  d.append(el('div', 'udlg', `<span><i style="background:var(--ink-3)"></i>الرقم القياسي العام (المحور الأيسر)</span><span><i style="background:${colorOf(0)}"></i>معدل النمو السنوي (المحور الأيمن، %)</span>`));
+  if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
 }
 function tableMonths(d, c) {
   const w = el('div', 'tblwrap'), t = el('table', 'tbl');

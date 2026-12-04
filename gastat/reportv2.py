@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "straight", "fold_notes", "ranges"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -676,7 +676,7 @@ def _pts(s, lo=None, f=lambda v: v):
 
 
 def ipi_chart(c, spec):
-    c = dict(c, straight=True)          # volatile monthly series: straight segments with point markers, never smoothed
+    c = dict(c, dots=True)          # volatile monthly series: smooth curve with a dot at every reading
     idx, w, meta = _ipi_frame()
     what = c["what"]
     gen = idx["الرقم القياسي العام"]

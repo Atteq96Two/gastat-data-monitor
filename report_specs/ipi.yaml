@@ -40,7 +40,7 @@ charts:
         breaks: []
         compare_levels: true
       - kind: line
-        straight: true
+        dots: true
         tab: الأنشطة الرئيسة بالأرقام القياسية
         compare_levels: true
         breaks: []
@@ -97,7 +97,7 @@ charts:
     explain: [ipi_weight]
     details:
       - kind: line
-        straight: true
+        dots: true
         tab: أنشطة الصناعة التحويلية عبر الزمن
         compare_levels: true
         breaks: []

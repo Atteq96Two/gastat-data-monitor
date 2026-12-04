@@ -77,7 +77,7 @@ for rid in ids:
     if pr is not None:
         check(abs(round(r["headline"]["value"], 1) - pr) <= 0.051, f"{rid}: headline equals the GASTAT press release")
     print("ok  ", rid, "levels", r["levels"], "headline", round(r["headline"]["value"], 2), r["headline"]["unit"])
-# volatile monthly series are drawn with straight segments and point markers (no smoothing); the IPI main chart opens on 13 months with its notes folded
+# volatile monthly series keep a small dot at each reading under the smooth curve; the IPI main chart opens on 13 months with its notes folded
 import json as _j, pathlib as _p
 _reps = _p.Path(__file__).resolve().parent.parent / "web" / "data" / "reports"
 def _charts(rep):
@@ -93,10 +93,10 @@ def _charts(rep):
     yield from walk(rep)
 _ipi = _j.loads((_reps / "ipi.json").read_text())
 _ic = [c for c in _charts(_ipi) if c.get("kind") in ("panels", "line")]
-check(_ic and all(c.get("straight") for c in _ic), "ipi: every line/panel chart is straight (no smoothing)")
+check(_ic and all(c.get("dots") for c in _ic), "ipi: every line/panel chart keeps a dot at each reading (smooth curve)")
 _pn = [c for c in _ic if c.get("kind") == "panels"]
 check(len(_pn) == 1 and _pn[0].get("fold_notes") and [r["n"] for r in _pn[0]["ranges"]] == [13, 24, 0], "ipi: main chart opens on 13 months (13, 24, all) with its notes folded")
 _tl = [c for c in _charts(_j.loads((_reps / "trade.json").read_text())) if c.get("kind") == "line"]
-check(_tl and all(c.get("straight") for c in _tl), "trade: monthly lines are straight")
+check(_tl and all(c.get("dots") for c in _tl), "trade: monthly lines keep a dot at each reading")
 print("failures:", len(fails))
 sys.exit(1 if fails else 0)
