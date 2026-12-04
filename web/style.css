@@ -203,3 +203,15 @@ details.sec{border:1px solid var(--line);border-radius:10px;margin:6px 0;backgro
 details.sec>summary{cursor:pointer;padding:8px 12px;font-size:13.5px;font-weight:600;color:var(--ink)}
 details.sec[open]>summary{border-bottom:1px solid var(--line)}
 details.sec .tblwrap{padding:4px 6px}
+
+/* round 4: GDP with its components (total strong, components muted), paired bars, tables of months */
+.bar.mut .f{opacity:.5}.bar.tot .f{background:var(--ink);opacity:1}.bar.tot .l,.bar.tot .v{color:var(--ink);font-weight:700}
+.bars.pair{gap:10px}.bar2{display:grid;grid-template-columns:minmax(90px,38%) 1fr;align-items:center;gap:10px;font-size:13px}
+.bar2 .l{color:var(--ink-2);line-height:1.35}.bar2 .pr{display:flex;flex-direction:column;gap:3px}
+.bar2 .pr>.t{position:relative;height:12px;direction:ltr;display:inline-block;width:calc(100% - 56px)}
+.bar2 .pr{display:grid;grid-template-columns:1fr 48px;gap:3px 8px;align-items:center}
+.bar2 .t::before{content:"";position:absolute;inset-block:-2px;left:var(--z);width:1px;background:var(--line)}
+.bar2 .t{position:relative;height:12px;direction:ltr;width:100%}
+.bar2 .f{position:absolute;top:1px;bottom:1px;border-radius:3px}.bar2 .f.a{background:var(--ink)}.bar2 .f.b{background:var(--s1);opacity:.6}
+.bar2 .v{font-variant-numeric:tabular-nums;direction:ltr;text-align:right;color:var(--ink);font-size:12.5px}
+@media (max-width:520px){.bar2{grid-template-columns:minmax(80px,40%) 1fr;font-size:12.5px}}

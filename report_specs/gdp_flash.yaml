@@ -1,3 +1,4 @@
+schema: 3
 id: gdp_flash
 name_ar: التقديرات السريعة للناتج المحلي
 group: growth
@@ -9,26 +10,50 @@ headline:
   series: {dataset: gdp-flash_sheet, block: 0, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
   change: {mode: pp}
   press_release_value: -3.8     # GASTAT press release, Q3 2026 (year on year)
-level1:
-  title_ar: نمو الناتج الحقيقي، على أساس سنوي
-  unit_ar: "% على أساس سنوي"
-  series:
-    - {label_ar: الناتج المحلي الحقيقي, dataset: gdp-flash_sheet, block: 0, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
-level2:
-  title_ar: الأنشطة الرئيسة
-  kind: line
-  unit_ar: "% على أساس سنوي"
-  series:
-    - {label_ar: الأنشطة النفطية, dataset: gdp-flash_sheet, block: 0, name: "الأنشطة النفطية", measure: rate, period_type: quarter}
-    - {label_ar: الأنشطة غير النفطية, dataset: gdp-flash_sheet, block: 0, name: "الأنشطة غير النفطية", measure: rate, period_type: quarter}
-    - {label_ar: الأنشطة الحكومية, dataset: gdp-flash_sheet, block: 0, name: "الأنشطة الحكومية", measure: rate, period_type: quarter}
-level3:
-  - title_ar: مساهمة الأنشطة في النمو السنوي، الربع الأخير
-    kind: bars
-    unit_ar: "نقطة مئوية"
-    items: {dataset: gdp-flash_sheet, block: 1, name: "^(?!الناتج المحلي الإجمالي الحقيقي|القيمة المضافة)", measure: rate, period_type: quarter}
-  - title_ar: النمو الربعي، معدل موسمياً
-    kind: line
-    unit_ar: "% على أساس ربعي"
+charts:
+  - kind: gbars
+    title_ar: "معدل نمو الناتج المحلي الإجمالي الحقيقي، على أساس سنوي"
+    unit_ar: "% على أساس سنوي"
+    why_ar: "هل ينمو الاقتصاد الحقيقي وأي نشاط يقود النمو أو يسحبه؟ الناتج الإجمالي بالأسود، وبجانبه الأنشطة النفطية وغير النفطية والحكومية بألوان خافتة، كل ربع مقارنة بالربع نفسه من العام السابق (الشكل 1 من نشرة الهيئة)."
+    explain: [gdp_oil, gdp_nonoil, gdp_gov, gdp_chain]
+    emphasis: 0
+    default_range: 1
     series:
-      - {label_ar: الناتج المحلي الحقيقي, dataset: gdp-flash_sheet, block: 2, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
+      - {label_ar: الناتج المحلي الإجمالي, dataset: gdp-flash_sheet, block: 0, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة النفطية, dataset: gdp-flash_sheet, block: 0, name: "الأنشطة النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة غير النفطية, dataset: gdp-flash_sheet, block: 0, name: "^2- / الأنشطة غير النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة الحكومية, dataset: gdp-flash_sheet, block: 0, name: "الأنشطة الحكومية", measure: rate, period_type: quarter}
+  - kind: contrib_bars
+    title_ar: "المساهمة في معدل نمو الناتج المحلي الإجمالي الحقيقي، على أساس سنوي"
+    unit_ar: "نقطة مئوية"
+    why_ar: "كم نقطة أسهم كل مكوّن في نمو الناتج؟ المكوّنات خافتة، ثم الناتج الإجمالي بالأسود في آخر الأعمدة؛ مجموع المكوّنات يساوي الناتج في حدود التقريب (الشكل 2 من النشرة)."
+    explain: [gdp_contribution, gdp_nettax]
+    items:
+      - {label_ar: الأنشطة النفطية, dataset: gdp-flash_sheet, block: 1, name: "الأنشطة النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة غير النفطية, dataset: gdp-flash_sheet, block: 1, name: "^2- / الأنشطة غير النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة الحكومية, dataset: gdp-flash_sheet, block: 1, name: "الأنشطة الحكومية", measure: rate, period_type: quarter}
+      - {label_ar: صافي الضرائب على المنتجات, dataset: gdp-flash_sheet, block: 1, name: "صافي الضرائب", measure: rate, period_type: quarter}
+    total: {label_ar: الناتج المحلي الإجمالي, dataset: gdp-flash_sheet, block: 1, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
+  - kind: gbars
+    title_ar: "معدل نمو الناتج المحلي الإجمالي الحقيقي المعدّل موسمياً، على أساس ربعي"
+    unit_ar: "% على أساس ربعي"
+    why_ar: "هل تحسّن الاقتصاد عن الربع الذي قبله؟ البيانات معدّلة موسمياً، فلا يؤثر فيها اختلاف المواسم والأعياد (الشكل 3 من النشرة)."
+    explain: [gdp_seasonal]
+    emphasis: 0
+    default_range: 1
+    series:
+      - {label_ar: الناتج المحلي الإجمالي, dataset: gdp-flash_sheet, block: 2, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة النفطية, dataset: gdp-flash_sheet, block: 2, name: "الأنشطة النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة غير النفطية, dataset: gdp-flash_sheet, block: 2, name: "^2- / الأنشطة غير النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة الحكومية, dataset: gdp-flash_sheet, block: 2, name: "الأنشطة الحكومية", measure: rate, period_type: quarter}
+  - kind: contrib_bars
+    title_ar: "المساهمة في معدل نمو الناتج المحلي الإجمالي الحقيقي المعدّل موسمياً، على أساس ربعي"
+    unit_ar: "نقطة مئوية"
+    why_ar: "كم نقطة أسهم كل مكوّن في نمو الربع عن الربع السابق؟ المكوّنات خافتة والناتج الإجمالي بالأسود في آخر الأعمدة (الشكل 4 من النشرة)."
+    explain: [gdp_contribution, gdp_seasonal]
+    items:
+      - {label_ar: الأنشطة النفطية, dataset: gdp-flash_sheet, block: 3, name: "الأنشطة النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة غير النفطية, dataset: gdp-flash_sheet, block: 3, name: "الأنشطة غير النفطية", measure: rate, period_type: quarter}
+      - {label_ar: الأنشطة الحكومية, dataset: gdp-flash_sheet, block: 3, name: "الأنشطة الحكومية", measure: rate, period_type: quarter}
+      - {label_ar: صافي الضرائب على المنتجات, dataset: gdp-flash_sheet, block: 3, name: "صافي الضرائب", measure: rate, period_type: quarter}
+    total: {label_ar: الناتج المحلي الإجمالي, dataset: gdp-flash_sheet, block: 3, name: "الناتج المحلي الإجمالي الحقيقي", measure: rate, period_type: quarter}

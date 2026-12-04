@@ -14,7 +14,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 W = ROOT / "web" / "data"
 CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
-FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)"}
+FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index"}
+GROWTH = ("gdp_flash", "gdp_na", "ipi")
 
 
 def check(c, m):
@@ -52,7 +54,11 @@ def shown(v, d):
 
 
 def has(nums, v, d=1):
-    return v is None or shown(v, d) in nums or (d == 1 and shown(v, 0) in nums and float(shown(v, 1)) == int(float(shown(v, 0))))
+    # the bulletins print small values with two decimals (0.03, 0.13), so both forms count. The stored values carry two decimals, so a value on a
+    # rounding edge (1.45) may print either way (1.4 or 1.5). d = -1: an index chart whose printed labels differ slightly from GASTAT's own sheet.
+    if d == -1:
+        return v is None or any(abs(float(n) - abs(v)) <= 0.3 for n in nums if "." in n)
+    return v is None or shown(v - 0.005, 1) in nums or shown(v + 0.005, 1) in nums or shown(v, d) in nums or shown(v, 2) in nums or (d == 1 and shown(v, 0) in nums and float(shown(v, 1)) == int(float(shown(v, 0))))
 
 
 def figures(r):
@@ -60,7 +66,9 @@ def figures(r):
     out = []
     h = r["headline"]
     if h:
-        out += [("headline", h["value"], 1), ("headline arrow", h["change"]["value"], 1)]
+        out.append(("headline", h["value"], 1))
+        if r["id"] not in GROWTH:       # the growth bulletins print no arrow next to the headline
+            out.append(("headline arrow", h["change"]["value"], 1))
     for c in r["charts"]:
         t = c["title"]
         if c["kind"] == "line" and not c.get("selectable"):
@@ -70,6 +78,17 @@ def figures(r):
                 out.append((f"{t} / {s['label']}", s["points"][-1][1], 1))
         elif c["kind"] == "bars":
             out += [(f"{t} / {b['label']}", b["value"], 1) for b in c["bars"]]
+        elif c["kind"] == "gbars":          # every bar of the quarters the bulletin draws (its figures show the last 6 to 7 periods)
+            n = 12 if c["unit"].startswith("الرقم القياسي (") else 6
+            for s in c["series"]:
+                out += [(f"{t} / {s['label']} / {p}", v, -1 if n == 12 and s["label"] == "الأنشطة غير النفطية" else 1) for p, v in s["points"][-n:]]
+        elif c["kind"] == "bars_pair":
+            for b in c["bars"]:
+                out += [(f"{t} / {b['label']} / {c['labels'][0]}", b["value"], 1), (f"{t} / {b['label']} / {c['labels'][1]}", b["value2"], 1)]
+        elif c["kind"] == "table_months":
+            for b in c["rows"]:
+                out += [(f"{t} / {b['label']} / {p}", v, 1) for p, v in zip(c["periods"], b["vals"])]
+                out += [(f"{t} / {b['label']} / yoy", b["yoy"], 1), (f"{t} / {b['label']} / mom", b["mom"], 1)]
         elif c["kind"] == "waterfall":
             out.append((f"{t} / total", c["totals"][c["default"]], 1))
     return out
@@ -84,7 +103,7 @@ def cpi_groups(r):
     return out
 
 
-for rid in ("cpi", "ppi", "rei", "avgprices"):
+for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH:
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:

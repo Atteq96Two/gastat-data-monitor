@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -523,6 +523,135 @@ def cpi_tree_filter(c):
 
 
 # ---------------------------------------------------------------- assembly
+# ---------------------------------------------------------------- Round 4: growth and output
+def gbars(c):
+    """Grouped bars per period (the PDF's growth figures). Built like a line chart; `emphasis` names the series drawn in the strong neutral colour."""
+    d = line_chart(dict(c, kind="line"))
+    d["kind"] = "gbars"
+    d["neutral"] = c.get("neutral", True)
+    if c.get("default_n") is not None:
+        d["default_n"] = c["default_n"]
+    return d
+
+
+def contrib_bars(c):
+    """Contributions of the components to GDP growth for the latest period, then the GDP total as the last bar. The components must add up to the
+    total within `tol` points (rounding of the published one-decimal figures), or the build stops: the chart would contradict GASTAT's own total."""
+    comps = [R.ser(x) for x in c["items"]]
+    tot = R.ser(c["total"])
+    last = tot["points"][-1][0]
+    assert all(s["points"][-1][0] == last for s in comps), f"{c['title_ar']}: components and total end in different periods"
+    bars = [dict(label=s["label"], value=s["points"][-1][1], cell=s["cell"]) for s in comps]
+    ssum, t = sum(b["value"] for b in bars), tot["points"][-1][1]
+    assert abs(ssum - t) <= c.get("tol", 0.15), f"{c['title_ar']}: components add to {ssum:.2f}, GDP total is {t}"
+    bars.append(dict(label=tot["label"], value=t, total=True, cell=tot["cell"]))
+    return common(c, dict(kind="bars", bars=bars, period=last, scale=1, sumcheck=dict(sum=round(ssum, 2), total=t),
+                          source=R.source_of(tot, c["total"]["dataset"])))
+
+
+def bars_pair(c):
+    """Two bars per category (year on year and quarter on quarter), sorted by the first measure, as in the bulletin's activity and spending figures."""
+    A, B, rows = c["a"], c["b"], []
+    for pat, lab in c["names"]:
+        sa, sb = R.ser(dict(A, name=pat), lab), R.ser(dict(B, name=pat), lab)
+        pa, pb = sa["points"][-1], sb["points"][-1]
+        assert pa[0] == pb[0], f"{c['title_ar']}: {lab} ends in different periods"
+        rows.append(dict(label=lab, value=pa[1], value2=pb[1]))
+    rows.sort(key=lambda r: -r["value"])
+    return common(c, dict(kind="bars_pair", bars=rows, labels=[A["label_ar"], B["label_ar"]], period=pa[0], scale=1,
+                          source=R.source_of(sa, A["dataset"])))
+
+
+IPI_NOTE = "التغيرات الشهرية والسنوية محسوبة من الرقم القياسي الشهري المنشور في جدول الهيئة، وتطابق ما تنشره الهيئة لآخر شهر (يتحقق منه اختبار الإصدار). الصناعة التحويلية بحسب ISIC4 هي المتوسط الموزون للتكرير وبقية الصناعة بأوزان الهيئة."
+IPI_DS = "industrial-production-index-1_3"
+IPI_SEC = [("التعدين واستغلال المحاجر", "استخراج النفط الخام والغاز الطبيعي"), ("الصناعة التحويلية", "__manuf"),
+           ("إمدادات الكهرباء والغاز والبخار وتكييف الهواء", "إمدادات الكهرباء والغاز والبخار وتكييف الهواء"),
+           ("إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات", "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها")]
+IPI_REF, IPI_MAN = "صنع فحم الكوك والمنتجات النفطية المكررة", "الصناعة التحويلية"
+
+
+def _ipi_frame():
+    """Monthly index per activity from the time-series sheet, the weights, and the ISIC4 sections. ISIC4 manufacturing includes oil refining, which the sheet lists
+    apart: it is the fixed-weight average of refining and the rest of manufacturing (weights 13.53 and 21.51). That average reproduces GASTAT's published ISIC4
+    manufacturing index to 4 decimals for every month the bulletins print (checked in tests/test_round4.py), so it is not an estimate."""
+    df = R.select(dict(dataset=IPI_DS, block=0, measure="index", period_type="month"))
+    idx, meta = {}, {}
+    for (_, name), g in df.groupby(["block", "_name"], sort=False):
+        key = re.match(r"^(.*?)\s*\|", name).group(1).strip()
+        sr = R.to_series(g, key)
+        idx[key] = {p: v for p, v in sr["points"]}
+        meta[key] = sr
+    wm = weight_map(dict(dataset=IPI_DS))
+    w = {k: wm[_key(k)] for k in idx if _key(k) in wm}
+    wr, wmn = w[IPI_REF], w[IPI_MAN]
+    both = sorted(set(idx[IPI_REF]) & set(idx[IPI_MAN]))
+    idx["__manuf"] = {p: (wr * idx[IPI_REF][p] + wmn * idx[IPI_MAN][p]) / (wr + wmn) for p in both}
+    w["__manuf"] = wr + wmn
+    meta["__manuf"] = dict(meta[IPI_MAN], label="الصناعة التحويلية")
+    return idx, w, meta
+
+
+def _yoy(s, p):
+    b = _months_back(p, 12)
+    return (s[p] / s[b] - 1) * 100 if p in s and b in s else None
+
+
+def _mom(s, p):
+    b = _months_back(p, 1)
+    return (s[p] / s[b] - 1) * 100 if p in s and b in s else None
+
+
+def _pts(s, lo=None, f=lambda v: v):
+    return [[p, R.sig(f(v))] for p, v in sorted(s.items()) if (lo is None or p >= lo) and v is not None]
+
+
+def ipi_chart(c, spec):
+    idx, w, meta = _ipi_frame()
+    what = c["what"]
+    gen = idx["الرقم القياسي العام"]
+    last = max(gen)
+    src_ser = meta["الرقم القياسي العام"]
+    src = R.source_of(src_ser, IPI_DS)
+    base = dict(period=last, scale=1, source=src)
+    if what == "panels":
+        yoy = {p: _yoy(gen, p) for p in gen}
+        return common(c, dict(base, kind="panels", series=[dict(label="الرقم القياسي العام", points=_pts(gen))],
+                              series2=[dict(label="التغير السنوي", points=_pts(yoy))], unit2="% على أساس سنوي", computed=IPI_NOTE))
+    if what in ("sections_table", "manuf_table"):
+        if what == "sections_table":
+            ps = [_months_back(last, 2), _months_back(last, 1), last]
+            rows = [dict(label=lab, weight=round(w[k], 2), vals=[R.sig(idx[k][p]) for p in ps], yoy=R.sig(_yoy(idx[k], last)), mom=R.sig(_mom(idx[k], last)))
+                    for lab, k in IPI_SEC]
+        else:
+            ps = [last, _months_back(last, 1), _months_back(last, 12)]
+            keys = [k for k in idx if k.startswith(("صنع", "صُنع")) or k == "الأنشطة الاقتصادية الأخرى"]
+            keys = [k for k in keys if k not in ("__manuf",) and k != IPI_MAN]
+            keys.sort(key=lambda k: (k == "الأنشطة الاقتصادية الأخرى", -w[k]))     # as in the bulletin, the catch-all row comes last
+            rows = [dict(label=k, weight=round(w[k], 2), vals=[R.sig(idx[k][p]) for p in ps], yoy=R.sig(_yoy(idx[k], last)), mom=R.sig(_mom(idx[k], last))) for k in keys]
+        return common(c, dict(base, kind="table_months", periods=ps, rows=rows, computed=IPI_NOTE))
+    if what == "sections_yoy":
+        bars = [dict(label=lab, value=R.sig(_yoy(idx[k], last)), weight=round(w[k], 2)) for lab, k in IPI_SEC]
+        bars.sort(key=lambda b: -b["value"])
+        return common(c, dict(base, kind="bars", bars=bars, computed=IPI_NOTE))
+    if what in ("oil_bars", "oil_lines"):
+        o, n = idx["الأنشطة النفطية"], idx["الأنشطة غير النفطية"]
+        ser = [dict(label="الأنشطة النفطية", points=_pts(o), weight=round(w["الأنشطة النفطية"], 2)), dict(label="الأنشطة غير النفطية", points=_pts(n), weight=round(w["الأنشطة غير النفطية"], 2))]
+        d = dict(base, series=ser, kind="gbars" if what == "oil_bars" else "line", neutral=False)
+        if what == "oil_bars":
+            d["default_n"] = c.get("default_n", 13)
+        else:
+            ann = R.select(dict(dataset=IPI_DS, block=0, measure="index", period_type="year"))
+            d["annual"] = [dict(period=p, values=[R.sig(float(ann[(ann["_name"].str.startswith(nm + " ")) & (ann["period"] == p)]["value"].iloc[-1])) for nm in ("الأنشطة النفطية", "الأنشطة غير النفطية")])
+                           for p in sorted(set(ann["period"])) if p < min(idx["الأنشطة النفطية"])[:4]]
+            d["annual_labels"] = ["الأنشطة النفطية", "الأنشطة غير النفطية"]
+        return common(c, d)
+    if what == "sections_lines":
+        ser = [dict(label=lab, points=_pts(idx[k]), weight=round(w[k], 2)) for lab, k in IPI_SEC]
+        return common(c, dict(base, kind="line", series=ser, selectable=True, default=[s["label"] for s in ser], computed=IPI_NOTE))
+    raise ValueError(f"unknown ipi chart {what}")
+
+
+
 def make(c, spec):
     k = c["kind"]
     if k == "line":
@@ -541,6 +670,14 @@ def make(c, spec):
         return [bars_period(c)]
     if k == "cpi_contrib":
         return [cpi_contrib(c)]
+    if k == "gbars":
+        return [gbars(c)]
+    if k == "contrib_bars":
+        return [contrib_bars(c)]
+    if k == "bars_pair":
+        return [bars_pair(c)]
+    if k == "ipi":
+        return [ipi_chart(c, spec)]
     if k == "trade_matrix":
         return trade_matrix(c, spec)
     if k == "net_bars":
