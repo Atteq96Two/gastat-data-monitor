@@ -206,9 +206,22 @@ for o in out:
         check(same(row[-1], c["totals"][p]), f"{label}: total of {p} equals the chart")
     elif k == "table_sections":
         n = sum(len(s["rows"]) for s in c["sections"]); check(len(data) == n, f"{label}: every row of every section ({len(data)} vs {n})")
+        h = json.loads((WEB / c["hist_src"]).read_text(encoding="utf-8"))
+        check(len(wb.sheetnames) == 3, f"{label}: index and change history sheets follow the table")
+        hs, hd = table(grid(wb[wb.sheetnames[2]]))
+        keyed = [(f"{s['label']} › {r['label']}", r) for s in c["sections"] for r in s["rows"] if r.get("hk")]
+        check(len(hs) == len(keyed) + 1 and len(hd) == len(h["periods"]), f"{label}: {len(keyed)} items x {len(h['periods'])} months of {c['hist_measure']} history")
+        for j, (nm, r) in enumerate(keyed[:60], 1):
+            col = [x[j] for x in hd]
+            check(all(same(v, w) for v, w in zip(col, h["series"][r["hk"]][c["hist_measure"]])), f"{label}: history of {nm} equals the published series")
+            check(same(col[-1], r["change"]), f"{label}: the last month of {nm} equals the table's own figure ({col[-1]} vs {r['change']})")
     elif k == "bars_filter":
         g = c["groups"][c["default"]]; check(len(data) == len(g) and all(same(data[i][1], b["value"]) for i, b in enumerate(g)), f"{label}: the selected section equals the chart")
-        check(len(wb.sheetnames) == 2, f"{label}: a second sheet holds every section")
+        check(len(wb.sheetnames) == 3, f"{label}: a second sheet holds every section and a third the history of the general index")
+        h = json.loads((WEB / c["hist_src"]).read_text(encoding="utf-8")); hh, hd = table(grid(wb[wb.sheetnames[2]]))
+        check(len(hd) == len(h["periods"]) and len(hh) == len(h["series"]) + 1, f"{label}: {len(h['series'])} regions x {len(h['periods'])} months")
+        gen = {b["label"].split(" / ")[-1].strip(): b["value"] for b in c["groups"][c["hist_filter"]]}
+        check(all(same(hd[-1][i + 1], gen[n]) for i, n in enumerate(hh[1:]) if n in gen), f"{label}: the last month of every region equals the table")
     elif k == "avg_picker":
         pk = json.loads((WEB / "data" / "reports" / "avgprices.picker.json").read_text(encoding="utf-8"))
         items = {it["label"]: it for dv in pk["divisions"] for g in dv["groups"] for it in g["items"]}

@@ -84,21 +84,36 @@ H.table_months = (c, st, ctx) => {
     { title: c.title + ' الجدول', rows: [['النشاط', 'الوزن %', ...c.periods.map(ctx.plabel), 'التغير السنوي %', 'التغير الشهري %'], ...c.rows.map(r => [r.label, r6(r.weight), ...r.vals.map(r6), r6(r.yoy), r6(r.mom)]), ...info(c, ctx)] }];
 };
 H.bars_period = (c, st, ctx) => [{ title: c.title, rows: [...seriesRows(c.items.map(it => ({ label: it.label, points: c.periods.map((p, i) => [p, it.values[i]]) }))), ...info(c, ctx, [['الشهر المختار على الشاشة', ctx.plabel((st && st.period) || c.default)]])] }];
-H.bars_filter = (c, st, ctx) => {
+H.bars_filter = async (c, st, ctx) => {
   const f = (st && st.filter) || c.default, cl = s => String(s).replace(/^.*\s\/\s/, '').trim(), g = c.groups[f] || [];
   const regions = (c.groups[c.filters[0]] || []).map(b => cl(b.label));
-  return [{ title: c.title, rows: [['المنطقة', 'القيمة'], ...g.map(b => [cl(b.label), r6(b.value)]), ...info(c, ctx, [['القسم المختار', f], ['ملاحظة', 'آخر فترة فقط؛ لا يحمل الموقع لهذا الجدول أكثر منها.']])] },
+  const out = [{ title: c.title, rows: [['المنطقة', 'القيمة'], ...g.map(b => [cl(b.label), r6(b.value)]), ...info(c, ctx, [['القسم المختار', f], ['ملاحظة', 'تنشر الهيئة تفصيل الأقسام حسب المنطقة لآخر شهر فقط؛ التاريخ الكامل للرقم العام في الورقة الثالثة.']])] },
     { title: c.title + ' كل الأقسام', rows: [['المنطقة', ...c.filters], ...regions.map(r => [r, ...c.filters.map(fl => { const b = (c.groups[fl] || []).find(x => cl(x.label) === r); return b ? r6(b.value) : ''; })]), ...info(c, ctx)] }];
+  if (c.hist_src) {
+    const h = await ctx.getJson(c.hist_src), names = Object.keys(h.series);
+    out.push({ title: c.title + ' تاريخ الرقم العام', rows: [...seriesRows(names.map(n => ({ label: n, points: h.periods.map((p, i) => [p, h.series[n][i]]) }))), ...info(c, ctx, [['المحتوى', `التغير الشهري للرقم العام لكل منطقة، كل الأشهر (الجدول 4.3 للهيئة)`]])] });
+  }
+  return out;
 };
 H.waterfall = (c, st, ctx) => {
   const labs = []; for (const p of c.periods) for (const [l] of c.data[p]) if (!labs.includes(l)) labs.push(l);
   const rows = [['الفترة', ...labs, 'التضخم السنوي (المجموع)'], ...c.periods.map(p => { const m = new Map(c.data[p]); return [p, ...labs.map(l => r6(m.get(l))), r6(c.totals[p])]; })];
   return [{ title: c.title, rows: [...rows, ...info(c, ctx, [['الشهر المختار على الشاشة', ctx.plabel((st && st.period) || c.default)]])] }];
 };
-H.table_sections = (c, st, ctx) => {
+H.table_sections = async (c, st, ctx) => {
   const cols = Object.entries(c.sections[0].columns), rows = [['القسم', 'البند', 'المستوى', ...cols.map(x => x[1])]];
   for (const s of c.sections) for (const r of s.rows) rows.push([s.label, r.label, r.level || 1, ...cols.map(([k]) => r6(r[k]))]);
-  return [{ title: c.title, rows: [...rows, ...info(c, ctx, [['ملاحظة', 'آخر فترة فقط؛ لا يحمل الموقع لهذا الجدول أكثر منها.']])] }];
+  const out = [{ title: c.title, rows: [...rows, ...info(c, ctx, [['ملاحظة', 'الجدول لآخر شهر؛ التاريخ الكامل لما تنشره الهيئة منه في الورقتين التاليتين.']])] }];
+  if (c.hist_src) {
+    const h = await ctx.getJson(c.hist_src), cs = [];
+    for (const s of c.sections) for (const r of s.rows) if (r.hk && h.series[r.hk]) cs.push({ hk: r.hk, label: `${s.label} › ${r.label}` });
+    const mk = k => cs.map(x => ({ label: x.label, points: h.periods.map((p, i) => [p, h.series[x.hk][k][i]]) }));
+    const note = `البنود المشمولة ${cs.length} من ${c.sections.reduce((n, s) => n + s.rows.length, 0)}؛ البنود الأعمق تنشرها الهيئة لآخر شهر فقط`;
+    const yoy = c.hist_measure === 'yoy';
+    out.push({ title: c.title + ' مستوى الرقم القياسي', rows: [...seriesRows(mk('index')), ...info(c, ctx, [['المحتوى', 'الرقم القياسي الشهري لكل قسم ومجموعة (الجدول 5.1 للهيئة)'], ['ملاحظة', note]])] },
+      { title: c.title + (yoy ? ' التغير السنوي' : ' التغير الشهري'), rows: [...seriesRows(mk(c.hist_measure)), ...info(c, ctx, [['المحتوى', yoy ? 'معدل التغير السنوي المنشور (الجدول 5.2 للهيئة)' : 'معدل التغير الشهري المنشور (الجدول 5.3 للهيئة)'], ['ملاحظة', note]])] });
+  }
+  return out;
 };
 H.trade_matrix = async (c, st, ctx) => {
   const d = await ctx.getJson(c.src), cols = [];

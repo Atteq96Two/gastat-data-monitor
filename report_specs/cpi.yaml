@@ -126,6 +126,7 @@ charts:
       - kind: tree_sections
         measure: mom
         tab: القسم ومجموعاته وبنوده
+        history: {index: consumer-price-index_5-1, yoy: consumer-price-index_5-2, mom: consumer-price-index_5-3}
         dataset: consumer-price-index_2-1
         title_ar: القسم ومجموعاته وبنوده، التغير الشهري
         unit_ar: "% على أساس شهري"
@@ -136,6 +137,7 @@ charts:
         title_ar: التغير الشهري حسب المنطقة والقسم، آخر شهر
         unit_ar: "% على أساس شهري"
         why_ar: "كيف يختلف قسم معيّن بين المناطق هذا الشهر؟ اختر القسم لترى التغير الشهري في كل منطقة عن الشهر السابق."
+        history: {dataset: consumer-price-index_4-3, filter: الرقم القياسي العام}
         filter_bars:
           dataset: consumer-price-index_3-3
           block: 0
@@ -176,6 +178,7 @@ charts:
       - kind: tree_sections
         measure: yoy
         tab: القسم ومجموعاته وبنوده
+        history: {index: consumer-price-index_5-1, yoy: consumer-price-index_5-2, mom: consumer-price-index_5-3}
         dataset: consumer-price-index_2-1
         title_ar: القسم ومجموعاته وبنوده، التغير السنوي
         unit_ar: "% على أساس سنوي"

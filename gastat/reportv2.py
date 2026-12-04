@@ -139,7 +139,18 @@ def bars_chart(c):
                           source=dict(file=lp["source_file_url"], sheet=str(R.load(it["dataset"])["sheet"].iloc[0]), release=str(lp["release_date"]))))
 
 
-def bars_filter(c):
+def _regions_history(c, spec):
+    """Month-on-month change of the general index of each region, every month (sheet 4.3): the history behind the 'general index' view of the region-by-division table.
+    GASTAT publishes the division detail for the latest month only, so the other views have no history to export."""
+    cols = _month_cols(c["history"]["dataset"])
+    periods = sorted({p for s_ in cols.values() for p in s_})
+    series = {lab: [round(s_[p], 4) if p in s_ else None for p in periods] for (lab, _), s_ in cols.items()}
+    name = f"{spec['id']}.regionshistory.json"
+    R.webdata.jdump(R.WEB / "reports" / name, dict(periods=periods, series=series, filter=c["history"]["filter"]))
+    return f"data/reports/{name}", series, periods
+
+
+def bars_filter(c, spec=None):
     p = c["filter_bars"]
     df = R.select({k: p[k] for k in ("dataset", "block", "measure", "period_type", "name", "exclude") if k in p})
     groups, order = {}, []
@@ -161,7 +172,15 @@ def bars_filter(c):
         order = [x for x in p["filters"] if x in groups]
     default = p.get("default") if p.get("default") in groups else order[0]
     r = g.iloc[-1]
-    return common(c, dict(kind="bars_filter", filters=order, groups=groups, default=default, period=r["period"], scale=1,
+    extra = {}
+    if c.get("history") and spec:
+        src, hs, hp = _regions_history(c, spec)
+        gen = c["history"]["filter"]
+        for b in groups[gen]:
+            reg = b["label"].split(" / ")[-1].strip()
+            assert reg in hs and abs(hs[reg][-1] - b["value"]) < 0.005 and hp[-1] == r["period"], f"{c['title_ar']}: region history for {reg} does not end at the table's value"
+        extra = dict(hist_src=src, hist_filter=gen)
+    return common(c, dict(kind="bars_filter", filters=order, groups=groups, default=default, period=r["period"], scale=1, **extra,
                           source=dict(file=r["source_file_url"], sheet=str(R.load(p["dataset"])["sheet"].iloc[0]), release=str(r["release_date"]))))
 
 
@@ -421,7 +440,8 @@ def net_bars(c, spec):
     top = sorted(items, key=lambda r: -(r["x"][i] + r["m"][i]))[: c.get("top", 10)]
     bars = [dict(label=r["label"], value=R.sig((r["x"][i] - r["m"][i]) / 1000), weight=None) for r in top]
     bars.sort(key=lambda b: -b["value"])
-    return [common(c, dict(kind="bars", bars=bars, period=per, scale=1, computed=True, source=_src(df)))]
+    hist = _hist({r["label"]: [(p, (r["x"][j] - r["m"][j]) / 1000) for j, p in enumerate(data["periods"]) if r["x"][j] is not None and r["m"][j] is not None] for r in top})
+    return [common(c, dict(kind="bars", bars=bars, history=hist, period=per, scale=1, computed=True, source=_src(df)))]
 
 
 def trade_cs(c, spec):
@@ -505,7 +525,44 @@ def cpi_contrib(c):
                           source=R.source_of(ref, c["annual"]["dataset"])))
 
 
-def cpi_tree_sections(c):
+def _month_cols(ds):
+    """{(column label, column number): {month: value}} of a sheet laid out as one column per series (the time-series sheets 4.x and 5.x)."""
+    d = R.load(ds)
+    d = d[d["period"].str.match(r"^\d{4}-\d{2}$")].copy()
+    d["_c"] = d["source_cell"].str.extract(r"C(\d+)$")[0].astype(int)
+    out = {}
+    for (lab, col), g in d.groupby(["col_label_ar", "_c"], sort=False):
+        g = g.sort_values("release_date").drop_duplicates("period", keep="last")
+        out[(R.clean_label(lab).split(" / ")[-1].strip(), col)] = dict(zip(g["period"], g["value"]))
+    return out
+
+
+def _tree_history(c, secs, spec):
+    """The full monthly history behind the CPI tree tables: index level and the published year-on-year and month-on-month rates of every group and item (sheets 5.1 to 5.3).
+    Written to a file the Excel button fetches on demand. A row is matched to its column by name, and by the latest index when a name repeats; the match must reproduce the table's own figures."""
+    h = c["history"]
+    idx, yoy, mom = _month_cols(h["index"]), _month_cols(h["yoy"]), _month_cols(h["mom"])
+    last = max(p for s_ in idx.values() for p in s_)
+    periods = sorted({p for s_ in idx.values() for p in s_})
+    series, miss = {}, 0
+    for si, sec in enumerate(secs):
+        for ri, row in enumerate(sec["rows"]):
+            cands = [k for k in idx if k[0] == row["label"]]
+            k = next((k for k in cands if row.get("value") is not None and abs(idx[k].get(last, -1) - row["value"]) < 0.002), None)
+            ch = (yoy if c["measure"] == "yoy" else mom).get(k, {}).get(last)
+            if k is None or (row.get("change") is not None and (ch is None or abs(ch - row["change"]) > 0.01)):
+                miss += 1; continue          # deeper items the history sheets do not list, or a repeated name that is another row
+            row["hk"] = f"{si}.{ri}"
+            series[row["hk"]] = dict(index=[round(idx[k][p], 3) if p in idx[k] else None for p in periods],
+                                     yoy=[round(yoy[k][p], 4) if k in yoy and p in yoy[k] else None for p in periods],
+                                     mom=[round(mom[k][p], 4) if k in mom and p in mom[k] else None for p in periods])
+    assert len(series) >= 200, f"{c['title_ar']}: only {len(series)} table rows matched a column of the history sheets (the rest are deeper items GASTAT lists in the latest month only)"
+    name = f"{spec['id']}.treehistory.json"
+    R.webdata.jdump(R.WEB / "reports" / name, dict(periods=periods, series=series))
+    return f"data/reports/{name}"
+
+
+def cpi_tree_sections(c, spec=None):
     """One collapsible section per spending division (its groups and items), with one change column only: year on year (`measure: yoy`) or month on month (`mom`)."""
     tabs = cpi_tree(c)
     keep, drop = ("change", "change2") if c["measure"] == "yoy" else ("change2", "change")
@@ -518,7 +575,8 @@ def cpi_tree_sections(c):
         if keep == "change2":
             rows = [dict({k: v for k, v in r.items() if k != "change2"}, change=r.get("change2")) for r in rows]
         secs.append(dict(label=t["tab"], columns=cols, rows=rows))
-    return [common(c, dict(kind="table_sections", sections=secs, period=tabs[0]["period"], scale=1, source=tabs[0]["source"]))]
+    extra = dict(hist_src=_tree_history(c, secs, spec), hist_measure=c["measure"]) if c.get("history") and spec else {}
+    return [common(c, dict(kind="table_sections", sections=secs, period=tabs[0]["period"], scale=1, source=tabs[0]["source"], **extra))]
 
 
 def cpi_tree_filter(c):
@@ -718,13 +776,13 @@ def make(c, spec):
     if k == "bars":
         return [bars_chart(c)]
     if k == "bars_filter":
-        return [bars_filter(c)]
+        return [bars_filter(c, spec)]
     if k == "cpi_tree":
         return cpi_tree(c)
     if k == "cpi_tree_filter":
         return cpi_tree_filter(c)
     if k == "tree_sections":
-        return cpi_tree_sections(c)
+        return cpi_tree_sections(c, spec)
     if k == "bars_period":
         return [bars_period(c)]
     if k == "cpi_contrib":
