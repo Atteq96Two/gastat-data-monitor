@@ -766,7 +766,7 @@ function colBars(host, pts, periods, neutral) {       // same left/right margins
   for (const q of pts) {
     const [p, v] = q, i = idx.get(p), y = Math.min(Y(v), Y(0)), isLast = q === last, fill = neutral ? (isLast ? 'var(--ink)' : 'var(--ink-3)') : colorOf(1);
     s += `<rect x="${X(i) - bw / 2}" y="${y}" width="${bw}" height="${Math.max(1, Math.abs(Y(v) - Y(0)))}" rx="2" style="fill:${fill}"><title>${plabel(p)}: ${fmt(v, 1)}%</title></rect>`;
-    if (neutral && (labelAll || isLast || q === hi || q === lo)) s += `<text x="${X(i)}" y="${v >= 0 ? y - 4 : y + Math.max(1, Math.abs(Y(v) - Y(0))) + 12}" text-anchor="middle" style="fill:var(--ink);font-size:10.5px;font-weight:${isLast ? 700 : 500}">${fmt(v, 1)}</text>`;
+    if (neutral && (labelAll || isLast || q === hi || q === lo)) s += `<text x="${i === 0 ? X(i) - bw / 2 : X(i)}" y="${v >= 0 ? y - 4 : y + Math.max(1, Math.abs(Y(v) - Y(0))) + 12}" text-anchor="${i === 0 ? 'start' : 'middle'}" style="fill:var(--ink);font-size:10.5px;font-weight:${isLast ? 700 : 500}">${fmt(v, 1)}</text>`;
   }
   const want = Math.min(n, W < 520 ? 4 : 6), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
   for (const i of xs) s += `<text x="${X(i)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
