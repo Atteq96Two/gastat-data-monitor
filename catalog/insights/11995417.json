@@ -1,0 +1,948 @@
+{
+ "publication_id": "11995417",
+ "datasets": 8,
+ "insight_count": 20,
+ "headline_ids": [
+  "11995417-001",
+  "11995417-002",
+  "11995417-003",
+  "11995417-004",
+  "11995417-005",
+  "11995417-006",
+  "11995417-008",
+  "11995417-009",
+  "11995417-010",
+  "11995417-012"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_2",
+   "sheet": "2",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام: 125.36 نقطة في الربع الرابع 2025، مقابل 120.87 (+3.72%) في الربع الثالث 2025، ومقابل 112.78 (+11.16%) في الربع الرابع 2024.",
+   "text_en": "General index: 125.36 points in Q4 2025, versus 120.87 (+3.72%) in Q3 2025, and versus 112.78 (+11.16%) in Q4 2024.",
+   "numbers": {
+    "value": 125.3639635136,
+    "period": "2025-Q4",
+    "prev_value": 120.8715427911,
+    "prev_period": "2025-Q3",
+    "prev_diff": 4.4924207226,
+    "prev_pct": 3.7166901479,
+    "yoy_value": 112.7761317185,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 12.5878317951,
+    "yoy_pct": 11.1617871648
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 125.3639635136,
+     "cell": "2!R19C6"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 120.8715427911,
+     "cell": "2!R19C5"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 112.7761317185,
+     "cell": "2!R19C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "الرقم القياسي العام",
+   "table_title": "الرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Employees Compensations Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_6"
+   ],
+   "id": "11995417-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_3",
+   "sheet": "3",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام: 143.74 نقطة في الربع الرابع 2025، مقابل 141.64 (+1.48%) في الربع الثالث 2025، ومقابل 118.61 (+21.19%) في الربع الرابع 2024.",
+   "text_en": "General index: 143.74 points in Q4 2025, versus 141.64 (+1.48%) in Q3 2025, and versus 118.61 (+21.19%) in Q4 2024.",
+   "numbers": {
+    "value": 143.7412753522,
+    "period": "2025-Q4",
+    "prev_value": 141.6441466124,
+    "prev_period": "2025-Q3",
+    "prev_diff": 2.0971287398,
+    "prev_pct": 1.4805615269,
+    "yoy_value": 118.605364587,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 25.1359107652,
+    "yoy_pct": 21.1928953237
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 143.7412753522,
+     "cell": "3!R19C5"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 141.6441466124,
+     "cell": "3!R19C4"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 118.605364587,
+     "cell": "3!R19C3"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "الرقم القياسي العام",
+   "table_title": "الرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي E-commerce Sales Index by economic activity 2023=100 النشاط الاقتصادي معدل التغير Economic Activity Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_7"
+   ],
+   "id": "11995417-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_1",
+   "sheet": "1",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام: 124.16 نقطة في الربع الرابع 2025، مقابل 124.22 (-0.05%) في الربع الثالث 2025، ومقابل 112.39 (+10.48%) في الربع الرابع 2024.",
+   "text_en": "General index: 124.16 points in Q4 2025, versus 124.22 (-0.05%) in Q3 2025, and versus 112.39 (+10.48%) in Q4 2024.",
+   "numbers": {
+    "value": 124.1587484161,
+    "period": "2025-Q4",
+    "prev_value": 124.2199498218,
+    "prev_period": "2025-Q3",
+    "prev_diff": -0.0612014057,
+    "prev_pct": -0.0492685802,
+    "yoy_value": 112.3855826339,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 11.7731657822,
+    "yoy_pct": 10.4756904812
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 124.1587484161,
+     "cell": "1!R19C6"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 124.2199498218,
+     "cell": "1!R19C5"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 112.3855826339,
+     "cell": "1!R19C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "الرقم القياسي العام",
+   "table_title": "الرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي Operating Revenues Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_5"
+   ],
+   "id": "11995417-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_6",
+   "sheet": "6",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.: 128.66 نقطة في الربع الرابع 2025، مقابل 123.24 (+4.39%) في الربع الثالث 2025، ومقابل 114.55 (+12.31%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Retail trade, except motor vehicles and motorcycles / 47: 128.66 points in Q4 2025, versus 123.24 (+4.39%) in Q3 2025, and versus 114.55 (+12.31%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 128.6562051129,
+    "period": "2025-Q4",
+    "prev_value": 123.2444831503,
+    "prev_period": "2025-Q3",
+    "prev_diff": 5.4117219627,
+    "prev_pct": 4.3910460122,
+    "yoy_value": 114.549733121,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 14.106471992,
+    "yoy_pct": 12.3147139741,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 128.6562051129,
+     "cell": "6!R18C15"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 123.2444831503,
+     "cell": "6!R18C14"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 114.549733121,
+     "cell": "6!R18C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "السلسلة الزمنية للرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Time series of employees compensations index by economic activity 2023=100 النشاط الاقتصادي الوزن Economic Activity",
+   "id": "11995417-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_5",
+   "sheet": "5",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية: 116.93 نقطة في الربع الرابع 2025، مقابل 112.52 (+3.91%) في الربع الثالث 2025، ومقابل 108.96 (+7.31%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Sale and repair of motor vehicles and motorcycles / 45: 116.93 points in Q4 2025, versus 112.52 (+3.91%) in Q3 2025, and versus 108.96 (+7.31%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 116.9280683929,
+    "period": "2025-Q4",
+    "prev_value": 112.5228056013,
+    "prev_period": "2025-Q3",
+    "prev_diff": 4.4052627916,
+    "prev_pct": 3.9149955141,
+    "yoy_value": 108.9639311901,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 7.9641372028,
+    "yoy_pct": 7.3089664771,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 116.9280683929,
+     "cell": "5!R16C15"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 112.5228056013,
+     "cell": "5!R16C14"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 108.9639311901,
+     "cell": "5!R16C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية",
+   "table_title": "السلسلة الزمنية للرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي Time series of the operating revenues index by economic activity 2023=100 النشاط الاقتصادي الوزن Economic Activity",
+   "id": "11995417-005",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_6",
+   "sheet": "6",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية.: 128.59 نقطة في الربع الرابع 2025، مقابل 124.27 (+3.48%) في الربع الثالث 2025، ومقابل 118.15 (+8.84%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Wholesale trade, except motor vehicles and motorcycles / 46: 128.59 points in Q4 2025, versus 124.27 (+3.48%) in Q3 2025, and versus 118.15 (+8.84%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 128.5923477009,
+    "period": "2025-Q4",
+    "prev_value": 124.2696438346,
+    "prev_period": "2025-Q3",
+    "prev_diff": 4.3227038663,
+    "prev_pct": 3.4784873706,
+    "yoy_value": 118.1509797198,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 10.4413679811,
+    "yoy_pct": 8.8373096912,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 128.5923477009,
+     "cell": "6!R17C15"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 124.2696438346,
+     "cell": "6!R17C14"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 118.1509797198,
+     "cell": "6!R17C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "السلسلة الزمنية للرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Time series of employees compensations index by economic activity 2023=100 النشاط الاقتصادي الوزن Economic Activity",
+   "id": "11995417-006",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_6",
+   "sheet": "6",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية: 113.95 نقطة في الربع الرابع 2025، مقابل 111.77 (+1.95%) في الربع الثالث 2025، ومقابل 103.65 (+9.94%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Sale and repair of motor vehicles and motorcycles / 45: 113.95 points in Q4 2025, versus 111.77 (+1.95%) in Q3 2025, and versus 103.65 (+9.94%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 113.9505776884,
+    "period": "2025-Q4",
+    "prev_value": 111.7664144777,
+    "prev_period": "2025-Q3",
+    "prev_diff": 2.1841632107,
+    "prev_pct": 1.9542214187,
+    "yoy_value": 103.6450462743,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 10.305531414,
+    "yoy_pct": 9.9431007892,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 113.9505776884,
+     "cell": "6!R16C15"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 111.7664144777,
+     "cell": "6!R16C14"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 103.6450462743,
+     "cell": "6!R16C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية",
+   "table_title": "السلسلة الزمنية للرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Time series of employees compensations index by economic activity 2023=100 النشاط الاقتصادي الوزن Economic Activity",
+   "id": "11995417-007",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_7",
+   "sheet": "7",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.: 170.83 نقطة في الربع الرابع 2025، مقابل 168.13 (+1.6%) في الربع الثالث 2025، ومقابل 130.13 (+31.27%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Retail trade, except motor vehicles and motorcycles / 47: 170.83 points in Q4 2025, versus 168.13 (+1.6%) in Q3 2025, and versus 130.13 (+31.27%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 170.8266393503,
+    "period": "2025-Q4",
+    "prev_value": 168.1302835539,
+    "prev_period": "2025-Q3",
+    "prev_diff": 2.6963557964,
+    "prev_pct": 1.60373,
+    "yoy_value": 130.132508021,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 40.6941313294,
+    "yoy_pct": 31.2713033417,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 170.8266393503,
+     "cell": "7!R18C14"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 168.1302835539,
+     "cell": "7!R18C13"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 130.132508021,
+     "cell": "7!R18C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "السلسلة الزمنية للرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي Time series of E-commerce Sales index by economic activity 2023=100 النشاط الاقتصادي Economic Activity",
+   "id": "11995417-008",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_7",
+   "sheet": "7",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية.: 122.07 نقطة في الربع الرابع 2025، مقابل 120.35 (+1.43%) في الربع الثالث 2025، ومقابل 108.03 (+13%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Wholesale trade, except motor vehicles and motorcycles / 46: 122.07 points in Q4 2025, versus 120.35 (+1.43%) in Q3 2025, and versus 108.03 (+13%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 122.0679784496,
+    "period": "2025-Q4",
+    "prev_value": 120.3480839814,
+    "prev_period": "2025-Q3",
+    "prev_diff": 1.7198944682,
+    "prev_pct": 1.4291,
+    "yoy_value": 108.0253163863,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 14.0426620633,
+    "yoy_pct": 12.9994176671,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 122.0679784496,
+     "cell": "7!R17C14"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 120.3480839814,
+     "cell": "7!R17C13"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 108.0253163863,
+     "cell": "7!R17C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "السلسلة الزمنية للرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي Time series of E-commerce Sales index by economic activity 2023=100 النشاط الاقتصادي Economic Activity",
+   "id": "11995417-009",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_8",
+   "sheet": "8",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي لمبيعات السيارات: 119.31 نقطة في الربع الرابع 2025، مقابل 117.78 (+1.3%) في الربع الثالث 2025، ومقابل 112.53 (+6.02%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Automobile Sales Index: 119.31 points in Q4 2025, versus 117.78 (+1.3%) in Q3 2025, and versus 112.53 (+6.02%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 119.3083736214,
+    "period": "2025-Q4",
+    "prev_value": 117.7762751677,
+    "prev_period": "2025-Q3",
+    "prev_diff": 1.5320984537,
+    "prev_pct": 1.300854906,
+    "yoy_value": 112.534165165,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 6.7742084564,
+    "yoy_pct": 6.019690506,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 119.3083736214,
+     "cell": "8!R16C14"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 117.7762751677,
+     "cell": "8!R16C13"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 112.534165165,
+     "cell": "8!R16C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "الرقم القياسي لمبيعات السيارات",
+   "table_title": "السلسلة الزمنية للرقم القياسي الرقم القياسي لمبيعات السيارات Time series of Automobile Sales index 2023=100 المؤشر Index",
+   "id": "11995417-010",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "wholesale-retail-trade_7",
+   "sheet": "7",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية: 111.05 نقطة في الربع الرابع 2025، مقابل 109.86 (+1.08%) في الربع الثالث 2025، ومقابل 107.12 (+3.67%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Sale and repair of motor vehicles and motorcycles / 45: 111.05 points in Q4 2025, versus 109.86 (+1.08%) in Q3 2025, and versus 107.12 (+3.67%) in Q4 2024, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 111.0505159731,
+    "period": "2025-Q4",
+    "prev_value": 109.8593223271,
+    "prev_period": "2025-Q3",
+    "prev_diff": 1.1911936461,
+    "prev_pct": 1.08429,
+    "yoy_value": 107.1156625812,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 3.9348533919,
+    "yoy_pct": 3.6734622156,
+    "history_start": "2023-Q1",
+    "history_observations": 12
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 111.0505159731,
+     "cell": "7!R16C14"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 109.8593223271,
+     "cell": "7!R16C13"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 107.1156625812,
+     "cell": "7!R16C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية",
+   "table_title": "السلسلة الزمنية للرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي Time series of E-commerce Sales index by economic activity 2023=100 النشاط الاقتصادي Economic Activity",
+   "id": "11995417-011",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_2",
+   "sheet": "2",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.: 128.66 نقطة في الربع الرابع 2025، مقابل 123.24 (+4.39%) في الربع الثالث 2025، ومقابل 114.55 (+12.31%) في الربع الرابع 2024.",
+   "text_en": "Retail trade, except motor vehicles and motorcycles / 47: 128.66 points in Q4 2025, versus 123.24 (+4.39%) in Q3 2025, and versus 114.55 (+12.31%) in Q4 2024.",
+   "numbers": {
+    "value": 128.6562051129,
+    "period": "2025-Q4",
+    "prev_value": 123.2444831503,
+    "prev_period": "2025-Q3",
+    "prev_diff": 5.4117219627,
+    "prev_pct": 4.3910460122,
+    "yoy_value": 114.549733121,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 14.106471992,
+    "yoy_pct": 12.3147139741
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 128.6562051129,
+     "cell": "2!R18C6"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 123.2444831503,
+     "cell": "2!R18C5"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 114.549733121,
+     "cell": "2!R18C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "الرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Employees Compensations Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_6"
+   ],
+   "id": "11995417-012",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_1",
+   "sheet": "1",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية: 116.93 نقطة في الربع الرابع 2025، مقابل 112.52 (+3.91%) في الربع الثالث 2025، ومقابل 108.96 (+7.31%) في الربع الرابع 2024.",
+   "text_en": "Sale and repair of motor vehicles and motorcycles / 45: 116.93 points in Q4 2025, versus 112.52 (+3.91%) in Q3 2025, and versus 108.96 (+7.31%) in Q4 2024.",
+   "numbers": {
+    "value": 116.9280683929,
+    "period": "2025-Q4",
+    "prev_value": 112.5228056013,
+    "prev_period": "2025-Q3",
+    "prev_diff": 4.4052627916,
+    "prev_pct": 3.9149955141,
+    "yoy_value": 108.9639311901,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 7.9641372028,
+    "yoy_pct": 7.3089664771
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 116.9280683929,
+     "cell": "1!R16C6"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 112.5228056013,
+     "cell": "1!R16C5"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 108.9639311901,
+     "cell": "1!R16C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية",
+   "table_title": "الرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي Operating Revenues Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_5"
+   ],
+   "id": "11995417-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_3",
+   "sheet": "3",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.: 170.83 نقطة في الربع الرابع 2025، مقابل 168.13 (+1.6%) في الربع الثالث 2025، ومقابل 130.13 (+31.27%) في الربع الرابع 2024.",
+   "text_en": "Retail trade, except motor vehicles and motorcycles / 47: 170.83 points in Q4 2025, versus 168.13 (+1.6%) in Q3 2025, and versus 130.13 (+31.27%) in Q4 2024.",
+   "numbers": {
+    "value": 170.8266393503,
+    "period": "2025-Q4",
+    "prev_value": 168.1302835539,
+    "prev_period": "2025-Q3",
+    "prev_diff": 2.6963557964,
+    "prev_pct": 1.60373,
+    "yoy_value": 130.132508021,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 40.6941313294,
+    "yoy_pct": 31.2713033417
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 170.8266393503,
+     "cell": "3!R18C5"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 168.1302835539,
+     "cell": "3!R18C4"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 130.132508021,
+     "cell": "3!R18C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "الرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي E-commerce Sales Index by economic activity 2023=100 النشاط الاقتصادي معدل التغير Economic Activity Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_7"
+   ],
+   "id": "11995417-014",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "wholesale-retail-trade_1",
+   "sheet": "1",
+   "period": "2025-Q4",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية.: 121.53 نقطة في الربع الرابع 2025، مقابل 123.01 (-1.2%) في الربع الثالث 2025، ومقابل 112.06 (+8.45%) في الربع الرابع 2024.",
+   "text_en": "Wholesale trade, except motor vehicles and motorcycles / 46: 121.53 points in Q4 2025, versus 123.01 (-1.2%) in Q3 2025, and versus 112.06 (+8.45%) in Q4 2024.",
+   "numbers": {
+    "value": 121.5297567051,
+    "period": "2025-Q4",
+    "prev_value": 123.0108665881,
+    "prev_period": "2025-Q3",
+    "prev_diff": -1.481109883,
+    "prev_pct": -1.2040480033,
+    "yoy_value": 112.0590295147,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 9.4707271904,
+    "yoy_pct": 8.451552036
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 121.5297567051,
+     "cell": "1!R17C6"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 123.0108665881,
+     "cell": "1!R17C5"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 112.0590295147,
+     "cell": "1!R17C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية.",
+   "table_title": "الرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي Operating Revenues Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_5"
+   ],
+   "id": "11995417-015",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-retail-trade_1",
+   "sheet": "1",
+   "period": "2025-Q4",
+   "measure_type": "rate",
+   "unit": "fraction",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 6 بنود هو 47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية. (13.57%) والأدنى هو 46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية. (-1.2%) في الربع الرابع 2025.",
+   "text_en": "Highest of 6 items is Retail trade, except motor vehicles and motorcycles / 47 (13.57%), lowest is Wholesale trade, except motor vehicles and motorcycles / 46 (-1.2%) in Q4 2025.",
+   "numbers": {
+    "items": 6,
+    "highest": 13.5706717841,
+    "lowest": -1.2040480033,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 0.1357067178,
+     "cell": "1!R18C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": -0.01204048,
+     "cell": "1!R17C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "",
+   "table_title": "الرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي Operating Revenues Index by Economic Activity 2023=100 Rate of change",
+   "id": "11995417-016",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-retail-trade_1",
+   "sheet": "1",
+   "period": "2025-Q4",
+   "measure_type": "weight",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الوزن: الأعلى بين 3 بنود هو 47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية. (43.69%) والأدنى هو 45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية (22.83%) في الربع الرابع 2025.",
+   "text_en": "Weight: Highest of 3 items is Retail trade, except motor vehicles and motorcycles / 47 (43.69%), lowest is Sale and repair of motor vehicles and motorcycles / 45 (22.83%) in Q4 2025.",
+   "numbers": {
+    "items": 3,
+    "highest": 43.6890367632,
+    "lowest": 22.8307189553,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 43.6890367632,
+     "cell": "1!R18C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 22.8307189553,
+     "cell": "1!R16C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "الوزن",
+   "table_title": "الرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي Operating Revenues Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_5"
+   ],
+   "id": "11995417-017",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-retail-trade_2",
+   "sheet": "2",
+   "period": "2025-Q4",
+   "measure_type": "rate",
+   "unit": "fraction",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 6 بنود هو 47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية. (12.31%) والأدنى هو 45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية (1.95%) في الربع الرابع 2025.",
+   "text_en": "Highest of 6 items is Retail trade, except motor vehicles and motorcycles / 47 (12.31%), lowest is Sale and repair of motor vehicles and motorcycles / 45 (1.95%) in Q4 2025.",
+   "numbers": {
+    "items": 6,
+    "highest": 12.3147139741,
+    "lowest": 1.9542214187,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 0.1231471397,
+     "cell": "2!R18C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 0.0195422142,
+     "cell": "2!R16C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "",
+   "table_title": "الرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Employees Compensations Index by Economic Activity 2023=100 Rate of change",
+   "id": "11995417-018",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-retail-trade_2",
+   "sheet": "2",
+   "period": "2025-Q4",
+   "measure_type": "weight",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الوزن: الأعلى بين 3 بنود هو 47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية. (59.39%) والأدنى هو 46 / تجارة الجملة، باستثناء المركبات ذات المحركات والدراجات النارية. (18.3%) في الربع الرابع 2025.",
+   "text_en": "Weight: Highest of 3 items is Retail trade, except motor vehicles and motorcycles / 47 (59.39%), lowest is Wholesale trade, except motor vehicles and motorcycles / 46 (18.3%) in Q4 2025.",
+   "numbers": {
+    "items": 3,
+    "highest": 59.3916694503,
+    "lowest": 18.3001658431,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 59.3916694503,
+     "cell": "2!R18C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 18.3001658431,
+     "cell": "2!R17C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "الوزن",
+   "table_title": "الرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي Employees Compensations Index by Economic Activity 2023=100 Rate of change",
+   "also_in_tables": [
+    "wholesale-retail-trade_6"
+   ],
+   "id": "11995417-019",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-retail-trade_3",
+   "sheet": "3",
+   "period": "2025-Q4",
+   "measure_type": "rate",
+   "unit": "fraction",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 6 بنود هو 47 / تجارة التجزئة، باستثناء المركبات ذات المحركات والدراجات النارية. (31.27%) والأدنى هو 45 / بيع وإصلاح المركبات ذات المحركات والدراجات النارية (1.08%) في الربع الرابع 2025.",
+   "text_en": "Highest of 6 items is Retail trade, except motor vehicles and motorcycles / 47 (31.27%), lowest is Sale and repair of motor vehicles and motorcycles / 45 (1.08%) in Q4 2025.",
+   "numbers": {
+    "items": 6,
+    "highest": 31.2713033417,
+    "lowest": 1.08429,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 0.3127130334,
+     "cell": "3!R18C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 0.0108429,
+     "cell": "3!R16C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
+   "series_label": "",
+   "table_title": "الرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي E-commerce Sales Index by economic activity 2023=100 النشاط الاقتصادي معدل التغير Economic Activity Rate of change",
+   "id": "11995417-020",
+   "headline": false
+  }
+ ],
+ "title_ar": "إحصاءات تجارة الجملة والتجزئة في الربع الرابع 2025",
+ "title_en": "Wholesale and Retail Trade Statistics, Q4 2025",
+ "release_date": "2026-03-01",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-06T16:13:27+00:00"
+}

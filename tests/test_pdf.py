@@ -15,7 +15,7 @@ W = ROOT / "web" / "data"
 CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
-          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment"}
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
 ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
@@ -79,6 +79,8 @@ def figures(r):
                 out.append((f"{t} / {s['label']}", s["points"][-1][1], 1))
         elif c["kind"] == "bars":
             out += [(f"{t} / {b['label']}", b["value"], -2 if r["id"] == "tis" and b["label"] == "خدمات أخرى" else 1) for b in c["bars"]]    # the bulletin prints the remainder slice as a whole number (35%)
+        elif c["kind"] == "gbars" and r["id"] == "wrt" and not c.get("labels"):
+            continue                        # Figure 4 (automobile sales) is drawn without values; its changes are in the text and checked by the headline-style assertions of the spec
         elif c["kind"] == "gbars":          # every bar of the quarters the bulletin draws (its figures show the last 6 to 7 periods)
             n = c.get("window") or (12 if c["unit"].startswith("الرقم القياسي (") else 6)
             for s in c["series"]:
@@ -114,7 +116,7 @@ def cpi_groups(r):
     return out
 
 
-for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi"):
+for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt"):
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:

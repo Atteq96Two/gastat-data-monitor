@@ -1,0 +1,35 @@
+fingerprint: e93a83e5593c
+status: reviewed
+first_seen:
+  publication_id: 14796623
+  sheet: '8'
+  release_date: '2026-05-31'
+label_roles:
+- label_ar
+- label_ar
+- label_en
+- label_en
+header_level_types:
+- year
+- year
+- ar
+- ar
+value_columns: 13
+measure_types:
+- index
+units:
+- index_base_2023
+scales:
+- 1
+period_sources:
+- header
+title_sample: السلسلة الزمنية للرقم القياسي الرقم القياسي لمبيعات السيارات Time series
+  of Automobile Sales index 2023=100 المؤشر Index
+validation_on_first_run: pass
+notes:
+- 'Reviewed 2026-12-06 against the Q3 2026 workbook: quarter headers sit under a year
+  row (header_fill_right); sheets 1-4 hold three index columns (same quarter last
+  year, previous quarter, latest quarter), the annual and quarterly rate of change
+  (stored as fractions of 1) and, where present, the weight; sheets 5-8 are the quarterly
+  time series since 2023-Q1; values are an index (2023 = 100).'
+header_fill_right: true

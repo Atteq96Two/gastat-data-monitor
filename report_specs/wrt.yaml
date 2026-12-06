@@ -1,0 +1,117 @@
+schema: 3
+id: wrt
+name_ar: إحصاءات تجارة الجملة والتجزئة
+group: trade
+frequency: quarterly
+description_ar: الرقم القياسي لإيرادات تجارة الجملة والتجزئة ومبيعاتها وتعويضات المشتغلين فيها
+headline:
+  label_ar: التغير السنوي لإيرادات تجارة الجملة والتجزئة
+  unit_ar: "%"
+  series: {dataset: wholesale-retail-trade_1, block: 0, name: "^الرقم القياسي العام", col: "سنوي", measure: rate, period_type: quarter}
+  change: {mode: rate_series, basis_ar: "التغير الربعي للرقم العام، عن الربع السابق", series: {dataset: wholesale-retail-trade_1, block: 0, name: "^الرقم القياسي العام", col: "ربعي", measure: rate, period_type: quarter}}
+  press_release_value: 4.0      # GASTAT bulletin, Q3 2026: general operating revenues index +4.0% year on year
+  press_release_change: 3.4     # GASTAT bulletin, Q3 2026: +3.4% on the previous quarter
+charts:
+  - kind: gcat
+    title_ar: الرقم القياسي للإيرادات التشغيلية حسب النشاط الاقتصادي (الشكل 1 من النشرة)
+    unit_ar: "الرقم القياسي (2023 = 100)"
+    why_ar: "هل تنمو إيرادات تجارة الجملة والتجزئة؟ الرقم القياسي لكل نشاط في الربع الأخير والربع السابق له ونفس الربع قبل سنة، كما في النشرة (الربع الأخير بيانات أولية)."
+    explain: [wrt_method]
+    dataset: wholesale-retail-trade_5
+    preliminary: true
+    labels: true
+    label_dec: 1
+    items:
+      - {label_ar: بيع وإصلاح المركبات, name: "^45 /"}
+      - {label_ar: تجارة الجملة, name: "^46 /"}
+      - {label_ar: تجارة التجزئة, name: "^47 /"}
+    details:
+      - kind: line
+        tab: أطول سجل، الإيرادات التشغيلية
+        dots: true
+        title_ar: الرقم القياسي للإيرادات التشغيلية، منذ 2023
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كيف تطور المؤشر منذ بداية 2023؟ يفتح الرسم على الرقم العام؛ اختر نشاطاً أو أكثر لتقارنه، وعند اختيار خطين فأكثر تُعاد كلها إلى 100 في أول ربع ظاهر."
+        note_ar: "حاشية جدول الهيئة: تمت مراجعة بيانات 2025 وتحديثها، والأرقام المعروضة هي الأحدث."
+        explain: [rebased_index]
+        compare_levels: true
+        breaks: []
+        selectable: true
+        default: [الرقم القياسي العام]
+        series:
+          - {label_ar: بيع وإصلاح المركبات, dataset: wholesale-retail-trade_5, block: 0, name: "^45 /", measure: index, period_type: quarter}
+          - {label_ar: تجارة الجملة, dataset: wholesale-retail-trade_5, block: 0, name: "^46 /", measure: index, period_type: quarter}
+          - {label_ar: تجارة التجزئة, dataset: wholesale-retail-trade_5, block: 0, name: "^47 /", measure: index, period_type: quarter}
+          - {label_ar: الرقم القياسي العام, dataset: wholesale-retail-trade_5, block: 0, name: "^الرقم القياسي العام", measure: index, period_type: quarter}
+  - kind: bars
+    title_ar: معدل التغير السنوي للرقم القياسي لتعويضات المشتغلين حسب النشاط الاقتصادي (الشكل 2 من النشرة)
+    unit_ar: "%"
+    why_ar: "هل ترتفع تعويضات العاملين في التجارة؟ التغير السنوي لمؤشر تعويضات المشتغلين لكل نشاط في الربع الأخير، كما في النشرة."
+    items:
+      dataset: wholesale-retail-trade_2
+      block: 0
+      measure: rate
+      period_type: quarter
+      name: "^(45|46|47) /"
+      col: "سنوي"
+      label_map:
+        - ["^45 /", "بيع وإصلاح المركبات"]
+        - ["^46 /", "تجارة الجملة"]
+        - ["^47 /", "تجارة التجزئة"]
+      order: [بيع وإصلاح المركبات, تجارة الجملة, تجارة التجزئة]
+    details:
+      - kind: line
+        tab: أطول سجل، تعويضات المشتغلين
+        dots: true
+        title_ar: الرقم القياسي لتعويضات المشتغلين، منذ 2023
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كيف تطور المؤشر منذ بداية 2023؟ يفتح الرسم على الرقم العام؛ اختر نشاطاً أو أكثر لتقارنه، وعند اختيار خطين فأكثر تُعاد كلها إلى 100 في أول ربع ظاهر."
+        note_ar: "حاشية جدول الهيئة: تمت مراجعة بيانات 2025 وتحديثها، والأرقام المعروضة هي الأحدث."
+        explain: [rebased_index]
+        compare_levels: true
+        breaks: []
+        selectable: true
+        default: [الرقم القياسي العام]
+        series:
+          - {label_ar: بيع وإصلاح المركبات, dataset: wholesale-retail-trade_6, block: 0, name: "^45 /", measure: index, period_type: quarter}
+          - {label_ar: تجارة الجملة, dataset: wholesale-retail-trade_6, block: 0, name: "^46 /", measure: index, period_type: quarter}
+          - {label_ar: تجارة التجزئة, dataset: wholesale-retail-trade_6, block: 0, name: "^47 /", measure: index, period_type: quarter}
+          - {label_ar: الرقم القياسي العام, dataset: wholesale-retail-trade_6, block: 0, name: "^الرقم القياسي العام", measure: index, period_type: quarter}
+  - kind: gcat
+    title_ar: الرقم القياسي للمبيعات الإلكترونية حسب النشاط الاقتصادي (الشكل 3 من النشرة)
+    unit_ar: "الرقم القياسي (2023 = 100)"
+    why_ar: "هل تنمو المبيعات الإلكترونية؟ الرقم القياسي لكل نشاط في الربع الأخير والربع السابق له ونفس الربع قبل سنة، كما في النشرة (الربع الأخير بيانات أولية)."
+    dataset: wholesale-retail-trade_7
+    preliminary: true
+    labels: true
+    label_dec: 1
+    items:
+      - {label_ar: بيع وإصلاح المركبات, name: "^45 /"}
+      - {label_ar: تجارة الجملة, name: "^46 /"}
+      - {label_ar: تجارة التجزئة, name: "^47 /"}
+    details:
+      - kind: line
+        tab: أطول سجل، المبيعات الإلكترونية
+        dots: true
+        title_ar: الرقم القياسي للمبيعات الإلكترونية، منذ 2023
+        unit_ar: "الرقم القياسي (2023 = 100)"
+        why_ar: "كيف تطور المؤشر منذ بداية 2023؟ يفتح الرسم على الرقم العام؛ اختر نشاطاً أو أكثر لتقارنه، وعند اختيار خطين فأكثر تُعاد كلها إلى 100 في أول ربع ظاهر."
+        note_ar: "حاشية جدول الهيئة: تمت مراجعة بيانات 2025 وتحديثها، والأرقام المعروضة هي الأحدث."
+        explain: [rebased_index]
+        compare_levels: true
+        breaks: []
+        selectable: true
+        default: [الرقم القياسي العام]
+        series:
+          - {label_ar: بيع وإصلاح المركبات, dataset: wholesale-retail-trade_7, block: 0, name: "^45 /", measure: index, period_type: quarter}
+          - {label_ar: تجارة الجملة, dataset: wholesale-retail-trade_7, block: 0, name: "^46 /", measure: index, period_type: quarter}
+          - {label_ar: تجارة التجزئة, dataset: wholesale-retail-trade_7, block: 0, name: "^47 /", measure: index, period_type: quarter}
+          - {label_ar: الرقم القياسي العام, dataset: wholesale-retail-trade_7, block: 0, name: "^الرقم القياسي العام", measure: index, period_type: quarter}
+  - kind: gbars
+    title_ar: الرقم القياسي لمبيعات السيارات (الشكل 4 من النشرة)
+    unit_ar: "الرقم القياسي (2023 = 100)"
+    why_ar: "هل ترتفع مبيعات السيارات؟ الرقم القياسي لمبيعات السيارات لكل ربع منذ بداية 2023، كما في النشرة."
+    neutral: false
+    window: 15
+    series:
+      - {label_ar: الرقم القياسي لمبيعات السيارات, dataset: wholesale-retail-trade_8, block: 0, measure: index, period_type: quarter}

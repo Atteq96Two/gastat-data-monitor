@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "amount_unit", "picker_label"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "xorder", "amount_unit", "picker_label"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -730,7 +730,7 @@ def ipi_chart(c, spec):
 # ---------------------------------------------------------------- Excel export support: English file-name slugs, and the full history behind snapshot charts
 REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
                "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
-               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "bci": "business-confidence", "cci": "consumer-confidence"}
+               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "bci": "business-confidence", "cci": "consumer-confidence"}
 SLUG_WORDS = [("التوزيع النسبي|الحصص|أهم", "shares"), ("فئات الخدمات|فئة الخدمات", "service-categories"), ("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
               ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
               ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),
@@ -877,6 +877,32 @@ def top_shares(c):
                           source=dict(file=lp["source_file_url"], sheet=str(R.load(X["dataset"])["sheet"].iloc[0]), release=str(lp["release_date"]))))
 
 
+def _shift_q(p, n):
+    y, q = int(p[:4]), int(p[-1])
+    k = y * 4 + (q - 1) + n
+    return f"{k // 4}-Q{k % 4 + 1}"
+
+
+def gcat(c):
+    """Grouped columns with the categories on the x axis and one series per quarter (the bulletin's Figures 1 and 3): the latest quarter, the quarter before it
+    and the same quarter a year earlier, each category from GASTAT's own quarterly series."""
+    X = dict(dataset=c["dataset"], block=0, measure="index", period_type="quarter")
+    sers = [(it["label_ar"], R.ser(dict(X, name=it["name"]))) for it in c["items"]]
+    last = min(s["points"][-1][0] for _, s in sers)
+    assert all(s["points"][-1][0] == last for _, s in sers), f"{c['title_ar']}: categories end in different quarters"
+    periods = [_shift_q(last, -4), _shift_q(last, -1), last]
+    series = []
+    for p in periods:
+        pts = []
+        for lab, s in sers:
+            d = dict(s["points"])
+            assert p in d, f"{c['title_ar']}: {lab} has no value in {p}"
+            pts.append([lab, d[p]])
+        series.append(dict(label=_plabel_ar(p) + ("*" if p == last and c.get("preliminary") else ""), points=pts))
+    d = dict(kind="gbars", series=series, xorder=[lab for lab, _ in sers], neutral=False, period=last, scale=1, source=R.source_of(sers[0][1], c["dataset"]))
+    return common(c, d)
+
+
 def make(c, spec):
     k = c["kind"]
     if k == "line":
@@ -907,6 +933,8 @@ def make(c, spec):
         return [donuts_chart(c)]
     if k == "top_shares":
         return [top_shares(c)]
+    if k == "gcat":
+        return [gcat(c)]
     if k == "ipi":
         return [ipi_chart(c, spec)]
     if k == "trade_matrix":

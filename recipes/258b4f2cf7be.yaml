@@ -1,0 +1,50 @@
+fingerprint: 258b4f2cf7be
+status: reviewed
+first_seen:
+  publication_id: 14796623
+  sheet: '3'
+  release_date: '2026-05-31'
+label_roles:
+- label_ar
+- label_ar
+- label_en
+- label_en
+header_level_types:
+- ar
+- en
+- ar
+- mixed
+value_columns: 5
+measure_types:
+- rate
+units:
+- index_base_2023
+scales:
+- 1
+period_sources:
+- header
+- publication
+title_sample: الرقم القياسي للمبيعات الالكترونية حسب النشاط الاقتصادي E-commerce Sales
+  Index by economic activity 2023=100 النشاط الاق
+validation_on_first_run: pass
+notes:
+- 'Reviewed 2026-12-06 against the Q3 2026 workbook: quarter headers sit under a year
+  row (header_fill_right); sheets 1-4 hold three index columns (same quarter last
+  year, previous quarter, latest quarter), the annual and quarterly rate of change
+  (stored as fractions of 1) and, where present, the weight; sheets 5-8 are the quarterly
+  time series since 2023-Q1; values are an index (2023 = 100).'
+header_fill_right: true
+col_overrides:
+- col: 2
+  measure_type: index
+  unit: index
+- col: 3
+  measure_type: index
+  unit: index
+- col: 4
+  measure_type: index
+  unit: index
+- col: 5
+  unit: fraction
+- col: 6
+  unit: fraction

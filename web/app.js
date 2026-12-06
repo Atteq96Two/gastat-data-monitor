@@ -702,9 +702,9 @@ function bars(d, c) {
 /* ---- growth and output (round 4): grouped bars per period, two stacked panels, month tables, paired bars */
 function gbars(d, c) {
   const cols = seriesColors(c).map((x, i) => c.neutral ? x : colorOf(i % 6)), host = el('div', 'plot');
-  const view = () => lastN(c.series, c.window || rb.st.n);        // `window`: the PDF's own window, fixed (no period buttons)
-  const draw = () => { barsGroup(host, view(), cols, { unit: c.unit, emph: c.neutral ? c.emphasis : null, labels: c.labels, dec: c.label_dec, lines: c.line_series }); host._redraw = draw; };
-  const rb = c.window ? { bar: null, st: { n: c.window } } : rangeBar(c.series, c.unit, draw, c.default_range != null ? c.default_range : isChange(c.unit) ? 1 : 2);
+  const view = () => c.xorder ? c.series : lastN(c.series, c.window || rb.st.n);        // `window`: the PDF's own window, fixed (no period buttons)
+  const draw = () => { barsGroup(host, view(), cols, { unit: c.unit, emph: c.neutral ? c.emphasis : null, labels: c.labels, dec: c.label_dec, lines: c.line_series, xorder: c.xorder }); host._redraw = draw; };
+  const rb = c.window || c.xorder ? { bar: null, st: { n: c.window } } : rangeBar(c.series, c.unit, draw, c.default_range != null ? c.default_range : isChange(c.unit) ? 1 : 2);
   if (rb.bar) d.append(rb.bar);
   d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.neutral ? c.emphasis : null), host); draw();
   if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
@@ -740,7 +740,7 @@ function donuts(d, c) {          // the PDF's donut charts: the shares of a tota
 }
 function barsGroup(host, series, cols, o) {
   const W = Math.max(280, host.clientWidth || 600), H = (W < 520 ? 220 : 260) + (o.labels ? 30 : 0), L = 44, R = 14, T = o.labels ? 38 : 12, B = 26;
-  const periods = [...new Set(series.flatMap(s => s.points.map(p => p[0])))].sort(), n = periods.length, isLine = sr => (o.lines || []).includes(sr.label), kb = series.filter(sr => !isLine(sr)).length || 1;
+  const present = new Set(series.flatMap(s => s.points.map(p => p[0]))), periods = o.xorder ? o.xorder.filter(k => present.has(k)) : [...present].sort(), n = periods.length, isLine = sr => (o.lines || []).includes(sr.label), kb = series.filter(sr => !isLine(sr)).length || 1;
   if (!n) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; return; }
   const vals = series.flatMap(s => s.points.map(p => p[1]).filter(v => v != null));
   const ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 4), y0 = ticks[0], y1 = ticks[ticks.length - 1];

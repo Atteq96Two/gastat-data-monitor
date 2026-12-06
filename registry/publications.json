@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:16:02+00:00",
+ "generated_at": "2026-12-06T16:13:27+00:00",
  "count": 177,
  "publications": [
   {
@@ -108,10 +108,18 @@
      "size_bytes": 191442,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/WR+T+-+Q3+-2026+AR-EN+%281%29.xlsx/9b6ce45c-61ed-bf5a-dc16-432cc5365e08",
      "version": "version=1.0&t=1795943020006",
-     "sha256": null
+     "sha256": "caaff845aab2d0bda5fb3df20d1e771ad4bdce2f72efe27bbc558cec75237ce9"
     }
    ],
-   "status": "new"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-06T16:13:27+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 8
+   },
+   "values_added": 236,
+   "values_revised": 6
   },
   {
    "publication_id": 28234785,
@@ -2307,10 +2315,18 @@
      "name": "Wholesale and Retail Trade Statistics- Q2 -2026 AR-EN (1).xlsx",
      "size_bytes": 194236,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale+and+Retail+Trade+Statistics-+Q2+-2026+AR-EN+%281%29.xlsx/d8724789-c443-ef79-c980-c99d94f605ce",
-     "sha256": null
+     "sha256": "0e9284ad0559751e8584768ecda6a347f373893649b10a482211600381fa75a5"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-06T16:13:27+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 8
+   },
+   "values_added": 81,
+   "values_revised": 0
   },
   {
    "publication_id": 20573115,
@@ -3979,10 +3995,18 @@
      "name": "Wholesale_and_Retail_Trade_Statistics-_Q1_-2026_AR-EN_(1).xlsx_fixed_14796600",
      "size_bytes": 193698,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q1_-2026_AR-EN_%281%29.xlsx_fixed_14796600/a906b3ac-0175-4a29-7561-f2f66dbbf65d",
-     "sha256": null
+     "sha256": "b8d29fac9976e9fe6800ae094130eafe959d374a79cc21b8ece9e0793265856a"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-06T16:13:27+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 8
+   },
+   "values_added": 81,
+   "values_revised": 0
   },
   {
    "publication_id": 14796564,
@@ -5508,10 +5532,18 @@
      "name": "Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_(1).xlsx_fixed_11995394",
      "size_bytes": 192898,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale_and_Retail_Trade_Statistics-_Q4_-2025_AR-EN_%281%29.xlsx_fixed_11995394/fc5dbdef-8f3c-2332-c6e7-fc1f0a68defd",
-     "sha256": null
+     "sha256": "1a0d6c261a6c09ded0806e338c9c48fab19049aa1ed494f1673eda90f584c036"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-06T16:13:27+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 8
+   },
+   "values_added": 237,
+   "values_revised": 0
   },
   {
    "publication_id": 11961440,
