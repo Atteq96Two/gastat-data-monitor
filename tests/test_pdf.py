@@ -15,7 +15,7 @@ W = ROOT / "web" / "data"
 CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
-          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services"}
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
 ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
@@ -57,8 +57,10 @@ def shown(v, d):
 def has(nums, v, d=1):
     # the bulletins print small values with two decimals (0.03, 0.13), so both forms count. The stored values carry two decimals, so a value on a
     # rounding edge (1.45) may print either way (1.4 or 1.5). d = -1: an index chart whose printed labels differ slightly from GASTAT's own sheet.
-    if d in (-1, -2):         # -1: within 0.3; -2: within 0.6 (a workbook updated after its bulletin)
-        return v is None or any(abs(float(n) - abs(v)) <= (0.3 if d == -1 else 0.6) for n in nums if n.replace(".", "").isdigit())
+    if d == 0:                # whole-number labels (the trade charts): the value rounds to a printed integer
+        return v is None or any(shown(x, 0) in nums for x in (v - 0.005, v, v + 0.005))
+    if d in (-1, -2, -3):     # -1: within 0.3; -2: within 0.6 (a workbook updated after its bulletin); -3: within 0.7 (a remainder slice the bulletin prints as a whole number)
+        return v is None or any(abs(float(n) - abs(v)) <= {-1: 0.3, -2: 0.6, -3: 0.7}[d] for n in nums if n.replace(".", "").isdigit())
     return v is None or shown(v - 0.005, 1) in nums or shown(v + 0.005, 1) in nums or shown(v, d) in nums or shown(v, 2) in nums or (d == 1 and shown(v, 0) in nums and float(shown(v, 1)) == int(float(shown(v, 0))))
 
 
@@ -67,7 +69,7 @@ def figures(r):
     out = []
     h = r["headline"]
     if h:
-        out += [("headline", h["value"], 1), ("headline arrow", h["change"]["value"], 1)]
+        out += [("headline", h["value"], 0 if r["id"] == "trade" else 1), ("headline arrow", h["change"]["value"], 1)]    # the trade bulletin prints the monthly exports as a chart label (115) and the change in the text (14.2)
     for c in r["charts"]:
         t = c["title"]
         if c["kind"] == "line" and not c.get("selectable"):
@@ -78,10 +80,14 @@ def figures(r):
         elif c["kind"] == "bars":
             out += [(f"{t} / {b['label']}", b["value"], -2 if r["id"] == "tis" and b["label"] == "خدمات أخرى" else 1) for b in c["bars"]]    # the bulletin prints the remainder slice as a whole number (35%)
         elif c["kind"] == "gbars":          # every bar of the quarters the bulletin draws (its figures show the last 6 to 7 periods)
-            n = 12 if c["unit"].startswith("الرقم القياسي (") else 6
+            n = c.get("window") or (12 if c["unit"].startswith("الرقم القياسي (") else 6)
             for s in c["series"]:
                 # the IPI bulletin's non-oil labels differ slightly from its own sheet; the Trade in Services workbook was updated after the bulletin (2025 quarters, see its footnote)
-                out += [(f"{t} / {s['label']} / {p}", v, (-1 if (n == 12 and s["label"] == "الأنشطة غير النفطية") else -2 if (r["id"] == "tis" and p.startswith("2025")) else 1)) for p, v in s["points"][-n:]]
+                out += [(f"{t} / {s['label']} / {p}", v, (0 if c.get('label_dec') == 0 else -1 if (n == 12 and s["label"] == "الأنشطة غير النفطية") else -2 if (r["id"] == "tis" and p.startswith("2025")) else 1)) for p, v in s["points"][-n:]]
+        elif c["kind"] == "donuts":         # the slices of the latest period, as printed in the bulletin's donut charts
+            for g in c["groups"]:
+                for sl in g["periods"][c["default"]]["slices"]:
+                    out.append((f"{t} / {g['title']} / {sl['label']}", sl["value"], -3 if (r["id"] == "tis" and sl.get("rest") and g["title"] == "الواردات") else (c.get("label_dec") if c.get("label_dec") is not None else 0)))
         elif c["kind"] == "bars_pair":
             for b in c["bars"]:
                 out += [(f"{t} / {b['label']} / {c['labels'][0]}", b["value"], 1), (f"{t} / {b['label']} / {c['labels'][1]}", b["value2"], 1)]
@@ -91,6 +97,11 @@ def figures(r):
                 out += [(f"{t} / {b['label']} / yoy", b["yoy"], 1), (f"{t} / {b['label']} / mom", b["mom"], 1)]
         elif c["kind"] == "waterfall":
             out.append((f"{t} / total", c["totals"][c["default"]], 1))
+    for c in r["charts"]:                  # the partners and customs ports the bulletin names in its text (shown in the details of the Trade in Goods card)
+        for x in c.get("details", []):
+            if x["kind"] == "bars" and x.get("computed") and r["id"] == "trade" and x["bars"][0].get("amount") is not None:
+                n = 3 if "شركاء" in x["title"] else len(x["bars"])        # the text prints the share of the first three partners, then the combined share of the ten
+                out += [(f"{x['title']} / {b['label']}", b["value"], 1) for b in x["bars"][:n]]
     return out
 
 
@@ -103,7 +114,7 @@ def cpi_groups(r):
     return out
 
 
-for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis",):
+for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi"):
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:
@@ -124,7 +135,9 @@ for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis",):
                         # a price changes hands between editions only by revision; a changed unit is not compared
                         items.append((f"{it['label']} / {P[i]}", it["prices"][i], 1))   # the bulletin prints prices with one decimal
         check(pk["count"] == len({it["label"] for dv in pk["divisions"] for g in dv["groups"] for it in g["items"] if it["prices"][last] is not None}), "avgprices: card count equals the items priced in the latest month")
-    bad = [(lab, v) for lab, v, d in items if not has(nums, v, d)]
+    # one label of the trade bulletin's Figure 2 (re-exports, Sep 2025: 13) is drawn as vertical text that pdftotext does not return; it was read from the rendered page
+    VISUAL = {("trade", "إعادة التصدير / 2025-09"): 13}
+    bad = [(lab, v) for lab, v, d in items if not has(nums, v, d) and not any(rid == k[0] and lab.endswith(k[1]) and round(v) == n_ for k, n_ in VISUAL.items())]
     for lab, v in bad:
         check(False, f"{rid}: {lab} = {v} is not printed in the PDF bulletin ({why})")
     print("ok  " if not bad else "BAD ", rid, f"{len(items) - len(bad)}/{len(items)} figures found in:", why)

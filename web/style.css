@@ -223,3 +223,12 @@ details.sec .tblwrap{padding:4px 6px}
 
 /* levels comparison on the details charts */
 .cmpwrap{margin:4px 0 2px}.cmphint{color:var(--ink-3);font-size:12.5px}
+
+.donuts{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:flex-start;justify-content:center;margin:8px 0}
+.donut{flex:1 1 250px;max-width:380px;display:flex;flex-direction:column;align-items:center}
+.donut .dtitle{font-weight:600;color:var(--ink);margin-bottom:4px}
+.dleg{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--ink-2);margin-top:6px;width:100%}
+.dleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px}
+.dleg b{margin-inline-start:6px;color:var(--ink);font-weight:600}
+.dpick{margin:6px 0}.dpick select{font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.donuts.one .donut{flex-direction:row;flex-wrap:wrap;max-width:none;justify-content:center;align-items:center;gap:8px 28px}.donuts.one .dleg{width:auto;min-width:220px}

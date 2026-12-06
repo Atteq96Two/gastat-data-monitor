@@ -202,7 +202,7 @@ function tabs(box, charts) {
 function chart2(c) {
   const d = el('div', 'chart');
   d.append(el('h4', null, c.title));
-  const meta = ['table', 'table_months', 'bars_pair', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'table_sections', 'trade_matrix', 'trade_cs'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
+  const meta = ['table', 'table_months', 'bars_pair', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'table_sections', 'trade_matrix', 'trade_cs', 'donuts'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
   d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${meta}${plabel(c.period)}`));
   if (c.kind === 'line') c.selectable ? pickLine(d, c) : fixedLine(d, c);
   else if (c.kind === 'bars') bars(d, c);
@@ -217,6 +217,7 @@ function chart2(c) {
   else if (c.kind === 'table_sections') tableSections(d, c);
   else if (c.kind === 'avg_picker') avgPicker(d, c);
   else if (c.kind === 'gbars') gbars(d, c);
+  else if (c.kind === 'donuts') donuts(d, c);
   else if (c.kind === 'panels') panels(d, c);
   else if (c.kind === 'table_months') tableMonths(d, c);
   else if (c.kind === 'bars_pair') barsPair(d, c);
@@ -701,32 +702,75 @@ function bars(d, c) {
 /* ---- growth and output (round 4): grouped bars per period, two stacked panels, month tables, paired bars */
 function gbars(d, c) {
   const cols = seriesColors(c).map((x, i) => c.neutral ? x : colorOf(i % 6)), host = el('div', 'plot');
-  const draw = () => { barsGroup(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, emph: c.neutral ? c.emphasis : null }); host._redraw = draw; };
-  const rb = rangeBar(c.series, c.unit, draw, c.default_range != null ? c.default_range : isChange(c.unit) ? 1 : 2);
+  const view = () => lastN(c.series, c.window || rb.st.n);        // `window`: the PDF's own window, fixed (no period buttons)
+  const draw = () => { barsGroup(host, view(), cols, { unit: c.unit, emph: c.neutral ? c.emphasis : null, labels: c.labels, dec: c.label_dec, lines: c.line_series }); host._redraw = draw; };
+  const rb = c.window ? { bar: null, st: { n: c.window } } : rangeBar(c.series, c.unit, draw, c.default_range != null ? c.default_range : isChange(c.unit) ? 1 : 2);
   if (rb.bar) d.append(rb.bar);
   d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.neutral ? c.emphasis : null), host); draw();
   if (window.ResizeObserver) new ResizeObserver(() => { if (host.clientWidth) draw(); }).observe(host);
 }
+function donuts(d, c) {          // the PDF's donut charts: the shares of a total for the main items and "the rest", one donut per group, a period picker when more than one period is held
+  const sel = { key: c.default }, host = el('div', 'donuts' + (c.groups.length === 1 ? ' one' : ''));
+  const draw = () => {
+    host.innerHTML = '';
+    for (const g of c.groups) {
+      const P = g.periods[sel.key] || g.periods[c.default]; if (!P) continue;
+      const box = el('div', 'donut'); if (c.groups.length > 1 || g.title) box.append(el('div', 'dtitle', g.title));
+      const R0 = 84, r0 = 48, cxx = 100, cyy = 100; let a0 = -Math.PI / 2, sv = `<svg viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="${g.title || c.title}" style="direction:ltr">`;
+      P.slices.forEach((sl, i) => {
+        const f = sl.value / 100, a1 = a0 + f * 2 * Math.PI, big = f > .5 ? 1 : 0, pt = (r, a) => `${(cxx + r * Math.cos(a)).toFixed(2)} ${(cyy + r * Math.sin(a)).toFixed(2)}`, col = sl.rest ? 'var(--ink-3)' : colorOf(i % 6);
+        sv += `<path d="M${pt(R0, a0)}A${R0} ${R0} 0 ${big} 1 ${pt(R0, a1 - 1e-4)}L${pt(r0, a1 - 1e-4)}A${r0} ${r0} 0 ${big} 0 ${pt(r0, a0)}Z" style="fill:${col};stroke:var(--surface)" stroke-width="2"${sl.rest ? ' opacity=".55"' : ''}><title>${sl.label}: ${fmt(sl.value, 1)}%${sl.amount != null ? ' (' + fmt(sl.amount, 1) + ' ' + (c.amount_unit || '') + ')' : ''}</title></path>`;
+        if (f >= .04) { const am = (a0 + a1) / 2, rm = (R0 + r0) / 2; sv += `<text x="${(cxx + rm * Math.cos(am)).toFixed(1)}" y="${(cyy + rm * Math.sin(am) + 4).toFixed(1)}" text-anchor="middle" style="fill:#fff;font-size:11.5px;font-weight:700;pointer-events:none">${fmt(sl.value, c.label_dec != null ? c.label_dec : 0)}%</text>`; }
+        a0 = a1;
+      });
+      box.innerHTML += `${sv}</svg>`;
+      const lg = el('div', 'dleg'); P.slices.forEach((sl, i) => lg.append(el('span', null, `<i style="background:${sl.rest ? 'var(--ink-3)' : colorOf(i % 6)};${sl.rest ? 'opacity:.55' : ''}"></i>${sl.label}<b>${ltr(fmt(sl.value, 1) + '%')}</b>`)));
+      box.append(lg); host.append(box);
+    }
+  };
+  const opts = c.options || [];
+  if (opts.length > 1) {
+    const row = el('div', 'dpick'), lab = el('label', null, (c.picker_label || 'الفترة') + ': '), se = el('select'); se.setAttribute('aria-label', c.picker_label || 'الفترة');
+    for (const o of opts) { const op = el('option', null, o.label); op.value = o.key; if (o.key === c.default) op.selected = true; se.append(op); }
+    se.addEventListener('change', () => { sel.key = se.value; draw(); });
+    lab.append(se); row.append(lab); d.append(row);
+  }
+  XSTATE.set(c, () => ({ period: sel.key }));
+  d.append(host); draw();
+}
 function barsGroup(host, series, cols, o) {
-  const W = Math.max(280, host.clientWidth || 600), H = W < 520 ? 220 : 260, L = 44, R = 14, T = 12, B = 26;
-  const periods = [...new Set(series.flatMap(s => s.points.map(p => p[0])))].sort(), n = periods.length, k = series.length;
+  const W = Math.max(280, host.clientWidth || 600), H = (W < 520 ? 220 : 260) + (o.labels ? 30 : 0), L = 44, R = 14, T = o.labels ? 38 : 12, B = 26;
+  const periods = [...new Set(series.flatMap(s => s.points.map(p => p[0])))].sort(), n = periods.length, isLine = sr => (o.lines || []).includes(sr.label), kb = series.filter(sr => !isLine(sr)).length || 1;
   if (!n) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; return; }
   const vals = series.flatMap(s => s.points.map(p => p[1]).filter(v => v != null));
   const ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 4), y0 = ticks[0], y1 = ticks[ticks.length - 1];
-  const Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B), slot = (W - L - R) / n, gw = Math.min(slot * .84, k * 24), bw = gw / k, gx = i => L + slot * i + (slot - gw) / 2;
-  const dec = (y1 - y0) / (ticks.length - 1) % 1 ? 1 : 0, strong = o.emph != null && n * k <= 48;
+  const Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B), slot = (W - L - R) / n, gw = Math.min(slot * .84, kb * (o.labels ? (kb === 1 ? 60 : 30) : 24)), bw = gw / kb, gx = i => L + slot * i + (slot - gw) / 2;
+  const dec = (y1 - y0) / (ticks.length - 1) % 1 ? 1 : 0, strong = o.emph != null && n * kb <= 48, ld = o.dec != null ? o.dec : null, lf = v => ld != null ? fmt(v, ld) : barFmt(v), rot = bw < 17;
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="أعمدة مجمعة" style="direction:ltr;display:block">`;
   for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, dec)}</text>`;
-  const want = Math.min(n, W < 520 ? 4 : 8), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
+  const want = Math.min(n, W < 520 ? 4 : (o.labels ? n : 8)), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
   for (const i of xs) s += `<text x="${L + slot * (i + .5)}" y="${H - 6}" text-anchor="middle" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
+  let bj = 0;
   series.forEach((sr, j) => {
-    const m = new Map(sr.points.map(p => [p[0], p[1]]));
+    if (isLine(sr)) return;
+    const m = new Map(sr.points.map(p => [p[0], p[1]])), jj = bj++;
     periods.forEach((p, i) => {
       const v = m.get(p); if (v == null) return;
-      const y = Math.min(Y(v), Y(0)), h = Math.max(1, Math.abs(Y(v) - Y(0)));
-      s += `<rect x="${gx(i) + j * bw}" y="${y}" width="${Math.max(2, bw - 1)}" height="${h}" rx="2" style="fill:${cols[j]};opacity:${o.emph != null && o.emph !== j ? .55 : 1}"/>`;
-      if (strong && o.emph === j) s += `<text x="${gx(i) + j * bw + bw / 2}" y="${v >= 0 ? y - 3 : y + h + 11}" text-anchor="middle" style="fill:var(--ink);font-size:10.5px;font-weight:600">${barFmt(v)}</text>`;
+      const y = Math.min(Y(v), Y(0)), h = Math.max(1, Math.abs(Y(v) - Y(0))), cxb = gx(i) + jj * bw + bw / 2;
+      s += `<rect x="${gx(i) + jj * bw}" y="${y}" width="${Math.max(2, bw - 1)}" height="${h}" rx="2" style="fill:${cols[j]};opacity:${o.emph != null && o.emph !== j ? .55 : 1}"/>`;
+      if (o.labels || (strong && o.emph === j)) {
+        const ty = v >= 0 ? y - 4 : y + h + (rot ? 4 : 11);
+        s += rot ? `<text transform="translate(${cxb + 4} ${ty}) rotate(-90)" text-anchor="${v >= 0 ? 'start' : 'end'}" style="fill:var(--ink);font-size:10.5px;font-weight:600">${lf(v)}</text>`
+                 : `<text x="${cxb}" y="${v >= 0 ? y - 3 : y + h + 11}" text-anchor="middle" style="fill:var(--ink);font-size:10.5px;font-weight:600">${lf(v)}</text>`;
+      }
     });
+  });
+  series.forEach((sr, j) => {            // line series: a smooth curve through the period centres with a labelled marker at every reading, on the same axis
+    if (!isLine(sr)) return;
+    const pts = periods.map((p, i) => { const f = sr.points.find(q => q[0] === p); return f && f[1] != null ? [L + slot * (i + .5), Y(f[1]), f[1]] : null; }).filter(Boolean);
+    if (!pts.length) return;
+    s += `<path d="${monoPath(pts)}" fill="none" style="stroke:${cols[j]}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>`;
+    for (const q of pts) s += o.labels ? `<circle cx="${q[0]}" cy="${q[1]}" r="9" style="fill:${cols[j]};stroke:var(--surface)" stroke-width="1.5"/><text x="${q[0]}" y="${q[1] + 3.5}" text-anchor="middle" style="fill:#fff;font-size:9.5px;font-weight:700">${fmt(q[2], 0)}</text>` : `<circle cx="${q[0]}" cy="${q[1]}" r="3" style="fill:${cols[j]};stroke:var(--surface)" stroke-width="1.5"/>`;
   });
   s += `<rect class="hit" x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent"/></svg><div class="ptip" hidden></div>`;
   host.innerHTML = s;

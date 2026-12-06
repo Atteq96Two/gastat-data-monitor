@@ -62,6 +62,19 @@ H.line = H.gbars = (c, st, ctx) => {
   }
   return out;
 };
+H.donuts = (c, st, ctx) => {          // every group, every period held: the shares (and the amounts when the chart carries them), the picked period named in the info block
+  const out = [], pk = (st && st.period) || c.default;
+  for (const g of c.groups) {
+    const keys = Object.keys(g.periods), labels = [...new Set(keys.flatMap(k => g.periods[k].slices.map(s => s.label)))];
+    const sh = labels.map(l => ({ label: l, points: keys.map(k => { const f = g.periods[k].slices.find(s => s.label === l); return [k, f ? f.value : null]; }) }));
+    out.push({ title: (g.title ? g.title + ' ' : '') + c.title, rows: [...seriesRows(sh), ...info(c, ctx, [['الفترة المختارة على الشاشة', (c.options.find(o => o.key === pk) || {}).label || pk]])] });
+    if (keys.some(k => g.periods[k].slices.some(s => s.amount != null))) {
+      const am = labels.map(l => ({ label: l, points: keys.map(k => { const f = g.periods[k].slices.find(s => s.label === l); return [k, f ? f.amount : null]; }) }));
+      out.push({ title: (g.title ? g.title + ' ' : '') + 'القيم', rows: [...seriesRows(am), ...info(c, ctx, [['الوحدة', c.amount_unit || '']])] });
+    }
+  }
+  return out;
+};
 H.panels = (c, st, ctx) => {
   const a = c.series[0], b = c.series2[0];
   return [{ title: c.title, rows: [...seriesRows([{ label: `${a.label} (${c.unit})`, points: a.points }, { label: `${b.label} (${c.unit2})`, points: b.points }]), ...info(c, ctx)] }];

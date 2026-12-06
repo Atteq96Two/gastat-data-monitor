@@ -211,6 +211,16 @@ for o in out:
         for j, s in enumerate([c["series"][0], c["series2"][0]], 1):
             col = {r[0]: r[j] for r in data}
             check(all(same(col.get(p), v) for p, v in s["points"]), f"{label}: panel series {j} equals the chart")
+    elif k == "donuts":
+        per_group = 2 if any(sl.get("amount") is not None for sl in c["groups"][0]["periods"][c["default"]]["slices"]) else 1
+        for gi, g in enumerate(c["groups"]):
+            gw = grid(wb[wb.sheetnames[gi * per_group]]); gh, gd = table(gw)
+            for j, lab in enumerate(gh[1:], 1):
+                col = {r[0]: r[j] for r in gd}
+                for pk, P in g["periods"].items():
+                    f = next((x for x in P["slices"] if x["label"] == lab), None)
+                    check(f is not None and same(col.get(pk), f["value"]), f"{label}: donut {gi + 1} '{lab}' share in {pk} equals the chart")
+            check(len(gd) == len(g["periods"]), f"{label}: donut {gi + 1}: every period exported")
     elif k == "bars" and c.get("history"):
         h = c["history"]
         for j, r_ in enumerate(h["rows"], 1):

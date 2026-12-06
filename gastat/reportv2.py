@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "amount_unit", "picker_label"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -731,7 +731,7 @@ def ipi_chart(c, spec):
 REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
                "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
                "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "bci": "business-confidence", "cci": "consumer-confidence"}
-SLUG_WORDS = [("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
+SLUG_WORDS = [("التوزيع النسبي|الحصص|أهم", "shares"), ("فئات الخدمات|فئة الخدمات", "service-categories"), ("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
               ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
               ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),
               ("الرقم القياسي|الأرقام القياسية|بالرقم القياسي|مؤشر", "index"), ("الإنفاق", "expenditure"), ("الصادرات", "exports"), ("الواردات", "imports"),
@@ -796,6 +796,87 @@ def share_bars(c):
 
 
 
+MONTHS_AR = "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر".split()
+QUARTERS_AR = "الأول الثاني الثالث الرابع".split()
+
+
+def _plabel_ar(p):
+    if re.fullmatch(r"\d{4}", p):
+        return p
+    m = re.fullmatch(r"(\d{4})-Q([1-4])", p)
+    if m:
+        return f"الربع {QUARTERS_AR[int(m.group(2)) - 1]} {m.group(1)}"
+    m = re.fullmatch(r"(\d{4})-(\d{2})", p)
+    return f"{MONTHS_AR[int(m.group(2)) - 1]} {m.group(1)}"
+
+
+def donuts_chart(c):
+    """The PDF's donut charts: for every period the shares of the named items in a total, and the rest of the total as the last slice.
+    Items and total are GASTAT's own rows (shares are computed from them); the rest is the total minus the named items. One group per donut."""
+    groups, allper, src = [], set(), None
+    for g in c["groups"]:
+        ptypes = c.get("period_types", ["quarter"])
+
+        def get(sel):
+            pts = {}
+            for pt in ptypes:
+                try:
+                    s = R.ser(dict(sel, period_type=pt))
+                except ValueError:
+                    continue
+                pts.update({p: v for p, v in s["points"]})
+            return pts
+        tot = get(g["total"])
+        items = [(it["label_ar"], get(it["sel"]), it.get("div", 1)) for it in g["items"]]
+        per = sorted((p for p in tot if all(p in d for _, d, _ in items)), key=lambda p: R.I.ordinal(p)[0])
+        periods = {}
+        for p in per:
+            dv = g.get("div", 1)
+            sl = [dict(label=lab, value=round(d[p] / tot[p] * 100, 4), amount=round(d[p] / dv, 3)) for lab, d, _ in items]
+            rest = 100 - sum(x["value"] for x in sl)
+            assert -0.5 < rest < 100, f"{c['title_ar']}: the named items add to {100 - rest:.1f}% of the total in {p}"
+            sl.append(dict(label=g["rest_label"], value=round(rest, 4), amount=round(tot[p] / dv - sum(x["amount"] for x in sl), 3), rest=True))
+            periods[p] = dict(label=_plabel_ar(p), slices=sl)
+        groups.append(dict(title=g.get("title_ar", ""), periods=periods))
+        allper |= set(periods)
+        src = src or R.ser(dict(g["total"], period_type=ptypes[-1]))
+    fine = [p for p in allper if re.fullmatch(r"\d{4}-\d{2}", p)] or [p for p in allper if "Q" in p] or list(allper)
+    default = max(fine, key=lambda p: R.I.ordinal(p)[0])
+    order = {"year": 0, "quarter": 1, "month": 2}
+    kind_of = lambda p: "year" if re.fullmatch(r"\d{4}", p) else ("quarter" if "Q" in p else "month")
+    opts = sorted(allper, key=lambda p: (order[kind_of(p)], -R.I.ordinal(p)[0]))
+    options = [dict(key=p, label=_plabel_ar(p)) for p in opts]
+    if not c.get("picker", True):
+        options = [o for o in options if o["key"] == default]
+    return common(c, dict(kind="donuts", groups=groups, options=options, default=default, period=default, scale=1, computed=True,
+                          source=R.source_of(src, c["groups"][0]["total"]["dataset"])))
+
+
+def top_shares(c):
+    """The bulletin's text figures (main partners, main customs ports): each top row's share of the table's total, latest month, from GASTAT's own rows.
+    The history holds the same shares for every month the table carries, for the named top rows."""
+    X = c["data"]
+    df = R.select(dict(dataset=X["dataset"], block=0, measure="level", period_type="month", col=X["col"]))
+    df = df.sort_values(["period", "release_date"]).drop_duplicates(["period", "row_label_ar"], keep="last")
+    last = df["period"].max()
+    d = df[df["period"] == last]
+    tot = d[d["row_label_ar"].str.contains(X["total_re"], regex=True)]["value"]
+    assert len(tot) == 1, f"{c['title_ar']}: the total row resolves to {len(tot)} rows"
+    tot = float(tot.iloc[0])
+    pool = d[~d["row_label_ar"].str.contains(X["skip_re"], regex=True)]
+    top = pool.sort_values("value", ascending=False).head(c.get("top", 5))
+    clean = lambda s: re.sub(r"^.*\s/\s", "", s).strip()
+    bars = [dict(label=clean(r["row_label_ar"]), value=R.sig(r["value"] / tot * 100), amount=R.sig(r["value"] / 1000), cell=r["source_cell"]) for _, r in top.iterrows()]
+    hist = {}
+    for _, r in top.iterrows():
+        rows = df[df["row_label_ar"] == r["row_label_ar"]]
+        tots = df[df["row_label_ar"].str.contains(X["total_re"], regex=True)].set_index("period")["value"]
+        hist[clean(r["row_label_ar"])] = [(p, v / tots[p] * 100) for p, v in zip(rows["period"], rows["value"]) if p in tots.index]
+    lp = d.iloc[-1]
+    return common(c, dict(kind="bars", bars=bars, history=_hist(hist), period=last, scale=1, computed=True,
+                          source=dict(file=lp["source_file_url"], sheet=str(R.load(X["dataset"])["sheet"].iloc[0]), release=str(lp["release_date"]))))
+
+
 def make(c, spec):
     k = c["kind"]
     if k == "line":
@@ -822,6 +903,10 @@ def make(c, spec):
         return [bars_pair(c)]
     if k == "share_bars":
         return [share_bars(c)]
+    if k == "donuts":
+        return [donuts_chart(c)]
+    if k == "top_shares":
+        return [top_shares(c)]
     if k == "ipi":
         return [ipi_chart(c, spec)]
     if k == "trade_matrix":
