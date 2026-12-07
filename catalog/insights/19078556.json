@@ -1,0 +1,4488 @@
+{
+ "publication_id": "19078556",
+ "datasets": 20,
+ "insight_count": 114,
+ "headline_ids": [
+  "19078556-001",
+  "19078556-002",
+  "19078556-007",
+  "19078556-008",
+  "19078556-009",
+  "19078556-010",
+  "19078556-013",
+  "19078556-014",
+  "19078556-016",
+  "19078556-018"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديون / ذكور: 72,699 في الربع الأول 2026، مقابل 93,027 (-21.85%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / السعوديون / ذكور: 72,699 in Q1 2026, versus 93,027 (-21.85%) in Q4 2025.",
+   "numbers": {
+    "value": 72699.0,
+    "period": "2026-Q1",
+    "prev_value": 93027.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -20328.0,
+    "prev_pct": -21.8517204683
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 72699.0,
+     "cell": "5-2!R19C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 93027.0,
+     "cell": "5-2!R19C2"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_5-3",
+    "register-labour-market_5-4"
+   ],
+   "id": "19078556-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديون / الإجمالي: 135,945 في الربع الأول 2026، مقابل 170,969 (-20.49%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / السعوديون / الإجمالي: 135,945 in Q1 2026, versus 170,969 (-20.49%) in Q4 2025.",
+   "numbers": {
+    "value": 135945.0,
+    "period": "2026-Q1",
+    "prev_value": 170969.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -35024.0,
+    "prev_pct": -20.4855851061
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 135945.0,
+     "cell": "5-2!R19C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 170969.0,
+     "cell": "5-2!R19C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_5-3",
+    "register-labour-market_5-4"
+   ],
+   "id": "19078556-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديون / اناث: 63,246 في الربع الأول 2026، مقابل 77,942 (-18.86%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / السعوديون / اناث: 63,246 in Q1 2026, versus 77,942 (-18.86%) in Q4 2025.",
+   "numbers": {
+    "value": 63246.0,
+    "period": "2026-Q1",
+    "prev_value": 77942.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -14696.0,
+    "prev_pct": -18.8550460599
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 63246.0,
+     "cell": "5-2!R19C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 77942.0,
+     "cell": "5-2!R19C3"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / السعوديون / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_5-3",
+    "register-labour-market_5-4"
+   ],
+   "id": "19078556-003",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / اناث: 70,511 في الربع الأول 2026، مقابل 86,433 (-18.42%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / اناث: 70,511 in Q1 2026, versus 86,433 (-18.42%) in Q4 2025.",
+   "numbers": {
+    "value": 70511.0,
+    "period": "2026-Q1",
+    "prev_value": 86433.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -15922.0,
+    "prev_pct": -18.4212048639
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 70511.0,
+     "cell": "5-2!R19C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 86433.0,
+     "cell": "5-2!R19C9"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_5-3",
+    "register-labour-market_5-4"
+   ],
+   "id": "19078556-004",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي: 338,132 في الربع الأول 2026، مقابل 404,666 (-16.44%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي: 338,132 in Q1 2026, versus 404,666 (-16.44%) in Q4 2025.",
+   "numbers": {
+    "value": 338132.0,
+    "period": "2026-Q1",
+    "prev_value": 404666.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -66534.0,
+    "prev_pct": -16.4417074822
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 338132.0,
+     "cell": "5-2!R19C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 404666.0,
+     "cell": "5-2!R19C10"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_5-3",
+    "register-labour-market_5-4"
+   ],
+   "id": "19078556-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / ذكور: 267,621 في الربع الأول 2026، مقابل 318,233 (-15.9%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / ذكور: 267,621 in Q1 2026, versus 318,233 (-15.9%) in Q4 2025.",
+   "numbers": {
+    "value": 267621.0,
+    "period": "2026-Q1",
+    "prev_value": 318233.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -50612.0,
+    "prev_pct": -15.9040702881
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 267621.0,
+     "cell": "5-2!R19C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 318233.0,
+     "cell": "5-2!R19C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_5-3",
+    "register-labour-market_5-4"
+   ],
+   "id": "19078556-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المهن / مهن أخرى: 9,898 في الربع الأول 2026، مقابل 8,936 (+10.77%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المهن / مهن أخرى: 9,898 in Q1 2026, versus 8,936 (+10.77%) in Q4 2025.",
+   "numbers": {
+    "value": 9898.0,
+    "period": "2026-Q1",
+    "prev_value": 8936.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 962.0,
+    "prev_pct": 10.7654431513
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 9898.0,
+     "cell": "3-6!R20C11"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 8936.0,
+     "cell": "3-6!R20C11"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المهن / مهن أخرى",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "also_in_tables": [
+    "register-labour-market_3-7"
+   ],
+   "id": "19078556-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية / 65+: 193,055 في الربع الأول 2026، مقابل 177,291 (+8.89%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الفئات العمرية / 65+: 193,055 in Q1 2026, versus 177,291 (+8.89%) in Q4 2025.",
+   "numbers": {
+    "value": 193055.0,
+    "period": "2026-Q1",
+    "prev_value": 177291.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 15764.0,
+    "prev_pct": 8.8915963021
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 193055.0,
+     "cell": "3-10!R29C12"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 177291.0,
+     "cell": "3-10!R29C12"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الفئات العمرية / 65+",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-008",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 66,238 في الربع الأول 2026، مقابل 70,279 (-5.75%) في الربع الرابع 2025 (الجدول: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 66,238 in Q1 2026, versus 70,279 (-5.75%) in Q4 2025 (table: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 66238.0,
+    "period": "2026-Q1",
+    "prev_value": 70279.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -4041.0,
+    "prev_pct": -5.7499395267
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 66238.0,
+     "cell": "3-10!R29C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 70279.0,
+     "cell": "3-10!R29C2"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-009",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنس / اناث: 1,535,934 في الربع الأول 2026، مقابل 1,453,731 (+5.65%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنس / اناث: 1,535,934 in Q1 2026, versus 1,453,731 (+5.65%) in Q4 2025.",
+   "numbers": {
+    "value": 1535934.0,
+    "period": "2026-Q1",
+    "prev_value": 1453731.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 82203.0,
+    "prev_pct": 5.6546224852
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1535934.0,
+     "cell": "7-2!R16C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1453731.0,
+     "cell": "7-2!R16C3"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنس / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-010",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 1,340,237 في الربع الأول 2026، مقابل 1,269,581 (+5.57%) في الربع الرابع 2025 (الجدول: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 1,340,237 in Q1 2026, versus 1,269,581 (+5.57%) in Q4 2025 (table: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 1340237.0,
+    "period": "2026-Q1",
+    "prev_value": 1269581.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 70656.0,
+    "prev_pct": 5.5653006779
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1340237.0,
+     "cell": "3-10!R29C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1269581.0,
+     "cell": "3-10!R29C3"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 467,726 في الربع الأول 2026، مقابل 494,298 (-5.38%) في الربع الرابع 2025 (الجدول: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 467,726 in Q1 2026, versus 494,298 (-5.38%) in Q4 2025 (table: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 467726.0,
+    "period": "2026-Q1",
+    "prev_value": 494298.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -26572.0,
+    "prev_pct": -5.3757045345
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 467726.0,
+     "cell": "3-10!R29C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 494298.0,
+     "cell": "3-10!R29C10"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-012",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-2",
+   "sheet": "3-2 ",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الاناث: 576,921 في الربع الأول 2026، مقابل 547,567 (+5.36%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الاناث: 576,921 in Q1 2026, versus 547,567 (+5.36%) in Q4 2025.",
+   "numbers": {
+    "value": 576921.0,
+    "period": "2026-Q1",
+    "prev_value": 547567.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 29354.0,
+    "prev_pct": 5.3608051617
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 576921.0,
+     "cell": "3-2 !R10C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 547567.0,
+     "cell": "3-2 !R10C6"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس ونوع القطاع جدول (3-2) الجنسية",
+   "id": "19078556-013",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / اناث: 576,921 في الربع الأول 2026، مقابل 547,567 (+5.36%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / اناث: 576,921 in Q1 2026, versus 547,567 (+5.36%) in Q4 2025.",
+   "numbers": {
+    "value": 576921.0,
+    "period": "2026-Q1",
+    "prev_value": 547567.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 29354.0,
+    "prev_pct": 5.3608051617
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 576921.0,
+     "cell": "3-3!R19C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 547567.0,
+     "cell": "3-3!R19C6"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_3-4",
+    "register-labour-market_3-5",
+    "register-labour-market_3-8"
+   ],
+   "id": "19078556-014",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 262,731 في الربع الأول 2026، مقابل 250,887 (+4.72%) في الربع الرابع 2025 (الجدول: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 262,731 in Q1 2026, versus 250,887 (+4.72%) in Q4 2025 (table: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 262731.0,
+    "period": "2026-Q1",
+    "prev_value": 250887.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 11844.0,
+    "prev_pct": 4.7208504227
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 262731.0,
+     "cell": "3-10!R29C11"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 250887.0,
+     "cell": "3-10!R29C11"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الرياض: 7,160,291 في الربع الأول 2026، مقابل 6,858,913 (+4.39%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الرياض: 7,160,291 in Q1 2026, versus 6,858,913 (+4.39%) in Q4 2025.",
+   "numbers": {
+    "value": 7160291.0,
+    "period": "2026-Q1",
+    "prev_value": 6858913.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 301378.0,
+    "prev_pct": 4.3939615505
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 7160291.0,
+     "cell": "3-9!R29C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 6858913.0,
+     "cell": "3-9!R29C2"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المنطقة الإدارية / الرياض",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-016",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 1,328,216 في الربع الأول 2026، مقابل 1,285,350 (+3.33%) في الربع الرابع 2025 (الجدول: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 1,328,216 in Q1 2026, versus 1,285,350 (+3.33%) in Q4 2025 (table: 2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 1328216.0,
+    "period": "2026-Q1",
+    "prev_value": 1285350.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 42866.0,
+    "prev_pct": 3.3349671296
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1328216.0,
+     "cell": "3-10!R29C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1285350.0,
+     "cell": "3-10!R29C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المهن / المهن الآولية: 6,030,330 في الربع الأول 2026، مقابل 5,842,273 (+3.22%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المهن / المهن الآولية: 6,030,330 in Q1 2026, versus 5,842,273 (+3.22%) in Q4 2025.",
+   "numbers": {
+    "value": 6030330.0,
+    "period": "2026-Q1",
+    "prev_value": 5842273.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 188057.0,
+    "prev_pct": 3.2189012735
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 6030330.0,
+     "cell": "3-6!R20C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 5842273.0,
+     "cell": "3-6!R20C10"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المهن / المهن الآولية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "also_in_tables": [
+    "register-labour-market_3-7"
+   ],
+   "id": "19078556-018",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المهن / مشغلو المصانع والالات وعاملو التجميع: 1,431,263 في الربع الأول 2026، مقابل 1,393,361 (+2.72%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المهن / مشغلو المصانع والالات وعاملو التجميع: 1,431,263 in Q1 2026, versus 1,393,361 (+2.72%) in Q4 2025.",
+   "numbers": {
+    "value": 1431263.0,
+    "period": "2026-Q1",
+    "prev_value": 1393361.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 37902.0,
+    "prev_pct": 2.7201852212
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1431263.0,
+     "cell": "3-6!R20C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1393361.0,
+     "cell": "3-6!R20C9"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المهن / مشغلو المصانع والالات وعاملو التجميع",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "also_in_tables": [
+    "register-labour-market_3-7"
+   ],
+   "id": "19078556-019",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-2",
+   "sheet": "3-2 ",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / الاناث: 1,836,196 في الربع الأول 2026، مقابل 1,790,332 (+2.56%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / الاناث: 1,836,196 in Q1 2026, versus 1,790,332 (+2.56%) in Q4 2025.",
+   "numbers": {
+    "value": 1836196.0,
+    "period": "2026-Q1",
+    "prev_value": 1790332.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 45864.0,
+    "prev_pct": 2.5617594949
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1836196.0,
+     "cell": "3-2 !R10C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1790332.0,
+     "cell": "3-2 !R10C9"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس ونوع القطاع جدول (3-2) الجنسية",
+   "id": "19078556-020",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / اناث: 1,836,196 في الربع الأول 2026، مقابل 1,790,332 (+2.56%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / اناث: 1,836,196 in Q1 2026, versus 1,790,332 (+2.56%) in Q4 2025.",
+   "numbers": {
+    "value": 1836196.0,
+    "period": "2026-Q1",
+    "prev_value": 1790332.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 45864.0,
+    "prev_pct": 2.5617594949
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1836196.0,
+     "cell": "3-3!R19C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1790332.0,
+     "cell": "3-3!R19C9"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_3-4",
+    "register-labour-market_3-5",
+    "register-labour-market_3-8"
+   ],
+   "id": "19078556-021",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديون / ذكور: 617,461 في الربع الأول 2026، مقابل 633,035 (-2.46%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / السعوديون / ذكور: 617,461 in Q1 2026, versus 633,035 (-2.46%) in Q4 2025.",
+   "numbers": {
+    "value": 617461.0,
+    "period": "2026-Q1",
+    "prev_value": 633035.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -15574.0,
+    "prev_pct": -2.4602115207
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 617461.0,
+     "cell": "4-2!R19C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 633035.0,
+     "cell": "4-2!R19C2"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_4-3",
+    "register-labour-market_4-4"
+   ],
+   "id": "19078556-022",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الجوف: 85,350 في الربع الأول 2026، مقابل 83,326 (+2.43%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الجوف: 85,350 in Q1 2026, versus 83,326 (+2.43%) in Q4 2025.",
+   "numbers": {
+    "value": 85350.0,
+    "period": "2026-Q1",
+    "prev_value": 83326.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 2024.0,
+    "prev_pct": 2.4290137532
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 85350.0,
+     "cell": "3-9!R29C14"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 83326.0,
+     "cell": "3-9!R29C14"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المنطقة الإدارية / الجوف",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-023",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / ذكور: 636,854 في الربع الأول 2026، مقابل 652,503 (-2.4%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / ذكور: 636,854 in Q1 2026, versus 652,503 (-2.4%) in Q4 2025.",
+   "numbers": {
+    "value": 636854.0,
+    "period": "2026-Q1",
+    "prev_value": 652503.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -15649.0,
+    "prev_pct": -2.3983031496
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 636854.0,
+     "cell": "4-2!R19C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 652503.0,
+     "cell": "4-2!R19C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_4-3",
+    "register-labour-market_4-4"
+   ],
+   "id": "19078556-024",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنس / الإجمالي: 4,295,397 في الربع الأول 2026، مقابل 4,196,172 (+2.36%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنس / الإجمالي: 4,295,397 in Q1 2026, versus 4,196,172 (+2.36%) in Q4 2025.",
+   "numbers": {
+    "value": 4295397.0,
+    "period": "2026-Q1",
+    "prev_value": 4196172.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 99225.0,
+    "prev_pct": 2.3646552143
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 4295397.0,
+     "cell": "7-2!R16C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 4196172.0,
+     "cell": "7-2!R16C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنس / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-025",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-2",
+   "sheet": "3-2 ",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الإجمالي: 10,836,719 في الربع الأول 2026، مقابل 10,589,566 (+2.33%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الإجمالي: 10,836,719 in Q1 2026, versus 10,589,566 (+2.33%) in Q4 2025.",
+   "numbers": {
+    "value": 10836719.0,
+    "period": "2026-Q1",
+    "prev_value": 10589566.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 247153.0,
+    "prev_pct": 2.3339294547
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 10836719.0,
+     "cell": "3-2 !R10C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 10589566.0,
+     "cell": "3-2 !R10C7"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس ونوع القطاع جدول (3-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_3-3",
+    "register-labour-market_3-4",
+    "register-labour-market_3-5",
+    "register-labour-market_3-8"
+   ],
+   "id": "19078556-026",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-2",
+   "sheet": "3-2 ",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الذكور: 10,259,798 في الربع الأول 2026، مقابل 10,041,999 (+2.17%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الذكور: 10,259,798 in Q1 2026, versus 10,041,999 (+2.17%) in Q4 2025.",
+   "numbers": {
+    "value": 10259798.0,
+    "period": "2026-Q1",
+    "prev_value": 10041999.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 217799.0,
+    "prev_pct": 2.168880917
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 10259798.0,
+     "cell": "3-2 !R10C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 10041999.0,
+     "cell": "3-2 !R10C5"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس ونوع القطاع جدول (3-2) الجنسية",
+   "id": "19078556-027",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / ذكور: 10,259,798 في الربع الأول 2026، مقابل 10,041,999 (+2.17%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / ذكور: 10,259,798 in Q1 2026, versus 10,041,999 (+2.17%) in Q4 2025.",
+   "numbers": {
+    "value": 10259798.0,
+    "period": "2026-Q1",
+    "prev_value": 10041999.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 217799.0,
+    "prev_pct": 2.168880917
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 10259798.0,
+     "cell": "3-3!R19C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 10041999.0,
+     "cell": "3-3!R19C5"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_3-4",
+    "register-labour-market_3-5",
+    "register-labour-market_3-8"
+   ],
+   "id": "19078556-028",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديون / الإجمالي: 1,111,270 في الربع الأول 2026، مقابل 1,135,795 (-2.16%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / السعوديون / الإجمالي: 1,111,270 in Q1 2026, versus 1,135,795 (-2.16%) in Q4 2025.",
+   "numbers": {
+    "value": 1111270.0,
+    "period": "2026-Q1",
+    "prev_value": 1135795.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -24525.0,
+    "prev_pct": -2.159280504
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1111270.0,
+     "cell": "4-2!R19C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1135795.0,
+     "cell": "4-2!R19C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_4-3",
+    "register-labour-market_4-4"
+   ],
+   "id": "19078556-029",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المهن / الاختصاصيون: 1,937,946 في الربع الأول 2026، مقابل 1,897,962 (+2.11%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المهن / الاختصاصيون: 1,937,946 in Q1 2026, versus 1,897,962 (+2.11%) in Q4 2025.",
+   "numbers": {
+    "value": 1937946.0,
+    "period": "2026-Q1",
+    "prev_value": 1897962.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 39984.0,
+    "prev_pct": 2.1066807449
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1937946.0,
+     "cell": "3-6!R20C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1897962.0,
+     "cell": "3-6!R20C3"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المهن / الاختصاصيون",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "also_in_tables": [
+    "register-labour-market_3-7"
+   ],
+   "id": "19078556-030",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي: 1,148,136 في الربع الأول 2026، مقابل 1,172,841 (-2.11%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي: 1,148,136 in Q1 2026, versus 1,172,841 (-2.11%) in Q4 2025.",
+   "numbers": {
+    "value": 1148136.0,
+    "period": "2026-Q1",
+    "prev_value": 1172841.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -24705.0,
+    "prev_pct": -2.1064236329
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1148136.0,
+     "cell": "4-2!R19C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1172841.0,
+     "cell": "4-2!R19C10"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_4-3",
+    "register-labour-market_4-4"
+   ],
+   "id": "19078556-031",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-2",
+   "sheet": "3-2 ",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي: 13,947,193 في الربع الأول 2026، مقابل 13,665,115 (+2.06%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي: 13,947,193 in Q1 2026, versus 13,665,115 (+2.06%) in Q4 2025.",
+   "numbers": {
+    "value": 13947193.0,
+    "period": "2026-Q1",
+    "prev_value": 13665115.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 282078.0,
+    "prev_pct": 2.0642197303
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 13947193.0,
+     "cell": "3-2 !R10C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 13665115.0,
+     "cell": "3-2 !R10C10"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس ونوع القطاع جدول (3-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_3-3",
+    "register-labour-market_3-4",
+    "register-labour-market_3-5",
+    "register-labour-market_3-8"
+   ],
+   "id": "19078556-032",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المهن / الإجمالي: 13,947,193 في الربع الأول 2026، مقابل 13,665,115 (+2.06%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المهن / الإجمالي: 13,947,193 in Q1 2026, versus 13,665,115 (+2.06%) in Q4 2025.",
+   "numbers": {
+    "value": 13947193.0,
+    "period": "2026-Q1",
+    "prev_value": 13665115.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 282078.0,
+    "prev_pct": 2.0642197303
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 13947193.0,
+     "cell": "3-6!R20C12"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 13665115.0,
+     "cell": "3-6!R20C12"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المهن / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "also_in_tables": [
+    "register-labour-market_3-7"
+   ],
+   "id": "19078556-033",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الإجمالي: 13,947,193 في الربع الأول 2026، مقابل 13,665,115 (+2.06%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الإجمالي: 13,947,193 in Q1 2026, versus 13,665,115 (+2.06%) in Q4 2025.",
+   "numbers": {
+    "value": 13947193.0,
+    "period": "2026-Q1",
+    "prev_value": 13665115.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 282078.0,
+    "prev_pct": 2.0642197303
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 13947193.0,
+     "cell": "3-9!R29C15"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 13665115.0,
+     "cell": "3-9!R29C15"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المنطقة الإدارية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-034",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-2",
+   "sheet": "3-2 ",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / الذكور: 12,110,997 في الربع الأول 2026، مقابل 11,874,783 (+1.99%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / الذكور: 12,110,997 in Q1 2026, versus 11,874,783 (+1.99%) in Q4 2025.",
+   "numbers": {
+    "value": 12110997.0,
+    "period": "2026-Q1",
+    "prev_value": 11874783.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 236214.0,
+    "prev_pct": 1.9892068765
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 12110997.0,
+     "cell": "3-2 !R10C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 11874783.0,
+     "cell": "3-2 !R10C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / الذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس ونوع القطاع جدول (3-2) الجنسية",
+   "id": "19078556-035",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / ذكور: 12,110,997 في الربع الأول 2026، مقابل 11,874,783 (+1.99%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / ذكور: 12,110,997 in Q1 2026, versus 11,874,783 (+1.99%) in Q4 2025.",
+   "numbers": {
+    "value": 12110997.0,
+    "period": "2026-Q1",
+    "prev_value": 11874783.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 236214.0,
+    "prev_pct": 1.9892068765
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 12110997.0,
+     "cell": "3-3!R19C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 11874783.0,
+     "cell": "3-3!R19C8"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_3-4",
+    "register-labour-market_3-5",
+    "register-labour-market_3-8"
+   ],
+   "id": "19078556-036",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديون / اناث: 493,809 في الربع الأول 2026، مقابل 502,760 (-1.78%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / السعوديون / اناث: 493,809 in Q1 2026, versus 502,760 (-1.78%) in Q4 2025.",
+   "numbers": {
+    "value": 493809.0,
+    "period": "2026-Q1",
+    "prev_value": 502760.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -8951.0,
+    "prev_pct": -1.7803723447
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 493809.0,
+     "cell": "4-2!R19C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 502760.0,
+     "cell": "4-2!R19C3"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / السعوديون / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_4-3",
+    "register-labour-market_4-4"
+   ],
+   "id": "19078556-037",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الباحة: 43,898 في الربع الأول 2026، مقابل 44,691 (-1.77%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الباحة: 43,898 in Q1 2026, versus 44,691 (-1.77%) in Q4 2025.",
+   "numbers": {
+    "value": 43898.0,
+    "period": "2026-Q1",
+    "prev_value": 44691.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -793.0,
+    "prev_pct": -1.7744064801
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 43898.0,
+     "cell": "3-9!R29C13"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 44691.0,
+     "cell": "3-9!R29C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المنطقة الإدارية / الباحة",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-038",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / اناث: 511,282 في الربع الأول 2026، مقابل 520,338 (-1.74%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / اناث: 511,282 in Q1 2026, versus 520,338 (-1.74%) in Q4 2025.",
+   "numbers": {
+    "value": 511282.0,
+    "period": "2026-Q1",
+    "prev_value": 520338.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -9056.0,
+    "prev_pct": -1.7404071969
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 511282.0,
+     "cell": "4-2!R19C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 520338.0,
+     "cell": "4-2!R19C9"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "also_in_tables": [
+    "register-labour-market_4-3",
+    "register-labour-market_4-4"
+   ],
+   "id": "19078556-039",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / القصيم: 458,118 في الربع الأول 2026، مقابل 466,071 (-1.71%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / القصيم: 458,118 in Q1 2026, versus 466,071 (-1.71%) in Q4 2025.",
+   "numbers": {
+    "value": 458118.0,
+    "period": "2026-Q1",
+    "prev_value": 466071.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -7953.0,
+    "prev_pct": -1.7063923737
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 458118.0,
+     "cell": "3-9!R29C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 466071.0,
+     "cell": "3-9!R29C5"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المنطقة الإدارية / القصيم",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-040",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الحدود الشمالية: 56,878 في الربع الأول 2026، مقابل 57,832 (-1.65%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الحدود الشمالية: 56,878 in Q1 2026, versus 57,832 (-1.65%) in Q4 2025.",
+   "numbers": {
+    "value": 56878.0,
+    "period": "2026-Q1",
+    "prev_value": 57832.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -954.0,
+    "prev_pct": -1.6496057546
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 56878.0,
+     "cell": "3-9!R29C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 57832.0,
+     "cell": "3-9!R29C10"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المنطقة الإدارية / الحدود الشمالية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-041",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المهن / الفنيون و الاختصاصيون المساعدون: 1,184,092 في الربع الأول 2026، مقابل 1,172,272 (+1.01%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | المهن / الفنيون و الاختصاصيون المساعدون: 1,184,092 in Q1 2026, versus 1,172,272 (+1.01%) in Q4 2025.",
+   "numbers": {
+    "value": 1184092.0,
+    "period": "2026-Q1",
+    "prev_value": 1172272.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 11820.0,
+    "prev_pct": 1.0082984154
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1184092.0,
+     "cell": "3-6!R20C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1172272.0,
+     "cell": "3-6!R20C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | المهن / الفنيون و الاختصاصيون المساعدون",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "also_in_tables": [
+    "register-labour-market_3-7"
+   ],
+   "id": "19078556-042",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنس / ذكور: 2,759,463 في الربع الأول 2026، مقابل 2,742,441 (+0.62%) في الربع الرابع 2025.",
+   "text_en": "الإجمالي | الجنس / ذكور: 2,759,463 in Q1 2026, versus 2,742,441 (+0.62%) in Q4 2025.",
+   "numbers": {
+    "value": 2759463.0,
+    "period": "2026-Q1",
+    "prev_value": 2742441.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 17022.0,
+    "prev_pct": 0.62068792
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 2759463.0,
+     "cell": "7-2!R16C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 2742441.0,
+     "cell": "7-2!R16C2"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الإجمالي | الجنس / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-043",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "register-labour-market_3-1",
+   "sheet": "3-1",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 576,921 في الربع الأول 2026، مقابل 547,567 (+5.36%) في الربع الرابع 2025، ومقابل 495,795 (+16.36%) في الربع الأول 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2017).",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 576,921 in Q1 2026, versus 547,567 (+5.36%) in Q4 2025, and versus 495,795 (+16.36%) in Q1 2025, the highest in the available data (since Q1 2017).",
+   "numbers": {
+    "value": 576921.0,
+    "period": "2026-Q1",
+    "prev_value": 547567.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 29354.0,
+    "prev_pct": 5.3608051617,
+    "yoy_value": 495795.0,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": 81126.0,
+    "yoy_pct": 16.3628112425,
+    "history_start": "2017-Q1",
+    "history_observations": 37
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 576921.0,
+     "cell": "3-1!R43C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 547567.0,
+     "cell": "3-1!R42C6"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 495795.0,
+     "cell": "3-1!R39C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية - سلسلة زمنية جدول (3-1) الجنسية",
+   "id": "19078556-044",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "register-labour-market_3-1",
+   "sheet": "3-1",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: 1,836,196 في الربع الأول 2026، مقابل 1,790,332 (+2.56%) في الربع الرابع 2025، ومقابل 1,659,174 (+10.67%) في الربع الأول 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2017).",
+   "text_en": "الجنسية / الإجمالي / الاناث: 1,836,196 in Q1 2026, versus 1,790,332 (+2.56%) in Q4 2025, and versus 1,659,174 (+10.67%) in Q1 2025, the highest in the available data (since Q1 2017).",
+   "numbers": {
+    "value": 1836196.0,
+    "period": "2026-Q1",
+    "prev_value": 1790332.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 45864.0,
+    "prev_pct": 2.5617594949,
+    "yoy_value": 1659174.0,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": 177022.0,
+    "yoy_pct": 10.6692848369,
+    "history_start": "2017-Q1",
+    "history_observations": 37
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1836196.0,
+     "cell": "3-1!R43C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1790332.0,
+     "cell": "3-1!R42C9"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 1659174.0,
+     "cell": "3-1!R39C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية - سلسلة زمنية جدول (3-1) الجنسية",
+   "id": "19078556-045",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "register-labour-market_3-1",
+   "sheet": "3-1",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الإجمالي: 10,836,719 في الربع الأول 2026، مقابل 10,589,566 (+2.33%) في الربع الرابع 2025، ومقابل 9,882,887 (+9.65%) في الربع الأول 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2017).",
+   "text_en": "الجنسية / غير السعوديين / الإجمالي: 10,836,719 in Q1 2026, versus 10,589,566 (+2.33%) in Q4 2025, and versus 9,882,887 (+9.65%) in Q1 2025, the highest in the available data (since Q1 2017).",
+   "numbers": {
+    "value": 10836719.0,
+    "period": "2026-Q1",
+    "prev_value": 10589566.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 247153.0,
+    "prev_pct": 2.3339294547,
+    "yoy_value": 9882887.0,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": 953832.0,
+    "yoy_pct": 9.6513498535,
+    "history_start": "2017-Q1",
+    "history_observations": 37
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 10836719.0,
+     "cell": "3-1!R43C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 10589566.0,
+     "cell": "3-1!R42C7"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 9882887.0,
+     "cell": "3-1!R39C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية - سلسلة زمنية جدول (3-1) الجنسية",
+   "id": "19078556-046",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / الإجمالي / اناث: 426 في الربع الأول 2026، مقابل 6 (+7,000%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / الإجمالي / اناث: 426 in Q1 2026, versus 6 (+7,000%) in Q4 2025.",
+   "numbers": {
+    "value": 426.0,
+    "period": "2026-Q1",
+    "prev_value": 6.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 420.0,
+    "prev_pct": 7000.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 426.0,
+     "cell": "5-3!R17C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 6.0,
+     "cell": "5-3!R17C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "19078556-047",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / غير السعوديين / الإجمالي: 1,012 في الربع الأول 2026، مقابل 64 (+1,481%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / غير السعوديين / الإجمالي: 1,012 in Q1 2026, versus 64 (+1,481%) in Q4 2025.",
+   "numbers": {
+    "value": 1012.0,
+    "period": "2026-Q1",
+    "prev_value": 64.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 948.0,
+    "prev_pct": 1481.25
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1012.0,
+     "cell": "5-3!R17C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 64.0,
+     "cell": "5-3!R17C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "19078556-048",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الحدود الشمالية | الجنسية / غير السعوديين / اناث: 294 في الربع الأول 2026، مقابل 28 (+950%) في الربع الرابع 2025.",
+   "text_en": "الحدود الشمالية | الجنسية / غير السعوديين / اناث: 294 in Q1 2026, versus 28 (+950%) in Q4 2025.",
+   "numbers": {
+    "value": 294.0,
+    "period": "2026-Q1",
+    "prev_value": 28.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 266.0,
+    "prev_pct": 950.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 294.0,
+     "cell": "5-4!R16C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 28.0,
+     "cell": "5-4!R16C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الحدود الشمالية | الجنسية / غير السعوديين / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "19078556-049",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / الإجمالي: 1,030 في الربع الأول 2026، مقابل 103 (+900%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / الإجمالي: 1,030 in Q1 2026, versus 103 (+900%) in Q4 2025.",
+   "numbers": {
+    "value": 1030.0,
+    "period": "2026-Q1",
+    "prev_value": 103.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 927.0,
+    "prev_pct": 900.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1030.0,
+     "cell": "5-3!R17C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 103.0,
+     "cell": "5-3!R17C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "19078556-050",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / غير السعوديين / ذكور: 588 في الربع الأول 2026، مقابل 64 (+818.75%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / غير السعوديين / ذكور: 588 in Q1 2026, versus 64 (+818.75%) in Q4 2025.",
+   "numbers": {
+    "value": 588.0,
+    "period": "2026-Q1",
+    "prev_value": 64.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 524.0,
+    "prev_pct": 818.75
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 588.0,
+     "cell": "5-3!R17C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 64.0,
+     "cell": "5-3!R17C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "19078556-051",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "15-19 | المهن / مهن أخرى: 44 في الربع الأول 2026، مقابل 12 (+266.67%) في الربع الرابع 2025.",
+   "text_en": "15-19 | المهن / مهن أخرى: 44 in Q1 2026, versus 12 (+266.67%) in Q4 2025.",
+   "numbers": {
+    "value": 44.0,
+    "period": "2026-Q1",
+    "prev_value": 12.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 32.0,
+    "prev_pct": 266.6666666667
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 44.0,
+     "cell": "3-7!R7C11"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 12.0,
+     "cell": "3-7!R7C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "15-19 | المهن / مهن أخرى",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "19078556-052",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / الإجمالي / اناث: 1,057 في الربع الأول 2026، مقابل 301 (+251.16%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / الإجمالي / اناث: 1,057 in Q1 2026, versus 301 (+251.16%) in Q4 2025.",
+   "numbers": {
+    "value": 1057.0,
+    "period": "2026-Q1",
+    "prev_value": 301.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 756.0,
+    "prev_pct": 251.1627906977
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1057.0,
+     "cell": "3-5!R17C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 301.0,
+     "cell": "3-5!R17C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "19078556-053",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية: 0 في الربع الأول 2026، مقابل 1 (-100%) في الربع الرابع 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية: 0 in Q1 2026, versus 1 (-100%) in Q4 2025.",
+   "numbers": {
+    "value": 0.0,
+    "period": "2026-Q1",
+    "prev_value": 1.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -1.0,
+    "prev_pct": -100.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 0.0,
+     "cell": "3-10!R26C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1.0,
+     "cell": "3-10!R26C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-054",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مكة المكرمة | المهن / مهن أخرى: 1,255 في الربع الأول 2026، مقابل 713 (+76.02%) في الربع الرابع 2025.",
+   "text_en": "مكة المكرمة | المهن / مهن أخرى: 1,255 in Q1 2026, versus 713 (+76.02%) in Q4 2025.",
+   "numbers": {
+    "value": 1255.0,
+    "period": "2026-Q1",
+    "prev_value": 713.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 542.0,
+    "prev_pct": 76.0168302945
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1255.0,
+     "cell": "3-6!R8C11"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 713.0,
+     "cell": "3-6!R8C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مكة المكرمة | المهن / مهن أخرى",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "19078556-055",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "55-59 | الجنسية / السعوديون / ذكور: 2,230 في الربع الأول 2026، مقابل 1,297 (+71.94%) في الربع الرابع 2025.",
+   "text_en": "55-59 | الجنسية / السعوديون / ذكور: 2,230 in Q1 2026, versus 1,297 (+71.94%) in Q4 2025.",
+   "numbers": {
+    "value": 2230.0,
+    "period": "2026-Q1",
+    "prev_value": 1297.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 933.0,
+    "prev_pct": 71.9352351581
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 2230.0,
+     "cell": "5-2!R16C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1297.0,
+     "cell": "5-2!R16C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "55-59 | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "19078556-056",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "15-19 | الجنسية / السعوديون / ذكور: 3 في الربع الأول 2026، مقابل 8 (-62.5%) في الربع الرابع 2025.",
+   "text_en": "15-19 | الجنسية / السعوديون / ذكور: 3 in Q1 2026, versus 8 (-62.5%) in Q4 2025.",
+   "numbers": {
+    "value": 3.0,
+    "period": "2026-Q1",
+    "prev_value": 8.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -5.0,
+    "prev_pct": -62.5
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 3.0,
+     "cell": "4-2!R8C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 8.0,
+     "cell": "4-2!R8C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "15-19 | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "19078556-057",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الحدود الشمالية | الجنسية / الإجمالي / اناث: 465 في الربع الأول 2026، مقابل 295 (+57.63%) في الربع الرابع 2025.",
+   "text_en": "الحدود الشمالية | الجنسية / الإجمالي / اناث: 465 in Q1 2026, versus 295 (+57.63%) in Q4 2025.",
+   "numbers": {
+    "value": 465.0,
+    "period": "2026-Q1",
+    "prev_value": 295.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 170.0,
+    "prev_pct": 57.6271186441
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 465.0,
+     "cell": "5-4!R16C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 295.0,
+     "cell": "5-4!R16C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الحدود الشمالية | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "19078556-058",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "15-19 | الجنسية / الإجمالي / ذكور: 4 في الربع الأول 2026، مقابل 9 (-55.56%) في الربع الرابع 2025.",
+   "text_en": "15-19 | الجنسية / الإجمالي / ذكور: 4 in Q1 2026, versus 9 (-55.56%) in Q4 2025.",
+   "numbers": {
+    "value": 4.0,
+    "period": "2026-Q1",
+    "prev_value": 9.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -5.0,
+    "prev_pct": -55.5555555556
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 4.0,
+     "cell": "4-2!R8C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 9.0,
+     "cell": "4-2!R8C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "15-19 | الجنسية / الإجمالي / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "19078556-059",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / غير السعوديين / اناث: 154 في الربع الأول 2026، مقابل 332 (-53.61%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / غير السعوديين / اناث: 154 in Q1 2026, versus 332 (-53.61%) in Q4 2025.",
+   "numbers": {
+    "value": 154.0,
+    "period": "2026-Q1",
+    "prev_value": 332.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -178.0,
+    "prev_pct": -53.6144578313
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 154.0,
+     "cell": "5-4!R11C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 332.0,
+     "cell": "5-4!R11C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / غير السعوديين / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "19078556-060",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "15-19 | الجنسية / السعوديون / الإجمالي: 5 في الربع الأول 2026، مقابل 10 (-50%) في الربع الرابع 2025.",
+   "text_en": "15-19 | الجنسية / السعوديون / الإجمالي: 5 in Q1 2026, versus 10 (-50%) in Q4 2025.",
+   "numbers": {
+    "value": 5.0,
+    "period": "2026-Q1",
+    "prev_value": 10.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -5.0,
+    "prev_pct": -50.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 5.0,
+     "cell": "4-2!R8C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 10.0,
+     "cell": "4-2!R8C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "15-19 | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "19078556-061",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجوف | الجنسية / السعوديون / اناث: 262 في الربع الأول 2026، مقابل 500 (-47.6%) في الربع الرابع 2025.",
+   "text_en": "الجوف | الجنسية / السعوديون / اناث: 262 in Q1 2026, versus 500 (-47.6%) in Q4 2025.",
+   "numbers": {
+    "value": 262.0,
+    "period": "2026-Q1",
+    "prev_value": 500.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -238.0,
+    "prev_pct": -47.6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 262.0,
+     "cell": "5-4!R20C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 500.0,
+     "cell": "5-4!R20C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الجوف | الجنسية / السعوديون / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "19078556-062",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "15-19 | الجنسية / الإجمالي: 6 في الربع الأول 2026، مقابل 11 (-45.45%) في الربع الرابع 2025.",
+   "text_en": "15-19 | الجنسية / الإجمالي: 6 in Q1 2026, versus 11 (-45.45%) in Q4 2025.",
+   "numbers": {
+    "value": 6.0,
+    "period": "2026-Q1",
+    "prev_value": 11.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -5.0,
+    "prev_pct": -45.4545454545
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 6.0,
+     "cell": "4-2!R8C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 11.0,
+     "cell": "4-2!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "15-19 | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "19078556-063",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء | الفئات العمرية: 1,257 في الربع الأول 2026، مقابل 868 (+44.82%) في الربع الرابع 2025.",
+   "text_en": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء | الفئات العمرية: 1,257 in Q1 2026, versus 868 (+44.82%) in Q4 2025.",
+   "numbers": {
+    "value": 1257.0,
+    "period": "2026-Q1",
+    "prev_value": 868.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 389.0,
+    "prev_pct": 44.8156682028
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1257.0,
+     "cell": "3-10!R10C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 868.0,
+     "cell": "3-10!R10C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء | الفئات العمرية",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-064",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | الجنسية / السعوديون / ذكور: 325 في الربع الأول 2026، مقابل 557 (-41.65%) في الربع الرابع 2025.",
+   "text_en": "65+ | الجنسية / السعوديون / ذكور: 325 in Q1 2026, versus 557 (-41.65%) in Q4 2025.",
+   "numbers": {
+    "value": 325.0,
+    "period": "2026-Q1",
+    "prev_value": 557.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -232.0,
+    "prev_pct": -41.6517055655
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 325.0,
+     "cell": "5-2!R18C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 557.0,
+     "cell": "5-2!R18C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "19078556-065",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | الجنسية / السعوديون / الإجمالي: 725 في الربع الأول 2026، مقابل 1,231 (-41.1%) في الربع الرابع 2025.",
+   "text_en": "65+ | الجنسية / السعوديون / الإجمالي: 725 in Q1 2026, versus 1,231 (-41.1%) in Q4 2025.",
+   "numbers": {
+    "value": 725.0,
+    "period": "2026-Q1",
+    "prev_value": 1231.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -506.0,
+    "prev_pct": -41.1047928513
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 725.0,
+     "cell": "5-2!R18C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1231.0,
+     "cell": "5-2!R18C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "19078556-066",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | الجنسية / السعوديون / اناث: 400 في الربع الأول 2026، مقابل 674 (-40.65%) في الربع الرابع 2025.",
+   "text_en": "65+ | الجنسية / السعوديون / اناث: 400 in Q1 2026, versus 674 (-40.65%) in Q4 2025.",
+   "numbers": {
+    "value": 400.0,
+    "period": "2026-Q1",
+    "prev_value": 674.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -274.0,
+    "prev_pct": -40.6528189911
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 400.0,
+     "cell": "5-2!R18C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 674.0,
+     "cell": "5-2!R18C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | الجنسية / السعوديون / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "19078556-067",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / الإجمالي / اناث: 64,542 في الربع الأول 2026، مقابل 50,605 (+27.54%) في الربع الرابع 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / الإجمالي / اناث: 64,542 in Q1 2026, versus 50,605 (+27.54%) in Q4 2025.",
+   "numbers": {
+    "value": 64542.0,
+    "period": "2026-Q1",
+    "prev_value": 50605.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 13937.0,
+    "prev_pct": 27.5407568422
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 64542.0,
+     "cell": "3-8!R29C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 50605.0,
+     "cell": "3-8!R29C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة أخرى | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "19078556-068",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "غير محدد | المنطقة الإدارية / الرياض: 1,331,306 في الربع الأول 2026، مقابل 1,057,977 (+25.84%) في الربع الرابع 2025.",
+   "text_en": "غير محدد | المنطقة الإدارية / الرياض: 1,331,306 in Q1 2026, versus 1,057,977 (+25.84%) in Q4 2025.",
+   "numbers": {
+    "value": 1331306.0,
+    "period": "2026-Q1",
+    "prev_value": 1057977.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 273329.0,
+    "prev_pct": 25.8350606866
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1331306.0,
+     "cell": "3-9!R28C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1057977.0,
+     "cell": "3-9!R28C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "غير محدد | المنطقة الإدارية / الرياض",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-069",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "حائل | المهن / مهن أخرى: 68 في الربع الأول 2026، مقابل 90 (-24.44%) في الربع الرابع 2025.",
+   "text_en": "حائل | المهن / مهن أخرى: 68 in Q1 2026, versus 90 (-24.44%) in Q4 2025.",
+   "numbers": {
+    "value": 68.0,
+    "period": "2026-Q1",
+    "prev_value": 90.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -22.0,
+    "prev_pct": -24.4444444444
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 68.0,
+     "cell": "3-6!R14C11"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 90.0,
+     "cell": "3-6!R14C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "حائل | المهن / مهن أخرى",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "19078556-070",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / غير السعوديين / الإجمالي: 1,366,594 في الربع الأول 2026، مقابل 1,100,421 (+24.19%) في الربع الرابع 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / غير السعوديين / الإجمالي: 1,366,594 in Q1 2026, versus 1,100,421 (+24.19%) in Q4 2025.",
+   "numbers": {
+    "value": 1366594.0,
+    "period": "2026-Q1",
+    "prev_value": 1100421.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 266173.0,
+    "prev_pct": 24.1882879371
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1366594.0,
+     "cell": "3-8!R29C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1100421.0,
+     "cell": "3-8!R29C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة أخرى | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "19078556-071",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / غير السعوديين / ذكور: 1,335,383 في الربع الأول 2026، مقابل 1,079,164 (+23.74%) في الربع الرابع 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / غير السعوديين / ذكور: 1,335,383 in Q1 2026, versus 1,079,164 (+23.74%) in Q4 2025.",
+   "numbers": {
+    "value": 1335383.0,
+    "period": "2026-Q1",
+    "prev_value": 1079164.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 256219.0,
+    "prev_pct": 23.7423598267
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1335383.0,
+     "cell": "3-8!R29C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1079164.0,
+     "cell": "3-8!R29C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة أخرى | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "19078556-072",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "غير محدد | الفئات العمرية / الإجمالي: 1,428,923 في الربع الأول 2026، مقابل 1,157,079 (+23.49%) في الربع الرابع 2025.",
+   "text_en": "غير محدد | الفئات العمرية / الإجمالي: 1,428,923 in Q1 2026, versus 1,157,079 (+23.49%) in Q4 2025.",
+   "numbers": {
+    "value": 1428923.0,
+    "period": "2026-Q1",
+    "prev_value": 1157079.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 271844.0,
+    "prev_pct": 23.4939878781
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1428923.0,
+     "cell": "3-10!R28C13"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1157079.0,
+     "cell": "3-10!R28C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "غير محدد | الفئات العمرية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-073",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / الإجمالي: 1,428,923 في الربع الأول 2026، مقابل 1,157,079 (+23.49%) في الربع الرابع 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / الإجمالي: 1,428,923 in Q1 2026, versus 1,157,079 (+23.49%) in Q4 2025.",
+   "numbers": {
+    "value": 1428923.0,
+    "period": "2026-Q1",
+    "prev_value": 1157079.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 271844.0,
+    "prev_pct": 23.4939878781
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1428923.0,
+     "cell": "3-8!R29C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1157079.0,
+     "cell": "3-8!R29C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة أخرى | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "19078556-074",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "غير محدد | المنطقة الإدارية / الإجمالي: 1,428,923 في الربع الأول 2026، مقابل 1,157,079 (+23.49%) في الربع الرابع 2025.",
+   "text_en": "غير محدد | المنطقة الإدارية / الإجمالي: 1,428,923 in Q1 2026, versus 1,157,079 (+23.49%) in Q4 2025.",
+   "numbers": {
+    "value": 1428923.0,
+    "period": "2026-Q1",
+    "prev_value": 1157079.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 271844.0,
+    "prev_pct": 23.4939878781
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1428923.0,
+     "cell": "3-9!R28C15"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1157079.0,
+     "cell": "3-9!R28C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "غير محدد | المنطقة الإدارية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-075",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: 1,207 في الربع الأول 2026، مقابل 1,033 (+16.84%) في الربع الرابع 2025.",
+   "text_en": "65+ | المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: 1,207 in Q1 2026, versus 1,033 (+16.84%) in Q4 2025.",
+   "numbers": {
+    "value": 1207.0,
+    "period": "2026-Q1",
+    "prev_value": 1033.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 174.0,
+    "prev_pct": 16.844143272
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1207.0,
+     "cell": "3-7!R17C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1033.0,
+     "cell": "3-7!R17C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "19078556-076",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | المنطقة الإدارية / مكة المكرمة: 7 في الربع الأول 2026، مقابل 6 (+16.67%) في الربع الرابع 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | المنطقة الإدارية / مكة المكرمة: 7 in Q1 2026, versus 6 (+16.67%) in Q4 2025.",
+   "numbers": {
+    "value": 7.0,
+    "period": "2026-Q1",
+    "prev_value": 6.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 1.0,
+    "prev_pct": 16.6666666667
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 7.0,
+     "cell": "3-9!R26C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 6.0,
+     "cell": "3-9!R26C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | المنطقة الإدارية / مكة المكرمة",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-077",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / غير السعوديين / الإجمالي: 6,939 في الربع الأول 2026، مقابل 5,957 (+16.48%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / غير السعوديين / الإجمالي: 6,939 in Q1 2026, versus 5,957 (+16.48%) in Q4 2025.",
+   "numbers": {
+    "value": 6939.0,
+    "period": "2026-Q1",
+    "prev_value": 5957.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 982.0,
+    "prev_pct": 16.4848077892
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 6939.0,
+     "cell": "3-5!R17C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 5957.0,
+     "cell": "3-5!R17C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "19078556-078",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "20-24 | الجنسية / غير السعوديين / اناث: 41,128 في الربع الأول 2026، مقابل 35,376 (+16.26%) في الربع الرابع 2025.",
+   "text_en": "20-24 | الجنسية / غير السعوديين / اناث: 41,128 in Q1 2026, versus 35,376 (+16.26%) in Q4 2025.",
+   "numbers": {
+    "value": 41128.0,
+    "period": "2026-Q1",
+    "prev_value": 35376.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 5752.0,
+    "prev_pct": 16.2596110357
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 41128.0,
+     "cell": "3-3!R9C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 35376.0,
+     "cell": "3-3!R9C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "20-24 | الجنسية / غير السعوديين / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "19078556-079",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "15-19 | المهن / المديرون: 4,183 في الربع الأول 2026، مقابل 4,953 (-15.55%) في الربع الرابع 2025.",
+   "text_en": "15-19 | المهن / المديرون: 4,183 in Q1 2026, versus 4,953 (-15.55%) in Q4 2025.",
+   "numbers": {
+    "value": 4183.0,
+    "period": "2026-Q1",
+    "prev_value": 4953.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -770.0,
+    "prev_pct": -15.5461336564
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 4183.0,
+     "cell": "3-7!R7C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 4953.0,
+     "cell": "3-7!R7C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "15-19 | المهن / المديرون",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "19078556-080",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / السعوديون / ذكور: 27,000 في الربع الأول 2026، مقابل 31,563 (-14.46%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / السعوديون / ذكور: 27,000 in Q1 2026, versus 31,563 (-14.46%) in Q4 2025.",
+   "numbers": {
+    "value": 27000.0,
+    "period": "2026-Q1",
+    "prev_value": 31563.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -4563.0,
+    "prev_pct": -14.4568006843
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 27000.0,
+     "cell": "4-4!R11C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 31563.0,
+     "cell": "4-4!R11C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "19078556-081",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / الإجمالي / ذكور: 28,248 في الربع الأول 2026، مقابل 32,825 (-13.94%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / الإجمالي / ذكور: 28,248 in Q1 2026, versus 32,825 (-13.94%) in Q4 2025.",
+   "numbers": {
+    "value": 28248.0,
+    "period": "2026-Q1",
+    "prev_value": 32825.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -4577.0,
+    "prev_pct": -13.9436405179
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 28248.0,
+     "cell": "4-4!R11C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 32825.0,
+     "cell": "4-4!R11C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / الإجمالي / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "19078556-082",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "دبلوم مشارك | الجنسية / السعوديون / اناث: 29,673 في الربع الأول 2026، مقابل 34,352 (-13.62%) في الربع الرابع 2025.",
+   "text_en": "دبلوم مشارك | الجنسية / السعوديون / اناث: 29,673 in Q1 2026, versus 34,352 (-13.62%) in Q4 2025.",
+   "numbers": {
+    "value": 29673.0,
+    "period": "2026-Q1",
+    "prev_value": 34352.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -4679.0,
+    "prev_pct": -13.6207498836
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 29673.0,
+     "cell": "4-3!R12C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 34352.0,
+     "cell": "4-3!R12C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "دبلوم مشارك | الجنسية / السعوديون / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "19078556-083",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "دبلوم مشارك | الجنسية / الإجمالي / اناث: 32,493 في الربع الأول 2026، مقابل 37,205 (-12.66%) في الربع الرابع 2025.",
+   "text_en": "دبلوم مشارك | الجنسية / الإجمالي / اناث: 32,493 in Q1 2026, versus 37,205 (-12.66%) in Q4 2025.",
+   "numbers": {
+    "value": 32493.0,
+    "period": "2026-Q1",
+    "prev_value": 37205.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -4712.0,
+    "prev_pct": -12.6649643865
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 32493.0,
+     "cell": "4-3!R12C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 37205.0,
+     "cell": "4-3!R12C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "دبلوم مشارك | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "19078556-084",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "نجران | الجنسية / غير السعوديين / اناث: 4,756 في الربع الأول 2026، مقابل 4,258 (+11.7%) في الربع الرابع 2025.",
+   "text_en": "نجران | الجنسية / غير السعوديين / اناث: 4,756 in Q1 2026, versus 4,258 (+11.7%) in Q4 2025.",
+   "numbers": {
+    "value": 4756.0,
+    "period": "2026-Q1",
+    "prev_value": 4258.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 498.0,
+    "prev_pct": 11.695631752
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 4756.0,
+     "cell": "3-4!R18C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 4258.0,
+     "cell": "3-4!R18C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "نجران | الجنسية / غير السعوديين / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "19078556-085",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | المهن / مشغلو المصانع والالات وعاملو التجميع: 25,444 في الربع الأول 2026، مقابل 22,828 (+11.46%) في الربع الرابع 2025.",
+   "text_en": "65+ | المهن / مشغلو المصانع والالات وعاملو التجميع: 25,444 in Q1 2026, versus 22,828 (+11.46%) in Q4 2025.",
+   "numbers": {
+    "value": 25444.0,
+    "period": "2026-Q1",
+    "prev_value": 22828.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 2616.0,
+    "prev_pct": 11.459611004
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 25444.0,
+     "cell": "3-7!R17C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 22828.0,
+     "cell": "3-7!R17C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | المهن / مشغلو المصانع والالات وعاملو التجميع",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "19078556-086",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مهن أخرى | الجنسية / الإجمالي: 9,898 في الربع الأول 2026، مقابل 8,936 (+10.77%) في الربع الرابع 2025.",
+   "text_en": "مهن أخرى | الجنسية / الإجمالي: 9,898 in Q1 2026, versus 8,936 (+10.77%) in Q4 2025.",
+   "numbers": {
+    "value": 9898.0,
+    "period": "2026-Q1",
+    "prev_value": 8936.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 962.0,
+    "prev_pct": 10.7654431513
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 9898.0,
+     "cell": "3-5!R17C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 8936.0,
+     "cell": "3-5!R17C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "مهن أخرى | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "19078556-087",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / السعوديون / الإجمالي: 52,068 في الربع الأول 2026، مقابل 58,283 (-10.66%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / السعوديون / الإجمالي: 52,068 in Q1 2026, versus 58,283 (-10.66%) in Q4 2025.",
+   "numbers": {
+    "value": 52068.0,
+    "period": "2026-Q1",
+    "prev_value": 58283.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -6215.0,
+    "prev_pct": -10.66348678
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 52068.0,
+     "cell": "4-4!R11C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 58283.0,
+     "cell": "4-4!R11C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "19078556-088",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / الإجمالي: 54,616 في الربع الأول 2026، مقابل 60,866 (-10.27%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / الإجمالي: 54,616 in Q1 2026, versus 60,866 (-10.27%) in Q4 2025.",
+   "numbers": {
+    "value": 54616.0,
+    "period": "2026-Q1",
+    "prev_value": 60866.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -6250.0,
+    "prev_pct": -10.2684585811
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 54616.0,
+     "cell": "4-4!R11C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 60866.0,
+     "cell": "4-4!R11C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "19078556-089",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | الجنسية / غير السعوديين / ذكور: 170,718 في الربع الأول 2026، مقابل 155,015 (+10.13%) في الربع الرابع 2025.",
+   "text_en": "65+ | الجنسية / غير السعوديين / ذكور: 170,718 in Q1 2026, versus 155,015 (+10.13%) in Q4 2025.",
+   "numbers": {
+    "value": 170718.0,
+    "period": "2026-Q1",
+    "prev_value": 155015.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 15703.0,
+    "prev_pct": 10.1299874206
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 170718.0,
+     "cell": "3-3!R18C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 155015.0,
+     "cell": "3-3!R18C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "19078556-090",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | الجنسية / غير السعوديين / الإجمالي: 176,388 في الربع الأول 2026، مقابل 160,280 (+10.05%) في الربع الرابع 2025.",
+   "text_en": "65+ | الجنسية / غير السعوديين / الإجمالي: 176,388 in Q1 2026, versus 160,280 (+10.05%) in Q4 2025.",
+   "numbers": {
+    "value": 176388.0,
+    "period": "2026-Q1",
+    "prev_value": 160280.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 16108.0,
+    "prev_pct": 10.0499126529
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 176388.0,
+     "cell": "3-3!R18C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 160280.0,
+     "cell": "3-3!R18C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "19078556-091",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "دبلوم مشارك | الجنسية / السعوديون / الإجمالي: 75,793 في الربع الأول 2026، مقابل 83,982 (-9.75%) في الربع الرابع 2025.",
+   "text_en": "دبلوم مشارك | الجنسية / السعوديون / الإجمالي: 75,793 in Q1 2026, versus 83,982 (-9.75%) in Q4 2025.",
+   "numbers": {
+    "value": 75793.0,
+    "period": "2026-Q1",
+    "prev_value": 83982.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -8189.0,
+    "prev_pct": -9.7508990022
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 75793.0,
+     "cell": "4-3!R12C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 83982.0,
+     "cell": "4-3!R12C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "دبلوم مشارك | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "19078556-092",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "دبلوم مشارك | الجنسية / الإجمالي: 78,768 في الربع الأول 2026، مقابل 86,990 (-9.45%) في الربع الرابع 2025.",
+   "text_en": "دبلوم مشارك | الجنسية / الإجمالي: 78,768 in Q1 2026, versus 86,990 (-9.45%) in Q4 2025.",
+   "numbers": {
+    "value": 78768.0,
+    "period": "2026-Q1",
+    "prev_value": 86990.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -8222.0,
+    "prev_pct": -9.4516611105
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 78768.0,
+     "cell": "4-3!R12C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 86990.0,
+     "cell": "4-3!R12C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "دبلوم مشارك | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "19078556-093",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "65+ | الجنسية / الإجمالي / ذكور: 181,400 في الربع الأول 2026، مقابل 165,913 (+9.33%) في الربع الرابع 2025.",
+   "text_en": "65+ | الجنسية / الإجمالي / ذكور: 181,400 in Q1 2026, versus 165,913 (+9.33%) in Q4 2025.",
+   "numbers": {
+    "value": 181400.0,
+    "period": "2026-Q1",
+    "prev_value": 165913.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 15487.0,
+    "prev_pct": 9.3344102029
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 181400.0,
+     "cell": "3-3!R18C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 165913.0,
+     "cell": "3-3!R18C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "65+ | الجنسية / الإجمالي / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "19078556-094",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "خياطو المنازل | الجنس / ذكور: 930 في الربع الأول 2026، مقابل 854 (+8.9%) في الربع الرابع 2025.",
+   "text_en": "خياطو المنازل | الجنس / ذكور: 930 in Q1 2026, versus 854 (+8.9%) in Q4 2025.",
+   "numbers": {
+    "value": 930.0,
+    "period": "2026-Q1",
+    "prev_value": 854.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 76.0,
+    "prev_pct": 8.8992974239
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 930.0,
+     "cell": "7-2!R13C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 854.0,
+     "cell": "7-2!R13C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "خياطو المنازل | الجنس / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-095",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجوف | المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: 214 في الربع الأول 2026، مقابل 198 (+8.08%) في الربع الرابع 2025.",
+   "text_en": "الجوف | المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: 214 in Q1 2026, versus 198 (+8.08%) in Q4 2025.",
+   "numbers": {
+    "value": 214.0,
+    "period": "2026-Q1",
+    "prev_value": 198.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 16.0,
+    "prev_pct": 8.0808080808
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 214.0,
+     "cell": "3-6!R19C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 198.0,
+     "cell": "3-6!R19C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الجوف | المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "19078556-096",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / السعوديون / ذكور: 37,499 في الربع الأول 2026، مقابل 40,683 (-7.83%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / السعوديون / ذكور: 37,499 in Q1 2026, versus 40,683 (-7.83%) in Q4 2025.",
+   "numbers": {
+    "value": 37499.0,
+    "period": "2026-Q1",
+    "prev_value": 40683.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -3184.0,
+    "prev_pct": -7.8263648207
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 37499.0,
+     "cell": "3-4!R11C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 40683.0,
+     "cell": "3-4!R11C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / السعوديون / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "19078556-097",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "نجران | المهن / المديرون: 2,190 في الربع الأول 2026، مقابل 2,361 (-7.24%) في الربع الرابع 2025.",
+   "text_en": "نجران | المهن / المديرون: 2,190 in Q1 2026, versus 2,361 (-7.24%) in Q4 2025.",
+   "numbers": {
+    "value": 2190.0,
+    "period": "2026-Q1",
+    "prev_value": 2361.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -171.0,
+    "prev_pct": -7.2426937738
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 2190.0,
+     "cell": "3-6!R17C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 2361.0,
+     "cell": "3-6!R17C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "نجران | المهن / المديرون",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "19078556-098",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المدرسون الخصوصيون والمربيات في المنازل | الجنس / الإجمالي: 1,492 في الربع الأول 2026، مقابل 1,399 (+6.65%) في الربع الرابع 2025.",
+   "text_en": "المدرسون الخصوصيون والمربيات في المنازل | الجنس / الإجمالي: 1,492 in Q1 2026, versus 1,399 (+6.65%) in Q4 2025.",
+   "numbers": {
+    "value": 1492.0,
+    "period": "2026-Q1",
+    "prev_value": 1399.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 93.0,
+    "prev_pct": 6.6476054325
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1492.0,
+     "cell": "7-2!R15C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1399.0,
+     "cell": "7-2!R15C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "المدرسون الخصوصيون والمربيات في المنازل | الجنس / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-099",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عاملو الدعم المكتبي | الجنسية / غير السعوديين / ذكور: 54,597 في الربع الأول 2026، مقابل 51,420 (+6.18%) في الربع الرابع 2025.",
+   "text_en": "عاملو الدعم المكتبي | الجنسية / غير السعوديين / ذكور: 54,597 in Q1 2026, versus 51,420 (+6.18%) in Q4 2025.",
+   "numbers": {
+    "value": 54597.0,
+    "period": "2026-Q1",
+    "prev_value": 51420.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 3177.0,
+    "prev_pct": 6.178529755
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 54597.0,
+     "cell": "3-5!R11C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 51420.0,
+     "cell": "3-5!R11C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "عاملو الدعم المكتبي | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "19078556-100",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "خاص | الجنسية / غير السعوديين / الاناث: 530,889 في الربع الأول 2026، مقابل 501,383 (+5.88%) في الربع الرابع 2025.",
+   "text_en": "خاص | الجنسية / غير السعوديين / الاناث: 530,889 in Q1 2026, versus 501,383 (+5.88%) in Q4 2025.",
+   "numbers": {
+    "value": 530889.0,
+    "period": "2026-Q1",
+    "prev_value": 501383.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 29506.0,
+    "prev_pct": 5.8849223049
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 530889.0,
+     "cell": "2-3!R9C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 501383.0,
+     "cell": "2-3!R9C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "خاص | الجنسية / غير السعوديين / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "19078556-101",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "القصيم | الجنسية / السعوديون / الإجمالي: 67,803 في الربع الأول 2026، مقابل 71,870 (-5.66%) في الربع الرابع 2025.",
+   "text_en": "القصيم | الجنسية / السعوديون / الإجمالي: 67,803 in Q1 2026, versus 71,870 (-5.66%) in Q4 2025.",
+   "numbers": {
+    "value": 67803.0,
+    "period": "2026-Q1",
+    "prev_value": 71870.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -4067.0,
+    "prev_pct": -5.6588284402
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 67803.0,
+     "cell": "3-4!R11C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 71870.0,
+     "cell": "3-4!R11C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "القصيم | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "19078556-102",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "العمالة المنزلية* | الجنسية / الإجمالي / الاناث: 1,535,934 في الربع الأول 2026، مقابل 1,453,731 (+5.65%) في الربع الرابع 2025.",
+   "text_en": "العمالة المنزلية* | الجنسية / الإجمالي / الاناث: 1,535,934 in Q1 2026, versus 1,453,731 (+5.65%) in Q4 2025.",
+   "numbers": {
+    "value": 1535934.0,
+    "period": "2026-Q1",
+    "prev_value": 1453731.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 82203.0,
+    "prev_pct": 5.6546224852
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1535934.0,
+     "cell": "2-2!R10C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1453731.0,
+     "cell": "2-2!R10C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "العمالة المنزلية* | الجنسية / الإجمالي / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "19078556-103",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "العمالة المنزلية* | الجنسية / غير السعوديين / الاناث: 1,535,934 في الربع الأول 2026، مقابل 1,453,731 (+5.65%) في الربع الرابع 2025.",
+   "text_en": "العمالة المنزلية* | الجنسية / غير السعوديين / الاناث: 1,535,934 in Q1 2026, versus 1,453,731 (+5.65%) in Q4 2025.",
+   "numbers": {
+    "value": 1535934.0,
+    "period": "2026-Q1",
+    "prev_value": 1453731.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 82203.0,
+    "prev_pct": 5.6546224852
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1535934.0,
+     "cell": "2-2!R10C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1453731.0,
+     "cell": "2-2!R10C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "العمالة المنزلية* | الجنسية / غير السعوديين / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "19078556-104",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "العمالة المنزلية*** | الجنسية / الإجمالي / الاناث: 1,535,934 في الربع الأول 2026، مقابل 1,453,731 (+5.65%) في الربع الرابع 2025.",
+   "text_en": "العمالة المنزلية*** | الجنسية / الإجمالي / الاناث: 1,535,934 in Q1 2026, versus 1,453,731 (+5.65%) in Q4 2025.",
+   "numbers": {
+    "value": 1535934.0,
+    "period": "2026-Q1",
+    "prev_value": 1453731.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 82203.0,
+    "prev_pct": 5.6546224852
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 1535934.0,
+     "cell": "2-3!R10C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1453731.0,
+     "cell": "2-3!R10C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "العمالة المنزلية*** | الجنسية / الإجمالي / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "19078556-105",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الرياض | الجنسية / الإجمالي / اناث: 976,926 في الربع الأول 2026، مقابل 932,642 (+4.75%) في الربع الرابع 2025.",
+   "text_en": "الرياض | الجنسية / الإجمالي / اناث: 976,926 in Q1 2026, versus 932,642 (+4.75%) in Q4 2025.",
+   "numbers": {
+    "value": 976926.0,
+    "period": "2026-Q1",
+    "prev_value": 932642.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 44284.0,
+    "prev_pct": 4.7482313685
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 976926.0,
+     "cell": "3-4!R8C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 932642.0,
+     "cell": "3-4!R8C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الرياض | الجنسية / الإجمالي / اناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "19078556-106",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية / الإجمالي: 111 في الربع الأول 2026، مقابل 116 (-4.31%) في الربع الرابع 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية / الإجمالي: 111 in Q1 2026, versus 116 (-4.31%) in Q4 2025.",
+   "numbers": {
+    "value": 111.0,
+    "period": "2026-Q1",
+    "prev_value": 116.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -5.0,
+    "prev_pct": -4.3103448276
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 111.0,
+     "cell": "3-10!R26C13"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 116.0,
+     "cell": "3-10!R26C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "19078556-107",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | المنطقة الإدارية / الإجمالي: 111 في الربع الأول 2026، مقابل 116 (-4.31%) في الربع الرابع 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | المنطقة الإدارية / الإجمالي: 111 in Q1 2026, versus 116 (-4.31%) in Q4 2025.",
+   "numbers": {
+    "value": 111.0,
+    "period": "2026-Q1",
+    "prev_value": 116.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -5.0,
+    "prev_pct": -4.3103448276
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 111.0,
+     "cell": "3-9!R26C15"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 116.0,
+     "cell": "3-9!R26C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | المنطقة الإدارية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "19078556-108",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عام** | الجنسية / الإجمالي / الاناث: 215,662 في الربع الأول 2026، مقابل 222,197 (-2.94%) في الربع الرابع 2025.",
+   "text_en": "عام** | الجنسية / الإجمالي / الاناث: 215,662 in Q1 2026, versus 222,197 (-2.94%) in Q4 2025.",
+   "numbers": {
+    "value": 215662.0,
+    "period": "2026-Q1",
+    "prev_value": 222197.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -6535.0,
+    "prev_pct": -2.941083813
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 215662.0,
+     "cell": "2-3!R8C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 222197.0,
+     "cell": "2-3!R8C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "عام** | الجنسية / الإجمالي / الاناث",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "19078556-109",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الخاضعون لأنظمة ولوائح الخدمة المدنية | الجنسية / الإجمالي / الذكور: 636,854 في الربع الأول 2026، مقابل 652,503 (-2.4%) في الربع الرابع 2025.",
+   "text_en": "الخاضعون لأنظمة ولوائح الخدمة المدنية | الجنسية / الإجمالي / الذكور: 636,854 in Q1 2026, versus 652,503 (-2.4%) in Q4 2025.",
+   "numbers": {
+    "value": 636854.0,
+    "period": "2026-Q1",
+    "prev_value": 652503.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -15649.0,
+    "prev_pct": -2.3983031496
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 636854.0,
+     "cell": "2-2!R8C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 652503.0,
+     "cell": "2-2!R8C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الخاضعون لأنظمة ولوائح الخدمة المدنية | الجنسية / الإجمالي / الذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "19078556-110",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "حكومي* | الجنسية / الإجمالي / الذكور: 636,854 في الربع الأول 2026، مقابل 652,503 (-2.4%) في الربع الرابع 2025.",
+   "text_en": "حكومي* | الجنسية / الإجمالي / الذكور: 636,854 in Q1 2026, versus 652,503 (-2.4%) in Q4 2025.",
+   "numbers": {
+    "value": 636854.0,
+    "period": "2026-Q1",
+    "prev_value": 652503.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -15649.0,
+    "prev_pct": -2.3983031496
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 636854.0,
+     "cell": "2-3!R7C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 652503.0,
+     "cell": "2-3!R7C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "حكومي* | الجنسية / الإجمالي / الذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "19078556-111",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "العمالة المنزلية* | الجنسية / الإجمالي: 4,295,397 في الربع الأول 2026، مقابل 4,196,172 (+2.36%) في الربع الرابع 2025.",
+   "text_en": "العمالة المنزلية* | الجنسية / الإجمالي: 4,295,397 in Q1 2026, versus 4,196,172 (+2.36%) in Q4 2025.",
+   "numbers": {
+    "value": 4295397.0,
+    "period": "2026-Q1",
+    "prev_value": 4196172.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": 99225.0,
+    "prev_pct": 2.3646552143
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 4295397.0,
+     "cell": "2-2!R10C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 4196172.0,
+     "cell": "2-2!R10C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "العمالة المنزلية* | الجنسية / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "19078556-112",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الطباخون ومقدمو الطعام | الجنس / ذكور: 49,135 في الربع الأول 2026، مقابل 49,673 (-1.08%) في الربع الرابع 2025.",
+   "text_en": "الطباخون ومقدمو الطعام | الجنس / ذكور: 49,135 in Q1 2026, versus 49,673 (-1.08%) in Q4 2025.",
+   "numbers": {
+    "value": 49135.0,
+    "period": "2026-Q1",
+    "prev_value": 49673.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -538.0,
+    "prev_pct": -1.0830833652
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 49135.0,
+     "cell": "7-2!R10C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 49673.0,
+     "cell": "7-2!R10C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الطباخون ومقدمو الطعام | الجنس / ذكور",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-113",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الطباخون ومقدمو الطعام | الجنس / الإجمالي: 51,891 في الربع الأول 2026، مقابل 52,428 (-1.02%) في الربع الرابع 2025.",
+   "text_en": "الطباخون ومقدمو الطعام | الجنس / الإجمالي: 51,891 in Q1 2026, versus 52,428 (-1.02%) in Q4 2025.",
+   "numbers": {
+    "value": 51891.0,
+    "period": "2026-Q1",
+    "prev_value": 52428.0,
+    "prev_period": "2025-Q4",
+    "prev_diff": -537.0,
+    "prev_pct": -1.0242618448
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 51891.0,
+     "cell": "7-2!R10C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 52428.0,
+     "cell": "7-2!R10C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
+   "series_label": "الطباخون ومقدمو الطعام | الجنس / الإجمالي",
+   "table_title": "2026 الإحصاءات السجلية, سوق العمل الربع الأول العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "19078556-114",
+   "headline": false
+  }
+ ],
+ "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الاول لعام 2026",
+ "title_en": "Register-based Labour Market Statistics- Q1, 2026",
+ "release_date": "2026-06-30",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-07T04:44:46+00:00"
+}

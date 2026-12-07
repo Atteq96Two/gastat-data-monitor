@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:13:27+00:00",
+ "generated_at": "2026-12-07T04:44:46+00:00",
  "count": 177,
  "publications": [
   {
@@ -1629,10 +1629,19 @@
      "name": "Register-based Labour Market Statistics- Q2 2026 AR.xlsx",
      "size_bytes": 651993,
      "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q2+2026+AR.xlsx/904ca727-c1ac-a4e0-f496-91d023e3be26",
-     "sha256": null
+     "sha256": "0c1b3e773778b54862b65848485e7e74829319ef1d326a150df64a0c5e9bbd98"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T04:44:46+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 20,
+    "held": 1
+   },
+   "values_added": 2255,
+   "values_revised": 0
   },
   {
    "publication_id": 21717806,
@@ -3306,10 +3315,19 @@
      "name": "Register-based Labour Market Statistics- Q1 2026 AR (1).xlsx",
      "size_bytes": 632914,
      "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q1+2026+AR+%281%29.xlsx/da3673dc-1a52-1166-2641-3ac119ccf8d1",
-     "sha256": null
+     "sha256": "2bb20f90fede09fad08cce221d76edf489b79d568003a1f6a5f6653ef9a8a80d"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T04:44:46+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 20,
+    "held": 1
+   },
+   "values_added": 2255,
+   "values_revised": 0
   },
   {
    "publication_id": 19078515,
@@ -5019,10 +5037,19 @@
      "name": "Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495",
      "size_bytes": 649931,
      "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
-     "sha256": null
+     "sha256": "836966046d698f782ef2bf458b9ef99b297f29fd2afa779f9d9e14e2c0e65758"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T04:44:46+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 20,
+    "held": 1
+   },
+   "values_added": 2570,
+   "values_revised": 0
   },
   {
    "publication_id": 12987350,

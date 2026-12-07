@@ -232,3 +232,4 @@ details.sec .tblwrap{padding:4px 6px}
 .dleg b{margin-inline-start:6px;color:var(--ink);font-weight:600}
 .dpick{margin:6px 0}.dpick select{font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
 .donuts.one .donut{flex-direction:row;flex-wrap:wrap;max-width:none;justify-content:center;align-items:center;gap:8px 28px}.donuts.one .dleg{width:auto;min-width:220px}
+.bars.wide .bar{grid-template-columns:minmax(90px,34%) 1fr 100px}

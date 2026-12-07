@@ -67,6 +67,16 @@ def norm(s):
 import yaml
 G = yaml.safe_load((ROOT / "report_specs" / "_glossary.yaml").read_text(encoding="utf-8"))
 for gid, g in G.items():
+    if g.get("xlsx"):          # a definition quoted from the introduction sheet of GASTAT's own workbook (a family with no PDF bulletin)
+        import openpyxl
+        xl = ROOT / "cache" / "files" / str(g["xlsx"]) / "source.xlsx"
+        if not xl.exists():
+            print("SKIP glossary", gid, "- workbook not cached"); continue
+        wbk = openpyxl.load_workbook(xl, data_only=True)
+        txt = norm(" ".join(re.sub(r"\s+", " ", str(c)) for ws_ in wbk for row_ in ws_.iter_rows(values_only=True) for c in row_ if c))
+        for q in g.get("quotes") or []:
+            check(norm(re.sub(r"\s+", " ", q)) in txt, f"glossary {gid}: quote not found in workbook {g['xlsx']}: {q[:50]}")
+        continue
     if not g.get("pdf"):
         continue
     pdf = ROOT / "cache" / "pdf" / f"{g['pdf']}.pdf"

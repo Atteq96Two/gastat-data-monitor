@@ -100,8 +100,8 @@ H.bars_period = (c, st, ctx) => [{ title: c.title, rows: [...seriesRows(c.items.
 H.bars_filter = async (c, st, ctx) => {
   const f = (st && st.filter) || c.default, cl = s => String(s).replace(/^.*\s\/\s/, '').trim(), g = c.groups[f] || [];
   const regions = (c.groups[c.filters[0]] || []).map(b => cl(b.label));
-  const out = [{ title: c.title, rows: [['المنطقة', 'القيمة'], ...g.map(b => [cl(b.label), r6(b.value)]), ...info(c, ctx, [['القسم المختار', f], ['ملاحظة', 'تنشر الهيئة تفصيل الأقسام حسب المنطقة لآخر شهر فقط؛ التاريخ الكامل للرقم العام في الورقة الثالثة.']])] },
-    { title: c.title + ' كل الأقسام', rows: [['المنطقة', ...c.filters], ...regions.map(r => [r, ...c.filters.map(fl => { const b = (c.groups[fl] || []).find(x => cl(x.label) === r); return b ? r6(b.value) : ''; })]), ...info(c, ctx)] }];
+  const out = [{ title: c.title, rows: [[c.hist_src ? 'المنطقة' : 'البند', 'القيمة'], ...g.map(b => [cl(b.label), r6(b.value)]), ...info(c, ctx, [['الاختيار المختار', f], ['ملاحظة', c.hist_src ? 'تنشر الهيئة تفصيل الأقسام حسب المنطقة لآخر شهر فقط؛ التاريخ الكامل للرقم العام في الورقة الثالثة.' : 'الجدول لآخر فترة منشورة؛ كل الاختيارات الأخرى في الورقة الثانية.']])] },
+    { title: c.title + ' كل الاختيارات', rows: [[c.hist_src ? 'المنطقة' : 'البند', ...c.filters], ...regions.map(r => [r, ...c.filters.map(fl => { const b = (c.groups[fl] || []).find(x => cl(x.label) === r); return b ? r6(b.value) : ''; })]), ...info(c, ctx)] }];
   if (c.hist_src) {
     const h = await ctx.getJson(c.hist_src), names = Object.keys(h.series);
     out.push({ title: c.title + ' تاريخ الرقم العام', rows: [...seriesRows(names.map(n => ({ label: n, points: h.periods.map((p, i) => [p, h.series[n][i]]) }))), ...info(c, ctx, [['المحتوى', `التغير الشهري للرقم العام لكل منطقة، كل الأشهر (الجدول 4.3 للهيئة)`]])] });

@@ -1,0 +1,31 @@
+fingerprint: c202c7bc26de
+status: reviewed
+first_seen:
+  publication_id: 13014538
+  sheet: 3-6
+  release_date: '2026-03-31'
+label_roles:
+- label_ar
+header_level_types:
+- ar
+- ar
+value_columns: 11
+measure_types:
+- level
+units:
+- ''
+scales:
+- 1
+period_sources:
+- publication
+title_sample: 2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل
+  الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب ا
+validation_on_first_run: pass
+notes:
+- 'Reviewed 2026-12-07 against the Q2 2026 workbook (no bulletin PDF exists for this
+  family): rows are the category (age group, region, occupation, activity, sector,
+  system), columns are nationality (Saudi, non-Saudi, total) by gender (male, female,
+  total), values are persons. A snapshot table takes the edition''s own quarter (period_publication,
+  the sheet title is stale on some sheets); sheet 3-1 is the quarterly series from
+  2017-Q1 with the quarter in the row label.'
+period_publication: true

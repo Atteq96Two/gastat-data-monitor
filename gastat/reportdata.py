@@ -30,6 +30,11 @@ def load(ds):
         sub = df["col_sub"].where(df["col_sub"] == "", " | " + df["col_sub"])
         en_ = df["row_label_en"].fillna("").astype(str)
         row_lab = df["row_label_ar"].where((df["row_label_ar"] != "") | ~en_.str.contains("[\u0600-\u06ff]"), en_)   # a label written in one mixed-script cell lands in the English column
+        if "col_code" in df and ds.startswith("register-labour-market"):       # columns that differ only by a numeric code (age groups 15-19, 20-24 ...) would collapse into one name: the code joins the name then
+            cc = df["col_code"].fillna("").astype(str)
+            keys = [row_lab, df["col_label_ar"], df["col_sub"], df["period"], df["measure_type"], df["block"].astype(str)] + ([df["publication_id"].astype(str)] if "publication_id" in df else [])
+            dup = df.assign(_k=list(zip(*keys))).groupby("_k")["_k"].transform("size") > 1
+            sub = sub + (" / " + cc).where(dup & (cc != ""), "")
         parts = [row_lab, df["col_label_ar"] + sub]
         df["_name"] = (parts[0] + " | " + parts[1]).str.strip(" |").str.replace(r"\s*\|\s*\|\s*", " | ", regex=True)
         df["_ord"] = [I.ordinal(p)[0] for p in df["period"]]

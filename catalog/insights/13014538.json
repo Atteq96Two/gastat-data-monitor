@@ -1,0 +1,1957 @@
+{
+ "publication_id": "13014538",
+ "datasets": 20,
+ "insight_count": 54,
+ "headline_ids": [
+  "13014538-001",
+  "13014538-002",
+  "13014538-004",
+  "13014538-005",
+  "13014538-007",
+  "13014538-008",
+  "13014538-010",
+  "13014538-011",
+  "13014538-013",
+  "13014538-014"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "register-labour-market_3-1",
+   "sheet": "3-1",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 547,567 في الربع الرابع 2025، مقابل 517,644 (+5.78%) في الربع الثالث 2025، ومقابل 475,670 (+15.11%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2017).",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 547,567 in Q4 2025, versus 517,644 (+5.78%) in Q3 2025, and versus 475,670 (+15.11%) in Q4 2024, the highest in the available data (since Q1 2017).",
+   "numbers": {
+    "value": 547567.0,
+    "period": "2025-Q4",
+    "prev_value": 517644.0,
+    "prev_period": "2025-Q3",
+    "prev_diff": 29923.0,
+    "prev_pct": 5.7806137036,
+    "yoy_value": 475670.0,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 71897.0,
+    "yoy_pct": 15.1148905754,
+    "history_start": "2017-Q1",
+    "history_observations": 36
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 547567.0,
+     "cell": "3-1!R42C6"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 517644.0,
+     "cell": "3-1!R41C6"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 475670.0,
+     "cell": "3-1!R38C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية - سلسلة زمنية جدول (3-1) الجنسية",
+   "id": "13014538-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "register-labour-market_3-1",
+   "sheet": "3-1",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: 1,790,332 في الربع الرابع 2025، مقابل 1,725,774 (+3.74%) في الربع الثالث 2025، ومقابل 1,630,202 (+9.82%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2017).",
+   "text_en": "الجنسية / الإجمالي / الاناث: 1,790,332 in Q4 2025, versus 1,725,774 (+3.74%) in Q3 2025, and versus 1,630,202 (+9.82%) in Q4 2024, the highest in the available data (since Q1 2017).",
+   "numbers": {
+    "value": 1790332.0,
+    "period": "2025-Q4",
+    "prev_value": 1725774.0,
+    "prev_period": "2025-Q3",
+    "prev_diff": 64558.0,
+    "prev_pct": 3.7408142665,
+    "yoy_value": 1630202.0,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 160130.0,
+    "yoy_pct": 9.8227090876,
+    "history_start": "2017-Q1",
+    "history_observations": 36
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 1790332.0,
+     "cell": "3-1!R42C9"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 1725774.0,
+     "cell": "3-1!R41C9"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 1630202.0,
+     "cell": "3-1!R38C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية - سلسلة زمنية جدول (3-1) الجنسية",
+   "id": "13014538-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "register-labour-market_3-1",
+   "sheet": "3-1",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الإجمالي: 10,589,566 في الربع الرابع 2025، مقابل 10,222,651 (+3.59%) في الربع الثالث 2025، ومقابل 9,544,713 (+10.95%) في الربع الرابع 2024، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2017).",
+   "text_en": "الجنسية / غير السعوديين / الإجمالي: 10,589,566 in Q4 2025, versus 10,222,651 (+3.59%) in Q3 2025, and versus 9,544,713 (+10.95%) in Q4 2024, the highest in the available data (since Q1 2017).",
+   "numbers": {
+    "value": 10589566.0,
+    "period": "2025-Q4",
+    "prev_value": 10222651.0,
+    "prev_period": "2025-Q3",
+    "prev_diff": 366915.0,
+    "prev_pct": 3.5892353167,
+    "yoy_value": 9544713.0,
+    "yoy_period": "2024-Q4",
+    "yoy_diff": 1044853.0,
+    "yoy_pct": 10.9469294677,
+    "history_start": "2017-Q1",
+    "history_observations": 36
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 10589566.0,
+     "cell": "3-1!R42C7"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 10222651.0,
+     "cell": "3-1!R41C7"
+    },
+    {
+     "period": "2024-Q4",
+     "value": 9544713.0,
+     "cell": "3-1!R38C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية - سلسلة زمنية جدول (3-1) الجنسية",
+   "id": "13014538-003",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 3 بنود هو الخاضعون لأنظمة ولوائح التأمينات الاجتماعية (13,665,115) والأدنى هو الخاضعون لأنظمة ولوائح الخدمة المدنية (1,172,841) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 3 items is الخاضعون لأنظمة ولوائح التأمينات الاجتماعية (13,665,115), lowest is الخاضعون لأنظمة ولوائح الخدمة المدنية (1,172,841) in Q4 2025.",
+   "numbers": {
+    "items": 3,
+    "highest": 13665115.0,
+    "lowest": 1172841.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 13665115.0,
+     "cell": "2-2!R9C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1172841.0,
+     "cell": "2-2!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "13014538-004",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: الأعلى بين 3 بنود هو الخاضعون لأنظمة ولوائح التأمينات الاجتماعية (1,790,332) والأدنى هو الخاضعون لأنظمة ولوائح الخدمة المدنية (520,338) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / الاناث: Highest of 3 items is الخاضعون لأنظمة ولوائح التأمينات الاجتماعية (1,790,332), lowest is الخاضعون لأنظمة ولوائح الخدمة المدنية (520,338) in Q4 2025.",
+   "numbers": {
+    "items": 3,
+    "highest": 1790332.0,
+    "lowest": 520338.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 1790332.0,
+     "cell": "2-2!R9C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 520338.0,
+     "cell": "2-2!R8C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "13014538-005",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_2-2",
+   "sheet": "2-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الذكور: الأعلى بين 3 بنود هو الخاضعون لأنظمة ولوائح التأمينات الاجتماعية (11,874,783) والأدنى هو الخاضعون لأنظمة ولوائح الخدمة المدنية (652,503) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / الذكور: Highest of 3 items is الخاضعون لأنظمة ولوائح التأمينات الاجتماعية (11,874,783), lowest is الخاضعون لأنظمة ولوائح الخدمة المدنية (652,503) in Q4 2025.",
+   "numbers": {
+    "items": 3,
+    "highest": 11874783.0,
+    "lowest": 652503.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 11874783.0,
+     "cell": "2-2!R9C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 652503.0,
+     "cell": "2-2!R8C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / الذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس والأنظمة المتبعة جدول (2-2) الجنسية",
+   "id": "13014538-006",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 4 بنود هو خاص (13,013,941) والأدنى هو عام** (651,174) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 4 items is خاص (13,013,941), lowest is عام** (651,174) in Q4 2025.",
+   "numbers": {
+    "items": 4,
+    "highest": 13013941.0,
+    "lowest": 651174.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 13013941.0,
+     "cell": "2-3!R9C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 651174.0,
+     "cell": "2-3!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "13014538-007",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: الأعلى بين 4 بنود هو خاص (1,568,135) والأدنى هو عام** (222,197) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / الاناث: Highest of 4 items is خاص (1,568,135), lowest is عام** (222,197) in Q4 2025.",
+   "numbers": {
+    "items": 4,
+    "highest": 1568135.0,
+    "lowest": 222197.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 1568135.0,
+     "cell": "2-3!R9C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 222197.0,
+     "cell": "2-3!R8C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "13014538-008",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_2-3",
+   "sheet": "2-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الذكور: الأعلى بين 4 بنود هو خاص (11,445,806) والأدنى هو عام** (428,977) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / الذكور: Highest of 4 items is خاص (11,445,806), lowest is عام** (428,977) in Q4 2025.",
+   "numbers": {
+    "items": 4,
+    "highest": 11445806.0,
+    "lowest": 428977.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 11445806.0,
+     "cell": "2-3!R9C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 428977.0,
+     "cell": "2-3!R8C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / الذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المسجلين في المؤسسة العامة للتأمينات الاجتماعية و الخدمة المدنية و العمالة المنزلية حسب الجنسية والجنس ونوع القطاع جدول (2-3) الجنسية",
+   "id": "13014538-009",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الفئات العمرية: الأعلى بين 220 بنداً هو التشييد (649,463) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (0) في الربع الرابع 2025.",
+   "text_en": "الفئات العمرية: Highest of 220 items is التشييد (649,463), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (0) in Q4 2025.",
+   "numbers": {
+    "items": 220,
+    "highest": 649463.0,
+    "lowest": 0.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 649463.0,
+     "cell": "3-10!R12C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 0.0,
+     "cell": "3-10!R26C11"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "13014538-010",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الفئات العمرية / 65+: الأعلى بين 22 بنداً هو تجارة الجملة والتجزئة واصلاح المركبات ذات المحركات والدراجات النارية (42,684) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (2) في الربع الرابع 2025.",
+   "text_en": "الفئات العمرية / 65+: Highest of 22 items is تجارة الجملة والتجزئة واصلاح المركبات ذات المحركات والدراجات النارية (42,684), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (2) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 42684.0,
+    "lowest": 2.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 42684.0,
+     "cell": "3-10!R13C12"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 2.0,
+     "cell": "3-10!R26C12"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الفئات العمرية / 65+",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "13014538-011",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الفئات العمرية / الإجمالي: الأعلى بين 22 بنداً هو التشييد (3,428,230) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (116) في الربع الرابع 2025.",
+   "text_en": "الفئات العمرية / الإجمالي: Highest of 22 items is التشييد (3,428,230), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (116) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 3428230.0,
+    "lowest": 116.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 3428230.0,
+     "cell": "3-10!R12C13"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 116.0,
+     "cell": "3-10!R26C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الفئات العمرية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "13014538-012",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 11 بنداً هو 25-29 (2,683,233) والأدنى هو 15-19 (70,279) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 11 items is 25-29 (2,683,233), lowest is 15-19 (70,279) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 2683233.0,
+    "lowest": 70279.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 2683233.0,
+     "cell": "3-3!R10C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 70279.0,
+     "cell": "3-3!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "13014538-013",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 11 بنداً هو 25-29 (394,557) والأدنى هو 65+ (11,378) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 11 items is 25-29 (394,557), lowest is 65+ (11,378) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 394557.0,
+    "lowest": 11378.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 394557.0,
+     "cell": "3-3!R10C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 11378.0,
+     "cell": "3-3!R18C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "13014538-014",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-3",
+   "sheet": "3-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 11 بنداً هو 25-29 (2,288,676) والأدنى هو 15-19 (47,503) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 11 items is 25-29 (2,288,676), lowest is 15-19 (47,503) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 2288676.0,
+    "lowest": 47503.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 2288676.0,
+     "cell": "3-3!R10C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 47503.0,
+     "cell": "3-3!R8C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والفئات العمرية جدول (3-3) الجنسية",
+   "id": "13014538-015",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 13 بنداً هو الرياض (6,858,913) والأدنى هو الباحة (44,691) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 13 items is الرياض (6,858,913), lowest is الباحة (44,691) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 6858913.0,
+    "lowest": 44691.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 6858913.0,
+     "cell": "3-4!R8C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 44691.0,
+     "cell": "3-4!R19C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "13014538-016",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 13 بنداً هو الرياض (932,642) والأدنى هو الباحة (4,968) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 13 items is الرياض (932,642), lowest is الباحة (4,968) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 932642.0,
+    "lowest": 4968.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 932642.0,
+     "cell": "3-4!R8C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 4968.0,
+     "cell": "3-4!R19C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "13014538-017",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-4",
+   "sheet": "3-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 13 بنداً هو الرياض (5,926,271) والأدنى هو الباحة (39,723) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 13 items is الرياض (5,926,271), lowest is الباحة (39,723) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 5926271.0,
+    "lowest": 39723.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 5926271.0,
+     "cell": "3-4!R8C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 39723.0,
+     "cell": "3-4!R19C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس والمنطقة الادارية جدول (3-4) الجنسية",
+   "id": "13014538-018",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 10 بنود هو المهن الآولية (5,842,273) والأدنى هو مهن أخرى (8,936) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 10 items is المهن الآولية (5,842,273), lowest is مهن أخرى (8,936) in Q4 2025.",
+   "numbers": {
+    "items": 10,
+    "highest": 5842273.0,
+    "lowest": 8936.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 5842273.0,
+     "cell": "3-5!R16C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 8936.0,
+     "cell": "3-5!R17C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "13014538-019",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 10 بنود هو الاختصاصيون (633,996) والأدنى هو العاملون المهرة في الزراعة والغابات ومزارع الأسماك (157) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 10 items is الاختصاصيون (633,996), lowest is العاملون المهرة في الزراعة والغابات ومزارع الأسماك (157) in Q4 2025.",
+   "numbers": {
+    "items": 10,
+    "highest": 633996.0,
+    "lowest": 157.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 633996.0,
+     "cell": "3-5!R9C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 157.0,
+     "cell": "3-5!R13C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "13014538-020",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-5",
+   "sheet": "3-5",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 10 بنود هو المهن الآولية (5,563,133) والأدنى هو مهن أخرى (8,635) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 10 items is المهن الآولية (5,563,133), lowest is مهن أخرى (8,635) in Q4 2025.",
+   "numbers": {
+    "items": 10,
+    "highest": 5563133.0,
+    "lowest": 8635.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 5563133.0,
+     "cell": "3-5!R16C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 8635.0,
+     "cell": "3-5!R17C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (3-5) الجنسية",
+   "id": "13014538-021",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المهن / الإجمالي: الأعلى بين 13 بنداً هو الرياض (6,858,913) والأدنى هو الباحة (44,691) في الربع الرابع 2025.",
+   "text_en": "المهن / الإجمالي: Highest of 13 items is الرياض (6,858,913), lowest is الباحة (44,691) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 6858913.0,
+    "lowest": 44691.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 6858913.0,
+     "cell": "3-6!R7C12"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 44691.0,
+     "cell": "3-6!R18C12"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المهن / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "13014538-022",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المهن / الاختصاصيون: الأعلى بين 13 بنداً هو الرياض (967,299) والأدنى هو الباحة (5,027) في الربع الرابع 2025.",
+   "text_en": "المهن / الاختصاصيون: Highest of 13 items is الرياض (967,299), lowest is الباحة (5,027) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 967299.0,
+    "lowest": 5027.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 967299.0,
+     "cell": "3-6!R7C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 5027.0,
+     "cell": "3-6!R18C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المهن / الاختصاصيون",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "13014538-023",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-6",
+   "sheet": "3-6",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: الأعلى بين 13 بنداً هو الرياض (9,129) والأدنى هو الحدود الشمالية (61) في الربع الرابع 2025.",
+   "text_en": "المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: Highest of 13 items is الرياض (9,129), lowest is الحدود الشمالية (61) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 9129.0,
+    "lowest": 61.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 9129.0,
+     "cell": "3-6!R7C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 61.0,
+     "cell": "3-6!R15C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للمهن جدول (3-6) المهن",
+   "id": "13014538-024",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المهن / الإجمالي: الأعلى بين 11 بنداً هو 25-29 (2,683,233) والأدنى هو 15-19 (70,279) في الربع الرابع 2025.",
+   "text_en": "المهن / الإجمالي: Highest of 11 items is 25-29 (2,683,233), lowest is 15-19 (70,279) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 2683233.0,
+    "lowest": 70279.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 2683233.0,
+     "cell": "3-7!R9C12"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 70279.0,
+     "cell": "3-7!R7C12"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المهن / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "13014538-025",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المهن / الاختصاصيون: الأعلى بين 11 بنداً هو 30-34 (403,016) والأدنى هو 15-19 (13,401) في الربع الرابع 2025.",
+   "text_en": "المهن / الاختصاصيون: Highest of 11 items is 30-34 (403,016), lowest is 15-19 (13,401) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 403016.0,
+    "lowest": 13401.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 403016.0,
+     "cell": "3-7!R10C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 13401.0,
+     "cell": "3-7!R7C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المهن / الاختصاصيون",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "13014538-026",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-7",
+   "sheet": "3-7",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: الأعلى بين 11 بنداً هو 40-44 (3,713) والأدنى هو 15-19 (39) في الربع الرابع 2025.",
+   "text_en": "المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك: Highest of 11 items is 40-44 (3,713), lowest is 15-19 (39) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 3713.0,
+    "lowest": 39.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 3713.0,
+     "cell": "3-7!R12C7"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 39.0,
+     "cell": "3-7!R7C7"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المهن / العاملون المهرة في الزراعة والغابات ومزارع الأسماك",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية و المجموعات الرئيسة للمهن جدول (3-7) المهن",
+   "id": "13014538-027",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 22 بنداً هو التشييد (3,428,230) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (116) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 22 items is التشييد (3,428,230), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (116) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 3428230.0,
+    "lowest": 116.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 3428230.0,
+     "cell": "3-8!R13C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 116.0,
+     "cell": "3-8!R27C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "13014538-028",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 22 بنداً هو أنشطة الخدمات الإدارية وخدمات الدعم (292,820) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (36) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 22 items is أنشطة الخدمات الإدارية وخدمات الدعم (292,820), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (36) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 292820.0,
+    "lowest": 36.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 292820.0,
+     "cell": "3-8!R21C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 36.0,
+     "cell": "3-8!R27C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "13014538-029",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 22 بنداً هو التشييد (3,214,736) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (80) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 22 items is التشييد (3,214,736), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (80) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 3214736.0,
+    "lowest": 80.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 3214736.0,
+     "cell": "3-8!R13C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 80.0,
+     "cell": "3-8!R27C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "13014538-030",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المنطقة الإدارية / الإجمالي: الأعلى بين 22 بنداً هو التشييد (3,428,230) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (116) في الربع الرابع 2025.",
+   "text_en": "المنطقة الإدارية / الإجمالي: Highest of 22 items is التشييد (3,428,230), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (116) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 3428230.0,
+    "lowest": 116.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 3428230.0,
+     "cell": "3-9!R12C15"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 116.0,
+     "cell": "3-9!R26C15"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المنطقة الإدارية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "13014538-031",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المنطقة الإدارية / الباحة: الأعلى بين 22 بنداً هو تجارة الجملة والتجزئة واصلاح المركبات ذات المحركات والدراجات النارية (11,618) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (0) في الربع الرابع 2025.",
+   "text_en": "المنطقة الإدارية / الباحة: Highest of 22 items is تجارة الجملة والتجزئة واصلاح المركبات ذات المحركات والدراجات النارية (11,618), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (0) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 11618.0,
+    "lowest": 0.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 11618.0,
+     "cell": "3-9!R13C13"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 0.0,
+     "cell": "3-9!R26C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المنطقة الإدارية / الباحة",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "13014538-032",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المنطقة الإدارية / الجوف: الأعلى بين 22 بنداً هو التشييد (22,402) والأدنى هو أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (0) في الربع الرابع 2025.",
+   "text_en": "المنطقة الإدارية / الجوف: Highest of 22 items is التشييد (22,402), lowest is أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة (0) in Q4 2025.",
+   "numbers": {
+    "items": 22,
+    "highest": 22402.0,
+    "lowest": 0.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 22402.0,
+     "cell": "3-9!R12C14"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 0.0,
+     "cell": "3-9!R26C14"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "المنطقة الإدارية / الجوف",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "13014538-033",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 11 بنداً هو 45-49 (293,005) والأدنى هو 15-19 (11) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 11 items is 45-49 (293,005), lowest is 15-19 (11) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 293005.0,
+    "lowest": 11.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 293005.0,
+     "cell": "4-2!R14C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 11.0,
+     "cell": "4-2!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "13014538-034",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 11 بنداً هو 45-49 (148,951) والأدنى هو 15-19 (2) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 11 items is 45-49 (148,951), lowest is 15-19 (2) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 148951.0,
+    "lowest": 2.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 148951.0,
+     "cell": "4-2!R14C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 2.0,
+     "cell": "4-2!R8C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "13014538-035",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-2",
+   "sheet": "4-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 11 بنداً هو 40-44 (154,966) والأدنى هو 15-19 (9) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 11 items is 40-44 (154,966), lowest is 15-19 (9) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 154966.0,
+    "lowest": 9.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 154966.0,
+     "cell": "4-2!R13C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 9.0,
+     "cell": "4-2!R8C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والفئات العمرية * جدول (4-2) الجنسية",
+   "id": "13014538-036",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 11 بنداً هو بكالوريوس أو ما يعادلها (682,115) والأدنى هو أخرى (2,044) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 11 items is بكالوريوس أو ما يعادلها (682,115), lowest is أخرى (2,044) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 682115.0,
+    "lowest": 2044.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 682115.0,
+     "cell": "4-3!R14C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 2044.0,
+     "cell": "4-3!R17C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "13014538-037",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 11 بنداً هو بكالوريوس أو ما يعادلها (338,124) والأدنى هو أخرى (799) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 11 items is بكالوريوس أو ما يعادلها (338,124), lowest is أخرى (799) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 338124.0,
+    "lowest": 799.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 338124.0,
+     "cell": "4-3!R14C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 799.0,
+     "cell": "4-3!R17C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "13014538-038",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-3",
+   "sheet": "4-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 11 بنداً هو بكالوريوس أو ما يعادلها (343,991) والأدنى هو أخرى (1,245) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 11 items is بكالوريوس أو ما يعادلها (343,991), lowest is أخرى (1,245) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 343991.0,
+    "lowest": 1245.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 343991.0,
+     "cell": "4-3!R14C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1245.0,
+     "cell": "4-3!R17C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمستوى التعليمي* جدول (4-3) الجنسية",
+   "id": "13014538-039",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 15 بنداً هو الرياض (443,967) والأدنى هو خارج المملكة (380) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 15 items is الرياض (443,967), lowest is خارج المملكة (380) in Q4 2025.",
+   "numbers": {
+    "items": 15,
+    "highest": 443967.0,
+    "lowest": 380.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 443967.0,
+     "cell": "4-4!R8C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 380.0,
+     "cell": "4-4!R21C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "13014538-040",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 15 بنداً هو الرياض (185,980) والأدنى هو خارج المملكة (61) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 15 items is الرياض (185,980), lowest is خارج المملكة (61) in Q4 2025.",
+   "numbers": {
+    "items": 15,
+    "highest": 185980.0,
+    "lowest": 61.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 185980.0,
+     "cell": "4-4!R8C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 61.0,
+     "cell": "4-4!R21C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "13014538-041",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_4-4",
+   "sheet": "4-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 15 بنداً هو الرياض (257,987) والأدنى هو خارج المملكة (319) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 15 items is الرياض (257,987), lowest is خارج المملكة (319) in Q4 2025.",
+   "numbers": {
+    "items": 15,
+    "highest": 257987.0,
+    "lowest": 319.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 257987.0,
+     "cell": "4-4!R8C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 319.0,
+     "cell": "4-4!R21C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العاملون على رأس العمل الخاضعون لأنظمة ولوائح الخدمة المدنية حسب الجنسية والجنس والمنطقة الادارية * جدول (4-4) الجنسية",
+   "id": "13014538-042",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 11 بنداً هو 25-29 (99,308) والأدنى هو 65+ (2,621) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 11 items is 25-29 (99,308), lowest is 65+ (2,621) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 99308.0,
+    "lowest": 2621.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 99308.0,
+     "cell": "5-2!R10C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 2621.0,
+     "cell": "5-2!R18C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "13014538-043",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 11 بنداً هو 25-29 (19,856) والأدنى هو 65+ (751) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 11 items is 25-29 (19,856), lowest is 65+ (751) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 19856.0,
+    "lowest": 751.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 19856.0,
+     "cell": "5-2!R10C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 751.0,
+     "cell": "5-2!R18C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "13014538-044",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-2",
+   "sheet": "5-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 11 بنداً هو 25-29 (79,452) والأدنى هو 65+ (1,870) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 11 items is 25-29 (79,452), lowest is 65+ (1,870) in Q4 2025.",
+   "numbers": {
+    "items": 11,
+    "highest": 79452.0,
+    "lowest": 1870.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 79452.0,
+     "cell": "5-2!R10C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1870.0,
+     "cell": "5-2!R18C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و الفئات العمرية جدول (5-2) الجنسية",
+   "id": "13014538-045",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 10 بنود هو المهن الآولية (148,427) والأدنى هو مهن أخرى (103) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 10 items is المهن الآولية (148,427), lowest is مهن أخرى (103) in Q4 2025.",
+   "numbers": {
+    "items": 10,
+    "highest": 148427.0,
+    "lowest": 103.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 148427.0,
+     "cell": "5-3!R16C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 103.0,
+     "cell": "5-3!R17C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "13014538-046",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 10 بنود هو الاختصاصيون (25,475) والأدنى هو العاملون المهرة في الزراعة والغابات ومزارع الأسماك (6) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 10 items is الاختصاصيون (25,475), lowest is العاملون المهرة في الزراعة والغابات ومزارع الأسماك (6) in Q4 2025.",
+   "numbers": {
+    "items": 10,
+    "highest": 25475.0,
+    "lowest": 6.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 25475.0,
+     "cell": "5-3!R9C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 6.0,
+     "cell": "5-3!R13C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "13014538-047",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-3",
+   "sheet": "5-3",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 10 بنود هو المهن الآولية (145,827) والأدنى هو مهن أخرى (97) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 10 items is المهن الآولية (145,827), lowest is مهن أخرى (97) in Q4 2025.",
+   "numbers": {
+    "items": 10,
+    "highest": 145827.0,
+    "lowest": 97.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 145827.0,
+     "cell": "5-3!R16C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 97.0,
+     "cell": "5-3!R17C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للمهن جدول (5-3) الجنسية",
+   "id": "13014538-048",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي: الأعلى بين 13 بنداً هو الرياض (238,234) والأدنى هو الباحة (971) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي: Highest of 13 items is الرياض (238,234), lowest is الباحة (971) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 238234.0,
+    "lowest": 971.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 238234.0,
+     "cell": "5-4!R8C10"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 971.0,
+     "cell": "5-4!R19C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "13014538-049",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / اناث: الأعلى بين 13 بنداً هو الرياض (50,899) والأدنى هو الباحة (224) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / اناث: Highest of 13 items is الرياض (50,899), lowest is الباحة (224) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 50899.0,
+    "lowest": 224.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 50899.0,
+     "cell": "5-4!R8C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 224.0,
+     "cell": "5-4!R19C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "13014538-050",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_5-4",
+   "sheet": "5-4",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / ذكور: الأعلى بين 13 بنداً هو الرياض (187,335) والأدنى هو الباحة (747) في الربع الرابع 2025.",
+   "text_en": "الجنسية / الإجمالي / ذكور: Highest of 13 items is الرياض (187,335), lowest is الباحة (747) in Q4 2025.",
+   "numbers": {
+    "items": 13,
+    "highest": 187335.0,
+    "lowest": 747.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 187335.0,
+     "cell": "5-4!R8C8"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 747.0,
+     "cell": "5-4!R19C8"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون الجدد الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المنطقة الإدارية جدول (5-4) الجنسية",
+   "id": "13014538-051",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنس / الإجمالي: الأعلى بين 9 بنود هو الخدم وعمال تنظيف المنازل (2,325,803) والأدنى هو المدرسون الخصوصيون والمربيات في المنازل (1,399) في الربع الرابع 2025.",
+   "text_en": "الجنس / الإجمالي: Highest of 9 items is الخدم وعمال تنظيف المنازل (2,325,803), lowest is المدرسون الخصوصيون والمربيات في المنازل (1,399) in Q4 2025.",
+   "numbers": {
+    "items": 9,
+    "highest": 2325803.0,
+    "lowest": 1399.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 2325803.0,
+     "cell": "7-2!R9C4"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 1399.0,
+     "cell": "7-2!R15C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنس / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "13014538-052",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنس / اناث: الأعلى بين 9 بنود هو الخدم وعمال تنظيف المنازل (1,444,768) والأدنى هو مزارعو المنازل (0) في الربع الرابع 2025.",
+   "text_en": "الجنس / اناث: Highest of 9 items is الخدم وعمال تنظيف المنازل (1,444,768), lowest is مزارعو المنازل (0) in Q4 2025.",
+   "numbers": {
+    "items": 9,
+    "highest": 1444768.0,
+    "lowest": 0.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 1444768.0,
+     "cell": "7-2!R9C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 0.0,
+     "cell": "7-2!R12C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنس / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "13014538-053",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "register-labour-market_7-2",
+   "sheet": "7-2",
+   "period": "2025-Q4",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجنس / ذكور: الأعلى بين 9 بنود هو السائقون (1,780,785) والأدنى هو المدرسون الخصوصيون والمربيات في المنازل (24) في الربع الرابع 2025.",
+   "text_en": "الجنس / ذكور: Highest of 9 items is السائقون (1,780,785), lowest is المدرسون الخصوصيون والمربيات في المنازل (24) in Q4 2025.",
+   "numbers": {
+    "items": 9,
+    "highest": 1780785.0,
+    "lowest": 24.0,
+    "period": "2025-Q4"
+   },
+   "evidence": [
+    {
+     "period": "2025-Q4",
+     "value": 1780785.0,
+     "cell": "7-2!R8C2"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 24.0,
+     "cell": "7-2!R15C2"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2025_AR.xlsx_fixed_13014495/d0ae4cc6-1a99-8665-21f3-c9aa4cf7dead",
+   "series_label": "الجنس / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الرابع العمالة المنزلية غير السعودية حسب الجنس و المجموعات الرئيسية للمهن المنزلية جدول (7-2) الجنس",
+   "id": "13014538-054",
+   "headline": false
+  }
+ ],
+ "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الرابع لعام 2025",
+ "title_en": "Register-based Labour Market Statistics- Q4, 2025",
+ "release_date": "2026-03-31",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-07T04:44:46+00:00"
+}

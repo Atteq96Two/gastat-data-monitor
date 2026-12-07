@@ -268,6 +268,11 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
                 else:
                     p, pt = f"{years[0]}-{mi:02d}", "month"
         psrc = "header"
+        if (recipe or {}).get("period_publication"):       # a snapshot table whose sheet title carries the year apart from the quarter (and may be stale): the period is the edition's own
+            p, pt, psrc = pub["reference_period"], pub["period_type"], "publication"
+            mq = re.search(r"\bQ([1-4])\W+(20\d\d)|(20\d\d)\W+Q([1-4])\b", pub.get("title_en", ""))
+            if mq and re.fullmatch(r"\d{4}", str(p)):      # the registry holds only the year for this family; the quarter is in the English title ("Q2, 2026")
+                p, pt = (f"{mq.group(2)}-Q{mq.group(1)}" if mq.group(1) else f"{mq.group(3)}-Q{mq.group(4)}"), "quarter"
         if p is None:
             tp, tpt = period_from_text(" ".join(texts))
             if tp:
@@ -379,7 +384,7 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
         if (recipe or {}).get("row_period_labels") and not lv["year"]:     # a row label such as "الربع الأول 2021": the row is that quarter
             QN0 = {"الاول": 1, "الثاني": 2, "الثالث": 3, "الرابع": 4}
             first_ = norm(lv["label_ar"][0]).strip().replace("االث", "الث") if lv["label_ar"] else ""     # a stray value in another label column must not hide the quarter
-            m_ = re.fullmatch(r"(?:الربع|البرع)\s*(الاول|الثاني|الثالث|الرابع)\s*((?:19|20)\d\d)", first_)
+            m_ = re.fullmatch(r"(?:الربع|البرع)\s*(الاول|الثاني|الثالث|الرابع)\s*((?:19|20)\d\d)\s*\**", first_)       # a trailing footnote star ("الربع الاول 2023**") is not part of the label
             if m_:
                 lv["year"], lv["quarter"], lab_ar = m_.group(2), str(QN0[m_.group(1)]), ""
         if lv["year"] and not lv["month"] and not lv["quarter"]:     # a quarter row inside a year (Q1 .. Q4, الربع الأول ..): its own period, never the year's

@@ -351,7 +351,7 @@ function barsFilter(d, c) {
   const sel = el('select', 'pick'); sel.setAttribute('aria-label', 'القسم');
   for (const f of c.filters) { const o = el('option', null, f); o.value = f; if (f === c.default) o.selected = true; sel.append(o); }
   const box = el('div');
-  const draw = () => { box.innerHTML = ''; bars(box, { bars: c.groups[sel.value], base: c.base }); };
+  const draw = () => { box.innerHTML = ''; bars(box, { bars: c.groups[sel.value], base: c.base, int: c.int }); };
   sel.addEventListener('change', draw); d.append(sel, box); draw();
   XSTATE.set(c, () => ({ filter: sel.value }));
 }
@@ -688,9 +688,9 @@ const barFmt = v => fmt(v, v != null && v !== 0 && Math.abs(v) < 0.05 ? 2 : 1);
 function bars(d, c) {
   const base = c.base || 0;                                  // bars grow from the base value (e.g. 100 for an index), so small gaps stay visible
   const vs = c.bars.map(b => b.value - base), mn = Math.min(0, ...vs), mx = Math.max(0, ...vs), rg = (mx - mn) || 1, z = -mn / rg * 100;
-  const dec = Math.max(...c.bars.map(b => Math.abs(b.value))) < 1 ? 2 : 1, hasTotal = c.bars.some(b => b.total);
+  const dec = c.int ? 0 : Math.max(...c.bars.map(b => Math.abs(b.value))) < 1 ? 2 : 1, hasTotal = c.bars.some(b => b.total);
   if (base) d.append(el('div', 'basenote', 'الأعمدة تقاس من ' + ltr(fmt(base, 0)) + ' (سنة الأساس): كلما طال العمود زاد الارتفاع عن سنة الأساس.'));
-  const w = el('div', 'bars');
+  const w = el('div', 'bars' + (c.int ? ' wide' : ''));
   for (const b of c.bars) {
     const bv = b.value - base, len = Math.abs(bv) / rg * 100, left = bv >= 0 ? z : z - len;
     const r = el('div', 'bar' + (b.total ? ' tot' : hasTotal ? ' mut' : ''));

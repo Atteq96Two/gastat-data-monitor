@@ -13,7 +13,7 @@ except ImportError:
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci", "tis", "wrt"]
+IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci", "tis", "wrt", "rbl"]
 fails = []
 
 
@@ -258,11 +258,19 @@ for o in out:
             check(same(col[-1], r["change"]), f"{label}: the last month of {nm} equals the table's own figure ({col[-1]} vs {r['change']})")
     elif k == "bars_filter":
         g = c["groups"][c["default"]]; check(len(data) == len(g) and all(same(data[i][1], b["value"]) for i, b in enumerate(g)), f"{label}: the selected section equals the chart")
-        check(len(wb.sheetnames) == 3, f"{label}: a second sheet holds every section and a third the history of the general index")
-        h = json.loads((WEB / c["hist_src"]).read_text(encoding="utf-8")); hh, hd = table(grid(wb[wb.sheetnames[2]]))
-        check(len(hd) == len(h["periods"]) and len(hh) == len(h["series"]) + 1, f"{label}: {len(h['series'])} regions x {len(h['periods'])} months")
-        gen = {b["label"].split(" / ")[-1].strip(): b["value"] for b in c["groups"][c["hist_filter"]]}
-        check(all(same(hd[-1][i + 1], gen[n]) for i, n in enumerate(hh[1:]) if n in gen), f"{label}: the last month of every region equals the table")
+        if not c.get("hist_src"):          # a snapshot table (the register-based labour breakdowns): the second sheet holds every choice side by side
+            check(len(wb.sheetnames) == 2, f"{label}: a second sheet holds every choice")
+            ah, ad = table(grid(wb[wb.sheetnames[1]]))
+            check(ah[1:] == c["filters"], f"{label}: the second sheet has one column per choice")
+            for j, flt in enumerate(c["filters"], 1):
+                want = {b["label"]: b["value"] for b in c["groups"][flt]}
+                check(all(same(r[j], want[r[0]]) for r in ad if r[0] in want and r[j] is not None) and sum(1 for r in ad if r[0] in want) == len(want), f"{label}: choice '{flt}' equals the chart")
+        else:
+            check(len(wb.sheetnames) == 3, f"{label}: a second sheet holds every section and a third the history of the general index")
+            h = json.loads((WEB / c["hist_src"]).read_text(encoding="utf-8")); hh, hd = table(grid(wb[wb.sheetnames[2]]))
+            check(len(hd) == len(h["periods"]) and len(hh) == len(h["series"]) + 1, f"{label}: {len(h['series'])} regions x {len(h['periods'])} months")
+            gen = {b["label"].split(" / ")[-1].strip(): b["value"] for b in c["groups"][c["hist_filter"]]}
+            check(all(same(hd[-1][i + 1], gen[n]) for i, n in enumerate(hh[1:]) if n in gen), f"{label}: the last month of every region equals the table")
     elif k == "avg_picker":
         pk = json.loads((WEB / "data" / "reports" / "avgprices.picker.json").read_text(encoding="utf-8"))
         items = {it["label"]: it for dv in pk["divisions"] for g in dv["groups"] for it in g["items"]}

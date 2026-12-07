@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "xorder", "amount_unit", "picker_label"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "xorder", "int", "keep_order", "amount_unit", "picker_label"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -160,15 +160,23 @@ def bars_filter(c, spec=None):
         if not (fm and lm):
             continue
         f = R.clean_label(fm.group(1).strip())
+        for pat_, lab_ in p.get("filter_map") or []:       # canonical filter names (the sheets spell male and female in different ways)
+            if re.search(pat_, f):
+                f = lab_; break
         if p.get("filters") and f not in p["filters"]:
             continue
         g = g.sort_values(["_ord", "release_date"])
         r = g.iloc[-1]
         if f not in groups:
             groups[f] = []; order.append(f)
-        groups[f].append(dict(label=lm.group(1).strip(), value=R.sig(r["value"]), cell=r["source_cell"]))
+        lab = lm.group(1).strip()
+        for pat_, lab_ in p.get("label_map") or []:
+            if re.search(pat_, lab):
+                lab = lab_; break
+        groups[f].append(dict(label=lab, value=(float(round(r["value"])) if p.get("exact") else R.sig(r["value"] / p.get("div", 1))), cell=r["source_cell"]))
     for f in groups:
-        groups[f].sort(key=lambda b: -b["value"])
+        if not p.get("keep_order"):
+            groups[f].sort(key=lambda b: -b["value"])
     if p.get("filters"):
         order = [x for x in p["filters"] if x in groups]
     default = p.get("default") if p.get("default") in groups else order[0]
@@ -730,7 +738,7 @@ def ipi_chart(c, spec):
 # ---------------------------------------------------------------- Excel export support: English file-name slugs, and the full history behind snapshot charts
 REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
                "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
-               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "bci": "business-confidence", "cci": "consumer-confidence"}
+               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "rbl": "register-based-labour-market", "bci": "business-confidence", "cci": "consumer-confidence"}
 SLUG_WORDS = [("التوزيع النسبي|الحصص|أهم", "shares"), ("فئات الخدمات|فئة الخدمات", "service-categories"), ("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
               ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
               ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),
