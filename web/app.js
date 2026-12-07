@@ -724,7 +724,7 @@ function donuts(d, c) {          // the PDF's donut charts: the shares of a tota
         a0 = a1;
       });
       box.innerHTML += `${sv}</svg>`;
-      const lg = el('div', 'dleg'); P.slices.forEach((sl, i) => lg.append(el('span', null, `<i style="background:${sl.rest ? 'var(--ink-3)' : colorOf(i % 6)};${sl.rest ? 'opacity:.55' : ''}"></i>${sl.label}<b>${ltr(fmt(sl.value, 1) + '%')}</b>`)));
+      const lg = el('div', 'dleg'); P.slices.forEach((sl, i) => lg.append(el('span', null, `<i style="background:${sl.rest ? 'var(--ink-3)' : colorOf(i % 6)};${sl.rest ? 'opacity:.55' : ''}"></i>${sl.label}<b>${ltr(fmt(sl.value, Math.max(1, c.label_dec || 0)) + '%')}</b>`)));
       box.append(lg); host.append(box);
     }
   };

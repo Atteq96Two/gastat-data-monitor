@@ -1,8 +1,24 @@
 {
- "verified_at": "2026-12-07T04:48:07+00:00",
+ "verified_at": "2026-12-07T07:08:56+00:00",
  "publications": {
   "21692297": {
    "checked": 216,
+   "different": 0
+  },
+  "20540505": {
+   "checked": 1578,
+   "different": 0
+  },
+  "28234785": {
+   "checked": 1611,
+   "different": 0
+  },
+  "12207648": {
+   "checked": 1569,
+   "different": 0
+  },
+  "15232087": {
+   "checked": 1590,
    "different": 0
   },
   "10556774": {
@@ -177,23 +193,23 @@
    "checked": 6861,
    "different": 0
   },
-  "21717735": {
-   "checked": 42,
-   "different": 0
-  },
   "13014538": {
-   "checked": 2570,
+   "checked": 2246,
    "different": 0
   },
   "19078556": {
-   "checked": 2579,
+   "checked": 2246,
    "different": 0
   },
   "21717847": {
    "checked": 2588,
    "different": 0
+  },
+  "21717735": {
+   "checked": 42,
+   "different": 0
   }
  },
- "total_checked": 356797,
+ "total_checked": 362488,
  "total_different": 0
 }

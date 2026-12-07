@@ -24,11 +24,12 @@ CORE = [
     dict(id="tis", prefix="international-trade-in-services", name_ar="التجارة الدولية في الخدمات", group="trade", freq="quarterly", rx=r"^International Trade in Services", ingest="latest"),
     dict(id="wrt", prefix="wholesale-retail-trade", name_ar="إحصاءات تجارة الجملة والتجزئة", group="trade", freq="quarterly", rx=r"^Wholesale and Retail Trade", ingest="latest"),
     dict(id="rbl", prefix="register-labour-market", name_ar="سوق العمل من السجلات الإدارية", group="labour", freq="quarterly", rx=r"^Register-based Labou?r", ingest="latest"),
+    dict(id="umrah", prefix="umrah-statistics", name_ar="إحصاءات العمرة", group="tourism", freq="quarterly", rx=r"^Umrah Statistics", ingest="latest"),
     dict(id="tourism", prefix="tourism-establishments", name_ar="إحصاءات منشآت السياحة", group="tourism", freq="quarterly", rx=r"^Tourism Establishments Statistics", ingest="latest"),
 ]
 DETAIL = [dict(id="nonoil", prefix="non-oil-trade", name_ar="التجارة غير النفطية", parent="trade", freq="monthly", rx=r"^Non oil International trade in goods", ingest="latest"),
           dict(id="wpi", prefix="wholesale-price-index", name_ar="الرقم القياسي لأسعار الجملة", parent="ppi", freq="monthly", rx=r"^Wholesale Price Index", ingest="latest")]
-PHASE2 = [r"^International Trade in Services", r"^Umrah"]    # Phase C, one family per batch: tis (C1), wrt (C2) and rbl (C3) are already in CORE
+PHASE2 = [r"^International Trade in Services"]    # Phase C, one family per batch: tis (C1), wrt (C2) and rbl (C3) are already in CORE
 
 
 def dataset_prefix(p):

@@ -1,0 +1,457 @@
+# Umrah: levels 1 and 2 mirror GASTAT's bulletin (Figures 1 to 4); details are the workbook's other tables
+schema: 3
+id: umrah
+name_ar: إحصاءات العمرة
+group: tourism
+frequency: quarterly
+description_ar: المعتمرون من الداخل والخارج وزوار المدينة المنورة والمصلون في الحرمين
+headline:
+  label_ar: إجمالي المعتمرين
+  unit_ar: مليون معتمر
+  series:
+    dataset: umrah-statistics_1-0
+    block: 0
+    name: ^الإجمالي \| الإجمالي$
+    measure: level
+    period_type: quarter
+    div: 1000000
+  change:
+    mode: derived_pct
+    lag: 1
+    basis_ar: عن الربع السابق (كل ربع يغطي مواسم مختلفة)
+  press_release_value: 4.1
+charts:
+- kind: donuts
+  title_ar: المعتمرون من الخارج حسب الجنس (الشكل 1 من النشرة)
+  unit_ar: '% من الإجمالي'
+  why_ar: هل يغلب الذكور أم الإناث بين القادمين من خارج المملكة للعمرة؟ حصة كل جنس من معتمري الخارج، واختر الربع من الأزرار (النشرة تعرض آخر ربع).
+  note_ar: كل نشرة من الهيئة تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+  amount_unit: معتمر
+  period_types:
+  - quarter
+  picker_label: الربع
+  label_dec: 2
+  groups:
+  - title_ar: معتمرو الخارج
+    total:
+      dataset: umrah-statistics_1-0
+      block: 0
+      measure: level
+      name: ^معتمري الخارج \| الإجمالي$
+    items:
+    - label_ar: ذكور
+      sel:
+        dataset: umrah-statistics_1-0
+        block: 0
+        measure: level
+        name: ^معتمري الخارج \| ذكور$
+    - label_ar: إناث
+      sel:
+        dataset: umrah-statistics_1-0
+        block: 0
+        measure: level
+        name: ^معتمري الخارج \| إناث$
+  details:
+  - kind: gbars
+    tab: الداخل والخارج حسب الربع
+    title_ar: إجمالي المعتمرين من الداخل والخارج حسب الربع
+    unit_ar: مليون معتمر
+    why_ar: كم عدد المعتمرين في كل ربع، وكم منهم من الداخل ومن الخارج؟ الربع الثاني 2026 (أبريل إلى يونيو) هو الأحدث؛ مقارنة الأرباع تحتاج حذراً لأن كل ربع يغطي شهوراً مختلفة.
+    neutral: false
+    window: 4
+    labels: true
+    label_dec: 2
+    series:
+    - label_ar: معتمرو الداخل
+      dataset: umrah-statistics_1-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^معتمري الداخل \| الإجمالي$
+      div: 1000000
+    - label_ar: معتمرو الخارج
+      dataset: umrah-statistics_1-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^معتمري الخارج \| الإجمالي$
+      div: 1000000
+    - label_ar: الإجمالي
+      dataset: umrah-statistics_1-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^الإجمالي \| الإجمالي$
+      div: 1000000
+    note_ar: كل نشرة من الهيئة تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+  - kind: gbars
+    tab: الجنس حسب الربع
+    title_ar: المعتمرون حسب الجنس والربع
+    unit_ar: مليون معتمر
+    why_ar: كم ذكراً وكم أنثى اعتمروا في كل ربع؟ الذكور والإناث من الداخل والخارج معاً.
+    neutral: false
+    window: 4
+    labels: true
+    label_dec: 2
+    series:
+    - label_ar: ذكور
+      dataset: umrah-statistics_1-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^الإجمالي \| ذكور$
+      div: 1000000
+    - label_ar: إناث
+      dataset: umrah-statistics_1-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^الإجمالي \| إناث$
+      div: 1000000
+    note_ar: كل نشرة من الهيئة تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+  - kind: bars
+    tab: المعتمرون من الخارج حسب الشهر
+    title_ar: المعتمرون من الخارج حسب أشهر آخر ربع
+    unit_ar: معتمر
+    why_ar: في أي شهر يصل أكثر المعتمرين من الخارج؟ الجدول يوزّع إجمالي الربع على أشهره.
+    items:
+      dataset: umrah-statistics_1-10
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)$
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+      order: &id001
+      - يناير
+      - فبراير
+      - مارس
+      - أبريل
+      - مايو
+      - يونيو
+      - يوليو
+      - أغسطس
+      - سبتمبر
+      - أكتوبر
+      - نوفمبر
+      - ديسمبر
+    note_ar: أرقام الجنس والشهر في جدول الهيئة تقديرية (فيها كسور)، ويعرض الرسم الإجمالي الصحيح لكل شهر.
+    int: true
+  - kind: bars
+    tab: الفئات العمرية لمعتمري الخارج
+    title_ar: التوزيع النسبي لمعتمري الخارج حسب الفئات العمرية
+    unit_ar: '% من الإجمالي'
+    why_ar: ما أعمار المعتمرين القادمين من الخارج؟ حصة كل فئة عمرية من إجمالي معتمري الخارج في آخر ربع.
+    items:
+      dataset: umrah-statistics_1-11
+      block: 0
+      measure: distribution
+      period_type: quarter
+      row: ^[0-9]
+      col: ^التوزيع النسبي$
+      label_re: ^(.+?) \|
+      order:
+      - 0 - 14
+      - 15 - 24
+      - 25 -34
+      - 35 - 44
+      - 45 - 54
+      - 55 - 64
+      - 65+
+- kind: bars
+  title_ar: المعتمرون من الخارج حسب منافذ القدوم (الشكل 2 من النشرة)
+  unit_ar: '% من معتمري الخارج'
+  why_ar: من أين يصل المعتمرون القادمون من الخارج؟ حصة المنافذ الجوية والبرية والبحرية في آخر ربع.
+  items:
+    dataset: umrah-statistics_1-12
+    block: 0
+    measure: distribution
+    period_type: quarter
+    row: ^(جوي|بري|بحري)
+    col: ^التوزيع النسبي$
+    label_re: ^(.+?) \|
+    order:
+    - جوي
+    - بري
+    - بحري
+  note_ar: كل نشرة من الهيئة تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+- kind: gbars
+  title_ar: المعتمرون من الداخل حسب الجنس والجنسية (الشكل 3 من النشرة)
+  unit_ar: مليون معتمر
+  why_ar: من هم معتمرو الداخل؟ عدد الذكور والإناث السعوديين وغير السعوديين لكل ربع؛ آخر مجموعة هي آخر ربع كما تعرضه النشرة.
+  neutral: false
+  window: 4
+  labels: true
+  label_dec: 1
+  series:
+  - label_ar: سعوديون ذكور
+    dataset: umrah-statistics_1-1
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^الإجمالي \| سعودي / ذكور$
+    div: 1000000
+  - label_ar: سعوديون إناث
+    dataset: umrah-statistics_1-1
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^الإجمالي \| سعودي / إناث$
+    div: 1000000
+  - label_ar: غير سعوديين ذكور
+    dataset: umrah-statistics_1-1
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^الإجمالي \| غير سعودي / ذكور$
+    div: 1000000
+  - label_ar: غير سعوديين إناث
+    dataset: umrah-statistics_1-1
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^الإجمالي \| غير سعودي / إناث$
+    div: 1000000
+  note_ar: كل نشرة من الهيئة تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+  details:
+  - kind: bars
+    tab: أشهر الربع
+    title_ar: المعتمرون من الداخل حسب أشهر آخر ربع
+    unit_ar: معتمر
+    why_ar: في أي شهر يعتمر أكثر سكان المملكة؟ الجدول يوزّع إجمالي الربع على أشهره.
+    items:
+      dataset: umrah-statistics_1-5
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)$
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+      order: *id001
+    int: true
+  - kind: bars
+    tab: الفئات العمرية
+    title_ar: المعتمرون من الداخل حسب الفئات العمرية
+    unit_ar: معتمر
+    why_ar: ما أعمار معتمري الداخل؟ العدد في كل فئة عمرية في آخر ربع.
+    items:
+      dataset: umrah-statistics_1-1
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^[0-9]
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+      order:
+      - 0 - 14
+      - 15 - 24
+      - 25 -34
+      - 35 - 44
+      - 45 - 54
+      - 55 - 64
+      - 65+
+    int: true
+  - kind: bars
+    tab: المناطق الإدارية
+    title_ar: المعتمرون من الداخل حسب المنطقة الإدارية
+    unit_ar: معتمر
+    why_ar: من أي المناطق يأتي معتمرو الداخل؟ العدد لكل منطقة إدارية في آخر ربع.
+    items:
+      dataset: umrah-statistics_1-2
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(?!الإجمالي)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+    int: true
+  - kind: bars
+    tab: نوع الرحلة
+    title_ar: المعتمرون من الداخل حسب نوع الرحلة
+    unit_ar: معتمر
+    why_ar: هل يعتمر الناس مع العائلة أم منفردين أم مع الأصدقاء؟ العدد لكل نوع رحلة في آخر ربع.
+    items:
+      dataset: umrah-statistics_1-8
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(فردية|مع العائلة|مع الأصدقاء)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+      order:
+      - مع العائلة
+      - فردية
+      - مع الأصدقاء
+    int: true
+  - kind: bars
+    tab: عدد مرات العمرة
+    title_ar: المعتمرون من الداخل حسب عدد مرات العمرة
+    unit_ar: معتمر
+    why_ar: كم منهم أدى العمرة مرة واحدة وكم منهم أكثر من مرة؟ العدد في آخر ربع.
+    items:
+      dataset: umrah-statistics_1-5
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^الإجمالي$
+      col: ^(مرة واحدة|أكثر من مرة) / الإجمالي$
+      label_re: ^(.+?) \|
+      label_map:
+      - - مرة واحدة
+        - مرة واحدة
+      - - أكثر من مرة
+        - أكثر من مرة
+      order:
+      - مرة واحدة
+      - أكثر من مرة
+    int: true
+  - kind: bars
+    tab: تحمل التكاليف
+    title_ar: المعتمرون من الداخل حسب من يتحمل التكاليف
+    unit_ar: معتمر
+    why_ar: من يدفع تكاليف العمرة؟ العدد لكل فئة في آخر ربع.
+    items:
+      dataset: umrah-statistics_1-9
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(?!الإجمالي)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+    int: true
+- kind: gbars
+  title_ar: زوار المدينة المنورة حسب الجنس ونوع الزائر (الشكل 4 من النشرة)
+  unit_ar: مليون زائر
+  why_ar: كم زائراً للمدينة المنورة من الداخل والخارج، ذكوراً وإناثاً؟ لكل ربع؛ زوار الداخل للأغراض الدينية.
+  neutral: false
+  window: 4
+  labels: true
+  label_dec: 1
+  series:
+  - label_ar: زوار الداخل ذكور
+    dataset: umrah-statistics_2-0
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^زوار الداخل \| ذكور$
+    div: 1000000
+  - label_ar: زوار الداخل إناث
+    dataset: umrah-statistics_2-0
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^زوار الداخل \| إناث$
+    div: 1000000
+  - label_ar: زوار الخارج ذكور
+    dataset: umrah-statistics_2-0
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^زوار الخارج \| ذكور$
+    div: 1000000
+  - label_ar: زوار الخارج إناث
+    dataset: umrah-statistics_2-0
+    block: 0
+    measure: level
+    period_type: quarter
+    name: ^زوار الخارج \| إناث$
+    div: 1000000
+  note_ar: الشكل 4 في نشرة الربع الثاني 2026 يطبع 1.3 و0.7 لزوار الداخل و1.1 و0.9 لزوار الخارج، بينما جدول الهيئة وفقرة النشرة نفسها تعطيان 0.9 و0.6 و1.1 و1.0؛ المعروض هنا من جدول الهيئة. كل نشرة من الهيئة
+    تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+  details:
+  - kind: gbars
+    tab: إجمالي الزوار حسب الربع
+    title_ar: إجمالي زوار المدينة المنورة حسب الربع
+    unit_ar: مليون زائر
+    why_ar: كم عدد زوار المدينة المنورة في كل ربع؟ من الداخل (للأغراض الدينية) ومن الخارج.
+    neutral: false
+    window: 4
+    labels: true
+    label_dec: 2
+    series:
+    - label_ar: زوار الداخل
+      dataset: umrah-statistics_2-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^زوار الداخل \| الإجمالي$
+      div: 1000000
+    - label_ar: زوار الخارج
+      dataset: umrah-statistics_2-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^زوار الخارج \| الإجمالي$
+      div: 1000000
+    - label_ar: الإجمالي
+      dataset: umrah-statistics_2-0
+      block: 0
+      measure: level
+      period_type: quarter
+      name: ^الإجمالي \| الإجمالي$
+      div: 1000000
+    note_ar: كل نشرة من الهيئة تعرض ربعاً واحداً، فالتاريخ المعروض هو الأرباع التي صدرت لها نشرات (من الربع الثالث 2025).
+  - kind: bars
+    tab: منافذ قدوم زوار الخارج
+    title_ar: زوار المدينة المنورة من الخارج حسب منافذ القدوم
+    unit_ar: '% من زوار الخارج'
+    why_ar: من أين يصل زوار المدينة القادمون من الخارج؟ حصة كل منفذ في آخر ربع.
+    items:
+      dataset: umrah-statistics_2-13
+      block: 0
+      measure: distribution
+      period_type: quarter
+      row: ^(جوي|بري|بحري)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+      order:
+      - جوي
+      - بري
+      - بحري
+  - kind: bars
+    tab: نوع السكن
+    title_ar: زوار المدينة المنورة من الداخل حسب نوع السكن
+    unit_ar: زائر
+    why_ar: أين يبيت زوار الداخل؟ العدد لكل نوع سكن في آخر ربع.
+    items:
+      dataset: umrah-statistics_2-9
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(?!الإجمالي)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+    int: true
+  - kind: bars
+    tab: زوار الروضة وممر السلام
+    title_ar: زوار الروضة الشريفة وممر السلام
+    unit_ar: زائر
+    why_ar: كم زار الروضة الشريفة وممر السلام؟ العدد في آخر ربع (الجدول متاح من الربع الثاني 2026).
+    items:
+      dataset: umrah-statistics_2-15
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^(?!الإجمالي)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+    int: true
+  - kind: bars
+    tab: المصلون في الحرمين
+    title_ar: المصلون في الحرمين الشريفين
+    unit_ar: مصلٍّ
+    why_ar: كم عدد المصلين في الحرم المكي والحرم النبوي؟ العدد في آخر ربع (الجدول متاح من الربع الثاني 2026).
+    items:
+      dataset: umrah-statistics_2-16
+      block: 0
+      measure: level
+      period_type: quarter
+      row: ^عدد المصلين في الحرم (المكي|المدني)
+      col: ^الإجمالي$
+      label_re: ^(.+?) \|
+      label_map:
+      - - المكي
+        - الحرم المكي
+      - - المدني
+        - الحرم النبوي
+    int: true

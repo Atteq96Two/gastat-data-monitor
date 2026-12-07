@@ -1,0 +1,27 @@
+fingerprint: ecfa57e15636
+status: reviewed
+first_seen:
+  publication_id: 12207648
+  sheet: '2.14'
+  release_date: '2026-03-08'
+label_roles:
+- label_ar
+header_level_types:
+- ar
+value_columns: 3
+measure_types:
+- level
+units:
+- ''
+scales:
+- 1
+period_sources:
+- sheet_title
+title_sample: توزيع زوار المدينة المنورة من الخارج حسب نوع الزائر للربع الثالث من
+  عام 2025 جدول (2.14)
+validation_on_first_run: pass
+notes:
+- 'Reviewed 2026-12-07 against the Q2 2026 and Q3 2025 workbooks: one quarter per
+  edition, rows are the category (gender, nationality, age group, region, trip type,
+  port), columns are gender or month; values are persons (shares where the sheet says
+  distribution). The edition keeps its own quarter, history comes from the four editions.'

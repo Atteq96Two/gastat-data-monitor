@@ -14,8 +14,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 W = ROOT / "web" / "data"
 CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
+LAST_TXT = ""
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
-          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade"}
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
 ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
@@ -46,6 +47,8 @@ def pdf_numbers(rid, release):
     except Exception as e:                          # noqa: BLE001
         return None, f"pdftotext failed: {e}"
     txt = re.sub("[‎‏‪-‮]", "", txt)
+    global LAST_TXT
+    LAST_TXT = txt
     return set(re.findall(r"\d+(?:\.\d+)?", txt)), pub["title_en"]
 
 
@@ -69,9 +72,11 @@ def figures(r):
     out = []
     h = r["headline"]
     if h:
-        out += [("headline", h["value"], 0 if r["id"] == "trade" else 1), ("headline arrow", h["change"]["value"], 1)]    # the trade bulletin prints the monthly exports as a chart label (115) and the change in the text (14.2)
+        out += [("headline", h["value"], 0 if r["id"] == "trade" else 1), ("headline arrow", h["change"]["value"], 1)] if r["id"] != "umrah" else [("headline", h["value"], 1)]    # the trade bulletin prints the monthly exports as a chart label (115) and the change in the text (14.2)
     for c in r["charts"]:
         t = c["title"]
+        if r["id"] == "umrah" and "الشكل 4" in t:
+            continue                        # the bulletin's Figure 4 prints values that contradict its own text and table; checked apart (umrah_text below)
         if c["kind"] == "line" and not c.get("selectable"):
             if c["unit"].startswith("الرقم القياسي ("):
                 continue        # index levels: the bulletin prints changes, not levels (the REI level chart is the owner's addition); they are checked against the Excel by gastat/verify.py
@@ -82,7 +87,7 @@ def figures(r):
         elif c["kind"] == "gbars" and r["id"] == "wrt" and not c.get("labels"):
             continue                        # Figure 4 (automobile sales) is drawn without values; its changes are in the text and checked by the headline-style assertions of the spec
         elif c["kind"] == "gbars":          # every bar of the quarters the bulletin draws (its figures show the last 6 to 7 periods)
-            n = c.get("window") or (12 if c["unit"].startswith("الرقم القياسي (") else 6)
+            n = 1 if r["id"] == "umrah" else c.get("window") or (12 if c["unit"].startswith("الرقم القياسي (") else 6)      # the Umrah bulletin shows one quarter
             for s in c["series"]:
                 # the IPI bulletin's non-oil labels differ slightly from its own sheet; the Trade in Services workbook was updated after the bulletin (2025 quarters, see its footnote)
                 out += [(f"{t} / {s['label']} / {p}", v, (0 if c.get('label_dec') == 0 else -1 if (n == 12 and s["label"] == "الأنشطة غير النفطية") else -2 if (r["id"] == "tis" and p.startswith("2025")) else 1)) for p, v in s["points"][-n:]]
@@ -116,7 +121,7 @@ def cpi_groups(r):
     return out
 
 
-for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt"):
+for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt", "umrah"):
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:
@@ -142,6 +147,24 @@ for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi",
     bad = [(lab, v) for lab, v, d in items if not has(nums, v, d) and not any(rid == k[0] and lab.endswith(k[1]) and round(v) == n_ for k, n_ in VISUAL.items())]
     for lab, v in bad:
         check(False, f"{rid}: {lab} = {v} is not printed in the PDF bulletin ({why})")
+    if rid == "umrah":
+        txt = LAST_TXT
+        def has_count(v):
+            return f"{int(round(v)):,}" in txt
+        # the counts the bulletin prints in its text (Q2 2026), against the card's own values
+        d1 = next(c for c in r["charts"] if c["kind"] == "donuts")["groups"][0]["periods"][r["period"]]["slices"]
+        g3 = {s_["label"]: s_["points"][-1][1] * 1e6 for s_ in next(c for c in r["charts"] if "الشكل 3" in c["title"])["series"]}
+        f4 = {s_["label"]: s_["points"][-1][1] * 1e6 for s_ in next(c for c in r["charts"] if "الشكل 4" in c["title"])["series"]}
+        for lab, v in [("foreign males", d1[0]["amount"]), ("foreign females", d1[1]["amount"]), ("internal Saudi", g3["سعوديون ذكور"] + g3["سعوديون إناث"]), ("internal non-Saudi", g3["غير سعوديين ذكور"] + g3["غير سعوديين إناث"]),
+                       ("internal males", g3["سعوديون ذكور"] + g3["غير سعوديين ذكور"]), ("internal females", g3["سعوديون إناث"] + g3["غير سعوديين إناث"]),
+                       ("Madinah internal visitors", f4["زوار الداخل ذكور"] + f4["زوار الداخل إناث"]), ("Madinah foreign visitors", f4["زوار الخارج ذكور"] + f4["زوار الخارج إناث"]),
+                       ("headline total", r["headline"]["value"] * 1e6)]:
+            check(has_count(v), f"umrah: {lab} = {int(round(v)):,} is printed in the bulletin text")
+        check(has_count(next(x for x in r["charts"] if x["kind"] == "donuts")["groups"][0]["periods"][r["period"]]["slices"][0]["amount"] + d1[1]["amount"]), "umrah: foreign pilgrims total is printed")
+        for s_ in ("1.3", "0.7"):     # Figure 4's stale labels (see the card's note): still in the bulletin, so the note stays accurate
+            check(s_ in nums, f"umrah: the bulletin's Figure 4 still prints {s_} (card note)")
+        check(abs(f4["زوار الداخل ذكور"] / (f4["زوار الداخل ذكور"] + f4["زوار الداخل إناث"]) * 100 - 61.4) < 0.05, "umrah: internal Madinah visitors' male share is 61.4% as printed in the bulletin text")
+        check(abs(f4["زوار الخارج ذكور"] / (f4["زوار الخارج ذكور"] + f4["زوار الخارج إناث"]) * 100 - 52.8) < 0.05, "umrah: foreign Madinah visitors' male share is 52.8% as printed in the bulletin text")
     print("ok  " if not bad else "BAD ", rid, f"{len(items) - len(bad)}/{len(items)} figures found in:", why)
 print("failures:", len(fails), "| skipped:", skips)
 sys.exit(1 if fails else 0)

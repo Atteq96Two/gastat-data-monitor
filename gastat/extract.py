@@ -238,7 +238,7 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
         col_ar = " / ".join(t for t in texts if script(t) in ("ar", "none"))
         col_en = " / ".join(t for t in texts if script(t) == "en")
         is_ts = any(x["role"] in ("year", "month") for x in d["label_cols"])  # time series: columns are items, the title names the measure
-        ov = next((o for o in (recipe or {}).get("measure_overrides", []) if o.get("sheet") == sheet), {})
+        ov = next((o for o in (recipe or {}).get("measure_overrides", []) if o.get("sheet") == sheet and o.get("publication_id") in (None, pub["publication_id"])), {})
         mt = ov.get("measure_type") or (recipe or {}).get("measure_type") or (measure_type("", title_txt) if is_ts else measure_type(" ".join(texts), title_txt))
         p = pt = base = None
         if dates and (mt != "rate" or len(same_text.get(tuple(texts_raw), ())) >= 3):
@@ -311,7 +311,7 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
                            base_period=base, unit=u, scale=sc, col_text=" | ".join(texts))
     # a reviewed recipe may define columns outright when the header's merged cells cannot be read (one entry per 0-based sheet column)
     for o in (recipe or {}).get("col_overrides", []) or []:
-        if (not o.get("sheet") or o["sheet"] == sheet) and o["col"] in col_info:
+        if (not o.get("sheet") or o["sheet"] == sheet) and o.get("publication_id") in (None, pub["publication_id"]) and o["col"] in col_info:
             ci_ = col_info[o["col"]]
             for k_, k2_ in (("col_ar", "col_ar"), ("col_en", "col_en"), ("sub", "col_sub"), ("measure_type", "measure_type"), ("unit", "unit"), ("scale", "scale"), ("base_period", "base_period")):
                 if k_ in o:

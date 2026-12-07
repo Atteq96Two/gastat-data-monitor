@@ -1,0 +1,27 @@
+fingerprint: 51acd1a95073
+status: reviewed
+first_seen:
+  publication_id: 20540505
+  sheet: '2.0'
+  release_date: '2026-08-23'
+label_roles:
+- label_ar
+header_level_types:
+- ar
+value_columns: 3
+measure_types:
+- level
+units:
+- ''
+scales:
+- 1
+period_sources:
+- sheet_title
+title_sample: إجمالي زوار المدينة المنورة من الداخل والخارج حسب الجنس للربع الأول
+  لعام 2026 جدول (2.0)
+validation_on_first_run: pass
+notes:
+- 'Reviewed 2026-12-07 against the Q2 2026 and Q3 2025 workbooks: one quarter per
+  edition, rows are the category (gender, nationality, age group, region, trip type,
+  port), columns are gender or month; values are persons (shares where the sheet says
+  distribution). The edition keeps its own quarter, history comes from the four editions.'

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:44:46+00:00",
+ "generated_at": "2026-12-07T06:48:42+00:00",
  "count": 177,
  "publications": [
   {
@@ -154,10 +154,19 @@
      "size_bytes": 479122,
      "url": "https://www.stats.gov.sa/documents/20117/2435281/Umrah+Statistics+Q2+2026-AR.xlsx/915151bd-debc-f8fd-b205-7788d2f460c0",
      "version": "version=1.0&t=1795926901194",
-     "sha256": null
+     "sha256": "84f9b6758fde6aa5cce77d8f01c07de3eac5e25572ad89b7ea46f9c27e816f1b"
     }
    ],
-   "status": "new"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T06:48:42+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 31,
+    "skipped_decoration": 4
+   },
+   "values_added": 0,
+   "values_revised": 0
   },
   {
    "publication_id": 28173775,
@@ -2450,10 +2459,19 @@
      "name": "Umrah Statistics Q1 2026-AR.xlsx",
      "size_bytes": 462533,
      "url": "https://www.stats.gov.sa/documents/20117/2435281/Umrah+Statistics+Q1+2026-AR.xlsx/259313ff-0510-cd35-7ad5-8191e3d66549",
-     "sha256": null
+     "sha256": "6c73930a4d9316bed4617ed76dae43990eda598df76610ffa172cb1ab6dcc2c8"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T06:48:42+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 29,
+    "skipped_decoration": 4
+   },
+   "values_added": 0,
+   "values_revised": 0
   },
   {
    "publication_id": 20535839,
@@ -3838,10 +3856,19 @@
      "name": "Umrah Statistics for Q4 of 2025 AR).xlsx",
      "size_bytes": 415389,
      "url": "https://www.stats.gov.sa/documents/20117/2435245/Umrah+Statistics+for+Q4+of+2025+AR%29.xlsx/02837d28-2d36-9c44-2e40-8ce9648ada2c",
-     "sha256": null
+     "sha256": "a640dae710b581a29253ce49cf7a1628c4555d13b340a54d8d6ff680c14b832d"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T06:48:42+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 28,
+    "skipped_decoration": 4
+   },
+   "values_added": 0,
+   "values_revised": 0
   },
   {
    "publication_id": 15125564,
@@ -5524,10 +5551,19 @@
      "name": "Umrah_Statistics_for_Q3_of_2025-AR_(1).xlsx_fixed_12207613",
      "size_bytes": 449412,
      "url": "https://www.stats.gov.sa/documents/20117/2435281/Umrah_Statistics_for_Q3_of_2025-AR_%281%29.xlsx_fixed_12207613/f628e1ec-3463-7287-f1b6-821a6e70aeb2",
-     "sha256": null
+     "sha256": "1a2094fbcd9f2787a3430852d3a41ab1ffd23251c5f8916452fcff4697bc3705"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T06:48:42+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 28,
+    "skipped_decoration": 4
+   },
+   "values_added": 0,
+   "values_revised": 0
   },
   {
    "publication_id": 11995417,

@@ -1,0 +1,28 @@
+fingerprint: 471a1516448e
+status: reviewed
+first_seen:
+  publication_id: 12207648
+  sheet: '1.12'
+  release_date: '2026-03-08'
+label_roles:
+- label_ar
+- label_ar
+header_level_types:
+- ar
+value_columns: 1
+measure_types:
+- distribution
+units:
+- ''
+scales:
+- 1
+period_sources:
+- sheet_title
+title_sample: التوزيع النسبي لمعتمري الخارج حسب منافذ القدوم للربع الثالث من عام 2025
+  حدول ( 1.12) نوع المنفذ التوزيع النسبي
+validation_on_first_run: pass
+notes:
+- 'Reviewed 2026-12-07 against the Q2 2026 and Q3 2025 workbooks: one quarter per
+  edition, rows are the category (gender, nationality, age group, region, trip type,
+  port), columns are gender or month; values are persons (shares where the sheet says
+  distribution). The edition keeps its own quarter, history comes from the four editions.'

@@ -122,6 +122,7 @@ def bars_chart(c):
             continue
         lab = label_of(name, it)
         b = dict(label=lab, value=R.sig(r["value"] * it.get("mul", 1) / it.get("div", 1)), cell=r["source_cell"])
+        latest_row = r
         if _key(lab) in wm:
             b["weight"] = round(wm[_key(lab)], 2)
         bars.append(b)
@@ -130,7 +131,7 @@ def bars_chart(c):
         bars.sort(key=lambda b: pos.get(b["label"], len(pos)))
     else:
         bars.sort(key=lambda b: -b["value"])
-    lp = g.iloc[-1]
+    lp = latest_row            # a row of the latest period (the last group iterated may end in an earlier one)
     hist = {}
     for name, gg in pairs:
         gg = gg.sort_values(["_ord", "release_date"]).drop_duplicates("period", keep="last")
@@ -738,7 +739,7 @@ def ipi_chart(c, spec):
 # ---------------------------------------------------------------- Excel export support: English file-name slugs, and the full history behind snapshot charts
 REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
                "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
-               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "rbl": "register-based-labour-market", "bci": "business-confidence", "cci": "consumer-confidence"}
+               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "rbl": "register-based-labour-market", "umrah": "umrah-statistics", "bci": "business-confidence", "cci": "consumer-confidence"}
 SLUG_WORDS = [("التوزيع النسبي|الحصص|أهم", "shares"), ("فئات الخدمات|فئة الخدمات", "service-categories"), ("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
               ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
               ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),
@@ -843,7 +844,8 @@ def donuts_chart(c):
             sl = [dict(label=lab, value=round(d[p] / tot[p] * 100, 4), amount=round(d[p] / dv, 3)) for lab, d, _ in items]
             rest = 100 - sum(x["value"] for x in sl)
             assert -0.5 < rest < 100, f"{c['title_ar']}: the named items add to {100 - rest:.1f}% of the total in {p}"
-            sl.append(dict(label=g["rest_label"], value=round(rest, 4), amount=round(tot[p] / dv - sum(x["amount"] for x in sl), 3), rest=True))
+            if g.get("rest_label"):       # no rest slice when the named items are the whole total (e.g. male and female)
+                sl.append(dict(label=g["rest_label"], value=round(rest, 4), amount=round(tot[p] / dv - sum(x["amount"] for x in sl), 3), rest=True))
             periods[p] = dict(label=_plabel_ar(p), slices=sl)
         groups.append(dict(title=g.get("title_ar", ""), periods=periods))
         allper |= set(periods)
