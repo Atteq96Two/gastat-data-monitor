@@ -16,7 +16,7 @@ CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
 LAST_TXT = ""
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
-          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics"}
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics", "tisa": r"^International Trade in Services, 20\d\d$"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
 ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
@@ -121,7 +121,7 @@ def cpi_groups(r):
     return out
 
 
-for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt", "umrah"):
+for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt", "umrah", "tisa"):
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:
@@ -144,7 +144,10 @@ for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi",
         check(pk["count"] == len({it["label"] for dv in pk["divisions"] for g in dv["groups"] for it in g["items"] if it["prices"][last] is not None}), "avgprices: card count equals the items priced in the latest month")
     # one label of the trade bulletin's Figure 2 (re-exports, Sep 2025: 13) is drawn as vertical text that pdftotext does not return; it was read from the rendered page
     VISUAL = {("trade", "إعادة التصدير / 2025-09"): 13}
-    bad = [(lab, v) for lab, v, d in items if not has(nums, v, d) and not any(rid == k[0] and lab.endswith(k[1]) and round(v) == n_ for k, n_ in VISUAL.items())]
+    # the annual Trade in Services bulletin's Figure 1 donut labels are drawn as paths, not text; read from the rendered page (one decimal)
+    VISUAL1 = {("tisa", "الصادرات / السفر"): 63.5, ("tisa", "الصادرات / الخدمات الأخرى"): 18.7, ("tisa", "الواردات / النقل"): 27.4, ("tisa", "الواردات / السفر"): 22.6,
+               ("tisa", "الواردات / الأعمال الأخرى"): 14.1, ("tisa", "الواردات / الخدمات الأخرى"): 35.9}
+    bad = [(lab, v) for lab, v, d in items if not has(nums, v, d) and not any(rid == k[0] and lab.endswith(k[1]) and round(v) == n_ for k, n_ in VISUAL.items()) and not any(rid == k[0] and lab.endswith(k[1]) and round(v + 1e-9, 1) == n_ for k, n_ in VISUAL1.items())]
     for lab, v in bad:
         check(False, f"{rid}: {lab} = {v} is not printed in the PDF bulletin ({why})")
     if rid == "umrah":

@@ -739,7 +739,7 @@ def ipi_chart(c, spec):
 # ---------------------------------------------------------------- Excel export support: English file-name slugs, and the full history behind snapshot charts
 REPORT_SLUG = {"cpi": "consumer-price-index", "ppi": "producer-price-index", "rei": "real-estate-price-index", "avgprices": "average-prices", "gdp_flash": "gdp-flash-estimates",
                "gdp_na": "gdp-national-accounts", "ipi": "industrial-production-index", "trade": "international-trade", "fdi": "foreign-direct-investment", "labor": "labour-market",
-               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "rbl": "register-based-labour-market", "umrah": "umrah-statistics", "bci": "business-confidence", "cci": "consumer-confidence"}
+               "tourism": "tourism-accommodation", "tis": "international-trade-in-services", "wrt": "wholesale-and-retail-trade", "rbl": "register-based-labour-market", "umrah": "umrah-statistics", "tisa": "international-trade-in-services-annual", "bci": "business-confidence", "cci": "consumer-confidence"}
 SLUG_WORDS = [("التوزيع النسبي|الحصص|أهم", "shares"), ("فئات الخدمات|فئة الخدمات", "service-categories"), ("معاد الأساس", "rebased"), ("مقارنة|قارن", "comparison"), ("المساهم|مساهمة", "contribution"), ("المكمش|الضمني|الضمنية", "deflator"),
               ("الجارية|جارية|جاري", "current-prices"), ("الحقيقي|الحقيقية|حقيقي", "real"), ("موسمياً|الموسمية", "seasonally-adjusted"), ("نمو|النمو", "growth"),
               ("على أساس سنوي|السنوي|سنوي", "yoy"), ("على أساس ربعي|الربعي|ربعي", "qoq"), ("على أساس شهري|التغير الشهري|الشهري", "mom"),

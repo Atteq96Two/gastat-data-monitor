@@ -1,0 +1,33 @@
+fingerprint: 21f224d91ecd
+status: reviewed
+first_seen:
+  publication_id: 27354142
+  sheet: Export-الصادرات
+  release_date: '2026-10-29'
+label_roles:
+- code
+- label_ar
+- label_en
+- code
+header_level_types:
+- mixed
+- mixed
+value_columns: 3
+measure_types:
+- level
+units:
+- ''
+scales:
+- 1000000.0
+period_sources:
+- header
+- publication
+title_sample: الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade
+  in Services Exports by Type of Service ( مليون mi
+validation_on_first_run: review
+notes:
+- 'Reviewed 2026-12-07 against the 2025 annual workbook and bulletin: rows are the
+  service category with its code (1 travel, 2 transport ...), columns are the years
+  2023 to 2025, values are millions of SAR (exports, imports and the balance, which
+  is negative for a deficit).'
+unit: SAR

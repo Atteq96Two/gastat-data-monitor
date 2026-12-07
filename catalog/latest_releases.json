@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:48:42+00:00",
+ "generated_at": "2026-12-07T10:35:59+00:00",
  "releases": [
   {
    "publication_id": 28254126,
@@ -35,7 +35,7 @@
    "release_date": "2026-11-29",
    "domain": "Environmental and Spatial Statistics",
    "reference_period": "2026-Q2",
-   "status": "processed_with_quarantine"
+   "status": "processed"
   },
   {
    "publication_id": 28173775,
@@ -206,7 +206,7 @@
    "release_date": "2026-10-29",
    "domain": "Economic Statistics",
    "reference_period": "2025",
-   "status": "phase2"
+   "status": "processed_with_quarantine"
   },
   {
    "publication_id": 27323688,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:48:42+00:00",
+ "generated_at": "2026-12-07T10:35:59+00:00",
  "count": 177,
  "publications": [
   {
@@ -928,11 +928,19 @@
      "name": "International Trade in Services 2025.xlsx",
      "size_bytes": 279748,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/International+Trade+in+Services+2025.xlsx/11b2072c-f026-64ce-763f-1aaf5bd7d9f8",
-     "sha256": null,
+     "sha256": "533be409872b2eb4c0738e5c9fb0c48d5a819b18115bf18a00bca27fc32d160a",
      "version": "version=1.0&t=1793179168194"
     }
    ],
-   "status": "phase2"
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-07T10:35:59+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 3
+   },
+   "values_added": 0,
+   "values_revised": 0
   },
   {
    "publication_id": 27323688,

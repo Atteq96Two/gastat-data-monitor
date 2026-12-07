@@ -220,9 +220,14 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
         texts_raw = list(texts)
         dates = [t for k, t in toks if k == "date"]
         years = [t for k, t in toks if k == "year"]
+        if not years:       # a year typed as text ('2024' beside a numeric 2025 in the same header row) is still the column's year
+            years = [t.strip() for k, t in toks if k == "text" and re.fullmatch(r"(19|20)\d\d", t.strip())]
+            texts_drop = set(years)
+        else:
+            texts_drop = set()
         quarters = [t for k, t in toks if k == "quarter"]
         months_tok = [t for k, t in toks if k == "month"]
-        texts = [t for t in texts if t not in spilled_titles]
+        texts = [t for t in texts if t not in spilled_titles and t.strip() not in texts_drop]
         codes = [t for t in texts if script(t) == "none" and re.fullmatch(r"[\d.\-]+", t)]
         texts = [t for t in texts if t not in codes]
         base_toks = [t for t in texts if re.fullmatch(r"\s*(\d{4}\s*=\s*100|100\s*=\s*\d{4})\s*", t)]
