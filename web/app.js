@@ -631,7 +631,7 @@ function line(host, series, colors, o) {
     const stp = (y1 - y0) / (ticks.length - 1), dec = Math.abs(stp - Math.round(stp)) < 1e-9 ? 0 : Math.abs(stp * 10 - Math.round(stp * 10)) < 1e-9 ? 1 : 2;
     let xt = [];
     if (n > 36) { periods.forEach((p, i) => { if (/-(01|Q1)$/.test(p) || /^\d{4}$/.test(p)) xt.push(i); }); const k = Math.ceil(xt.length / 6); xt = xt.filter((_, j) => j % k === 0); }
-    else { const m = Math.min(n, compact ? 3 : (W < 520 ? 4 : 6)); for (let j = 0; j < m; j++) xt.push(Math.round(j * (n - 1) / Math.max(1, m - 1))); xt = [...new Set(xt)]; }
+    else { const m = Math.min(n, compact ? 3 : (W < 520 ? (n <= 6 ? n : 4) : 6)); for (let j = 0; j < m; j++) xt.push(Math.round(j * (n - 1) / Math.max(1, m - 1))); xt = [...new Set(xt)]; }
     const xl = i => n > 36 ? periods[i].slice(0, 4) : pshort(periods[i]);
     let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${(series[0] && series[0].label) || ''}">`;
     for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 && y0 < 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t, dec)}</text>`;
@@ -752,7 +752,7 @@ function barsGroup(host, series, cols, o) {
   const dec = (y1 - y0) / (ticks.length - 1) % 1 ? 1 : 0, strong = o.emph != null && n * kb <= 48, ld = o.dec != null ? o.dec : null, lf = v => ld != null ? fmt(v, ld) : barFmt(v), rot = bw < 17;
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="أعمدة مجمعة" style="direction:ltr;display:block">`;
   for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, dec)}</text>`;
-  const want = Math.min(n, W < 520 ? 4 : (o.labels ? n : 8)), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
+  const want = Math.min(n, W < 520 ? (n <= 6 ? n : 4) : (o.labels ? n : 8)), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
   for (const i of xs) s += `<text x="${L + slot * (i + .5)}" y="${H - 6}" text-anchor="middle" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
   if (o.stack) {            // stacked columns with the segment value inside and the total above (the bulletins' stacked figures)
     const sgw = Math.min(slot * .6, 64);
