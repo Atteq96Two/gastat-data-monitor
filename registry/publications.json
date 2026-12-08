@@ -1,7 +1,139 @@
 {
- "generated_at": "2026-12-07T10:35:59+00:00",
- "count": 177,
+ "generated_at": "2026-12-08T08:26:09+00:00",
+ "count": 181,
  "publications": [
+  {
+   "publication_id": 28267931,
+   "slug": "gross-domestic-product-q3-of-2026",
+   "title_ar": "الناتج المحلي الإجمالي للربع الثالث 2026",
+   "title_en": "Gross Domestic Product Q3 of 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الحسابات القومية",
+    "إحصاءات الناتج المحلي الإجمالي"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-08",
+   "published_at_utc": "2026-12-08T05:36:00Z",
+   "reference_period": "2026-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "GDP Q3 2026 AR.pdf",
+     "size_bytes": 256933,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/GDP+Q3+2026+AR.pdf/556a961b-9d52-8dfb-7e6d-2d034814eedf",
+     "version": "version=1.0&t=1796704810896",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "GDP_Q3_2026_AR (1).xlsx",
+     "size_bytes": 1255194,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/GDP_Q3_2026_AR+%281%29.xlsx/3859324b-5540-da82-921f-d0441908c1e0",
+     "version": "version=1.0&t=1796704832469",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 28266122,
+   "slug": "annual-national-accounts-publication-2025",
+   "title_ar": "نشرة الحسابات القومية السنوية لعام 2025",
+   "title_en": "Annual National Accounts Publication 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الحسابات القومية",
+    "إحصاءات الناتج المحلي الإجمالي"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-08",
+   "published_at_utc": "2026-12-08T05:36:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Annual National Accounts Publication 2025 AR.pdf",
+     "size_bytes": 289349,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Annual+National+Accounts+Publication+2025+AR.pdf/f4dd1e4c-f143-6035-75ea-c3a546ec9e89",
+     "version": "version=1.0&t=1796641310999",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Annual National Accounts Publication 2025_AR (1).xlsx",
+     "size_bytes": 918999,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Annual+National+Accounts+Publication+2025_AR+%281%29.xlsx/a7dc073d-7fc6-04e0-9724-02abeeb36b07",
+     "version": "version=1.0&t=1796705098296",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 28265142,
+   "slug": "supply-and-use-tables-and-input-output-tables-by-sections-2018-2024",
+   "title_ar": "جداول العرض والاستخدام، وجداول المدخلات والمخرجات حسب الأبواب من 2018 - 2024",
+   "title_en": "Supply and Use Tables and Input-Output Tables by Sections (2018-2024)",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الحسابات القومية",
+    "جداول العرض والاستخدام  والمدخلات والمخرجات"
+   ],
+   "frequency": "periodic",
+   "release_date": "2026-12-08",
+   "published_at_utc": "2026-12-08T05:37:00Z",
+   "reference_period": "2018",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "SUT and IO By Sections - AR.xlsx",
+     "size_bytes": 680946,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/SUT+and+IO+By+Sections+-+AR.xlsx/df70e100-e7de-0f3f-b4b8-11ed3d813e52",
+     "version": "version=1.0&t=1796620569346",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 28265101,
+   "slug": "supply-and-use-tables-and-input-output-tables-by-divisions-2018-2024",
+   "title_ar": "جداول العرض والاستخدام، وجداول المدخلات والمخرجات حسب الأقسام من 2018 - 2024",
+   "title_en": "Supply and Use Tables and Input-Output Tables by Divisions (2018-2024)",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الحسابات القومية",
+    "جداول العرض والاستخدام  والمدخلات والمخرجات"
+   ],
+   "frequency": "periodic",
+   "release_date": "2026-12-08",
+   "published_at_utc": "2026-12-08T05:37:00Z",
+   "reference_period": "2018",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "SUT and IO By Divisions - AR.xlsx",
+     "size_bytes": 3539757,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/SUT+and+IO+By+Divisions+-+AR.xlsx/27e9ad6b-f1e7-81db-51bc-83ec6afa147e",
+     "version": "version=1.0&t=1796620089011",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28254126,
    "slug": "non-profit-organization-statistics-2025",
@@ -3384,9 +3516,19 @@
      "name": "Labor Market Statistics Q1 2026 AR.xlsx",
      "size_bytes": 403369,
      "url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
-     "sha256": null
+     "sha256": "6b9c17dbd9d516ece3b30fa5245a7d4ecf006dda2fa12cd6feee83d1eb740c73"
     }
-   ]
+   ],
+   "status": "processed",
+   "seed": true,
+   "processed_at": "2026-12-08T08:26:09+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "held": 3,
+    "pass": 48
+   },
+   "values_added": 2603,
+   "values_revised": 0
   },
   {
    "publication_id": 19062214,

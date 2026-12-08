@@ -202,7 +202,7 @@ function tabs(box, charts) {
 function chart2(c) {
   const d = el('div', 'chart');
   d.append(el('h4', null, c.title));
-  const meta = ['table', 'table_months', 'bars_pair', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'table_sections', 'trade_matrix', 'trade_cs', 'donuts'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
+  const meta = ['table', 'table_months', 'table_series', 'bars_pair', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'table_sections', 'trade_matrix', 'trade_cs', 'donuts'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
   d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${meta}${plabel(c.period)}`));
   if (c.kind === 'line') c.selectable ? pickLine(d, c) : fixedLine(d, c);
   else if (c.kind === 'bars') bars(d, c);
@@ -220,6 +220,7 @@ function chart2(c) {
   else if (c.kind === 'donuts') donuts(d, c);
   else if (c.kind === 'panels') panels(d, c);
   else if (c.kind === 'table_months') tableMonths(d, c);
+  else if (c.kind === 'table_series') tableSeries(d, c);
   else if (c.kind === 'bars_pair') barsPair(d, c);
   const xr = el('div', 'xrow'); xr.append(xButton('تنزيل Excel', ex => ex.downloadChart(c, xctx()))); d.append(xr);
   d.append(el('p', 'why', c.why));
@@ -298,7 +299,7 @@ const seriesColors = c => c.series.map((_, i) => c.neutral && c.emphasis === i ?
 function fixedLine(d, c) {
   const cols = seriesColors(c);
   const host = el('div', 'plot');
-  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, emph: c.emphasis, dots: c.dots }); host._redraw = draw; };
+  const draw = () => { line(host, lastN(c.series, rb.st.n), cols, { unit: c.unit, events: c.fold_notes ? null : c.events, force: true, emph: c.emphasis, dots: c.dots, ref: c.ref_line }); host._redraw = draw; };
   const rb = rangeBar(c.series, c.unit, draw, c.default_range);
   if (rb.bar) d.append(rb.bar);
   if (c.series.length > 1) d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.emphasis));
@@ -335,7 +336,7 @@ function pickLine(d, c) {
       chg.innerHTML = ''; chg.append(el('h5', null, 'ما الذي ارتفع وما الذي انخفض خلال الفترة (%)')); bars(chg, { bars: all });
     }
     if (!view.length) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; host._redraw = draw; return; }
-    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي', dots: c.dots }); host._redraw = draw;
+    line(host, view, view.map(s => colorOf(slots.indexOf(s.label))), { unit: c.unit, force: true, tipUnit: isReb() ? '' : null, official: 'الرسمي', dots: c.dots, ref: isReb() ? null : c.ref_line }); host._redraw = draw;
   };
   for (const s of c.series) {
     const b = el('button', 'chip', `<i></i><span>${s.label}</span>${s.weight != null ? `<small>الوزن ${ltr(fmt(s.weight, 1) + '%')}</small>` : ''}`); b.type = 'button'; b.dataset.l = s.label;
@@ -624,6 +625,7 @@ function line(host, series, colors, o) {
     let mn = Math.min(...vals), mx = Math.max(...vals);
     const pct = /%|نقطة مئوية/.test(o.unit || '');
     if (pct) { mn = Math.min(mn, 0); mx = Math.max(mx, 0); }
+    if (o.ref) { mn = Math.min(mn, o.ref.value); mx = Math.max(mx, o.ref.value); }
     const ticks = niceTicks(mn, mx, compact ? 2 : 4), y0 = ticks[0], y1 = ticks[ticks.length - 1];
     const n = periods.length, X = i => L + (n === 1 ? (W - L - R) / 2 : i / (n - 1) * (W - L - R)), Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
     const stp = (y1 - y0) / (ticks.length - 1), dec = Math.abs(stp - Math.round(stp)) < 1e-9 ? 0 : Math.abs(stp * 10 - Math.round(stp * 10)) < 1e-9 ? 1 : 2;
@@ -634,6 +636,7 @@ function line(host, series, colors, o) {
     let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${(series[0] && series[0].label) || ''}">`;
     for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 && y0 < 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t, dec)}</text>`;
     if (!o.hideX) for (const i of xt) s += `<text x="${X(i)}" y="${H - 4}" text-anchor="${i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}">${xl(i)}</text>`;
+    if (o.ref) s += `<line x1="${L}" x2="${W - R}" y1="${Y(o.ref.value)}" y2="${Y(o.ref.value)}" style="stroke:var(--ink-3)" stroke-width="1.2" stroke-dasharray="5 4"/><text x="${W - R - 4}" y="${Y(o.ref.value) - 5}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${o.ref.label}</text>`;
     const ends = [];
     series.forEach((sr, k) => {
       const col = colors[k % colors.length]; let dpath = '', seg = [];
@@ -703,7 +706,7 @@ function bars(d, c) {
 function gbars(d, c) {
   const cols = seriesColors(c).map((x, i) => c.neutral ? x : colorOf(i % 6)), host = el('div', 'plot');
   const view = () => c.xorder ? c.series : lastN(c.series, c.window || rb.st.n);        // `window`: the PDF's own window, fixed (no period buttons)
-  const draw = () => { barsGroup(host, view(), cols, { unit: c.unit, emph: c.neutral ? c.emphasis : null, labels: c.labels, dec: c.label_dec, lines: c.line_series, xorder: c.xorder }); host._redraw = draw; };
+  const draw = () => { barsGroup(host, view(), cols, { unit: c.unit, emph: c.neutral ? c.emphasis : null, labels: c.labels, dec: c.label_dec, lines: c.line_series, xorder: c.xorder, stack: c.stack, ymin: c.ymin }); host._redraw = draw; };
   const rb = c.window || c.xorder ? { bar: null, st: { n: c.window } } : rangeBar(c.series, c.unit, draw, c.default_range != null ? c.default_range : isChange(c.unit) ? 1 : 2);
   if (rb.bar) d.append(rb.bar);
   d.append(legend(c.series.map(s => ({ ...s, label: s.label + (s.weight != null ? ' · الوزن ' + fmt(s.weight, 1) + '%' : '') })), cols, c.neutral ? c.emphasis : null), host); draw();
@@ -743,20 +746,35 @@ function barsGroup(host, series, cols, o) {
   const present = new Set(series.flatMap(s => s.points.map(p => p[0]))), periods = o.xorder ? o.xorder.filter(k => present.has(k)) : [...present].sort(), n = periods.length, isLine = sr => (o.lines || []).includes(sr.label), kb = series.filter(sr => !isLine(sr)).length || 1;
   if (!n) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; return; }
   const vals = series.flatMap(s => s.points.map(p => p[1]).filter(v => v != null));
-  const ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 4), y0 = ticks[0], y1 = ticks[ticks.length - 1];
+  const tot = o.stack ? periods.map(p => series.reduce((a, sr) => { const f = sr.points.find(q => q[0] === p); return a + (f && f[1] != null ? f[1] : 0); }, 0)) : null;
+  const ticks = niceTicks(o.ymin != null && Math.min(...vals) >= o.ymin ? o.ymin : Math.min(0, ...vals), Math.max(0, ...(tot || vals)), 4), y0 = ticks[0], y1 = ticks[ticks.length - 1], base = y0 > 0 ? y0 : 0;
   const Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B), slot = (W - L - R) / n, gw = Math.min(slot * .84, kb * (o.labels ? (kb === 1 ? 60 : 30) : 24)), bw = gw / kb, gx = i => L + slot * i + (slot - gw) / 2;
   const dec = (y1 - y0) / (ticks.length - 1) % 1 ? 1 : 0, strong = o.emph != null && n * kb <= 48, ld = o.dec != null ? o.dec : null, lf = v => ld != null ? fmt(v, ld) : barFmt(v), rot = bw < 17;
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="أعمدة مجمعة" style="direction:ltr;display:block">`;
   for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, dec)}</text>`;
   const want = Math.min(n, W < 520 ? 4 : (o.labels ? n : 8)), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
   for (const i of xs) s += `<text x="${L + slot * (i + .5)}" y="${H - 6}" text-anchor="middle" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
+  if (o.stack) {            // stacked columns with the segment value inside and the total above (the bulletins' stacked figures)
+    const sgw = Math.min(slot * .6, 64);
+    periods.forEach((p, i) => {
+      let acc = 0; const sx = L + slot * i + (slot - sgw) / 2;
+      series.forEach((sr, j) => {
+        const f = sr.points.find(q => q[0] === p), v = f && f[1] != null ? f[1] : 0; if (!v) return;
+        const yT = Y(acc + v), h = Y(acc) - yT;
+        s += `<rect x="${sx}" y="${yT}" width="${sgw}" height="${Math.max(1, h - 1)}" style="fill:${cols[j]}"/>`;
+        if (h > 15) s += `<text x="${sx + sgw / 2}" y="${yT + h / 2 + 4}" text-anchor="middle" style="fill:#fff;font-size:10.5px;font-weight:700">${lf(v)}</text>`;
+        acc += v;
+      });
+      s += `<text x="${sx + sgw / 2}" y="${Y(acc) - 4}" text-anchor="middle" style="fill:var(--ink);font-size:11px;font-weight:700">${lf(acc)}</text>`;
+    });
+  }
   let bj = 0;
   series.forEach((sr, j) => {
-    if (isLine(sr)) return;
+    if (isLine(sr) || o.stack) return;
     const m = new Map(sr.points.map(p => [p[0], p[1]])), jj = bj++;
     periods.forEach((p, i) => {
       const v = m.get(p); if (v == null) return;
-      const y = Math.min(Y(v), Y(0)), h = Math.max(1, Math.abs(Y(v) - Y(0))), cxb = gx(i) + jj * bw + bw / 2;
+      const y = Math.min(Y(v), Y(base)), h = Math.max(1, Math.abs(Y(v) - Y(base))), cxb = gx(i) + jj * bw + bw / 2;
       s += `<rect x="${gx(i) + jj * bw}" y="${y}" width="${Math.max(2, bw - 1)}" height="${h}" rx="2" style="fill:${cols[j]};opacity:${o.emph != null && o.emph !== j ? .55 : 1}"/>`;
       if (o.labels || (strong && o.emph === j)) {
         const ty = v >= 0 ? y - 4 : y + h + (rot ? 4 : 11);
@@ -829,6 +847,23 @@ function tableMonths(d, c) {
     const tr = el('tr'); tr.innerHTML = `<td class="l">${r.label}</td><td>${ltr(fmt(r.weight, 2))}</td>${r.vals.map(v => `<td>${ltr(fmt(v, 1))}</td>`).join('')}<td>${chg1(r.yoy)}</td><td>${chg1(r.mom)}</td>`; tb.append(tr);
   }
   t.append(tb); w.append(t); d.append(w);
+}
+function tableSeries(d, c) {      // a bulletin table: series as rows and periods as columns (or the other way round with `transpose`); `group` rows head a block of rows
+  const w = el('div', 'tblwrap'), t = el('table', 'tbl'), dec = c.dec != null ? c.dec : 1;
+  const cell = (v, r) => v == null ? '<span class="na">–</span>' : ltr(fmt(v, r.dec != null ? r.dec : dec)) + (r.suffix || '');
+  let h = '', tb = '';
+  if (c.transpose) {
+    h = `<th class="l">${c.corner || 'الفترة'}</th>` + c.rows.map(r => `<th>${r.label}</th>`).join('');
+    c.periods.forEach((p, i) => { tb += `<tr><td class="l">${plabel(p)}</td>` + c.rows.map(r => `<td>${cell(r.vals[i], r)}</td>`).join('') + '</tr>'; });
+  } else {
+    h = `<th class="l">${c.corner || 'البند'}</th>` + c.periods.map(p => `<th>${plabel(p)}</th>`).join('');
+    let g = null;
+    for (const r of c.rows) {
+      if (r.group && r.group !== g) { g = r.group; tb += `<tr class="lv1"><td class="l" colspan="${c.periods.length + 1}"><b>${g}</b></td></tr>`; }
+      tb += `<tr><td class="l"${r.group ? ' style="padding-inline-start:14px"' : ''}>${r.label}</td>` + r.vals.map(v => `<td>${cell(v, r)}</td>`).join('') + '</tr>';
+    }
+  }
+  t.innerHTML = `<thead><tr>${h}</tr></thead><tbody>${tb}</tbody>`; w.append(t); d.append(w);
 }
 const chg1 = v => v == null ? '<span class="na">–</span>' : `<span class="chg">${v > 0.05 ? ARROW.up : v < -0.05 ? ARROW.down : ARROW.flat}${ltr(fmt(Math.abs(v), 1))}</span>`;
 function barsPair(d, c) {          // two bars per category: the first measure (dark) and the second (light), on one shared scale

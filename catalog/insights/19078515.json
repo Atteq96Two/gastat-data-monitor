@@ -1,0 +1,410 @@
+{
+ "publication_id": "19078515",
+ "datasets": 41,
+ "insight_count": 9,
+ "headline_ids": [
+  "19078515-001",
+  "19078515-002",
+  "19078515-003",
+  "19078515-004",
+  "19078515-005",
+  "19078515-006",
+  "19078515-007",
+  "19078515-008"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "labor-market-statistics_2-1",
+   "sheet": "2-1",
+   "period": "2026-Q1",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / السعوديين / الاناث: 9% في الربع الأول 2026، مقابل 10.31% (-1.31 نقطة مئوية) في الربع الرابع 2025، ومقابل 10.54% (-1.54 نقطة مئوية) في الربع الأول 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الأول 2021).",
+   "text_en": "الجنسية / السعوديين / الاناث: 9% in Q1 2026, versus 10.31% (-1.31 percentage points) in Q4 2025, and versus 10.54% (-1.54 percentage points) in Q1 2025, the lowest in the available data (since Q1 2021).",
+   "numbers": {
+    "value": 9.0,
+    "period": "2026-Q1",
+    "prev_value": 10.3120165786,
+    "prev_period": "2025-Q4",
+    "prev_diff": -1.3120165786,
+    "yoy_value": 10.5352789465,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": -1.5352789465,
+    "history_start": "2021-Q1",
+    "history_observations": 21
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 9.0,
+     "cell": "2-1!R28C3"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 10.3120165786,
+     "cell": "2-1!R27C3"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 10.5352789465,
+     "cell": "2-1!R24C3"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 المعدل الربعي للبطالة حسب الجنسية والجنس- سلسة زمنية جدول (2-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "labor-market-statistics_2-1",
+   "sheet": "2-1",
+   "period": "2026-Q1",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: 7.2% في الربع الأول 2026، مقابل 8.15% (-0.95 نقطة مئوية) في الربع الرابع 2025، ومقابل 8.11% (-0.91 نقطة مئوية) في الربع الأول 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الأول 2021).",
+   "text_en": "الجنسية / الإجمالي / الاناث: 7.2% in Q1 2026, versus 8.15% (-0.95 percentage points) in Q4 2025, and versus 8.11% (-0.91 percentage points) in Q1 2025, the lowest in the available data (since Q1 2021).",
+   "numbers": {
+    "value": 7.2,
+    "period": "2026-Q1",
+    "prev_value": 8.1506367244,
+    "prev_period": "2025-Q4",
+    "prev_diff": -0.9506367244,
+    "yoy_value": 8.1137827092,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": -0.9137827092,
+    "history_start": "2021-Q1",
+    "history_observations": 21
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 7.2,
+     "cell": "2-1!R28C9"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 8.1506367244,
+     "cell": "2-1!R27C9"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 8.1137827092,
+     "cell": "2-1!R24C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 المعدل الربعي للبطالة حسب الجنسية والجنس- سلسة زمنية جدول (2-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-002",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-1",
+   "sheet": "5-1",
+   "period": "2026-Q1",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 35.05% في الربع الأول 2026، مقابل 35.96% (-0.91 نقطة مئوية) في الربع الرابع 2025، ومقابل 36.75% (-1.7 نقطة مئوية) في الربع الأول 2025.",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 35.05% in Q1 2026, versus 35.96% (-0.91 percentage points) in Q4 2025, and versus 36.75% (-1.7 percentage points) in Q1 2025.",
+   "numbers": {
+    "value": 35.0506430165,
+    "period": "2026-Q1",
+    "prev_value": 35.963071,
+    "prev_period": "2025-Q4",
+    "prev_diff": -0.9124279835,
+    "yoy_value": 36.7498293502,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": -1.6991863337,
+    "history_observations": 20,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 35.0506430165,
+     "cell": "5-1!R28C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 35.963071,
+     "cell": "5-1!R27C6"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 36.7498293502,
+     "cell": "5-1!R24C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 المعدل الربعي للمشاركة في القوى العاملة حسب الجنسية والجنس - سلسة الزمنية جدول (5-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-003",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-1",
+   "sheet": "4-1",
+   "period": "2026-Q1",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 33.73% في الربع الأول 2026، مقابل 34.54% (-0.82 نقطة مئوية) في الربع الرابع 2025، ومقابل 35.63% (-1.9 نقطة مئوية) في الربع الأول 2025.",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 33.73% in Q1 2026, versus 34.54% (-0.82 percentage points) in Q4 2025, and versus 35.63% (-1.9 percentage points) in Q1 2025.",
+   "numbers": {
+    "value": 33.7276327274,
+    "period": "2026-Q1",
+    "prev_value": 34.5442162333,
+    "prev_period": "2025-Q4",
+    "prev_diff": -0.8165835059,
+    "yoy_value": 35.6300579503,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": -1.9024252229,
+    "history_observations": 21,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 33.7276327274,
+     "cell": "4-1!R28C6"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 34.5442162333,
+     "cell": "4-1!R27C6"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 35.6300579503,
+     "cell": "4-1!R24C6"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 المعدل الربعي للمشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس - سلسلة زمنية جدول (4-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-004",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-1",
+   "sheet": "4-1",
+   "period": "2026-Q1",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الذكور: 92.96% في الربع الأول 2026، مقابل 92.54% (+0.42 نقطة مئوية) في الربع الرابع 2025، ومقابل 94.03% (-1.07 نقطة مئوية) في الربع الأول 2025.",
+   "text_en": "الجنسية / غير السعوديين / الذكور: 92.96% in Q1 2026, versus 92.54% (+0.42 percentage points) in Q4 2025, and versus 94.03% (-1.07 percentage points) in Q1 2025.",
+   "numbers": {
+    "value": 92.9572927364,
+    "period": "2026-Q1",
+    "prev_value": 92.5383051943,
+    "prev_period": "2025-Q4",
+    "prev_diff": 0.4189875421,
+    "yoy_value": 94.0267987874,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": -1.0695060511,
+    "history_observations": 21,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 92.9572927364,
+     "cell": "4-1!R28C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 92.5383051943,
+     "cell": "4-1!R27C5"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 94.0267987874,
+     "cell": "4-1!R24C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 المعدل الربعي للمشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس - سلسلة زمنية جدول (4-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-005",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-1",
+   "sheet": "5-1",
+   "period": "2026-Q1",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الذكور: 94.11% في الربع الأول 2026، مقابل 93.92% (+0.19 نقطة مئوية) في الربع الرابع 2025، ومقابل 94.62% (-0.51 نقطة مئوية) في الربع الأول 2025.",
+   "text_en": "الجنسية / غير السعوديين / الذكور: 94.11% in Q1 2026, versus 93.92% (+0.19 percentage points) in Q4 2025, and versus 94.62% (-0.51 percentage points) in Q1 2025.",
+   "numbers": {
+    "value": 94.1103519344,
+    "period": "2026-Q1",
+    "prev_value": 93.918312,
+    "prev_period": "2025-Q4",
+    "prev_diff": 0.1920399344,
+    "yoy_value": 94.6175330845,
+    "yoy_period": "2025-Q1",
+    "yoy_diff": -0.5071811501,
+    "history_observations": 20,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 94.1103519344,
+     "cell": "5-1!R28C5"
+    },
+    {
+     "period": "2025-Q4",
+     "value": 93.918312,
+     "cell": "5-1!R27C5"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 94.6175330845,
+     "cell": "5-1!R24C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 المعدل الربعي للمشاركة في القوى العاملة حسب الجنسية والجنس - سلسة الزمنية جدول (5-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-006",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: الأعلى بين 7 بنود هو الأفراد في سن العمل الأساسي / 8065.530387012824 (8,804 ريال) والأدنى هو الشباب / 3006.704490386926 (2,890 ريال) في الربع الأول 2026.",
+   "text_en": "الجنسية / الإجمالي / الاناث: Highest of 7 items is الأفراد في سن العمل الأساسي / 8065.530387012824 (8,804 SAR), lowest is الشباب / 3006.704490386926 (2,890 SAR) in Q1 2026.",
+   "numbers": {
+    "items": 7,
+    "highest": 8803.5033372421,
+    "lowest": 2890.2623471953,
+    "period": "2026-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 8803.5033372421,
+     "cell": "6-1!R11C10"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 2890.2623471953,
+     "cell": "6-1!R8C10"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية (ريال سعودي) جدول (6-1-1) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-007",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الذكور: الأعلى بين 7 بنود هو الأفراد في سن العمل الأساسي / 8065.530387012824 (7,955 ريال) والأدنى هو الشباب / 3006.704490386926 (3,024 ريال) في الربع الأول 2026.",
+   "text_en": "الجنسية / الإجمالي / الذكور: Highest of 7 items is الأفراد في سن العمل الأساسي / 8065.530387012824 (7,955 SAR), lowest is الشباب / 3006.704490386926 (3,024 SAR) in Q1 2026.",
+   "numbers": {
+    "items": 7,
+    "highest": 7955.1371315502,
+    "lowest": 3024.4757264853,
+    "period": "2026-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 7955.1371315502,
+     "cell": "6-1!R11C9"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 3024.4757264853,
+     "cell": "6-1!R8C9"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / الإجمالي / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية (ريال سعودي) جدول (6-1-1) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-008",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q1",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجنسية / السعوديين / الإجمالي: الأعلى بين 7 بنود هو الأفراد في سن العمل الأساسي / 8065.530387012824 (14,670 ريال) والأدنى هو الشباب / 3006.704490386926 (5,714 ريال) في الربع الأول 2026.",
+   "text_en": "الجنسية / السعوديين / الإجمالي: Highest of 7 items is الأفراد في سن العمل الأساسي / 8065.530387012824 (14,670 SAR), lowest is الشباب / 3006.704490386926 (5,714 SAR) in Q1 2026.",
+   "numbers": {
+    "items": 7,
+    "highest": 14670.242482325,
+    "lowest": 5714.1363897037,
+    "period": "2026-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q1",
+     "value": 14670.242482325,
+     "cell": "6-1!R11C5"
+    },
+    {
+     "period": "2026-Q1",
+     "value": 5714.1363897037,
+     "cell": "6-1!R8C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q1+2026+AR.xlsx/1206d299-be48-2760-7707-3021b4e1037e",
+   "series_label": "الجنسية / السعوديين / الإجمالي",
+   "table_title": "إحصاءات سوق العمل الربع الأول 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية (ريال سعودي) جدول (6-1-1) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "19078515-009",
+   "headline": false
+  }
+ ],
+ "title_ar": "إحصاءات سوق العمل للربع الأول 2026",
+ "title_en": "Labor Market Statistics- Q1 2026",
+ "release_date": "2026-06-30",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-08T08:26:09+00:00"
+}

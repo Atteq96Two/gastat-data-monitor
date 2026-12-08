@@ -1,4 +1,5 @@
-schema: 2
+# Consumer confidence: levels 1 and 2 mirror GASTAT's Q2 2026 bulletin (Figure 1: the latest three months, table of 2026, Figure 2)
+schema: 3
 id: cci
 name_ar: مؤشر ثقة المستهلك
 group: confidence
@@ -6,23 +7,94 @@ frequency: quarterly
 description_ar: مدى تفاؤل المستهلكين تجاه الاقتصاد، والحياد عند 100
 headline:
   label_ar: مؤشر ثقة المستهلك
-  unit_ar: "نقطة"
-  series: {dataset: consumer-confidence-index_time-serise, name: "المؤشر العام", measure: index, period_type: month}
-  change: {mode: derived_pct, lag: 1, basis_ar: "عن الشهر السابق"}
-  press_release_value: 110.0    # GASTAT press release, Q2 2026 (June 2026, 110 points)
-level1:
-  kind: line
-  title_ar: مؤشر ثقة المستهلك
-  unit_ar: "نقطة"
-  why_ar: "هل المستهلكون متفائلون أم متشائمون؟ المؤشر شهري: 100 حياد، وما فوقه تفاؤل وما دونه تشاؤم."
-  explain: [cci_def]
+  unit_ar: نقطة
   series:
-    - {label_ar: مؤشر ثقة المستهلك, dataset: consumer-confidence-index_time-serise, name: "المؤشر العام", measure: index, period_type: month}
-level2:
+    dataset: consumer-confidence-index_time-serise
+    name: المؤشر العام
+    measure: index
+    period_type: month
+  change:
+    mode: derived_pct
+    lag: 1
+    basis_ar: عن الشهر السابق
+  press_release_value: 110.0
+charts:
+- kind: gbars
+  title_ar: 'الشكل 1: المؤشر العام لثقة المستهلك'
+  unit_ar: نقطة
+  neutral: true
+  window: 3
+  labels: true
+  label_dec: 0
+  why_ar: هل المستهلكون متفائلون؟ المؤشر العام في آخر ثلاثة أشهر بالقيم، كما في الشكل 1 من النشرة؛ 100 حياد وما فوقه تفاؤل.
+  explain:
+  - cci_def
+  series:
+  - label_ar: المؤشر العام لثقة المستهلك
+    dataset: consumer-confidence-index_time-serise
+    block: 0
+    name: ^المؤشر العام
+    measure: index
+    period_type: month
+  details:
   - kind: line
-    title_ar: مؤشر ثقة المستهلك ومؤشر الحالة الاقتصادية
-    unit_ar: "نقطة"
-    why_ar: "هل ثقة المستهلك في الاقتصاد نفسه أعلى من ثقته الكلية؟ مؤشر الحالة الاقتصادية بجانب مؤشر ثقة المستهلك."
+    tab: أطول سجل، المؤشران
+    title_ar: مؤشر ثقة المستهلك ومؤشر الحالة الاقتصادية، أطول سجل
+    unit_ar: نقطة
+    dots: true
+    why_ar: كيف تطورت الثقة؟ المؤشران على المقياس نفسه (0 إلى 200)، وخط 100 هو الحياد؛ السلسلة المتاحة تبدأ من يناير 2025 في ملفات الهيئة.
+    explain:
+    - cci_def
+    ref_line:
+      value: 100
+      label: محايد 100
     series:
-      - {label_ar: مؤشر ثقة المستهلك, dataset: consumer-confidence-index_time-serise, name: "المؤشر العام", measure: index, period_type: month}
-      - {label_ar: مؤشر الحالة الاقتصادية, dataset: consumer-confidence-index_time-serise, name: "مؤشر الحالة الاقتصادية", measure: index, period_type: month}
+    - label_ar: المؤشر العام لثقة المستهلك
+      dataset: consumer-confidence-index_time-serise
+      block: 0
+      name: ^المؤشر العام
+      measure: index
+      period_type: month
+    - label_ar: مؤشر الحالة الاقتصادية
+      dataset: consumer-confidence-index_time-serise
+      block: 0
+      name: ^مؤشر الحالة الاقتصادية
+      measure: index
+      period_type: month
+- kind: table_series
+  title_ar: المؤشرات الرئيسة لثقة المستهلك، أشهر 2026
+  unit_ar: نقطة
+  corner: المؤشر
+  last: 6
+  dec: 0
+  why_ar: كيف تغيّر المؤشران شهراً بعد شهر هذا العام؟ المؤشر العام ومؤشر الحالة الاقتصادية لأشهر 2026، كما في جدول النشرة.
+  rows:
+  - label_ar: المؤشر العام لثقة المستهلك
+    sel:
+      dataset: consumer-confidence-index_time-serise
+      block: 0
+      name: ^المؤشر العام
+      measure: index
+      period_type: month
+  - label_ar: مؤشر الحالة الاقتصادية
+    sel:
+      dataset: consumer-confidence-index_time-serise
+      block: 0
+      name: ^مؤشر الحالة الاقتصادية
+      measure: index
+      period_type: month
+- kind: gbars
+  title_ar: 'الشكل 2: مؤشر الحالة الاقتصادية'
+  unit_ar: نقطة
+  neutral: true
+  window: 3
+  labels: true
+  label_dec: 0
+  why_ar: هل يرى المستهلكون الأوضاع الاقتصادية جيدة؟ مؤشر الحالة الاقتصادية في آخر ثلاثة أشهر بالقيم، كما في الشكل 2 من النشرة.
+  series:
+  - label_ar: مؤشر الحالة الاقتصادية
+    dataset: consumer-confidence-index_time-serise
+    block: 0
+    name: ^مؤشر الحالة الاقتصادية
+    measure: index
+    period_type: month

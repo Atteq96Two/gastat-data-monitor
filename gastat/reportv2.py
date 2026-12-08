@@ -62,7 +62,7 @@ def common(c, extra=None):
         d["events"] = c["events"]
     if c.get("base") is not None:
         d["base"] = c["base"]
-    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "xorder", "int", "keep_order", "amount_unit", "picker_label"):
+    for k in ("rebase", "rebase_from", "breaks", "picker", "compare", "emphasis", "export", "default_range", "neutral", "compare_levels", "dots", "fold_notes", "ranges", "labels", "label_dec", "window", "line_series", "xorder", "int", "keep_order", "amount_unit", "picker_label", "stack", "ymin", "corner", "transpose", "dec", "ref_line"):
         if c.get(k) is not None:
             d[k] = c[k]
     d.update(extra or {})
@@ -786,6 +786,47 @@ def _hist(pairs_by_label, f=1.0):
 
 
 
+def table_series(c):
+    """A bulletin table: each row a series (GASTAT's own rows), each column a period. `last: N` takes the N latest periods the rows share, `offsets` the latest period
+    and the periods a given number of quarters before it. `newest_first` reverses the periods; `transpose` draws the periods as rows."""
+    rows, full, last_all = [], {}, []
+    for it in c["rows"]:
+        s = R.ser(dict(it["sel"], label_ar=it["label_ar"]))
+        rows.append((it, dict(s["points"]), s))
+        last_all.append(max(dict(s["points"]), key=lambda p: R.I.ordinal(p)[0]))
+    last = min(last_all, key=lambda p: R.I.ordinal(p)[0])
+    assert all(x == last for x in last_all), f"{c['title_ar']}: rows end in different periods {set(last_all)}"
+    allp = sorted({p for _, d, _ in rows for p in d}, key=lambda p: R.I.ordinal(p)[0])
+    if c.get("offsets"):
+        periods = [_shift_q(last, k) for k in c["offsets"]]
+    else:
+        periods = [p for p in allp if R.I.ordinal(p)[0] <= R.I.ordinal(last)[0]][-c.get("last", 3):]
+    if c.get("newest_first"):
+        periods = periods[::-1]
+    out = []
+    for it, d, s in rows:
+        out.append(dict(label=it["label_ar"], group=it.get("group", ""), vals=[R.sig(d[p]) if p in d else None for p in periods], dec=it.get("dec"), suffix=it.get("suffix", "")))
+        full[(it.get("group", "") + " / " if it.get("group") else "") + it["label_ar"]] = [(p, v) for p, v in sorted(d.items(), key=lambda kv: R.I.ordinal(kv[0])[0])]
+    first = rows[0][2]
+    return common(c, dict(kind="table_series", periods=periods, rows=out, history=_hist(full), period=last, scale=1, source=R.source_of(first, c["rows"][0]["sel"]["dataset"])))
+
+
+def gcat_q(c):
+    """Grouped columns with the categories on the x axis and one series per quarter, each category from any quarterly series (e.g. the labour indicators of one age group in the two latest quarters)."""
+    sers = [(it["label_ar"], R.ser(dict(it["sel"], label_ar=it["label_ar"]))) for it in c["items"]]
+    last = min((max(dict(s["points"]), key=lambda p: R.I.ordinal(p)[0]) for _, s in sers), key=lambda p: R.I.ordinal(p)[0])
+    series = []
+    for k in c.get("offsets", [-1, 0]):
+        p = _shift_q(last, k)
+        pts = []
+        for lab, s in sers:
+            d = dict(s["points"])
+            assert p in d, f"{c['title_ar']}: {lab} has no value in {p}"
+            pts.append([lab, d[p]])
+        series.append(dict(label=_plabel_ar(p), points=pts))
+    return common(c, dict(kind="gbars", series=series, xorder=[lab for lab, _ in sers], neutral=False, period=last, scale=1, source=R.source_of(sers[0][1], c["items"][0]["sel"]["dataset"])))
+
+
 def share_bars(c):
     """Shares of a total (the PDF's donut charts): the named rows over the table's total row, and the rest of the total as the last bar. Computed from GASTAT's own figures."""
     X = c["data"]
@@ -945,6 +986,10 @@ def make(c, spec):
         return [top_shares(c)]
     if k == "gcat":
         return [gcat(c)]
+    if k == "gcat_q":
+        return [gcat_q(c)]
+    if k == "table_series":
+        return [table_series(c)]
     if k == "ipi":
         return [ipi_chart(c, spec)]
     if k == "trade_matrix":

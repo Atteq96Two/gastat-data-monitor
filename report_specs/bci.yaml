@@ -1,4 +1,5 @@
-schema: 2
+# Business confidence: levels 1 and 2 mirror GASTAT's October 2026 bulletin (Table 1, Figures 1 to 3, 13 months); the bulletin draws the figures as columns
+schema: 3
 id: bci
 name_ar: مؤشر ثقة الأعمال
 group: confidence
@@ -7,24 +8,140 @@ description_ar: قراءة شهرية لتوقعات الشركات حول نش�
 headline:
   label_ar: مؤشر ثقة الأعمال
   unit_ar: نقطة
-  series: {dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}
-  change: {mode: published, lag: 1, basis_ar: "عن الشهر السابق", unit: "%", series: {dataset: business-confidence-index-for_3, name: "^مؤشر ثقة الأعمال العام$", measure: rate, period_type: month}}
-  press_release_value: 55.5     # GASTAT press release, October 2026
-level1:
-  kind: line
-  title_ar: مؤشر ثقة الأعمال
-  unit_ar: نقطة
-  why_ar: "هل تتفاءل الشركات أم تتشاءم؟ المؤشر شهري على مقياس 0 إلى 100: 50 محايد، وما فوقه تفاؤل وما دونه تشاؤم."
-  explain: [bci_def, bci_scale]
   series:
-    - {label_ar: مؤشر ثقة الأعمال, dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}
-level2:
-  - kind: line
-    title_ar: القطاعات الثلاثة
-    unit_ar: نقطة
-    why_ar: "أي القطاعات أكثر تفاؤلاً؟ المؤشر لقطاعات الصناعة والخدمات والتشييد على المقياس نفسه، إلى جانب المؤشر الكلي."
+    dataset: business-confidence-index-for_2
+    name: ^مؤشر ثقة الأعمال العام
+    measure: index
+    period_type: month
+  change:
+    mode: published
+    lag: 1
+    basis_ar: عن الشهر السابق
+    unit: '%'
     series:
-      - {label_ar: الصناعة, dataset: business-confidence-index-for_2, name: "قطاع الصناعة", measure: index, period_type: month}
-      - {label_ar: الخدمات, dataset: business-confidence-index-for_2, name: "قطاع الخدمات", measure: index, period_type: month}
-      - {label_ar: التشييد, dataset: business-confidence-index-for_2, name: "قطاع التشييد", measure: index, period_type: month}
-      - {label_ar: المؤشر الكلي, dataset: business-confidence-index-for_2, name: "^مؤشر ثقة الأعمال العام", measure: index, period_type: month}
+      dataset: business-confidence-index-for_3
+      name: ^مؤشر ثقة الأعمال العام$
+      measure: rate
+      period_type: month
+  press_release_value: 55.5
+charts:
+- kind: table_series
+  title_ar: 'الجدول 1: مؤشر ثقة الأعمال العام ومعدل التغير الشهري'
+  unit_ar: نقطة
+  corner: الشهر
+  transpose: true
+  newest_first: true
+  last: 13
+  dec: 1
+  why_ar: هل تتحسن ثقة الأعمال أم تتراجع؟ قيمة المؤشر العام ومعدل تغيره الشهري لآخر 13 شهراً، الأحدث أولاً، كما في جدول النشرة.
+  explain:
+  - bci_def
+  - bci_scale
+  rows:
+  - label_ar: قيمة المؤشر
+    sel:
+      dataset: business-confidence-index-for_2
+      block: 0
+      name: ^مؤشر ثقة الأعمال العام
+      measure: index
+      period_type: month
+  - label_ar: معدل التغير الشهري %
+    sel:
+      dataset: business-confidence-index-for_3
+      block: 0
+      name: ^مؤشر ثقة الأعمال العام$
+      measure: rate
+      period_type: month
+    suffix: '%'
+  details:
+  - kind: line
+    tab: أطول سجل، المؤشر والقطاعات
+    title_ar: مؤشر ثقة الأعمال العام والقطاعات الثلاثة، أطول سجل
+    unit_ar: نقطة
+    dots: true
+    why_ar: 'كيف تطورت الثقة منذ 2023؟ يفتح الرسم على المؤشر العام؛ اختر قطاعاً أو أكثر لتقارنه، وخط 50 هو الحياد: فوقه تفاؤل وتحته تشاؤم.'
+    explain:
+    - bci_def
+    - bci_scale
+    - rebased_index
+    compare_levels: true
+    breaks: []
+    selectable: true
+    default:
+    - المؤشر العام
+    ref_line:
+      value: 50
+      label: محايد 50
+    series:
+    - label_ar: المؤشر العام
+      dataset: business-confidence-index-for_2
+      block: 0
+      name: ^مؤشر ثقة الأعمال العام
+      measure: index
+      period_type: month
+    - label_ar: الصناعة
+      dataset: business-confidence-index-for_2
+      block: 0
+      name: قطاع الصناعة
+      measure: index
+      period_type: month
+    - label_ar: الخدمات
+      dataset: business-confidence-index-for_2
+      block: 0
+      name: قطاع الخدمات
+      measure: index
+      period_type: month
+    - label_ar: التشييد
+      dataset: business-confidence-index-for_2
+      block: 0
+      name: قطاع التشييد
+      measure: index
+      period_type: month
+- kind: gbars
+  title_ar: 'الشكل 1: مؤشر ثقة الأعمال في قطاع الصناعة'
+  unit_ar: نقطة
+  neutral: true
+  window: 13
+  labels: true
+  label_dec: 1
+  ymin: 50
+  why_ar: هل تتفاءل منشآت الصناعة؟ المؤشر لآخر 13 شهراً بالقيم، كما في الشكل 1 من النشرة؛ 50 حياد.
+  series:
+  - label_ar: قطاع الصناعة
+    dataset: business-confidence-index-for_2
+    block: 0
+    name: قطاع الصناعة
+    measure: index
+    period_type: month
+- kind: gbars
+  title_ar: 'الشكل 2: مؤشر ثقة الأعمال في قطاع الخدمات'
+  unit_ar: نقطة
+  neutral: true
+  window: 13
+  labels: true
+  label_dec: 1
+  ymin: 50
+  why_ar: هل تتفاءل منشآت الخدمات؟ المؤشر لآخر 13 شهراً بالقيم، كما في الشكل 2 من النشرة؛ 50 حياد.
+  series:
+  - label_ar: قطاع الخدمات
+    dataset: business-confidence-index-for_2
+    block: 0
+    name: قطاع الخدمات
+    measure: index
+    period_type: month
+- kind: gbars
+  title_ar: 'الشكل 3: مؤشر ثقة الأعمال في قطاع التشييد'
+  unit_ar: نقطة
+  neutral: true
+  window: 13
+  labels: true
+  label_dec: 1
+  ymin: 50
+  why_ar: هل تتفاءل منشآت التشييد؟ المؤشر لآخر 13 شهراً بالقيم، كما في الشكل 3 من النشرة؛ 50 حياد.
+  series:
+  - label_ar: قطاع التشييد
+    dataset: business-confidence-index-for_2
+    block: 0
+    name: قطاع التشييد
+    measure: index
+    period_type: month

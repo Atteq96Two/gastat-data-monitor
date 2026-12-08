@@ -16,7 +16,7 @@ CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
 LAST_TXT = ""
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
-          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics", "tisa": r"^International Trade in Services, 20\d\d$"}
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics", "tisa": r"^International Trade in Services, 20\d\d$", "labor": r"^Labou?r Market Statistics", "bci": r"^Business Confidence Index", "cci": r"^Consumer Confidence Index", "tourism": r"^Tourism Establishments Statistics"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
 ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
@@ -49,7 +49,8 @@ def pdf_numbers(rid, release):
     txt = re.sub("[‎‏‪-‮]", "", txt)
     global LAST_TXT
     LAST_TXT = txt
-    return set(re.findall(r"\d+(?:\.\d+)?", txt)), pub["title_en"]
+    nums = set(re.findall(r"\d+(?:\.\d+)?", txt)) | {x.replace(",", "") for x in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?", txt)}      # 1,069.1 is one number
+    return nums, pub["title_en"]
 
 
 def shown(v, d):
@@ -72,7 +73,7 @@ def figures(r):
     out = []
     h = r["headline"]
     if h:
-        out += [("headline", h["value"], 0 if r["id"] == "trade" else 1), ("headline arrow", h["change"]["value"], 1)] if r["id"] != "umrah" else [("headline", h["value"], 1)]    # the trade bulletin prints the monthly exports as a chart label (115) and the change in the text (14.2)
+        out += [("headline", h["value"], 0 if r["id"] == "trade" else 1), ("headline arrow", h["change"]["value"], 1)] if r["id"] not in ("umrah", "cci", "tourism") else [("headline", h["value"], 1)]    # the trade bulletin prints the monthly exports as a chart label (115) and the change in the text (14.2)
     for c in r["charts"]:
         t = c["title"]
         if r["id"] == "umrah" and "الشكل 4" in t:
@@ -91,6 +92,12 @@ def figures(r):
             for s in c["series"]:
                 # the IPI bulletin's non-oil labels differ slightly from its own sheet; the Trade in Services workbook was updated after the bulletin (2025 quarters, see its footnote)
                 out += [(f"{t} / {s['label']} / {p}", v, (0 if c.get('label_dec') == 0 else -1 if (n == 12 and s["label"] == "الأنشطة غير النفطية") else -2 if (r["id"] == "tis" and p.startswith("2025")) else 1)) for p, v in s["points"][-n:]]
+            if c.get("stack"):               # the total printed above each stacked column
+                per = {}
+                for s in c["series"]:
+                    for p, v in s["points"][-n:]:
+                        per[p] = per.get(p, 0) + v
+                out += [(f"{t} / total / {p}", v, 1 if c.get("label_dec") else 0) for p, v in per.items()]
         elif c["kind"] == "donuts":         # the slices of the latest period, as printed in the bulletin's donut charts
             for g in c["groups"]:
                 for sl in g["periods"][c["default"]]["slices"]:
@@ -98,6 +105,9 @@ def figures(r):
         elif c["kind"] == "bars_pair":
             for b in c["bars"]:
                 out += [(f"{t} / {b['label']} / {c['labels'][0]}", b["value"], 1), (f"{t} / {b['label']} / {c['labels'][1]}", b["value2"], 1)]
+        elif c["kind"] == "table_series":
+            for r_ in c["rows"]:
+                out += [(f"{t} / {r_['group']} {r_['label']} / {p}", v, 0 if (r_.get("dec") == 0 or (c.get("dec") == 0 and r_.get("dec") is None)) else 1) for p, v in zip(c["periods"], r_["vals"])]
         elif c["kind"] == "table_months":
             for b in c["rows"]:
                 out += [(f"{t} / {b['label']} / {p}", v, 1) for p, v in zip(c["periods"], b["vals"])]
@@ -121,7 +131,7 @@ def cpi_groups(r):
     return out
 
 
-for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt", "umrah", "tisa"):
+for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi", "wrt", "umrah", "tisa", "labor", "bci", "cci", "tourism"):
     r = json.loads((W / "reports" / f"{rid}.json").read_text(encoding="utf-8"))
     nums, why = pdf_numbers(rid, r["release_date"])
     if nums is None:

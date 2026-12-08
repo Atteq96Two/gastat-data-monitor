@@ -96,6 +96,11 @@ H.table_months = (c, st, ctx) => {
   return [{ title: c.title, rows: [...seriesRows(h.rows.map(r => ({ label: r.label, points: h.periods.map((p, i) => [p, r.values[i]]) }))), ...info(c, ctx, [['ملاحظة', 'مستويات الرقم القياسي الشهرية كاملة؛ الجدول المعروض في الورقة التالية.']])] },
     { title: c.title + ' الجدول', rows: [['النشاط', 'الوزن %', ...c.periods.map(ctx.plabel), 'التغير السنوي %', 'التغير الشهري %'], ...c.rows.map(r => [r.label, r6(r.weight), ...r.vals.map(r6), r6(r.yoy), r6(r.mom)]), ...info(c, ctx)] }];
 };
+H.table_series = (c, st, ctx) => {
+  const h = c.history, lab = r => (r.group ? r.group + ' / ' : '') + r.label;
+  return [{ title: c.title, rows: [...seriesRows(h.rows.map(r => ({ label: r.label, points: h.periods.map((p, i) => [p, r.values[i]]) }))), ...info(c, ctx, [['ملاحظة', 'السلسلة الكاملة لكل بند؛ الجدول المعروض في الورقة التالية']])] },
+    { title: c.title + ' الجدول', rows: [[c.corner || 'البند', ...c.periods.map(ctx.plabel)], ...c.rows.map(r => [lab(r), ...r.vals.map(r6)]), ...info(c, ctx)] }];
+};
 H.bars_period = (c, st, ctx) => [{ title: c.title, rows: [...seriesRows(c.items.map(it => ({ label: it.label, points: c.periods.map((p, i) => [p, it.values[i]]) }))), ...info(c, ctx, [['الشهر المختار على الشاشة', ctx.plabel((st && st.period) || c.default)]])] }];
 H.bars_filter = async (c, st, ctx) => {
   const f = (st && st.filter) || c.default, cl = s => String(s).replace(/^.*\s\/\s/, '').trim(), g = c.groups[f] || [];

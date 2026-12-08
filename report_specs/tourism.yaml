@@ -1,4 +1,5 @@
-schema: 2
+# Tourism establishments: levels 1 and 2 mirror GASTAT's Q2 2026 bulletin (Figures 1, 2, 5, 6 and Table 1); Figures 3 and 4 (average rates and stay) are left out by the owner's standing exclusion
+schema: 3
 id: tourism
 name_ar: إحصاءات منشآت السياحة
 group: tourism
@@ -6,69 +7,297 @@ frequency: quarterly
 description_ar: إشغال الفنادق وعدد المرافق والمشتغلين في السياحة
 headline:
   label_ar: عدد مرافق الضيافة السياحية المرخصة
-  unit_ar: "مرفق"
-  series: {dataset: tourism-establishments_1-1, block: 0, name: "^إجمالي المرافق المرخصة$", measure: level, period_type: quarter}
-  change: {mode: derived_pct, lag: 1}   # facility counts are not seasonal: compared with the previous quarter
-level1:
-  kind: line
-  title_ar: عدد مرافق الضيافة السياحية المرخصة
-  unit_ar: "مرفق"
-  why_ar: "هل يتسع عرض الإيواء السياحي؟ عدد الفنادق والشقق المخدومة ومرافق الضيافة الأخرى المرخصة، ربعياً."
-  explain: [tourism_def]
+  unit_ar: مرفق
   series:
-    - {label_ar: الفنادق, dataset: tourism-establishments_1-1, block: 0, name: "^عدد الفنادق$", measure: level, period_type: quarter}
-    - {label_ar: الشقق المخدومة ومرافق أخرى, dataset: tourism-establishments_1-1, block: 0, name: "^عدد الشقق", measure: level, period_type: quarter}
-    - {label_ar: الإجمالي, dataset: tourism-establishments_1-1, block: 0, name: "^إجمالي المرافق المرخصة$", measure: level, period_type: quarter}
-level2:
+    dataset: tourism-establishments_1-1
+    block: 0
+    name: ^إجمالي المرافق المرخصة$
+    measure: level
+    period_type: quarter
+  change:
+    mode: derived_pct
+    lag: 1
+charts:
+- kind: gbars
+  title_ar: 'الشكل 1: معدل إشغال الغرف حسب نوع المرفق'
+  unit_ar: '%'
+  window: 5
+  labels: true
+  label_dec: 1
+  line_series:
+  - الفنادق
+  - الشقق المخدومة ومرافق الضيافة الأخرى
+  explain:
+  - tourism_def
+  why_ar: هل تمتلئ الغرف؟ معدل الإشغال في الفنادق وفي الشقق المخدومة ومرافق الضيافة الأخرى للأرباع الخمسة، بالقيم، كما في الشكل 1 من النشرة.
+  series:
+  - label_ar: الفنادق
+    dataset: tourism-establishments_1-2
+    block: 0
+    name: ^معدل الإشغال في الفنادق$
+    measure: rate
+    period_type: quarter
+    mul: 100
+  - label_ar: الشقق المخدومة ومرافق الضيافة الأخرى
+    dataset: tourism-establishments_1-2
+    block: 0
+    name: ^معدل الإشغال في الشقق
+    measure: rate
+    period_type: quarter
+    mul: 100
+  details:
   - kind: line
-    title_ar: معدل إشغال الغرف
-    unit_ar: "%"
-    why_ar: "هل تمتلئ الغرف؟ معدل إشغال الغرف في الفنادق وفي الشقق المخدومة ومرافق الضيافة الأخرى، ربعياً؛ للإشغال موسمية، فقارنه بالربع نفسه من العام السابق."
-    explain: [tourism_def]
+    tab: أطول سجل، الإشغال
+    title_ar: معدل إشغال الغرف، أطول سجل
+    unit_ar: '%'
+    dots: true
+    explain:
+    - tourism_def
+    why_ar: هل تمتلئ الغرف على مدى أطول؟ معدل الإشغال ربعياً منذ 2023؛ للإشغال موسمية، فقارن الربع بنظيره من العام السابق.
     series:
-      - {label_ar: الفنادق, dataset: tourism-establishments_1-2, block: 0, name: "^معدل الإشغال في الفنادق$", measure: rate, period_type: quarter, mul: 100}
-      - {label_ar: الشقق المخدومة ومرافق أخرى, dataset: tourism-establishments_1-2, block: 0, name: "^معدل الإشغال في الشقق", measure: rate, period_type: quarter, mul: 100}
+    - label_ar: الفنادق
+      dataset: tourism-establishments_1-2
+      block: 0
+      name: ^معدل الإشغال في الفنادق$
+      measure: rate
+      period_type: quarter
+      mul: 100
+    - label_ar: الشقق المخدومة ومرافق الضيافة الأخرى
+      dataset: tourism-establishments_1-2
+      block: 0
+      name: ^معدل الإشغال في الشقق
+      measure: rate
+      period_type: quarter
+      mul: 100
+- kind: gbars
+  title_ar: 'الشكل 2: عدد مرافق الضيافة السياحية المرخصة حسب النوع'
+  unit_ar: مرفق
+  window: 5
+  stack: true
+  labels: true
+  label_dec: 0
+  explain:
+  - tourism_def
+  why_ar: هل يتسع عرض الإيواء؟ عدد الفنادق والشقق المخدومة ومرافق الضيافة الأخرى في الأرباع الخمسة، مع المجموع فوق كل عمود، كما في الشكل 2 من النشرة.
+  series:
+  - label_ar: الفنادق
+    dataset: tourism-establishments_1-1
+    block: 0
+    name: ^عدد الفنادق$
+    measure: level
+    period_type: quarter
+  - label_ar: الشقق المخدومة ومرافق الضيافة الأخرى
+    dataset: tourism-establishments_1-1
+    block: 0
+    name: ^عدد الشقق
+    measure: level
+    period_type: quarter
+  details:
   - kind: line
-    title_ar: إجمالي المشتغلين في الأنشطة السياحية
-    unit_ar: "مشتغل"
-    why_ar: "هل ينمو التوظيف في السياحة؟ إجمالي المشتغلين السعوديين وغير السعوديين، ربعياً."
-    explain: [tourism_employees]
+    tab: أطول سجل، المرافق
+    title_ar: عدد مرافق الضيافة السياحية المرخصة، أطول سجل
+    unit_ar: مرفق
+    dots: true
+    explain:
+    - tourism_def
+    why_ar: كيف تغير عرض الإيواء منذ 2024؟ الفنادق والشقق المخدومة ومرافق الضيافة الأخرى والإجمالي، ربعياً.
     series:
-      - {label_ar: إجمالي المشتغلين, dataset: tourism-establishments_1-5, block: 0, name: "^إجمالي المشتغلين$", measure: level, period_type: quarter}
-level3:
+    - label_ar: الفنادق
+      dataset: tourism-establishments_1-1
+      block: 0
+      name: ^عدد الفنادق$
+      measure: level
+      period_type: quarter
+    - label_ar: الشقق المخدومة ومرافق أخرى
+      dataset: tourism-establishments_1-1
+      block: 0
+      name: ^عدد الشقق
+      measure: level
+      period_type: quarter
+    - label_ar: الإجمالي
+      dataset: tourism-establishments_1-1
+      block: 0
+      name: ^إجمالي المرافق المرخصة$
+      measure: level
+      period_type: quarter
+- kind: gbars
+  title_ar: 'الشكل 5: أعداد المنشآت السياحية'
+  unit_ar: ألف منشأة
+  neutral: false
+  window: 5
+  labels: true
+  label_dec: 1
+  why_ar: كم عدد المنشآت السياحية في المملكة؟ العدد بالآلاف للأرباع الخمسة، كما في الشكل 5 من النشرة.
+  series:
+  - label_ar: المنشآت السياحية
+    dataset: tourism-establishments_1-6
+    block: 0
+    name: ^عدد المنشآت السياحية$
+    measure: level
+    period_type: quarter
+    div: 1000
+  details:
+  - kind: line
+    tab: أطول سجل، المنشآت
+    title_ar: عدد المنشآت السياحية، أطول سجل
+    unit_ar: ألف منشأة
+    dots: true
+    why_ar: كيف تغير عدد المنشآت السياحية منذ 2022؟ ربعياً.
+    series:
+    - label_ar: المنشآت السياحية
+      dataset: tourism-establishments_1-6
+      block: 0
+      name: ^عدد المنشآت السياحية$
+      measure: level
+      period_type: quarter
+      div: 1000
+- kind: gbars
+  title_ar: 'الشكل 6: أعداد المشتغلين في الأنشطة السياحية حسب الجنسية'
+  unit_ar: ألف مشتغل
+  window: 5
+  stack: true
+  labels: true
+  label_dec: 1
+  explain:
+  - tourism_employees
+  why_ar: هل ينمو التوظيف في السياحة؟ المشتغلون السعوديون وغير السعوديين بالآلاف في الأرباع الخمسة، مع المجموع فوق كل عمود، كما في الشكل 6 من النشرة.
+  series:
+  - label_ar: سعوديون
+    dataset: tourism-establishments_1-5
+    block: 0
+    name: ^عدد المشتغلين السعوديين$
+    measure: level
+    period_type: quarter
+    div: 1000
+  - label_ar: غير سعوديين
+    dataset: tourism-establishments_1-5
+    block: 0
+    name: ^عدد المشتغلين غير السعوديين$
+    measure: level
+    period_type: quarter
+    div: 1000
+  details:
+  - kind: line
+    tab: أطول سجل، المشتغلون
+    title_ar: المشتغلون في الأنشطة السياحية، أطول سجل
+    unit_ar: مشتغل
+    dots: true
+    explain:
+    - tourism_employees
+    why_ar: كيف تغير التوظيف في السياحة منذ 2023؟ إجمالي المشتغلين والسعوديين وغير السعوديين، ربعياً.
+    series:
+    - label_ar: الإجمالي
+      dataset: tourism-establishments_1-5
+      block: 0
+      name: ^إجمالي المشتغلين$
+      measure: level
+      period_type: quarter
+    - label_ar: سعوديون
+      dataset: tourism-establishments_1-5
+      block: 0
+      name: ^عدد المشتغلين السعوديين$
+      measure: level
+      period_type: quarter
+    - label_ar: غير سعوديين
+      dataset: tourism-establishments_1-5
+      block: 0
+      name: ^عدد المشتغلين غير السعوديين$
+      measure: level
+      period_type: quarter
+- kind: table_series
+  title_ar: 'الجدول 1: أبرز مؤشرات المنشآت السياحية في المملكة'
+  unit_ar: حسب المؤشر
+  corner: المؤشر
+  offsets:
+  - -4
+  - 0
+  dec: 1
+  why_ar: كيف تغيرت المؤشرات الرئيسة عن الربع نفسه من العام السابق؟ الإشغال وعدد المرافق والمنشآت والمشتغلين، كما في جدول النشرة.
+  rows:
+  - label_ar: معدل إشغال الغرف في الشقق المخدومة ومرافق الضيافة الأخرى (%)
+    sel:
+      dataset: tourism-establishments_1-2
+      block: 0
+      name: ^معدل الإشغال في الشقق
+      measure: rate
+      period_type: quarter
+      mul: 100
+  - label_ar: معدل إشغال الغرف في الفنادق (%)
+    sel:
+      dataset: tourism-establishments_1-2
+      block: 0
+      name: ^معدل الإشغال في الفنادق$
+      measure: rate
+      period_type: quarter
+      mul: 100
+  - label_ar: إجمالي عدد مرافق الضيافة السياحية المرخصة (مرفق)
+    sel:
+      dataset: tourism-establishments_1-1
+      block: 0
+      name: ^إجمالي المرافق المرخصة$
+      measure: level
+      period_type: quarter
+    dec: 0
+  - label_ar: إجمالي عدد المنشآت السياحية (ألف منشأة)
+    sel:
+      dataset: tourism-establishments_1-6
+      block: 0
+      name: ^عدد المنشآت السياحية$
+      measure: level
+      period_type: quarter
+      div: 1000
+  - label_ar: إجمالي المشتغلين في الأنشطة السياحية (ألف مشتغل)
+    sel:
+      dataset: tourism-establishments_1-5
+      block: 0
+      name: ^إجمالي المشتغلين$
+      measure: level
+      period_type: quarter
+      div: 1000
+  details:
   - kind: line
     tab: الفنادق حسب المنطقة
     compare_levels: true
     breaks: []
     title_ar: عدد الفنادق المرخصة حسب المنطقة الإدارية
-    unit_ar: "فندق"
-    why_ar: "كم فندقاً مرخصاً في الرياض وفي المناطق الأخرى؟ اختر حتى ست مناطق للمقارنة، ربعياً من الربع الثاني 2025."
-    note_ar: "لا تنشر الهيئة عدد المرافق المرخصة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده، لذلك السلسلة خمسة أرباع فقط."
-    explain: [rebased_index, tourism_def]
+    unit_ar: فندق
+    why_ar: كم فندقاً مرخصاً في الرياض وفي المناطق الأخرى؟ اختر حتى ست مناطق للمقارنة، ربعياً من الربع الثاني 2025.
+    note_ar: لا تنشر الهيئة عدد المرافق المرخصة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده، لذلك السلسلة خمسة أرباع فقط.
+    explain:
+    - rebased_index
+    - tourism_def
     pick:
       dataset: tourism-establishments_2-1
       block: 0
       measure: level
       period_type: quarter
-      name: "^(?!الإجمالي).* \\| عدد الفنادق$"
-      label_re: "^(.*?) \\|"
+      name: ^(?!الإجمالي).* \| عدد الفنادق$
+      label_re: ^(.*?) \|
       min_points: 5
-      default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+      default:
+      - الرياض
+      - مكة المكرمة
+      - المنطقة الشرقية
   - kind: line
     tab: الغرف المتاحة في الفنادق
     compare_levels: true
     breaks: []
     title_ar: عدد الغرف المتاحة في الفنادق المرخصة حسب المنطقة الإدارية
-    unit_ar: "غرفة"
-    why_ar: "هل تتسع الطاقة الفندقية في الرياض؟ الغرف المتاحة في الفنادق المرخصة لكل منطقة، ربعياً من الربع الثاني 2025."
-    note_ar: "لا تنشر الهيئة عدد الغرف المتاحة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده."
-    explain: [rebased_index, tourism_def]
+    unit_ar: غرفة
+    why_ar: هل تتسع الطاقة الفندقية في الرياض؟ الغرف المتاحة في الفنادق المرخصة لكل منطقة، ربعياً من الربع الثاني 2025.
+    note_ar: لا تنشر الهيئة عدد الغرف المتاحة حسب المنطقة إلا في إصدارات الربع الثاني 2025 وما بعده.
+    explain:
+    - rebased_index
+    - tourism_def
     pick:
       dataset: tourism-establishments_2-2
       block: 0
       measure: level
       period_type: quarter
-      name: "^(?!الإجمالي).* \\| عدد الغرف المتاحة في الفنادق$"
-      label_re: "^(.*?) \\|"
+      name: ^(?!الإجمالي).* \| عدد الغرف المتاحة في الفنادق$
+      label_re: ^(.*?) \|
       min_points: 5
-      default: [الرياض, مكة المكرمة, المنطقة الشرقية]
+      default:
+      - الرياض
+      - مكة المكرمة
+      - المنطقة الشرقية

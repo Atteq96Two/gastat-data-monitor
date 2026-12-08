@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-07T10:35:59+00:00",
+ "generated_at": "2026-12-08T08:26:09+00:00",
  "releases": [
+  {
+   "publication_id": 28267931,
+   "title_ar": "الناتج المحلي الإجمالي للربع الثالث 2026",
+   "title_en": "Gross Domestic Product Q3 of 2026",
+   "release_date": "2026-12-08",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-Q3",
+   "status": "new"
+  },
+  {
+   "publication_id": 28266122,
+   "title_ar": "نشرة الحسابات القومية السنوية لعام 2025",
+   "title_en": "Annual National Accounts Publication 2025",
+   "release_date": "2026-12-08",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 28265142,
+   "title_ar": "جداول العرض والاستخدام، وجداول المدخلات والمخرجات حسب الأبواب من 2018 - 2024",
+   "title_en": "Supply and Use Tables and Input-Output Tables by Sections (2018-2024)",
+   "release_date": "2026-12-08",
+   "domain": "Economic Statistics",
+   "reference_period": "2018",
+   "status": "new"
+  },
+  {
+   "publication_id": 28265101,
+   "title_ar": "جداول العرض والاستخدام، وجداول المدخلات والمخرجات حسب الأقسام من 2018 - 2024",
+   "title_en": "Supply and Use Tables and Input-Output Tables by Divisions (2018-2024)",
+   "release_date": "2026-12-08",
+   "domain": "Economic Statistics",
+   "reference_period": "2018",
+   "status": "new"
+  },
   {
    "publication_id": 28254126,
    "title_ar": "إحصاءات منظمات القطاع غير الربحي 2025",
@@ -206,7 +242,7 @@
    "release_date": "2026-10-29",
    "domain": "Economic Statistics",
    "reference_period": "2025",
-   "status": "processed_with_quarantine"
+   "status": "processed"
   },
   {
    "publication_id": 27323688,
@@ -234,42 +270,6 @@
    "domain": "Economic Statistics",
    "reference_period": "2026-08",
    "status": "processed"
-  },
-  {
-   "publication_id": 27267583,
-   "title_ar": "التجارة الدولية السلعية غير البترولية للمملكة العربية السعودية لشهر سبتمبر 2026",
-   "title_en": "Non oil International trade in goods for Saudi Arabia in September 2026",
-   "release_date": "2026-10-25",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-09",
-   "status": "processed"
-  },
-  {
-   "publication_id": 26472178,
-   "title_ar": "إحصاءات النشاط البدني لعام 2026",
-   "title_en": "Physical Activity Statistics 2026",
-   "release_date": "2026-10-22",
-   "domain": "Social Statistics",
-   "reference_period": "2026",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 26467767,
-   "title_ar": "الرقم القياسي لتكاليف البناء لشهر سبتمبر 2026",
-   "title_en": "Construction Cost Index for September 2026",
-   "release_date": "2026-10-22",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-09",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 26174353,
-   "title_ar": "إحصاءات الخدمات 2025",
-   "title_en": "Services Statistics 2025",
-   "release_date": "2026-10-21",
-   "domain": "Environmental and Spatial Statistics",
-   "reference_period": "2025",
-   "status": "out_of_scope"
   }
  ]
 }

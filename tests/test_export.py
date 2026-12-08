@@ -183,7 +183,7 @@ for o in out:
     rows = grid(wb[wb.sheetnames[0]]); head, data = table(rows)
     info_ok(rows, c, label)
     k = c["kind"]; checked.setdefault(o["card"], set()).add(k)
-    detail_files += bool(c.get("tab")); table_files += k in ("table_months", "table_sections", "trade_matrix", "trade_cs", "bars_filter")
+    detail_files += bool(c.get("tab")); table_files += k in ("table_months", "table_sections", "trade_matrix", "trade_cs", "bars_filter", "table_series")
     if k in ("line", "gbars") and not c.get("selectable"):
         for j, s in enumerate(c["series"], 1):
             col = {r[0]: r[j] for r in data}
@@ -237,6 +237,12 @@ for o in out:
         check(len(data) == len(h["periods"]), f"{label}: every month exported ({len(data)} rows)")
         t = grid(wb[wb.sheetnames[1]]); th, td = table(t)
         check(len(td) == len(c["rows"]) and all(same(td[i][-2], r["yoy"]) and same(td[i][-1], r["mom"]) for i, r in enumerate(c["rows"])), f"{label}: the displayed table (year on year and month on month) equals the chart")
+    elif k == "table_series":
+        h = c["history"]; col = {r[0]: r for r in data}
+        check(len(data) == len(h["periods"]), f"{label}: every period of the full history exported ({len(data)} rows)")
+        check(all(same(col[p][j], v) for j, r_ in enumerate(h["rows"], 1) for p, v in zip(h["periods"], r_["values"]) if v is not None), f"{label}: full history equals the chart")
+        t = grid(wb[wb.sheetnames[1]]); th, td = table(t)
+        check(len(td) == len(c["rows"]) and all(same(td[i][j + 1], v) for i, r in enumerate(c["rows"]) for j, v in enumerate(r["vals"]) if v is not None), f"{label}: the displayed table equals the chart")
     elif k == "bars_period":
         col = {r[0]: r for r in data}
         check(len(data) == len(c["periods"]), f"{label}: every period exported")
