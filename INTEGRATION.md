@@ -116,7 +116,7 @@ Always show the source line. `data_as_of` is the release date, so a verdict can 
 
 ## 6. Timing and change
 
-- GASTAT publishes in the morning (Riyadh). The monitor checks every 15 minutes from 08:45 to 12:00 on release days and hourly otherwise, and rebuilds the catalog and series files after each new release. Check `generated_at` in `catalog/catalog.json`.
+- GASTAT publishes in the morning (Riyadh). The monitor checks every 15 minutes from 08:45 to 12:00 on release days and hourly otherwise, and rebuilds the catalog and series files after each new release. Check `generated_at` in `catalog/catalog.json` (the time of the last build that changed the catalog; a rebuild that changes nothing leaves it as it was).
 - GASTAT sometimes republishes a file with changed values. Such changes are never silent: they are appended to `registry/revisions.parquet` (old and new value). When a stored verdict is older than the newest `generated_at`, re-check it.
 - `freshness.status` of a table: `current` (inside its cycle), `scheduled` (next release is on GASTAT's calendar), `overdue` (a full cycle plus 10 days passed without a release in the registry).
 - Known open issues (a source inconsistency, unit text, naming) are listed in `registry/known_issues.json` and on the quality page.

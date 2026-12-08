@@ -13,7 +13,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from gastat import insights as I, scope, webdata            # noqa: E402
 
-WEB = ROOT / "web" / "data"
+WEB = webdata.OUT / "web" / "data"
 SPECS = ROOT / "report_specs"
 SOURCE_AR = "الهيئة العامة للإحصاء"
 GROUPS = [("prices", "الأسعار والتضخم"), ("growth", "النمو والإنتاج"), ("trade", "التجارة والاستثمار الأجنبي"),
@@ -356,7 +356,7 @@ def main():
         cards.append(dict(id=rep["id"], name_ar=rep["name_ar"], group=rep["group"], description_ar=rep["description_ar"], frequency=rep["frequency"],
                           headline=hl, face=face, period=rep["period"], release_date=rep["release_date"], next_release=fresh["next_release"], new=rep["new"],
                           stale=fresh["status"] == "overdue", levels=rep["levels"]))
-    home = dict(generated_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), source_ar=SOURCE_AR,
+    home = dict(generated_at=webdata.now_iso(), source_ar=SOURCE_AR,
                 groups=[dict(id=g, name_ar=n, cards=[c for c in cards if c["group"] == g]) for g, n in GROUPS if any(c["group"] == g for c in cards)])
     webdata.jdump(WEB / "home.json", home)
     print("reports:", len(cards))

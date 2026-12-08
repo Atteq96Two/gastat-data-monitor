@@ -1,0 +1,115 @@
+{
+ "publication_id": "10330545",
+ "datasets": 1,
+ "insight_count": 2,
+ "headline_ids": [
+  "10330545-001",
+  "10330545-002"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-confidence-index_time-serise",
+   "sheet": "Time serise",
+   "period": "2024-12",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": ": 115.61 نقطة في ديسمبر 2024، مقابل 111.19 (+3.98%) في نوفمبر 2024، ومقابل 110.72 (+4.42%) في ديسمبر 2023، وهي الأعلى في البيانات المتاحة (منذ يناير 2023) (الجدول: المؤشرات الرئيسة لثقة المستهلك).",
+   "text_en": "المؤشر العام لثقة المستهلك General Index of Consumer Confidence - ICC: 115.61 points in December 2024, versus 111.19 (+3.98%) in November 2024, and versus 110.72 (+4.42%) in December 2023, the highest in the available data (since January 2023) (table: The Main Indices of Consumer Confidence جدول(2) المؤشرات الرئيسة The Main Indices).",
+   "numbers": {
+    "value": 115.61,
+    "period": "2024-12",
+    "prev_value": 111.19,
+    "prev_period": "2024-11",
+    "prev_diff": 4.42,
+    "prev_pct": 3.9751776239,
+    "yoy_value": 110.7180953542,
+    "yoy_period": "2023-12",
+    "yoy_diff": 4.8919046458,
+    "yoy_pct": 4.4183424852,
+    "history_start": "2023-01",
+    "history_observations": 24
+   },
+   "evidence": [
+    {
+     "period": "2024-12",
+     "value": 115.61,
+     "cell": "Time serise!R6C25"
+    },
+    {
+     "period": "2024-11",
+     "value": 111.19,
+     "cell": "Time serise!R6C24"
+    },
+    {
+     "period": "2023-12",
+     "value": 110.7180953542,
+     "cell": "Time serise!R6C13"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/CCI_2025_%282%29.xlsx_fixed_13591837/116a0899-e066-93bd-93c7-d142f4bd9b1b",
+   "series_label": "",
+   "table_title": "المؤشرات الرئيسة لثقة المستهلك The Main Indices of Consumer Confidence جدول(2) المؤشرات الرئيسة The Main Indices",
+   "id": "10330545-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-confidence-index_time-serise",
+   "sheet": "Time serise",
+   "period": "2024-12",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": ": 130.77 نقطة في ديسمبر 2024، مقابل 125.84 (+3.92%) في نوفمبر 2024، ومقابل 122.82 (+6.47%) في ديسمبر 2023، وهي الأعلى في البيانات المتاحة (منذ يناير 2023) (الجدول: المؤشرات الرئيسة لثقة المستهلك).",
+   "text_en": "مؤشر الحالة الاقتصادية Index of Economic Conditions- IEC: 130.77 points in December 2024, versus 125.84 (+3.92%) in November 2024, and versus 122.82 (+6.47%) in December 2023, the highest in the available data (since January 2023) (table: The Main Indices of Consumer Confidence جدول(2) المؤشرات الرئيسة The Main Indices).",
+   "numbers": {
+    "value": 130.77,
+    "period": "2024-12",
+    "prev_value": 125.84,
+    "prev_period": "2024-11",
+    "prev_diff": 4.93,
+    "prev_pct": 3.9176732359,
+    "yoy_value": 122.8205769379,
+    "yoy_period": "2023-12",
+    "yoy_diff": 7.9494230621,
+    "yoy_pct": 6.4723870057,
+    "history_start": "2023-01",
+    "history_observations": 24
+   },
+   "evidence": [
+    {
+     "period": "2024-12",
+     "value": 130.77,
+     "cell": "Time serise!R7C25"
+    },
+    {
+     "period": "2024-11",
+     "value": 125.84,
+     "cell": "Time serise!R7C24"
+    },
+    {
+     "period": "2023-12",
+     "value": 122.8205769379,
+     "cell": "Time serise!R7C13"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/CCI_2025_%282%29.xlsx_fixed_13591837/116a0899-e066-93bd-93c7-d142f4bd9b1b",
+   "series_label": "",
+   "table_title": "المؤشرات الرئيسة لثقة المستهلك The Main Indices of Consumer Confidence جدول(2) المؤشرات الرئيسة The Main Indices",
+   "id": "10330545-002",
+   "headline": true
+  }
+ ],
+ "title_ar": "مؤشر ثقة المستهلك لعام 2025",
+ "title_en": "Consumer Confidence Index 2025",
+ "release_date": "2025-12-31",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-08T14:01:28+00:00"
+}

@@ -21,7 +21,18 @@ def write(path, dataset_id, title_ar, sheet, periods, series):
     df["unit_ok"] = df["unit_ok"].astype(bool); df["total"] = df["total"].astype(bool)
     df["sheet"] = str(sheet); df["title_ar"] = title_ar or ""
     df["sheet"] = df["sheet"].astype("category"); df["title_ar"] = df["title_ar"].astype("category")
+    if path.exists() and _same(pd.read_parquet(path), df):
+        return False             # unchanged content: the file stays as it is (parquet bytes differ between library versions)
     df.to_parquet(path, compression="zstd", compression_level=19, index=False)
+    return True
+
+
+def _same(a, b):
+    """Equal tables whatever the parquet library or category order that wrote them."""
+    if list(a.columns) != list(b.columns) or len(a) != len(b):
+        return False
+    a, b = a.astype(object).reset_index(drop=True), b.astype(object).reset_index(drop=True)
+    return bool(a.equals(b))
 
 
 def read(path):

@@ -10,18 +10,22 @@ import collections, datetime as dt, json, math, pathlib, re, shutil, sys
 import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+import os
+OUT = pathlib.Path(os.environ.get("GASTAT_OUT") or ROOT)           # where the generated files are written (the release test regenerates into a temp folder)
+ASOF = os.environ.get("GASTAT_ASOF")                                 # ISO time to build "as of" (the release test uses the committed catalog's generated_at)
 sys.path.insert(0, str(ROOT))
 from gastat import insights as I, seriesio          # noqa: E402
 from gastat.grid import norm                          # noqa: E402
 from gastat.run import family                         # noqa: E402
 
-WEB = ROOT / "catalog"      # series, catalog and registry exports for programs (News Tracker); the website only loads web/data/reports (see reportdata.py)
+WEB = OUT / "catalog"      # series, catalog and registry exports for programs (News Tracker); the website only loads web/data/reports (see reportdata.py)
 RAW = "https://raw.githubusercontent.com/Atteq96Two/gastat-data-monitor/main/"
 INTERVAL = {"monthly": 31, "quarterly": 92, "annual": 366, "biennial": 731}
 GRACE = 10
 RIYADH = dt.timezone(dt.timedelta(hours=3))
 from gastat.grid import MONTHS_AR                      # noqa: E402
 STOP = {"لعام", "لشهر", "في", "من", "حسب", "و", "the", "of", "for", "and", "by", "in", "الرقم", "القياسي", "احصاءات", "نشره", "الربع", "الاول", "الثاني", "الثالث", "الرابع", "لعام", "للربع"} | set(MONTHS_AR)
+SERIES_OUT = set()          # series files this build produced (any other file in catalog/series is stale and removed)
 FREQ_AR = {"monthly": "شهري", "quarterly": "ربع سنوي", "annual": "سنوي", "biennial": "كل سنتين"}
 
 
@@ -37,9 +41,24 @@ def ar_only(s):
     return t or s
 
 
+def same_json(a, b):
+    """Two generated JSON documents are the same when everything but the top-level `generated_at` stamp is equal."""
+    strip = lambda o: {k: v for k, v in o.items() if k != "generated_at"} if isinstance(o, dict) else o
+    return strip(a) == strip(b)
+
+
 def jdump(path, obj):
+    """Write a generated JSON file only when its content changed (the `generated_at` stamp alone is not a change), so a rebuild never touches an unchanged file."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(I.clean(obj), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    obj = I.clean(obj)
+    if path.exists():
+        try:
+            if same_json(json.loads(path.read_text(encoding="utf-8")), json.loads(json.dumps(obj, ensure_ascii=False))):
+                return False
+        except ValueError:
+            pass
+    path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return True
 
 
 def load(p, default=None):
@@ -51,8 +70,19 @@ def tokens(t, keep_dates=False):
     return {w for w in norm(t).replace("/", " ").split() if (keep_dates or (w not in STOP and not w.isdigit())) and w not in {"لعام", "لشهر", "في", "من", "حسب", "و"} and len(w) > 2}
 
 
+def now_utc():
+    """The build clock: real time, or GASTAT_ASOF when a build has to be reproduced exactly."""
+    if ASOF:
+        return dt.datetime.fromisoformat(ASOF).astimezone(dt.timezone.utc)
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def now_iso():
+    return now_utc().isoformat(timespec="seconds")
+
+
 def today():
-    return dt.datetime.now(dt.timezone.utc).astimezone(RIYADH).date()
+    return now_utc().astimezone(RIYADH).date()
 
 
 # ------------------------------------------------------------------ datasets and series
@@ -117,6 +147,7 @@ def build_datasets(pubs):
         cat.append(item)
         search[ds] = labels[:400]
         seriesio.write(WEB / "series" / f"{ds}.parquet", ds, item["title_ar"], raw["sheet"].iloc[0], periods, series)
+        SERIES_OUT.add(f"{ds}.parquet")
     return cat, search
 
 
@@ -177,7 +208,7 @@ def build_quality(pubs, cat):
                                  datasets=per[p["publication_id"]]["datasets"], values=per[p["publication_id"]]["values"], cells_checked=v.get("checked"), cells_different=v.get("different"),
                                  quarantined=len(q.get(str(p["publication_id"]), {}).get("tables", [])), revisions=sum(1 for r in revs if r.get("new_release") == p["release_date"] and r["dataset_id"].startswith(family(p)[:20]))))
     ins = load(ROOT / "catalog" / "insights_check.json", {})
-    return dict(generated_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+    return dict(generated_at=now_iso(),
                 registered=len(pubs), ingested=sum(1 for p in pubs if p.get("status", "").startswith("processed")),
                 datasets=len(cat), values=sum(d["values"] for d in cat), recipes=dict(rec), quarantined_releases=len(q),
                 cells_checked=ver.get("total_checked"), cells_different=ver.get("total_different"), verified_at=ver.get("verified_at"),
@@ -205,8 +236,11 @@ def main():
     reg = load(ROOT / "registry" / "publications.json")
     pubs = reg["publications"]
     cal = load(ROOT / "registry" / "calendar.json", {"entries": []})
-    shutil.rmtree(WEB / "series", ignore_errors=True)
+    WEB.joinpath("series").mkdir(parents=True, exist_ok=True)
     cat, search = build_datasets(pubs)
+    for stale in WEB.joinpath("series").glob("*.parquet"):       # a dataset that no longer exists
+        if stale.name not in SERIES_OUT:
+            stale.unlink()
     fresh_by_ds = {}
     fam_has = {d["family"] for d in cat}
     fresh = build_freshness(pubs, cal, fam_has)
@@ -214,12 +248,12 @@ def main():
     for d in cat:
         f = fmap.get(d["family"], {})
         d["freshness"] = dict(status=f.get("status"), last_release=f.get("last_release"), expected_next=f.get("expected_next"), calendar_next=f.get("calendar_next"))
-    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    now = now_iso()
     src = "الهيئة العامة للإحصاء / General Authority for Statistics (stats.gov.sa)"
     catalog = dict(generated_at=now, source=src, coverage="17 report cards (gastat/scope.py): the latest edition of each family, which for cumulative workbooks holds the whole history, plus the 2026 editions of Average Prices, Trade in Goods, Labour, Tourism, Wholesale and Retail Trade, Register-based Labour, Trade in Services and Umrah. Intermediate editions of the other families are registered as titles only; annual reports are out of scope. See INTEGRATION.md section 1.",
                    datasets=cat)
-    jdump(ROOT / "catalog" / "catalog.json", catalog)
-    jdump(ROOT / "catalog" / "search_index.json", dict(generated_at=now, labels=search))
+    jdump(WEB / "catalog.json", catalog)
+    jdump(WEB / "search_index.json", dict(generated_at=now, labels=search))
     jdump(WEB / "freshness.json", dict(generated_at=now, today=today().isoformat(), items=fresh))
     jdump(WEB / "latest.json", dict(generated_at=now, source=src, releases=build_latest(pubs)))
     jdump(WEB / "quality.json", build_quality(pubs, cat))
