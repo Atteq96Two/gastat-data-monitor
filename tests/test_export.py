@@ -13,7 +13,7 @@ except ImportError:
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci", "tis", "wrt", "rbl", "umrah", "tisa"]
+IDS = ["cpi", "ppi", "rei", "avgprices", "gdp_flash", "gdp_na", "ipi", "trade", "fdi", "labor", "tourism", "bci", "cci", "tis", "wrt", "rbl", "umrah"]
 fails = []
 
 

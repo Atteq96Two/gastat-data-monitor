@@ -98,5 +98,18 @@ _pn = [c for c in _ic if c.get("kind") == "panels"]
 check(len(_pn) == 1 and _pn[0].get("fold_notes") and [r["n"] for r in _pn[0]["ranges"]] == [13, 24, 0], "ipi: main chart opens on 13 months (13, 24, all) with its notes folded")
 _tl = [c for c in _charts(_j.loads((_reps / "trade.json").read_text())) if c.get("kind") == "line"]
 check(_tl and all(c.get("dots") for c in _tl), "trade: monthly lines keep a dot at each reading")
+# the annual Trade in Services card was merged into the quarterly one (Round 7): no card of its own, two details with GASTAT's own figures
+check(not (_reps / "tisa.json").exists(), "tisa: the annual services card is gone (merged into the quarterly card)")
+_ts = _j.loads((_reps / "tis.json").read_text())
+_td = [d for c in _ts["charts"] for d in c.get("details", [])]
+_bal = next((d for d in _td if "الميزان التجاري" in d["title"]), None)
+check(_bal is not None and _bal["kind"] == "gbars", "tis: the services trade balance is a detail of the quarterly card")
+_ex = next((c for c in _charts(_ts) if c["title"].startswith("قيمة الصادرات والواردات")), None)
+if _bal and _ex:        # the published balance is exports minus imports for every quarter shown
+    _e, _i = (dict(s["points"]) for s in _ex["series"][:2])
+    _b = dict(_bal["series"][0]["points"])
+    check(_b and all(abs(_e[p] - _i[p] - v) < 0.002 for p, v in _b.items() if p in _e and p in _i), "tis: balance equals exports minus imports in every quarter")
+_an = [d for d in _td if "تفصيل سنوي من التقرير السنوي" in d["title"]]
+check(len(_an) == 2 and all(d["period"] == "2025" and "آخر سنة: 2025" in d["title"] for d in _an), "tis: travel and transport details are labelled with the last annual year (2025); a newer annual edition must change the label")
 print("failures:", len(fails))
 sys.exit(1 if fails else 0)

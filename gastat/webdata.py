@@ -216,7 +216,7 @@ def main():
         d["freshness"] = dict(status=f.get("status"), last_release=f.get("last_release"), expected_next=f.get("expected_next"), calendar_next=f.get("calendar_next"))
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     src = "الهيئة العامة للإحصاء / General Authority for Statistics (stats.gov.sa)"
-    catalog = dict(generated_at=now, source=src, coverage="Pilot: releases from 2026-11-01. Earlier releases are registered as metadata only until the backfill is approved.",
+    catalog = dict(generated_at=now, source=src, coverage="17 report cards (gastat/scope.py): the latest edition of each family, which for cumulative workbooks holds the whole history, plus the 2026 editions of Average Prices, Trade in Goods, Labour, Tourism, Wholesale and Retail Trade, Register-based Labour, Trade in Services and Umrah. Intermediate editions of the other families are registered as titles only; annual reports are out of scope. See INTEGRATION.md section 1.",
                    datasets=cat)
     jdump(ROOT / "catalog" / "catalog.json", catalog)
     jdump(ROOT / "catalog" / "search_index.json", dict(generated_at=now, labels=search))

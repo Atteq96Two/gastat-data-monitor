@@ -1,7 +1,7 @@
 # Redesign: report specs and one-page front end (Phase A)
 
 ## What changed
-- **Scope:** an explicit allow-list of 13 core reports in `gastat/scope.py` (wholesale prices and non-oil trade are details, never cards). Annual and biennial reports are `out_of_scope`; the four planned for phase 2 are `phase2`.
+- **Scope:** an explicit allow-list of core reports (13 at the redesign, 17 since Phase C) in `gastat/scope.py` (wholesale prices and non-oil trade are details, never cards). Annual and biennial reports are `out_of_scope`; the four planned for phase 2 are `phase2`.
 - **Report specs:** `report_specs/<report>.yaml` names every series a report shows (headline, level 1, 2, 3, description, press release value). The engine never decides the presentation. A selector that does not resolve to exactly one series stops the build.
 - **Headline check against the press release:** the build fails if a headline differs from the value printed in GASTAT's own press release for that edition (`press_release_value`).
 - **Front end:** one page, six theme groups, cards with three elements, report opened in place. No top navigation, no insight sentences, no red or green. Data files load lazily when a report opens (`web/data/home.json`, `web/data/reports/<id>.json`).
@@ -21,7 +21,7 @@
 
 ## Phase B (2026-11-19): the remaining seven core reports
 
-All 13 core reports now have a card. Headlines are checked against the GASTAT press release at build time (a mismatch stops the build).
+All core reports have a card (17 since Phase C). Headlines are checked against the GASTAT press release at build time (a mismatch stops the build).
 
 | Report | Headline | Value | Change shown |
 |---|---|---|---|

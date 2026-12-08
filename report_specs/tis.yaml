@@ -92,6 +92,41 @@ charts:
           - {label_ar: الصادرات, dataset: international-trade-in-services_export, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
           - {label_ar: الواردات, dataset: international-trade-in-services_import, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
           - {label_ar: الميزان التجاري, dataset: international-trade-in-services_trade-balance, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
+      - kind: gbars
+        tab: الميزان التجاري للخدمات
+        title_ar: الميزان التجاري للخدمات (الصادرات ناقص الواردات)، ربعياً
+        unit_ar: "مليار ريال"
+        why_ar: "هل تسجل المملكة فائضاً أم عجزاً في تجارة الخدمات؟ الميزان التجاري لكل ربع، وهو صادرات الخدمات ناقص وارداتها كما في جدول الهيئة (يتحقق منه اختبار الإصدار)؛ السالب عجز."
+        neutral: false
+        labels: true
+        label_dec: 1
+        window: 8
+        series:
+          - {label_ar: الميزان التجاري, dataset: international-trade-in-services_trade-balance, block: 0, name: "^الإجمالي$", measure: level, period_type: quarter, div: 1000}
+      - kind: bars
+        tab: السفر والنقل، الصادرات
+        title_ar: "صادرات خدمات السفر والنقل بالتفصيل (تفصيل سنوي من التقرير السنوي، آخر سنة: 2025)"
+        unit_ar: "مليار ريال"
+        why_ar: "ما تفاصيل أكبر فئتين من صادرات الخدمات؟ السفر لغرض الأعمال والسفر الشخصي، والنقل البحري والبري والجوي. تفصيل سنوي من التقرير السنوي للهيئة، آخر سنة: 2025؛ لا يوجد هذا التفصيل في البيانات الربعية."
+        items:
+          dataset: international-trade-in-services-annual_export
+          block: 0
+          measure: level
+          period_type: year
+          name: "^(لغرض الأعمال|لغرض شخصي|النقل البحري|النقل البري|النقل الجوي)$"
+          div: 1000
+      - kind: bars
+        tab: السفر والنقل، الواردات
+        title_ar: "واردات خدمات السفر والنقل بالتفصيل (تفصيل سنوي من التقرير السنوي، آخر سنة: 2025)"
+        unit_ar: "مليار ريال"
+        why_ar: "ما تفاصيل أكبر فئتين من واردات الخدمات؟ السفر لغرض الأعمال والسفر الشخصي، والنقل البحري والبري والجوي. تفصيل سنوي من التقرير السنوي للهيئة، آخر سنة: 2025؛ لا يوجد هذا التفصيل في البيانات الربعية."
+        items:
+          dataset: international-trade-in-services-annual_import
+          block: 0
+          measure: level
+          period_type: year
+          name: "^(لغرض الأعمال|لغرض شخصي|النقل البحري|النقل البري|النقل الجوي)$"
+          div: 1000
   - kind: bars
     title_ar: قيمة الصادرات حسب فئات الخدمات
     unit_ar: "مليار ريال"

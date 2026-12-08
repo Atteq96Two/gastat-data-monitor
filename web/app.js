@@ -742,7 +742,7 @@ function donuts(d, c) {          // the PDF's donut charts: the shares of a tota
   d.append(host); draw();
 }
 function barsGroup(host, series, cols, o) {
-  const W = Math.max(280, host.clientWidth || 600), H = (W < 520 ? 220 : 260) + (o.labels ? 30 : 0), L = 44, R = 14, T = o.labels ? 38 : 12, B = 26;
+  const W = Math.max(280, host.clientWidth || 600), H = (W < 520 ? 220 : 260) + (o.labels ? 30 : 0), L = 44, R = 14, T = o.labels ? 38 : 12, B = o.xorder && W < 520 ? 54 : 26;
   const present = new Set(series.flatMap(s => s.points.map(p => p[0]))), periods = o.xorder ? o.xorder.filter(k => present.has(k)) : [...present].sort(), n = periods.length, isLine = sr => (o.lines || []).includes(sr.label), kb = series.filter(sr => !isLine(sr)).length || 1;
   if (!n) { host.innerHTML = '<p class="empty">لا توجد بيانات لهذه الفترة.</p>'; return; }
   const vals = series.flatMap(s => s.points.map(p => p[1]).filter(v => v != null));
@@ -753,7 +753,9 @@ function barsGroup(host, series, cols, o) {
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="أعمدة مجمعة" style="direction:ltr;display:block">`;
   for (const t of ticks) s += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" style="stroke:var(${t === 0 ? '--line' : '--grid'})" stroke-width="1"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end" style="fill:var(--ink-3);font-size:11px">${fmt(t, dec)}</text>`;
   const want = Math.min(n, W < 520 ? (n <= 6 ? n : 4) : (o.labels ? n : 8)), xs = [...new Set(Array.from({ length: want }, (_, j) => Math.round(j * (n - 1) / Math.max(1, want - 1))))];
-  for (const i of xs) s += `<text x="${L + slot * (i + .5)}" y="${H - 6}" text-anchor="middle" style="fill:var(--ink-3);font-size:11px">${pshort(periods[i])}</text>`;
+  const maxc = Math.max(6, Math.floor(slot / 6.4));      // category labels (not periods) wrap onto up to three lines on a phone instead of running into each other
+  const wrapLabel = t => { if (!o.xorder || W >= 520 || t.length <= maxc) return [t]; const out = ['']; for (const w of t.split(' ')) { const cur = out[out.length - 1]; if (!cur || (cur + ' ' + w).length <= maxc) out[out.length - 1] = (cur + ' ' + w).trim(); else out.push(w); } return out.slice(0, 3); };
+  for (const i of xs) { const ls = wrapLabel(pshort(periods[i])); ls.forEach((t, k) => { s += `<text x="${L + slot * (i + .5)}" y="${ls.length > 1 ? H - B + 16 + 13 * k : H - 6}" text-anchor="middle" style="fill:var(--ink-3);font-size:11px">${t}</text>`; }); }
   if (o.stack) {            // stacked columns with the segment value inside and the total above (the bulletins' stacked figures)
     const sgw = Math.min(slot * .6, 64);
     periods.forEach((p, i) => {

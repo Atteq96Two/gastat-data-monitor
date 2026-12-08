@@ -142,7 +142,7 @@ def check_claim(claim, root=ROOT):
         return _out("insufficient_data", "no indicator given (query or dataset_id)")
     cands = find(claim, root)
     if not cands:
-        return _out("insufficient_data", "no stored indicator matches these words (the data covers releases from November 2026 only)", candidates=[])
+        return _out("insufficient_data", "no stored indicator matches these words (the stored families are listed in INTEGRATION.md, section 1)", candidates=[])
     res = [(c, *evaluate(*c, claim, as_of)) for c in cands]
     # several tables can publish the same figure (the headline index appears in a summary and in a detail table). They count as one when they agree.
     kinds = {(r[2]["verdict"], round(r[2].get("computed", 0), 4), r[2].get("period"), r[2].get("latest_period")) for r in res}

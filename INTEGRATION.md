@@ -1,5 +1,7 @@
 # Using the GASTAT Data Monitor from the News Tracker
 
+_Last updated 2026-12-08 (17 report cards, schema 3 report layout)._
+
 الخلاصة بالعربية: يقرأ News Tracker ملفات JSON عامة من هذا المستودع ليحكم على ادعاء ضيف في البرنامج بأحد أربعة أحكام: **يؤيده، يناقضه، بيانات غير كافية، بيانات قديمة**. لا يُعدَّل News Tracker من هنا، ولا حاجة لمفاتيح أو حساب. كل حكم يُرفق بالخلية الأصلية في ملف الهيئة العامة للإحصاء وتاريخ نشر البيانات.
 
 This repository does **not** change the News Tracker. It only publishes files the News Tracker can read. Everything below is read-only and needs no key or login.
@@ -11,14 +13,36 @@ The same files are served by the Vercel site (`https://gastat-data-monitor-web.v
 
 | File | Use |
 |---|---|
-| `catalog/catalog.json` | One entry per stored table (40 today): title (Arabic and English), release it came from, `release_date`, `frequency`, `first_period`, `last_period`, units, `keywords` (first 30 item names), `freshness` (`status`, `last_release`, `expected_next`, `calendar_next`), download links. Read `generated_at` and `coverage` first. |
+| `catalog/catalog.json` | One entry per stored table (233 today): title (Arabic and English), release it came from, `release_date`, `frequency`, `first_period`, `last_period`, units, `keywords` (first 30 item names), `freshness` (`status`, `last_release`, `expected_next`, `calendar_next`), download links. Read `generated_at` and `coverage` first. |
 | `catalog/search_index.json` | Every item name of every table, for keyword matching: `labels[dataset_id] = [names]`. |
-| `catalog/series/<dataset_id>.parquet` | The numbers, one compressed Parquet file per table (long format: one row per series and period; 4.8 MB for all 159 tables). Columns: `s` (series number), `label`, `label_en`, `measure` (index, level, rate, share, weight, distribution...), `unit`, `unit_text`, `unit_ok`, `base` (comparison period of a published rate), `total`, `cell` (first cell, with sheet), `period`, `value`, `cellref` (the cell in GASTAT's Excel file for this value, `R9C48`), `sheet`, `title_ar`. Read it with `pandas.read_parquet`, or with `gastat.seriesio.read(path)` which returns the old shape (`periods` sorted, `series[]` with `values`/`cells` aligned to `periods`, `None` = no value). Replaces the former JSON files (48 MB). |
+| `catalog/series/<dataset_id>.parquet` | The numbers, one compressed Parquet file per table (long format: one row per series and period; 6.7 MB for all 233 tables). Columns: `s` (series number), `label`, `label_en`, `measure` (index, level, rate, share, weight, distribution...), `unit`, `unit_text`, `unit_ok`, `base` (comparison period of a published rate), `total`, `cell` (first cell, with sheet), `period`, `value`, `cellref` (the cell in GASTAT's Excel file for this value, `R9C48`), `sheet`, `title_ar`. Read it with `pandas.read_parquet`, or with `gastat.seriesio.read(path)` which returns the old shape (`periods` sorted, `series[]` with `values`/`cells` aligned to `periods`, `None` = no value). Replaces the former JSON files (48 MB). |
 | `data/<domain>/<dataset_id>.parquet` | The full tidy table, if you need every column (period, unit, scale, source cell, release date). Parquet is the only stored format; the former CSV mirrors were removed on 2026-11-30 (nothing downstream read them; `table_url_csv` is gone from verdict output, use `table_url_parquet`). Export a CSV on demand with `pandas.read_parquet(path).to_csv(...)`. |
 | `catalog/insights/<publication_id>.json` | Computed headline numbers of a release (useful for "what is new" stories, not needed for verdicts). |
 | `registry/revisions.parquet` | Every value GASTAT changed after publishing it (old value, new value). Parquet, one row per change (columns: dataset_id, period, row, col, old_value, new_value, old_release, new_release, recorded_at); it replaced `revisions.jsonl` on 2026-11-30. Check it when a verdict is old. |
 
-**Coverage today:** the 13 core reports (`gastat/scope.py`): latest edition of each, plus the 2026 editions of Average Prices. Annual reports and everything else are registered only (owner's decision). Earlier releases (January to October 2026) are registered as titles only until the backfill is approved. A claim about an older period gets `insufficient_data`, never a guess.
+**Coverage today (2026-12-08):** 17 report cards (the 13 original families plus Trade in Services, Wholesale and Retail Trade, Register-based Labour Market and Umrah), plus three detail families that only feed card details (non-oil trade, the Wholesale Price Index and the annual Trade in Services workbook, whose travel and transport detail sits inside the quarterly Trade in Services card). `gastat/scope.py` is the list. Annual reports and everything else are registered only (owner's decision; the annual services workbook is the one exception, kept for that detail). The 2026 backfills are done where one workbook holds one period only; where a workbook is cumulative the latest edition already holds the whole history:
+
+| Card | Periods in the stored tables | Editions ingested |
+|---|---|---|
+| Consumer Price Index (cpi) | 2013 to October 2026 | latest (cumulative workbook) |
+| Producer Price Index (ppi) | 2023 to September 2026 | latest |
+| Average Prices (avgprices) | December 2024 to October 2026 | 11 editions, January to November 2026 (backfilled) |
+| Real Estate Price Index (rei) | 2021 to Q3 2026 | latest |
+| GDP flash (gdp_flash) | Q1 2024 to Q3 2026 | latest |
+| GDP and National Accounts (gdp_na) | Q1 2010 to Q2 2026 | latest |
+| Industrial Production (ipi) | 2021 to September 2026 | latest |
+| Trade in Goods (trade) | 2017 to September 2026 | 11 editions, January to November 2026 (backfilled) |
+| Foreign Direct Investment (fdi) | Q1 2023 to Q2 2026 | latest |
+| Labour Market (labor) | 2021 to Q2 2026 | Q1 and Q2 2026 (Q1 added 2026-12-08 because the age tables hold one quarter per edition) |
+| Business Confidence (bci) | January 2023 to October 2026 | latest |
+| Consumer Confidence (cci) | January 2025 to June 2026 | latest (see section 8: January 2023 to December 2024 is in a separate 2025 workbook, not ingested) |
+| Trade in Services (tis) | Q1 2023 to Q2 2026 (annual detail: 2023 to 2025) | 3 quarterly editions + the 2025 annual workbook |
+| Wholesale and Retail Trade (wrt) | Q1 2023 to Q3 2026 | 4 editions (Q4 2025 to Q3 2026) |
+| Register-based Labour Market (rbl) | 2017 to Q2 2026 | 3 editions (Q4 2025 to Q2 2026) |
+| Umrah (umrah) | Q3 2025 to Q2 2026 (one quarter per edition) | 4 editions |
+| Tourism Establishments (tourism) | 2022 to Q2 2026 | 5 editions (Q2 2025 to Q2 2026) |
+
+The intermediate monthly and quarterly editions of the other families (for example the CPI editions of January to September 2026) are registered as titles only; their values are inside the latest cumulative workbook, so a claim about a past period is answered from the newest figures (revisions are in `registry/revisions.parquet`). What the stored data does not hold is what an earlier edition *published at the time* when it was later revised: the file keeps the latest number. A claim about a period before the table starts gets `insufficient_data`, never a guess.
 
 ## 2. The four verdicts
 
@@ -39,7 +63,7 @@ Decision order (the reference code follows exactly this):
 
 ## 3. Matching an indicator without guessing
 
-Reference implementation: `gastat/verdict.py` (`check_claim(claim)`), with 14 test cases in `tests/test_verdict.py`. Claim fields:
+Reference implementation: `gastat/verdict.py` (`check_claim(claim)`), with 14 test cases in `tests/test_verdict.py` (the first run of section 8 shows them on real data). Claim fields:
 
 ```json
 {
@@ -66,6 +90,7 @@ Reference implementation: `gastat/verdict.py` (`check_claim(claim)`), with 14 te
 - `direction`: `up` and `down` require a change larger than the tolerance; `flat` requires it to be within the tolerance.
 - Units are shown in `unit_text` (`%`, `نقطة`, `ريال`...). Series with `unit_ok: false` have a unit that the source does not settle; numeric claims on them return `insufficient_data` (direction claims still work).
 - Values in the series files keep 7 significant digits. The exact value is in the Parquet table (`data/<domain>/<dataset_id>.parquet`) and in the Excel cell named by `cellref`.
+- Mind the stored unit. Several tables are stored in millions of riyals or in persons, not in the unit of a headline: Trade in Services exports of Q2 2026 are `59531.09` (million SAR, GASTAT's bulletin says 59.5 billion) and the FDI net flow is `19095.93` (million SAR, bulletin: 19.1 billion). A claim must be converted to the stored unit (`unit_text`, `scale` in the Parquet table) before it is checked; a claim in billions against these tables returns `contradicts`, by design (the number is not the same number). Tourism occupancy rates have no settled unit in the source, so a numeric claim on them returns `insufficient_data` and only a direction claim works.
 - Some tables hold fractions of 1 (for example the Business Confidence monthly rates). The series files already show them in percent; the stored table keeps the original with `unit = fraction`.
 
 ## 5. What to keep with each verdict
@@ -102,11 +127,53 @@ Always show the source line. `data_as_of` is the release date, so a verdict can 
 2. Do not average or merge different series to reach an answer. If they differ, ask for a narrower claim.
 3. Do not edit these files. Re-run the checker when new data arrives.
 4. Credit GASTAT wherever a verdict is shown.
+5. Never quote a comparison, rebased or computed value as a GASTAT figure (section 9).
 
 ## 8. Trying it
+
+All commands run from the repository root (they were re-run on 2026-12-08 against the current data; every output below is real).
+
+**Example 1, a direction claim.**
 
 ```bash
 python3 -I gastat/verdict.py '{"query":"ثقة الأعمال","dataset_id":"business-confidence-index-for_2","series":"مؤشر ثقة الأعمال العام","period":"2026-10","metric":"change_prev","direction":"up","as_of":"2026-11-17"}'
 ```
 
-returns `contradicts` (the index fell 1.92% from September to October 2026; cells `2!R9C48` and `2!R9C47`). Run `python3 -I tests/test_verdict.py` to see all four verdicts on real data, and to confirm that every evidence cell equals the cell in GASTAT's Excel file.
+returns `contradicts` (the index fell 1.92% from September to October 2026; cells `2!R9C48` and `2!R9C47`).
+
+**Example 2, a number on a quarterly table.** Tables can hold two blocks with the same item names (here the quarterly and the yearly rows of table 2-1), so a bare name matches several series and the checker refuses to pick. Name the block with the `(R..C..)` suffix of the series, which the candidates list shows:
+
+```bash
+python3 -I gastat/verdict.py '{"dataset_id":"labor-market-statistics_2-1","series":"الجنسية / السعوديين / الإجمالي (R8C4)","period":"2026-Q2","claimed":6.5,"as_of":"2026-12-08"}'
+```
+
+returns `supports` (6.4841 against a claim of 6.5). Without the suffix the answer is `insufficient_data` with the four candidates, which is the correct behaviour.
+
+**Example 3, a count.**
+
+```bash
+python3 -I gastat/verdict.py '{"dataset_id":"tourism-establishments_1-1","series":"إجمالي المرافق المرخصة","period":"2026-Q2","claimed":6278,"as_of":"2026-12-08"}'
+```
+
+returns `supports` (6278 licensed hospitality facilities).
+
+**Example 4, an index.**
+
+```bash
+python3 -I gastat/verdict.py '{"dataset_id":"consumer-confidence-index_time-serise","series":"المؤشر العام لثقة المستهلك","period":"2026-06","claimed":110,"as_of":"2026-12-08"}'
+```
+
+returns `supports` (109.9525 against 110; cell `Time serise!R6C19`).
+
+**Known limits seen while testing (not bugs of the checker):** (a) a table whose layout changes between editions can appear as two series told apart only by the cell in the name (Umrah table 0-0 holds the total pilgrims in `R9C2` for the Q1 2026 edition and `R9C3` for Q2); the checker then lists the candidates and decides nothing; (b) in Umrah table 1-0 the item `الإجمالي` also appears with `ذكور` and `إناث`, so a total needs the column words; (c) tables stored in millions (section 4).
+
+Run `python3 -I tests/test_verdict.py` to see all four verdicts on real data (17 checks), and to confirm that every evidence cell equals the cell in GASTAT's Excel file.
+
+## 9. The report files and what in them is computed
+
+The website reads `web/data/home.json` and one `web/data/reports/<id>.json` per card (served at `/data/...`). They are built from the same Parquet tables and are **not** the contract of this document (they change with the design), but a reader should know their layout:
+
+- Schema 3: `{id, name_ar, group, frequency, headline, period, release_date, source, charts[], freshness, slug}`. `charts` follow the order of GASTAT's own bulletin (levels 1 and 2); each chart has `kind` (`line`, `bars`, `gbars`, `donuts`, `table_series`, `table_months`, `waterfall`, `bars_filter`, `trade_matrix`, `panels`...), `title`, `unit`, `why`, `source` (`file`, `sheet`, `release`) and an optional `details[]` list of further charts under it (level 3: longest history, breakdowns). The earlier `level1/level2/level3` layout is gone.
+- Official values: every number carries its source (`source.file` is GASTAT's Excel file, `sheet`, `release`). Series files in `catalog/series` and tables in `data/` are the official values and the only ones to cite.
+- **Computed or comparison values that must never be quoted as GASTAT figures:** (1) charts marked `computed` (donut shares of a total, shares of a table, headline arrows computed from two periods, Umrah and Trade shares, the services trade balance check); (2) `compare_levels` charts, where choosing two or more lines rebases them to 100 at the first visible period: these rebased values exist only on screen and in the downloadable Excel sheet named "معاد الأساس", never in the JSON files, and they are comparison aids, not GASTAT numbers; (3) the IPI monthly and annual changes, which GASTAT's bulletin prints but the workbook does not publish as a series (computed from the index and checked against the bulletin by `tests/test_pdf.py`). Everything else on a card is GASTAT's own figure, rounded for display.
+- A card's headline arrow states its basis in words (`change.basis`: "عن الشهر السابق", "عن الربع السابق", "عن العام السابق"). When the bulletin prints no such change (consumer confidence, tourism, Umrah) the arrow is computed from two periods of the stored series and is not a GASTAT-published figure.
