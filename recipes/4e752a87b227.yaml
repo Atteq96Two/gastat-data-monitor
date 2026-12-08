@@ -26,4 +26,8 @@ period_sources:
 title_sample: سلسلة الأرقام القياسية حسب فئات الإنفاق ، 2013-2026 Index Series by
   Expenditure Category, 2013-2026
 validation_on_first_run: pass
-notes: []
+notes:
+- '2026-12-08 unit fix: index -> index (the header text gave no usable unit; confirmed
+  from the values and the bulletin).'
+unit_by_measure:
+  index: index

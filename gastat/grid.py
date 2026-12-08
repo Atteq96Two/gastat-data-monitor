@@ -102,6 +102,26 @@ class Grid:
                         self.cells[r][c] = v
                         self.anchor[r][c] = False
         self.nrows = len(self.cells)
+        self._month_numbers()
+
+    _MONTH_BI = ["يناير\nJanuary", "فبراير\nFebruary", "مارس\nMarch", "أبريل\nApril", "مايو\nMay", "يونيو\nJune", "يوليو\nJuly", "أغسطس\nAugust", "سبتمبر\nSeptember",
+                 "أكتوبر\nOctober", "نوفمبر\nNovember", "ديسمبر\nDecember"]
+
+    def _month_numbers(self):
+        """A header row of month NUMBERS (1..12, repeating) directly under a row of years (one year per cycle, e.g. the 2025 Consumer Confidence
+        workbook) is a month header: the numbers become month names, so the columns read as months and not as a data row."""
+        for r in range(1, len(self.cells)):
+            row, above = self.cells[r], self.cells[r - 1]
+            idx = [c for c, v in enumerate(row) if v not in (None, "") and c > 0]       # column 0 may hold the (merged) row-label heading
+            if len(idx) < 6 or not all(isinstance(row[c], (int, float)) and not isinstance(row[c], bool) and float(row[c]).is_integer() and 1 <= row[c] <= 12 for c in idx):
+                continue
+            vals = [int(row[c]) for c in idx]
+            if vals[0] != 1 or not all(b == a + 1 or (b == 1 and a == 12) for a, b in zip(vals, vals[1:])):
+                continue
+            if not all(isinstance(above[c], (int, float)) and 1990 <= above[c] <= 2100 for c, v in zip(idx, vals) if v == 1):
+                continue
+            for c, v in zip(idx, vals):
+                self.cells[r][c] = self._MONTH_BI[v - 1]
 
     def k(self, r, c):
         return kind(self.cells[r][c])

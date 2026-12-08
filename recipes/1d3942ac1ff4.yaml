@@ -25,4 +25,8 @@ period_sources:
 title_sample: مؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Business Confidence
   Index by Main Economic Sectors
 validation_on_first_run: pass
-notes: []
+notes:
+- '2026-12-08 unit fix: rate -> fraction (the header text gave no usable unit; confirmed
+  from the values and the bulletin).'
+unit_by_measure:
+  rate: fraction

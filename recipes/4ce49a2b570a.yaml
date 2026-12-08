@@ -20,5 +20,9 @@ period_sources:
 title_sample: 'معدل الإشغال في مرافق الضيافة السياحية جدول 1.2 الربع معدل الإشغال
   في الشقق المخدومة ومرافق الضيافة الأخرى معدل الإشغال '
 validation_on_first_run: pass
-notes: []
+notes:
+- '2026-12-08 unit fix: rate -> fraction (the header text gave no usable unit; confirmed
+  from the values and the bulletin).'
 row_period_labels: true
+unit_by_measure:
+  rate: fraction

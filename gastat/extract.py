@@ -457,6 +457,12 @@ def extract_block(g, infos, c0, b, d, pub, sheet, block_idx, recipe):
         if len(comp) >= 2 and all(0 <= r["value"] <= 1 for r in comp) and abs(sum(r["value"] for r in comp) - 1) <= 0.015:
             for r in rs:
                 r["unit"] = "fraction"
+    # a reviewed recipe may fix the unit of single items whose header carries none (e.g. a female share printed as 0.13 inside a table of counts)
+    for o in (recipe or {}).get("row_unit_overrides", []) or []:
+        pat_ = re.compile(o["match"])
+        for r in rows:
+            if (not o.get("sheet") or o["sheet"] == sheet) and pat_.search(r["row_label_ar"] + " " + r["col_label_ar"]):
+                r["unit"] = o["unit"]
     # a reviewed recipe may say what the columns without any measure word are (e.g. a second table under the same title holds amounts)
     ua = (recipe or {}).get("unknown_as")
     if ua:

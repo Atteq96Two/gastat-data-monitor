@@ -35,7 +35,7 @@ The same files are served by the Vercel site (`https://gastat-data-monitor-web.v
 | Foreign Direct Investment (fdi) | Q1 2023 to Q2 2026 | latest |
 | Labour Market (labor) | 2021 to Q2 2026 | Q1 and Q2 2026 (Q1 added 2026-12-08 because the age tables hold one quarter per edition) |
 | Business Confidence (bci) | January 2023 to October 2026 | latest |
-| Consumer Confidence (cci) | January 2025 to June 2026 | latest (see section 8: January 2023 to December 2024 is in a separate 2025 workbook, not ingested) |
+| Consumer Confidence (cci) | January 2023 to June 2026 | latest + the 2025 annual workbook (its time-series sheet only, for January 2023 to December 2024; the 2025 months agree with the 2026 workbook to the last digit) |
 | Trade in Services (tis) | Q1 2023 to Q2 2026 (annual detail: 2023 to 2025) | 3 quarterly editions + the 2025 annual workbook |
 | Wholesale and Retail Trade (wrt) | Q1 2023 to Q3 2026 | 4 editions (Q4 2025 to Q3 2026) |
 | Register-based Labour Market (rbl) | 2017 to Q2 2026 | 3 editions (Q4 2025 to Q2 2026) |
@@ -90,7 +90,7 @@ Reference implementation: `gastat/verdict.py` (`check_claim(claim)`), with 14 te
 - `direction`: `up` and `down` require a change larger than the tolerance; `flat` requires it to be within the tolerance.
 - Units are shown in `unit_text` (`%`, `نقطة`, `ريال`...). Series with `unit_ok: false` have a unit that the source does not settle; numeric claims on them return `insufficient_data` (direction claims still work).
 - Values in the series files keep 7 significant digits. The exact value is in the Parquet table (`data/<domain>/<dataset_id>.parquet`) and in the Excel cell named by `cellref`.
-- Mind the stored unit. Several tables are stored in millions of riyals or in persons, not in the unit of a headline: Trade in Services exports of Q2 2026 are `59531.09` (million SAR, GASTAT's bulletin says 59.5 billion) and the FDI net flow is `19095.93` (million SAR, bulletin: 19.1 billion). A claim must be converted to the stored unit (`unit_text`, `scale` in the Parquet table) before it is checked; a claim in billions against these tables returns `contradicts`, by design (the number is not the same number). Tourism occupancy rates have no settled unit in the source, so a numeric claim on them returns `insufficient_data` and only a direction claim works.
+- Mind the stored unit. Several tables are stored in millions of riyals or in persons, not in the unit of a headline: Trade in Services exports of Q2 2026 are `59531.09` (million SAR, GASTAT's bulletin says 59.5 billion) and the FDI net flow is `19095.93` (million SAR, bulletin: 19.1 billion). The checker converts for you: state the claim's unit in the `unit` field ("مليار ريال", "billion SAR", "million", "ألف") or inside `claimed` ("59.5 billion SAR"), and a thousand, million, billion or trillion scale word is converted to the stored scale before comparing (the tolerance converts too): 59.5 billion against 59,531.09 million is `supports`. Without a `unit` the claim is read in the stored unit, so a bare 59.5 is `contradicts`. Percentages, shares and rates are never rescaled. Units that were missing in the source (tourism occupancy rates, the BCI and tourism shares, Umrah counts, tonnes, hours, two index tables whose header gave a wrong unit) are now settled, so numeric claims on them get a real verdict.
 - Some tables hold fractions of 1 (for example the Business Confidence monthly rates). The series files already show them in percent; the stored table keeps the original with `unit = fraction`.
 
 ## 5. What to keep with each verdict
@@ -157,7 +157,15 @@ python3 -I gastat/verdict.py '{"dataset_id":"tourism-establishments_1-1","series
 
 returns `supports` (6278 licensed hospitality facilities).
 
-**Example 4, an index.**
+**Example 4, a scaled claim.** Services exports are stored in millions of riyals; the claim is in billions:
+
+```bash
+python3 -I gastat/verdict.py '{"dataset_id":"international-trade-in-services_export","series":"الإجمالي","period":"2026-Q2","claimed":"59.5 billion SAR","as_of":"2026-12-08"}'
+```
+
+returns `supports` (59,531.09 million against 59.5 billion, read as 59,500 million within half of the last stated digit).
+
+**Example 5, an index.**
 
 ```bash
 python3 -I gastat/verdict.py '{"dataset_id":"consumer-confidence-index_time-serise","series":"المؤشر العام لثقة المستهلك","period":"2026-06","claimed":110,"as_of":"2026-12-08"}'
@@ -165,7 +173,7 @@ python3 -I gastat/verdict.py '{"dataset_id":"consumer-confidence-index_time-seri
 
 returns `supports` (109.9525 against 110; cell `Time serise!R6C19`).
 
-**Known limits seen while testing (not bugs of the checker):** (a) a table whose layout changes between editions can appear as two series told apart only by the cell in the name (Umrah table 0-0 holds the total pilgrims in `R9C2` for the Q1 2026 edition and `R9C3` for Q2); the checker then lists the candidates and decides nothing; (b) in Umrah table 1-0 the item `الإجمالي` also appears with `ذكور` and `إناث`, so a total needs the column words; (c) tables stored in millions (section 4).
+**Known limits seen while testing (not bugs of the checker):** (a) a table whose layout changes between editions can appear as two series told apart only by the cell in the name (Umrah table 0-0 holds the total pilgrims in `R9C2` for the Q1 2026 edition and `R9C3` for Q2); the checker then lists the candidates and decides nothing; (b) in Umrah table 1-0 the item `الإجمالي` also appears with `ذكور` and `إناث`, so a total needs the column words; (c) none of the tables stored in millions is a problem any more (section 4: use `unit`).
 
 Run `python3 -I tests/test_verdict.py` to see all four verdicts on real data (17 checks), and to confirm that every evidence cell equals the cell in GASTAT's Excel file.
 

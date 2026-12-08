@@ -25,4 +25,8 @@ period_sources:
 title_sample: نسبة الصادرات غير البترولية (تشمل إعادة التصدير) للواردات، شهري، القيمة
   بالمليون ريال Ratio of non-oil exports (includin
 validation_on_first_run: pass
-notes: []
+notes:
+- '2026-12-08 unit fix: level -> SAR (the header text gave no usable unit; confirmed
+  from the values and the bulletin).'
+unit_by_measure:
+  level: SAR

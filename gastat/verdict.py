@@ -17,6 +17,8 @@ Claim (a dict, all keys optional except one of query / dataset_id):
   decimals     decimals the claim was stated with (default: as written in claimed); tolerance = half of the last stated digit
   tolerance    explicit absolute tolerance, overrides decimals
   as_of        date of the claim, "YYYY-MM-DD" (default today); used for "data too old"
+  unit         the unit the claim is stated in, e.g. "مليار ريال", "billion SAR", "million", "ألف"; a scale word (thousand, million, billion) is converted to the
+               stored scale before comparing (59.5 billion against a table stored in millions is compared as 59,500). Without it the claim is read in the stored unit.
 """
 import datetime as dt, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -37,6 +39,18 @@ def _load(p):
 
 def _words(s):
     return [w for w in norm(s).replace("|", " ").replace("/", " ").split() if w]
+
+
+SCALES = ((1e12, r"تريليون|trillion"), (1e9, r"مليار|billion|\bbn\b"), (1e6, r"مليون|million|\bmn\b"), (1e3, r"الف|thousand"))
+
+
+def scale_of(text):
+    """Scale named in a unit text: thousand 1e3, million 1e6, billion 1e9, trillion 1e12; 1 when no scale word is there."""
+    t = norm(str(text or "")) + " " + str(text or "").lower()
+    for k, rx in SCALES:
+        if re.search(rx, t):
+            return k
+    return 1.0
 
 
 def _decimals(claimed):
@@ -120,9 +134,14 @@ def evaluate(d, s, x, claim, as_of):
     if tol is None:
         dec = claim.get("decimals", _decimals(claim["claimed"]) if claim.get("claimed") is not None else 0)
         tol = 0.5 * 10 ** (-dec)
+    claimed = claim.get("claimed")
+    k = 1.0
+    if claimed is not None and metric == "value" and x["measure"] not in ("rate", "share", "weight", "distribution", "percentage") and claim.get("unit"):
+        k = scale_of(claim["unit"]) / scale_of(x["unit_text"])       # claim unit -> stored unit (the tolerance is stated in the claim's unit, so it converts too)
+        claimed, tol = claimed * k, tol * k
     checks = []
-    if claim.get("claimed") is not None:
-        checks.append(abs(val - claim["claimed"]) <= tol + FLAT)
+    if claimed is not None:
+        checks.append(abs(val - claimed) <= tol + FLAT)
     if claim.get("direction"):
         dr = claim["direction"]
         checks.append((val > tol) if dr == "up" else (val < -tol) if dr == "down" else abs(val) <= tol)
@@ -130,13 +149,26 @@ def evaluate(d, s, x, claim, as_of):
         return None, _out("insufficient_data", "the claim has neither a number nor a direction to check")
     ok = all(checks)
     return (val, ev, last), _out("supports" if ok else "contradicts",
-                                 f"{period_label(want, 'en')} {metric}: data says {round(val, 4)}" + (f", claim says {claim['claimed']}" if claim.get("claimed") is not None else "") + (f", direction {claim['direction']}" if claim.get("direction") else ""),
+                                 f"{period_label(want, 'en')} {metric}: data says {round(val, 4)}" + (f", claim says {claim['claimed']}" + (f" ({round(claimed, 4)} in the stored unit {x['unit_text'] or x['unit']})" if k != 1 else "") if claim.get("claimed") is not None else "") + (f", direction {claim['direction']}" if claim.get("direction") else ""),
                                  computed=round(val, 6), tolerance=tol, data_as_of=d["release_date"], latest_period=last, period=want, metric=metric,
                                  evidence=ev, dataset_id=d["dataset_id"], series=x["label"], unit=x["unit_text"] or x["unit"],
                                  table_url_parquet=d.get("parquet_url"))
 
 
+def _split_claimed(claim):
+    """A claim may state the number with its unit in one string ("59.5 billion", "59.5 مليار ريال"): split it into `claimed` and `unit`."""
+    c = claim.get("claimed")
+    if isinstance(c, str):
+        m = re.fullmatch(r"\s*([-+]?\d[\d,]*(?:\.\d+)?)\s*(.*?)\s*", c.replace("٫", ".").replace("٬", ","))
+        if m:
+            num = m.group(1).replace(",", "")
+            claim = dict(claim, claimed=float(num), unit=claim.get("unit") or m.group(2))
+            claim.setdefault("decimals", _decimals(num))
+    return claim
+
+
 def check_claim(claim, root=ROOT):
+    claim = _split_claimed(claim)
     as_of = dt.date.fromisoformat(claim["as_of"]) if claim.get("as_of") else dt.date.today()
     if not (claim.get("query") or claim.get("dataset_id")):
         return _out("insufficient_data", "no indicator given (query or dataset_id)")

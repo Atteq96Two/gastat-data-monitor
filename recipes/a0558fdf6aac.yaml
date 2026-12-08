@@ -29,3 +29,7 @@ validation_on_first_run: pass
 notes:
 - 'Reviewed 2026-11-17 (quarantine resolved): layout read correctly, measure types
   and units checked, every validation gate passes, totals reconcile.'
+- '2026-12-08 unit fix: index -> index (the header text gave no usable unit; confirmed
+  from the values and the bulletin).'
+unit_by_measure:
+  index: index

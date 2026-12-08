@@ -29,6 +29,7 @@ CORE = [
 ]
 DETAIL = [dict(id="nonoil", prefix="non-oil-trade", name_ar="التجارة غير النفطية", parent="trade", freq="monthly", rx=r"^Non oil International trade in goods", ingest="latest"),
           dict(id="wpi", prefix="wholesale-price-index", name_ar="الرقم القياسي لأسعار الجملة", parent="ppi", freq="monthly", rx=r"^Wholesale Price Index", ingest="latest"),
+          dict(id="ccia", prefix="consumer-confidence-index", name_ar="مؤشر ثقة المستهلك (إصدار 2025 السنوي، السلسلة الزمنية)", parent="cci", freq="annual", rx=r"^Consumer Confidence Index", ingest="latest"),
           dict(id="tisa", prefix="international-trade-in-services-annual", name_ar="التجارة الدولية في الخدمات (سنوي)", parent="tis", freq="annual", rx=r"^International Trade in Services", ingest="latest")]
 PHASE2 = []    # Phase C, one family per batch: tis (C1), wrt (C2) and rbl (C3) are already in CORE
 

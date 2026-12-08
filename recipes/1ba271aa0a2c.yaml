@@ -20,5 +20,14 @@ period_sources:
 - publication
 title_sample: المؤشرات الرئيسية للمشتغلين في الأنشطة السياحية جدول 1.5
 validation_on_first_run: pass
-notes: []
+notes:
+- '2026-12-08 unit fix: share -> fraction (the header text gave no usable unit; confirmed
+  from the values and the bulletin).'
+- '2026-12-08: the female share of workers is a fraction (0.13 = 13.2%, as in the
+  bulletin).'
 row_period_labels: true
+unit_by_measure:
+  share: fraction
+row_unit_overrides:
+- match: نسبة المشتغلات
+  unit: fraction

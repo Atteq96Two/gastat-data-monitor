@@ -37,14 +37,12 @@ charts:
     name: ^معدل الإشغال في الفنادق$
     measure: rate
     period_type: quarter
-    mul: 100
   - label_ar: الشقق المخدومة ومرافق الضيافة الأخرى
     dataset: tourism-establishments_1-2
     block: 0
     name: ^معدل الإشغال في الشقق
     measure: rate
     period_type: quarter
-    mul: 100
   details:
   - kind: line
     tab: أطول سجل، الإشغال
@@ -61,14 +59,12 @@ charts:
       name: ^معدل الإشغال في الفنادق$
       measure: rate
       period_type: quarter
-      mul: 100
     - label_ar: الشقق المخدومة ومرافق الضيافة الأخرى
       dataset: tourism-establishments_1-2
       block: 0
       name: ^معدل الإشغال في الشقق
       measure: rate
       period_type: quarter
-      mul: 100
 - kind: gbars
   title_ar: 'الشكل 2: عدد مرافق الضيافة السياحية المرخصة حسب النوع'
   unit_ar: مرفق
@@ -221,7 +217,6 @@ charts:
       name: ^معدل الإشغال في الشقق
       measure: rate
       period_type: quarter
-      mul: 100
   - label_ar: معدل إشغال الغرف في الفنادق (%)
     sel:
       dataset: tourism-establishments_1-2
@@ -229,7 +224,6 @@ charts:
       name: ^معدل الإشغال في الفنادق$
       measure: rate
       period_type: quarter
-      mul: 100
   - label_ar: إجمالي عدد مرافق الضيافة السياحية المرخصة (مرفق)
     sel:
       dataset: tourism-establishments_1-1

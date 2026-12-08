@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-08T08:26:09+00:00",
- "count": 181,
+ "count": 182,
  "publications": [
   {
    "publication_id": 28267931,
@@ -327,13 +327,12 @@
      "sha256": "28fd23c019a2c1b38ae7f3e004d9705d84d6b951a100e05a143788a5d8a113de"
     }
    ],
-   "status": "processed_with_quarantine",
+   "status": "processed",
    "processed_at": "2026-11-26T18:01:01+00:00",
    "tables": {
     "skipped_navigation": 1,
     "pass": 5,
-    "held": 5,
-    "quarantined_new_layout": 2
+    "held": 7
    },
    "values_added": 412,
    "values_revised": 0
@@ -6834,6 +6833,49 @@
    },
    "values_added": 84,
    "values_revised": 0
+  },
+  {
+   "publication_id": 10330545,
+   "slug": "consumer-confidence-index-2025",
+   "title_ar": "مؤشر ثقة المستهلك لعام 2025",
+   "title_en": "Consumer Confidence Index 2025",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات الأحوال المعيشية",
+    "إحصاءات مؤشر ثقة المستهلك"
+   ],
+   "frequency": "annual",
+   "release_date": "2025-12-31",
+   "published_at_utc": "2025-12-31T09:16:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Consumer_Confidence_index_cci_2025_EN.pdf",
+     "size_bytes": 174819,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Consumer_Confidence_index_cci_2025_EN.pdf_fixed_13591820/2dc68400-361c-484a-af49-d29e7a931828",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "CCI_2025_(2).xlsx",
+     "size_bytes": 155952,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/CCI_2025_%282%29.xlsx_fixed_13591837/116a0899-e066-93bd-93c7-d142f4bd9b1b",
+     "sha256": "f5c4c1048fd1337c65cd38b04310605cbd63475c11d6b0691c5819870cb8538f"
+    }
+   ],
+   "seed": true,
+   "status": "processed",
+   "only_sheets": [
+    "Time serise"
+   ],
+   "tables": {
+    "pass": 1,
+    "skipped_backfill": 1
+   }
   }
  ]
 }

@@ -30,8 +30,8 @@ TOTALS_PER_DATASET = 6
 FLAGS_PER_DATASET = 3
 
 # units that are safe to print; anything else came from a header we could not read as a unit and is left out of the sentence
-UNIT_AR = {"percent": "%", "percent_or_fraction": "%", "index": "نقطة", "SAR": "ريال", "km": "كم", "count": "", "عدد": "", "طن": "طن"}
-UNIT_EN = {"percent": "%", "percent_or_fraction": "%", "index": "points", "SAR": "SAR", "km": "km", "count": "", "عدد": "", "طن": "tons"}
+UNIT_AR = {"percent": "%", "percent_or_fraction": "%", "index": "نقطة", "SAR": "ريال", "km": "كم", "count": "", "عدد": "", "طن": "طن", "tonne": "طن", "hours": "ساعة", "معتمر": "معتمر", "زائر": "زائر", "مصلي": "مصلٍّ"}
+UNIT_EN = {"percent": "%", "percent_or_fraction": "%", "index": "points", "SAR": "SAR", "km": "km", "count": "", "عدد": "", "طن": "tons", "tonne": "tons", "hours": "hours", "معتمر": "pilgrims", "زائر": "visitors", "مصلي": "worshippers"}
 PERCENT_TYPES = {"rate", "share", "weight", "distribution", "percentage"}
 SCALE_AR = {1000.0: "ألف", 1e6: "مليون", 1e9: "مليار"}
 SCALE_EN = {1000.0: "thousand", 1e6: "million", 1e9: "billion"}
@@ -103,7 +103,7 @@ def resolve_units(df):
     proven = pct_rows & (df["value"].abs() > 1.5)
     ds_proven = proven.any()
     unit = unit.where(~pct_rows, "percent" if ds_proven else "unresolved_percent")
-    df["_unit"] = unit
+    df["_unit"] = unit.astype(str).str.strip()      # a unit word printed with trailing spaces in the source ("معتمر  ") is the same unit
     return df
 
 
