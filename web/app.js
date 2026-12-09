@@ -48,6 +48,7 @@ async function init() {
   const main = $('#home');
   main.innerHTML = '';
   if (HOME.quick_read) main.append(quickRead(HOME.quick_read));
+  if (HOME.news) main.append(newsBlock(HOME.news));
   for (const g of HOME.groups) {
     const sec = el('section', 'group g-' + g.id);
     sec.append(el('h2', null, g.name_ar));
@@ -59,6 +60,49 @@ async function init() {
   route();
 }
 
+const arDate = d => { try { return new Date(d + 'T00:00:00').toLocaleDateString('ar-SA-u-nu-latn-ca-gregory', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return d; } };
+function newsItem(it) {          // title, date, GASTAT's own lead (verbatim) and the link to the full news item; the cards it is about link to the cards
+  const a = el('article', 'ni');
+  const h = el('h3'); const l = el('a', null, it.title); l.href = it.url; l.target = '_blank'; l.rel = 'noopener'; h.append(l);
+  a.append(h, el('div', 'ni-d', arDate(it.date)), el('p', 'ni-l', it.lead));
+  const f = el('div', 'ni-f'); const more = el('a', null, 'اقرأ الخبر كاملاً'); more.href = it.url; more.target = '_blank'; more.rel = 'noopener'; f.append(more);
+  for (const c of it.cards || []) { const t = el('a', 'ni-c', c.name_ar); t.href = '#' + c.id; f.append(t); }
+  a.append(f); return a;
+}
+function newsBlock(n) {          // the latest in-scope news on the home page, after «قراءة سريعة»
+  const box = el('section', 'news'); box.setAttribute('aria-label', n.title);
+  box.append(el('h2', null, n.title));
+  for (const it of n.items) box.append(newsItem(it));
+  const m = el('a', 'ni-more', n.more); m.href = '#news'; box.append(m);
+  return box;
+}
+async function openNews() {
+  lastFocus = null; hideTip();
+  const ov = $('#overlay'), body = $('#sheet-body'), sheet = $('.sheet', ov);
+  body.innerHTML = '<p class="empty">جارٍ التحميل…</p>';
+  ov.hidden = false; document.body.style.overflow = 'hidden'; sheet.focus({ preventScroll: true });
+  sheet.className = 'sheet g-prices';
+  try {
+    const d = await (await fetch('data/news.json')).json();
+    if (ov.hidden) return;
+    body.innerHTML = '';
+    body.append(el('h2', null, d.title));
+    const bar = el('div', 'nf'), list = el('div', 'nl'); let all = false;
+    const draw = () => {
+      list.innerHTML = '';
+      const items = d.items.filter(i => all || i.in_scope);
+      items.sort((a, b) => (b.in_scope - a.in_scope) || (a.date < b.date ? 1 : -1));
+      for (const it of items) list.append(newsItem(it));
+      cnt.textContent = all ? `${d.count} خبراً، المرتبطة بالبطاقات أولاً` : `${d.in_scope} خبراً مرتبطاً بالبطاقات`;
+      b1.setAttribute('aria-pressed', String(!all)); b2.setAttribute('aria-pressed', String(all));
+    };
+    const b1 = el('button', 'chip', 'المرتبطة بالبطاقات'), b2 = el('button', 'chip', 'كل الأخبار'), cnt = el('span', 'nf-c');
+    b1.type = b2.type = 'button';
+    b1.addEventListener('click', () => { all = false; draw(); }); b2.addEventListener('click', () => { all = true; draw(); });
+    bar.append(b1, b2, cnt); body.append(bar, list); draw();
+    const src = el('p', 'ni-src'); src.innerHTML = `المصدر: <a href="${d.source}" target="_blank" rel="noopener">أخبار الهيئة العامة للإحصاء</a>`; body.append(src);
+  } catch (e) { body.innerHTML = '<p class="empty">تعذّر تحميل الأخبار.</p>'; }
+}
 function quickRead(q) {          // «قراءة سريعة»: the first sentences of every card's «نظرة سريعة», grouped by theme; each sentence links to its card
   const box = el('section', 'qr'); box.setAttribute('aria-label', q.title);
   box.append(el('h2', null, q.title));
@@ -132,7 +176,7 @@ function closeReport() {
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-close]')) closeReport(); });
 addEventListener('keydown', e => { if (e.key === 'Escape') closeReport(); });
-const route = () => { const id = location.hash.slice(1); if (id && HOME.groups.some(g => g.cards.some(c => c.id === id))) openReport(id); };
+const route = () => { const id = location.hash.slice(1); if (id === 'news') openNews(); else if (id && HOME.groups.some(g => g.cards.some(c => c.id === id))) openReport(id); };
 addEventListener('hashchange', () => { if (!location.hash) closeReport(); else route(); });
 
 function render(rep, body) {

@@ -305,7 +305,13 @@ def main():
     ap.add_argument("--force", action="store_true"); ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if a.mode == "calendar":
-        print("calendar entries:", refresh_calendar()); return 0
+        print("calendar entries:", refresh_calendar())
+        try:                                    # the daily job also reads GASTAT's news list (catalog/news.json); a failure there never stops the calendar
+            from gastat import news as news_mod
+            print("news items:", news_mod.refresh())
+        except Exception as e:  # noqa: BLE001
+            print("news refresh failed:", e)
+        return 0
     if a.mode == "health":
         return health()
     ok, why = should_run(a.force)

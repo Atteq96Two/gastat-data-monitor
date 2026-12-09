@@ -361,6 +361,11 @@ def main():
                           stale=fresh["status"] == "overdue", levels=rep["levels"]))
     home = dict(generated_at=webdata.now_iso(), source_ar=SOURCE_AR,
                 groups=[dict(id=g, name_ar=n, cards=[c for c in cards if c["group"] == g]) for g, n in GROUPS if any(c["group"] == g for c in cards)])
+    from gastat import news as news_mod
+    nh, npage = news_mod.web_data(home["groups"])
+    if nh["items"]:
+        home["news"] = nh
+    webdata.jdump(WEB / "news.json", dict(generated_at=webdata.now_iso(), **npage))
     qr = summary.quick_read(reps, home["groups"])
     if qr:
         home["quick_read"] = qr
