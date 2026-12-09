@@ -4,6 +4,8 @@ _Last updated 2026-12-08 (17 report cards, schema 3 report layout)._
 
 الخلاصة بالعربية: يقرأ News Tracker ملفات JSON عامة من هذا المستودع ليحكم على ادعاء ضيف في البرنامج بأحد أربعة أحكام: **يؤيده، يناقضه، بيانات غير كافية، بيانات قديمة**. لا يُعدَّل News Tracker من هنا، ولا حاجة لمفاتيح أو حساب. كل حكم يُرفق بالخلية الأصلية في ملف الهيئة العامة للإحصاء وتاريخ نشر البيانات.
 
+For general use of the data (listing indicators, loading a series, units, period formats, classification tags, Python and JavaScript examples) see [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md); the file `catalog/classification.json` it describes is additive and changes none of the files below.
+
 This repository does **not** change the News Tracker. It only publishes files the News Tracker can read. Everything below is read-only and needs no key or login.
 
 ## 1. What to read

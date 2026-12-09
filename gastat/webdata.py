@@ -15,6 +15,7 @@ OUT = pathlib.Path(os.environ.get("GASTAT_OUT") or ROOT)           # where the g
 ASOF = os.environ.get("GASTAT_ASOF")                                 # ISO time to build "as of" (the release test uses the committed catalog's generated_at)
 sys.path.insert(0, str(ROOT))
 from gastat import insights as I, seriesio          # noqa: E402
+from gastat import classify                            # noqa: E402
 from gastat.grid import norm                          # noqa: E402
 from gastat.run import family                         # noqa: E402
 
@@ -90,7 +91,11 @@ def sig(v):
     return float(f"{v:.7g}")
 
 
+TAGS = {}        # dataset_id -> {series number: tags}, written to catalog/classification.json
+
+
 def build_datasets(pubs):
+    TAGS.clear()
     byid = {str(p["publication_id"]): p for p in pubs}
     cat, search = [], {}
     WEB.joinpath("series").mkdir(parents=True, exist_ok=True)
@@ -118,6 +123,9 @@ def build_datasets(pubs):
                 cells[pidx[p]] = c.rsplit("!", 1)[-1]      # "R9C3": the sheet is stored once per dataset
             series.append(dict(label=ar_only(I.label(r)), label_en=I.label(r, "en"), measure=r["measure_type"], unit=r["_unit"], unit_ok=I.unit_ok(r),
                                unit_text=I.unit_text(r, "ar"), base=r["base_period"], total=bool(r["is_total_row"]), cell=r["source_cell"], cells=cells, values=vals))
+            tg = classify.tags(series[-1]["label"], r.get("row_code"), r.get("row_label_ar"), r.get("row_parent"))
+            if tg:
+                TAGS.setdefault(ds, {})[str(len(series) - 1)] = tg
         seen = collections.Counter(x["label"] for x in series)
         for x, (k, g) in zip(series, df.groupby("_key", sort=False)):   # same name in two places of one table (a division and a group): tell them apart
             if seen[x["label"]] > 1:
@@ -249,6 +257,7 @@ def main():
     fresh = build_freshness(pubs, cal, fam_has)
     fmap = {f["family"]: f for f in fresh}
     for d in cat:
+        d["classifications"] = sorted({k for t in TAGS.get(d["dataset_id"], {}).values() for k in t if k != "isic4_sub"})
         f = fmap.get(d["family"], {})
         d["freshness"] = dict(status=f.get("status"), last_release=f.get("last_release"), expected_next=f.get("expected_next"), calendar_next=f.get("calendar_next"))
     now = now_iso()
@@ -257,6 +266,8 @@ def main():
                    datasets=cat)
     jdump(WEB / "catalog.json", catalog)
     jdump(WEB / "search_index.json", dict(generated_at=now, labels=search))
+    jdump(WEB / "classification.json", dict(generated_at=now, note="Tags read from GASTAT's own labels and codes (gastat/classify.py); a series with no entry has no such dimension stated exactly. Series number = column `s` of catalog/series/<dataset_id>.parquet.",
+                                          systems=classify.system_definitions(), series={ds: TAGS[ds] for ds in sorted(TAGS)}))
     jdump(WEB / "freshness.json", dict(generated_at=now, today=today().isoformat(), items=fresh))
     jdump(WEB / "latest.json", dict(generated_at=now, source=src, releases=build_latest(pubs)))
     jdump(WEB / "quality.json", build_quality(pubs, cat))
