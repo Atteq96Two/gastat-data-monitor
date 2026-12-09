@@ -23,7 +23,7 @@ headline:
       name: ^مؤشر ثقة الأعمال العام$
       measure: rate
       period_type: month
-  press_release_value: 55.5
+  press_release_value: 55.7     # GASTAT bulletin, November 2026: 55.7 points, +0.2 on October
 charts:
 - kind: table_series
   title_ar: 'الجدول 1: مؤشر ثقة الأعمال العام ومعدل التغير الشهري'

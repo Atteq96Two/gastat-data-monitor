@@ -108,7 +108,7 @@ def main(month):
         t, rows = process(pub, ROOT / f"cache/files/{pub['publication_id']}/source.xlsx")
         out_tables += t
         for r in rows:
-            r.update(publication_id=pub["publication_id"], release_date=pub["release_date"], domain=pub["domain_id"])
+            r.update(publication_id=pub["publication_id"], release_date=pub["release_date"], domain=__import__("gastat.scope", fromlist=["domain_of"]).domain_of(pub))
             out_rows[pub["publication_id"]].append(r)
         c = collections.Counter(x["status"] for x in t)
         print(pub["publication_id"], pub["title_en"][:48], dict(c), sum(len(v) for v in [rows]), "rows")

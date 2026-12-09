@@ -158,9 +158,9 @@ def poll(dry_run=False):
             rows = [r for r in rows if r["table_status"] == "pass"]
             by = {}
             for r in rows:
-                r.update(publication_id=pid, release_date=p["release_date"], domain=p["domain_id"], source_file_url=xl["url"], ingested_at=run_ts,
+                r.update(publication_id=pid, release_date=p["release_date"], domain=scope_mod.domain_of(p), source_file_url=xl["url"], ingested_at=run_ts,
                          unit=r["unit"] or "", source_cell=f"{r['sheet']}!R{r['source_row']}C{r['source_col']}")
-                by.setdefault((p["domain_id"], r["dataset_id"]), []).append(r)
+                by.setdefault((scope_mod.domain_of(p), r["dataset_id"]), []).append(r)
             added = revised = 0
             for (dom, ds), rs in by.items():
                 a, rv, _, revs = merge_dataset(dom, ds, rs, run_ts); added += a; revised += rv; append_revisions(revs)

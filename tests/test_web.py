@@ -111,5 +111,7 @@ if _bal and _ex:        # the published balance is exports minus imports for eve
     check(_b and all(abs(_e[p] - _i[p] - v) < 0.002 for p, v in _b.items() if p in _e and p in _i), "tis: balance equals exports minus imports in every quarter")
 _an = [d for d in _td if "تفصيل سنوي من التقرير السنوي" in d["title"]]
 check(len(_an) == 2 and all(d["period"] == "2025" and "آخر سنة: 2025" in d["title"] for d in _an), "tis: travel and transport details are labelled with the last annual year (2025); a newer annual edition must change the label")
+# a release whose listing carries no domain must not land in data/None/ (the November 2026 Business Confidence edition did, and the card never saw it)
+check(not (ROOT / "data" / "None").exists(), "no data/None folder: every dataset lives under its domain")
 print("failures:", len(fails))
 sys.exit(1 if fails else 0)

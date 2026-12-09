@@ -91,3 +91,19 @@ def renamed_edition(p, registered):
         if known and len(tp & known) >= 2 and tp <= known:
             return f
     return None
+
+
+def domain_of(p, root=None):
+    """The data folder of a publication: GASTAT's own domain when its listing carries one; otherwise the folder where its family's datasets already live (a listing
+    entry may come without a domain category, as the November 2026 Business Confidence edition did: its data landed in data/None/ and the card never saw it);
+    otherwise 'economic'."""
+    import pathlib
+    if p.get("domain_id"):
+        return p["domain_id"]
+    root = pathlib.Path(root) if root else pathlib.Path(__file__).resolve().parent.parent
+    f = family(p)
+    if f:
+        for d in sorted((root / "data").glob(f"*/{f['prefix']}_*.parquet")):
+            if d.parent.name != "None":
+                return d.parent.name
+    return "economic"

@@ -11,7 +11,8 @@ import pandas as pd
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "src"))
 from gastat import collect                                  # noqa: E402
-from gastat.run import process                              # noqa: E402
+from gastat.run import process
+from gastat.scope import domain_of                              # noqa: E402
 from gastat.store import merge_dataset, append_revisions, KEY  # noqa: E402
 
 
@@ -23,9 +24,9 @@ def fresh_rows(p):
     ts = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     by = {}
     for r in rows:
-        r.update(publication_id=p["publication_id"], release_date=p["release_date"], domain=p["domain_id"], source_file_url=xl["url"], ingested_at=ts,
+        r.update(publication_id=p["publication_id"], release_date=p["release_date"], domain=domain_of(p), source_file_url=xl["url"], ingested_at=ts,
                  unit=r["unit"] or "", source_cell=f"{r['sheet']}!R{r['source_row']}C{r['source_col']}")
-        by.setdefault((p["domain_id"], r["dataset_id"]), []).append(r)
+        by.setdefault((domain_of(p), r["dataset_id"]), []).append(r)
     return by
 
 
