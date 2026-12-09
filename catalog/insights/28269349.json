@@ -1,0 +1,411 @@
+{
+ "publication_id": "28269349",
+ "datasets": 3,
+ "insight_count": 9,
+ "headline_ids": [
+  "28269349-001",
+  "28269349-002",
+  "28269349-003",
+  "28269349-004",
+  "28269349-005",
+  "28269349-007"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_3",
+   "sheet": "3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "fraction",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال العام: 0.29% في نوفمبر 2026، مقابل -1.92% (+2.21 نقطة مئوية) في أكتوبر 2026، ومقابل -0.64% (+0.93 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "Overall Business Confidence Index | Monthly Rate of Change معدل التغيرالشهري: 0.29% in November 2026, versus -1.92% (+2.21 percentage points) in October 2026, and versus -0.64% (+0.93 percentage points) in November 2025.",
+   "numbers": {
+    "value": 0.2926550426,
+    "period": "2026-11",
+    "prev_value": -1.9168680789,
+    "prev_period": "2026-10",
+    "prev_diff": 2.2095231214,
+    "yoy_value": -0.639995788,
+    "yoy_period": "2025-11",
+    "yoy_diff": 0.9326508306,
+    "history_observations": 46,
+    "history_start": "2023-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.0029265504,
+     "cell": "3!R9C49"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.0191686808,
+     "cell": "3!R9C48"
+    },
+    {
+     "period": "2025-11",
+     "value": -0.0063999579,
+     "cell": "3!R9C37"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال العام",
+   "table_title": "معدلات التغير الشهرية لمؤشرات ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Monthly Rate of Change in Business Confidence Index by Main Economic Sectors المؤشر Index Monthly Rate of Change معدل التغيرالشهري",
+   "id": "28269349-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال العام | Index Value قيمة المؤشر: 55.68 نقطة في نوفمبر 2026، مقابل 55.52 (+0.29%) في أكتوبر 2026، ومقابل 60.66 (-8.21%) في نوفمبر 2025.",
+   "text_en": "Overall Business Confidence Index | Index Value قيمة المؤشر: 55.68 points in November 2026, versus 55.52 (+0.29%) in October 2026, and versus 60.66 (-8.21%) in November 2025.",
+   "numbers": {
+    "value": 55.6820857143,
+    "period": "2026-11",
+    "prev_value": 55.5196047913,
+    "prev_period": "2026-10",
+    "prev_diff": 0.162480923,
+    "prev_pct": 0.2926550426,
+    "yoy_value": 60.6599035714,
+    "yoy_period": "2025-11",
+    "yoy_diff": -4.9778178571,
+    "yoy_pct": -8.2061090837,
+    "history_observations": 47,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 55.6820857143,
+     "cell": "2!R9C49"
+    },
+    {
+     "period": "2026-10",
+     "value": 55.5196047913,
+     "cell": "2!R9C48"
+    },
+    {
+     "period": "2025-11",
+     "value": 60.6599035714,
+     "cell": "2!R9C37"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال العام | Index Value قيمة المؤشر",
+   "table_title": "السلسلة الزمنية لمؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Time Series of Business Confidence Index by Main Economic Sectors المؤشر Index Index Value قيمة المؤشر",
+   "id": "28269349-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال العام | Index Value قيمة المؤشر: 55.68 نقطة في نوفمبر 2026، مقابل 55.52 (+0.29%) في أكتوبر 2026.",
+   "text_en": "Overall Business Confidence Index | Index Value قيمة المؤشر: 55.68 points in November 2026, versus 55.52 (+0.29%) in October 2026.",
+   "numbers": {
+    "value": 55.6820857143,
+    "period": "2026-11",
+    "prev_value": 55.5196047913,
+    "prev_period": "2026-10",
+    "prev_diff": 0.162480923,
+    "prev_pct": 0.2926550426
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 55.6820857143,
+     "cell": "1!R9C3"
+    },
+    {
+     "period": "2026-10",
+     "value": 55.5196047913,
+     "cell": "1!R9C4"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال العام | Index Value قيمة المؤشر",
+   "table_title": "مؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Business Confidence Index by Main Economic Sectors",
+   "id": "28269349-003",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_3",
+   "sheet": "3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "fraction",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال لقطاع الخدمات: 0.67% في نوفمبر 2026، مقابل -2.13% (+2.79 نقطة مئوية) في أكتوبر 2026، ومقابل 3.84% (-3.17 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "Business Confidence Index for the Services Sector | Monthly Rate of Change معدل التغيرالشهري: 0.67% in November 2026, versus -2.13% (+2.79 percentage points) in October 2026, and versus 3.84% (-3.17 percentage points) in November 2025.",
+   "numbers": {
+    "value": 0.6653513098,
+    "period": "2026-11",
+    "prev_value": -2.1291723728,
+    "prev_period": "2026-10",
+    "prev_diff": 2.7945236826,
+    "yoy_value": 3.8376533498,
+    "yoy_period": "2025-11",
+    "yoy_diff": -3.17230204,
+    "history_observations": 46,
+    "history_start": "2023-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.0066535131,
+     "cell": "3!R11C49"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.0212917237,
+     "cell": "3!R11C48"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0383765335,
+     "cell": "3!R11C37"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال لقطاع الخدمات",
+   "table_title": "معدلات التغير الشهرية لمؤشرات ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Monthly Rate of Change in Business Confidence Index by Main Economic Sectors المؤشر Index Monthly Rate of Change معدل التغيرالشهري",
+   "id": "28269349-004",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال لقطاع الخدمات | Index Value قيمة المؤشر: 54.59 نقطة في نوفمبر 2026، مقابل 54.23 (+0.67%) في أكتوبر 2026، ومقابل 60.63 (-9.96%) في نوفمبر 2025.",
+   "text_en": "Business Confidence Index for the Services Sector | Index Value قيمة المؤشر: 54.59 points in November 2026, versus 54.23 (+0.67%) in October 2026, and versus 60.63 (-9.96%) in November 2025.",
+   "numbers": {
+    "value": 54.5894285714,
+    "period": "2026-11",
+    "prev_value": 54.2286177529,
+    "prev_period": "2026-10",
+    "prev_diff": 0.3608108185,
+    "prev_pct": 0.6653513098,
+    "yoy_value": 60.6293928571,
+    "yoy_period": "2025-11",
+    "yoy_diff": -6.0399642857,
+    "yoy_pct": -9.9621058386,
+    "history_observations": 47,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 54.5894285714,
+     "cell": "2!R11C49"
+    },
+    {
+     "period": "2026-10",
+     "value": 54.2286177529,
+     "cell": "2!R11C48"
+    },
+    {
+     "period": "2025-11",
+     "value": 60.6293928571,
+     "cell": "2!R11C37"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال لقطاع الخدمات | Index Value قيمة المؤشر",
+   "table_title": "السلسلة الزمنية لمؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Time Series of Business Confidence Index by Main Economic Sectors المؤشر Index Index Value قيمة المؤشر",
+   "id": "28269349-005",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال لقطاع الصناعة | Index Value قيمة المؤشر: 55.09 نقطة في نوفمبر 2026، مقابل 55.42 (-0.6%) في أكتوبر 2026، ومقابل 60.56 (-9.04%) في نوفمبر 2025.",
+   "text_en": "Business Confidence Index for the Industry Sector | Index Value قيمة المؤشر: 55.09 points in November 2026, versus 55.42 (-0.6%) in October 2026, and versus 60.56 (-9.04%) in November 2025.",
+   "numbers": {
+    "value": 55.0856178571,
+    "period": "2026-11",
+    "prev_value": 55.4188586955,
+    "prev_period": "2026-10",
+    "prev_diff": -0.3332408383,
+    "prev_pct": -0.6013130659,
+    "yoy_value": 60.5582607143,
+    "yoy_period": "2025-11",
+    "yoy_diff": -5.4726428571,
+    "yoy_pct": -9.0369881707,
+    "history_observations": 47,
+    "history_start": "2023-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 55.0856178571,
+     "cell": "2!R10C49"
+    },
+    {
+     "period": "2026-10",
+     "value": 55.4188586955,
+     "cell": "2!R10C48"
+    },
+    {
+     "period": "2025-11",
+     "value": 60.5582607143,
+     "cell": "2!R10C37"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال لقطاع الصناعة | Index Value قيمة المؤشر",
+   "table_title": "السلسلة الزمنية لمؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Time Series of Business Confidence Index by Main Economic Sectors المؤشر Index Index Value قيمة المؤشر",
+   "id": "28269349-006",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال لقطاع الخدمات | Index Value قيمة المؤشر: 54.59 نقطة في نوفمبر 2026، مقابل 54.23 (+0.67%) في أكتوبر 2026.",
+   "text_en": "Business Confidence Index for the Services Sector | Index Value قيمة المؤشر: 54.59 points in November 2026, versus 54.23 (+0.67%) in October 2026.",
+   "numbers": {
+    "value": 54.5894285714,
+    "period": "2026-11",
+    "prev_value": 54.2286177529,
+    "prev_period": "2026-10",
+    "prev_diff": 0.3608108185,
+    "prev_pct": 0.6653513098
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 54.5894285714,
+     "cell": "1!R11C3"
+    },
+    {
+     "period": "2026-10",
+     "value": 54.2286177529,
+     "cell": "1!R11C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال لقطاع الخدمات | Index Value قيمة المؤشر",
+   "table_title": "مؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Business Confidence Index by Main Economic Sectors",
+   "id": "28269349-007",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "business-confidence-index-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "مؤشر ثقة الأعمال لقطاع الصناعة | Index Value قيمة المؤشر: 55.09 نقطة في نوفمبر 2026، مقابل 55.42 (-0.6%) في أكتوبر 2026.",
+   "text_en": "Business Confidence Index for the Industry Sector | Index Value قيمة المؤشر: 55.09 points in November 2026, versus 55.42 (-0.6%) in October 2026.",
+   "numbers": {
+    "value": 55.0856178571,
+    "period": "2026-11",
+    "prev_value": 55.4188586955,
+    "prev_period": "2026-10",
+    "prev_diff": -0.3332408383,
+    "prev_pct": -0.6013130659
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 55.0856178571,
+     "cell": "1!R10C3"
+    },
+    {
+     "period": "2026-10",
+     "value": 55.4188586955,
+     "cell": "1!R10C4"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "مؤشر ثقة الأعمال لقطاع الصناعة | Index Value قيمة المؤشر",
+   "table_title": "مؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Business Confidence Index by Main Economic Sectors",
+   "id": "28269349-008",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "business-confidence-index-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "fraction",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 3 بنود هو مؤشر ثقة الأعمال لقطاع الخدمات (0.67%) والأدنى هو مؤشر ثقة الأعمال لقطاع الصناعة (-0.6%) في نوفمبر 2026.",
+   "text_en": "Highest of 3 items is Business Confidence Index for the Services Sector (0.67%), lowest is Business Confidence Index for the Industry Sector (-0.6%) in November 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.6653513098,
+    "lowest": -0.6013130659,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.0066535131,
+     "cell": "1!R11C5"
+    },
+    {
+     "period": "2026-11",
+     "value": -0.0060131307,
+     "cell": "1!R10C5"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+   "series_label": "",
+   "table_title": "مؤشر ثقة الأعمال حسب القطاعات الاقتصادية الرئيسة Business Confidence Index by Main Economic Sectors",
+   "id": "28269349-009",
+   "headline": false
+  }
+ ],
+ "title_ar": "مؤشر ثقة الأعمال لشهر نوفمبر 2026",
+ "title_en": "Business Confidence Index for November 2026",
+ "release_date": "2026-12-09",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-09T06:21:53+00:00"
+}

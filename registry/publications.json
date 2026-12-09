@@ -1,7 +1,89 @@
 {
- "generated_at": "2026-12-08T08:26:09+00:00",
- "count": 182,
+ "generated_at": "2026-12-09T06:21:53+00:00",
+ "count": 184,
  "publications": [
+  {
+   "publication_id": 28272093,
+   "slug": "warehousing-and-logistics-statistics-2025",
+   "title_ar": "إحصاءات التخزين والخدمات اللوجستية 2025",
+   "title_en": "Warehousing and Logistics Statistics 2025",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات التخزين والخدمات اللوجستية",
+    "إحصاءات النقل والخدمات اللوجستية",
+    "الإحصاءات المكانية والموارد"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-09",
+   "published_at_utc": "2026-12-09T05:46:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Warehousing and Logistics Statistics 2025-AR.pdf",
+     "size_bytes": 345599,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Warehousing+and+Logistics+Statistics+2025-AR.pdf/649eab97-4406-18d7-c622-8c80789cae21",
+     "version": "version=1.0&t=1796792211922",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Warehousing and Logistics Statistics 2025 AR (1).xlsx",
+     "size_bytes": 300549,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Warehousing+and+Logistics+Statistics+2025+AR+%281%29.xlsx/0b3710d7-4ca1-570d-18f4-2f1cc04870a0",
+     "version": "version=1.0&t=1796792228558",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 28269349,
+   "slug": "business-confidence-index-for-november-2026",
+   "title_ar": "مؤشر ثقة الأعمال لشهر نوفمبر 2026",
+   "title_en": "Business Confidence Index for November 2026",
+   "domain_id": null,
+   "domain_ar": null,
+   "domain_en": null,
+   "subjects_ar": [
+    "إحصاءات الأعمال قصيرة المدى",
+    "إحصاءات مؤشر ثقة الأعمال"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-09",
+   "published_at_utc": "2026-12-09T05:46:00Z",
+   "reference_period": "2026-11",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "BCI Nov 2026 AR.pdf",
+     "size_bytes": 280549,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/BCI+Nov+2026+AR.pdf/f52eb800-ab4a-6ed0-3d05-382b5885833a",
+     "version": "version=1.0&t=1796717348433",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Business Confidence Index AR_EN (6).xlsx",
+     "size_bytes": 154115,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516",
+     "version": "version=1.0&t=1796717366093",
+     "sha256": "cf5ba2dcafcdb5d5d48a2b15e52f4da30b4ad462b83f88fd4fce0f1a37c51c3a"
+    }
+   ],
+   "status": "processed",
+   "processed_at": "2026-12-09T06:21:53+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 3
+   },
+   "values_added": 384,
+   "values_revised": 0
+  },
   {
    "publication_id": 28267931,
    "slug": "gross-domestic-product-q3-of-2026",
@@ -6785,6 +6867,49 @@
    "status": "out_of_scope"
   },
   {
+   "publication_id": 10330545,
+   "slug": "consumer-confidence-index-2025",
+   "title_ar": "مؤشر ثقة المستهلك لعام 2025",
+   "title_en": "Consumer Confidence Index 2025",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات الأحوال المعيشية",
+    "إحصاءات مؤشر ثقة المستهلك"
+   ],
+   "frequency": "annual",
+   "release_date": "2025-12-31",
+   "published_at_utc": "2025-12-31T09:16:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Consumer_Confidence_index_cci_2025_EN.pdf",
+     "size_bytes": 174819,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Consumer_Confidence_index_cci_2025_EN.pdf_fixed_13591820/2dc68400-361c-484a-af49-d29e7a931828",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "CCI_2025_(2).xlsx",
+     "size_bytes": 155952,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/CCI_2025_%282%29.xlsx_fixed_13591837/116a0899-e066-93bd-93c7-d142f4bd9b1b",
+     "sha256": "f5c4c1048fd1337c65cd38b04310605cbd63475c11d6b0691c5819870cb8538f"
+    }
+   ],
+   "seed": true,
+   "status": "processed",
+   "only_sheets": [
+    "Time serise"
+   ],
+   "tables": {
+    "pass": 1,
+    "skipped_backfill": 1
+   }
+  },
+  {
    "publication_id": 8251097,
    "slug": "%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2025",
    "title_ar": "إحصاءات المنشآت السياحية للربع الثاني 2025",
@@ -6833,49 +6958,6 @@
    },
    "values_added": 84,
    "values_revised": 0
-  },
-  {
-   "publication_id": 10330545,
-   "slug": "consumer-confidence-index-2025",
-   "title_ar": "مؤشر ثقة المستهلك لعام 2025",
-   "title_en": "Consumer Confidence Index 2025",
-   "domain_id": "social",
-   "domain_ar": "الإحصاءات الاجتماعية",
-   "domain_en": "Social Statistics",
-   "subjects_ar": [
-    "إحصاءات الأحوال المعيشية",
-    "إحصاءات مؤشر ثقة المستهلك"
-   ],
-   "frequency": "annual",
-   "release_date": "2025-12-31",
-   "published_at_utc": "2025-12-31T09:16:00Z",
-   "reference_period": "2025",
-   "period_type": "year",
-   "files": [
-    {
-     "type": "pdf",
-     "name": "Consumer_Confidence_index_cci_2025_EN.pdf",
-     "size_bytes": 174819,
-     "url": "https://www.stats.gov.sa/documents/20117/2435273/Consumer_Confidence_index_cci_2025_EN.pdf_fixed_13591820/2dc68400-361c-484a-af49-d29e7a931828",
-     "sha256": null
-    },
-    {
-     "type": "xlsx",
-     "name": "CCI_2025_(2).xlsx",
-     "size_bytes": 155952,
-     "url": "https://www.stats.gov.sa/documents/20117/2435273/CCI_2025_%282%29.xlsx_fixed_13591837/116a0899-e066-93bd-93c7-d142f4bd9b1b",
-     "sha256": "f5c4c1048fd1337c65cd38b04310605cbd63475c11d6b0691c5819870cb8538f"
-    }
-   ],
-   "seed": true,
-   "status": "processed",
-   "only_sheets": [
-    "Time serise"
-   ],
-   "tables": {
-    "pass": 1,
-    "skipped_backfill": 1
-   }
   }
  ]
 }

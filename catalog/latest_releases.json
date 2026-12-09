@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-08T08:26:09+00:00",
+ "generated_at": "2026-12-09T06:21:53+00:00",
  "releases": [
+  {
+   "publication_id": 28272093,
+   "title_ar": "إحصاءات التخزين والخدمات اللوجستية 2025",
+   "title_en": "Warehousing and Logistics Statistics 2025",
+   "release_date": "2026-12-09",
+   "domain": "Environmental and Spatial Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 28269349,
+   "title_ar": "مؤشر ثقة الأعمال لشهر نوفمبر 2026",
+   "title_en": "Business Confidence Index for November 2026",
+   "release_date": "2026-12-09",
+   "domain": null,
+   "reference_period": "2026-11",
+   "status": "processed"
+  },
   {
    "publication_id": 28267931,
    "title_ar": "الناتج المحلي الإجمالي للربع الثالث 2026",
@@ -80,7 +98,7 @@
    "release_date": "2026-11-25",
    "domain": "Economic Statistics",
    "reference_period": "2026-10",
-   "status": "processed_with_quarantine"
+   "status": "processed"
   },
   {
    "publication_id": 28173735,
@@ -252,24 +270,6 @@
    "domain": "Environmental and Spatial Statistics",
    "reference_period": "2025",
    "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27296158,
-   "title_ar": "إحصاءات تنمية الطفولة المبكرة ورفاهية الطفل 2026",
-   "title_en": "Early Childhood Development and Child Well-Being Statistics 2026",
-   "release_date": "2026-10-27",
-   "domain": "Social Statistics",
-   "reference_period": "2026",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27267531,
-   "title_ar": "التجارة الدولية في السلع أغسطس 2026",
-   "title_en": "International Trade in Goods, August 2026",
-   "release_date": "2026-10-26",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-08",
-   "status": "processed"
   }
  ]
 }
