@@ -49,6 +49,7 @@ async function init() {
   main.innerHTML = '';
   if (HOME.quick_read) main.append(quickRead(HOME.quick_read));
   if (HOME.news) main.append(newsBlock(HOME.news));
+  if (HOME.releases) main.append(releaseStrip(HOME.releases));
   for (const g of HOME.groups) {
     const sec = el('section', 'group g-' + g.id);
     sec.append(el('h2', null, g.name_ar));
@@ -75,6 +76,17 @@ function newsBlock(n) {          // the latest in-scope news on the home page, a
   for (const it of n.items) box.append(newsItem(it));
   const m = el('a', 'ni-more', n.more); m.href = '#news'; box.append(m);
   return box;
+}
+function releaseStrip(r) {       // releases due in the next days for the platform's cards, each linking to its card
+  const box = el('section', 'rs'); box.setAttribute('aria-label', r.title);
+  box.append(el('h2', null, r.title), el('span', 'rs-n', `خلال ${r.days} يوماً`));
+  const ul = el('ul', 'rs-l');
+  for (const it of r.items) {
+    const a = el('a', 'rs-i'); a.href = '#' + it.card; a.title = it.title_ar;
+    a.append(el('span', 'rs-d', it.days === 0 ? 'اليوم' : it.days === 1 ? 'غداً' : arDate(it.date).replace(/\s?\d{4}.*$/, '')), el('span', 'rs-c', it.name_ar));
+    const li = el('li'); li.append(a); ul.append(li);
+  }
+  box.append(ul); return box;
 }
 async function openNews() {
   lastFocus = null; hideTip();

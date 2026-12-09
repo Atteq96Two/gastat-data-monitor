@@ -151,6 +151,14 @@ def build_datasets(pubs):
     return cat, search
 
 
+def upcoming_entries(last_title, entries, t):
+    """Calendar entries from `t` on that are the NEXT release of the family whose latest published title is `last_title`, soonest first."""
+    want, done = tokens(last_title), tokens(last_title, True)
+    out = [e for e in entries if e["release_date"] >= t.isoformat() and want and len(want & tokens(e["title_ar"])) >= 0.8 * max(1, min(len(want), len(tokens(e["title_ar"]))))
+           and len(tokens(e["title_ar"], True) & done) < 0.99 * len(tokens(e["title_ar"], True))]   # an entry that is the release already published is not "next"
+    return sorted(out, key=lambda e: e["release_date"])
+
+
 # ------------------------------------------------------------------ freshness
 def build_freshness(pubs, cal, processed_families):
     fam = collections.defaultdict(list)
@@ -163,12 +171,7 @@ def build_freshness(pubs, cal, processed_families):
         ps.sort(key=lambda p: (p["release_date"], p["publication_id"]))
         last = ps[-1]
         freq = last["frequency"]
-        want = tokens(last["title_ar"])
-        # calendar match: ignore years and months, which change from release to release
-        done = tokens(last["title_ar"], True)
-        upcoming = [e for e in entries if e["release_date"] >= t.isoformat() and want and len(want & tokens(e["title_ar"])) >= 0.8 * max(1, min(len(want), len(tokens(e["title_ar"]))))
-                    and len(tokens(e["title_ar"], True) & done) < 0.99 * len(tokens(e["title_ar"], True))]   # an entry that is the release already published is not "next"
-        upcoming.sort(key=lambda e: e["release_date"])
+        upcoming = upcoming_entries(last["title_ar"], entries, t)
         last_d = dt.date.fromisoformat(last["release_date"])
         expected = last_d + dt.timedelta(days=INTERVAL.get(freq, 31))
         nxt = upcoming[0]["release_date"] if upcoming else None

@@ -333,6 +333,29 @@ def build_avg(spec, rep, fresh):
     return rep
 
 
+STRIP_DAYS = 15
+
+
+def release_strip(cards, fresh_all, cal, today):
+    """Releases due in the next STRIP_DAYS days for the platform's cards only (the statistical calendar's entries matched to each card the way the freshness check
+    matches them), soonest first, each linked to its card by id."""
+    last = today + dt.timedelta(days=STRIP_DAYS)
+    prefix = {k["id"]: k["prefix"] for k in scope.CORE}
+    items, seen = [], set()
+    for c in cards:
+        fa = fresh_all.get(prefix[c["id"]])
+        if not fa:
+            continue
+        for e in webdata.upcoming_entries(fa["title_ar"], cal.get("entries", []), today):
+            d = dt.date.fromisoformat(e["release_date"])
+            if d > last or (c["id"], e["id"]) in seen:
+                continue
+            seen.add((c["id"], e["id"]))
+            items.append(dict(card=c["id"], name_ar=c["name_ar"], date=e["release_date"], days=(d - today).days, title_ar=" ".join(e["title_ar"].split())))
+    items.sort(key=lambda x: (x["date"], x["name_ar"]))
+    return dict(title="إصدارات قادمة", days=STRIP_DAYS, items=items)
+
+
 def main():
     reg = json.loads((ROOT / "registry" / "publications.json").read_text(encoding="utf-8"))
     pubs = reg["publications"]
@@ -366,6 +389,9 @@ def main():
     if nh["items"]:
         home["news"] = nh
     webdata.jdump(WEB / "news.json", dict(generated_at=webdata.now_iso(), **npage))
+    strip = release_strip(cards, fresh_all, cal, today)
+    if strip["items"]:
+        home["releases"] = strip
     qr = summary.quick_read(reps, home["groups"])
     if qr:
         home["quick_read"] = qr

@@ -122,5 +122,10 @@ for _id in ids:
         check(not _re.search(r"%\d", _t) and not _re.search(r"([\u0621-\u064A])\1\1", _t) and _s["edition_date"] and _s["pdf_url"].startswith("https://"), f"{_id}: summary reads as on the card, with edition date and PDF link")
 _qr = home.get("quick_read")
 check(_qr and 150 <= _qr["words"] <= 700 and [g["id"] for g in _qr["groups"]] == [g["id"] for g in home["groups"] if g["id"] in [x["id"] for x in _qr["groups"]]], "home: قراءة سريعة has 150 to 700 words and follows the home order of the theme groups")
+# release strip: only the platform's cards, inside the 15-day window, soonest first, each linked to a real card
+import datetime as _dt
+_rs = home.get("releases", {"items": [], "days": 15})
+_gen = _dt.date.fromisoformat(home["generated_at"][:10])
+check(all(i["card"] in ids and 0 <= (_dt.date.fromisoformat(i["date"]) - _gen).days <= _rs["days"] for i in _rs["items"]) and [i["date"] for i in _rs["items"]] == sorted(i["date"] for i in _rs["items"]), "home: release strip lists only platform cards due within 15 days, soonest first")
 print("failures:", len(fails))
 sys.exit(1 if fails else 0)
