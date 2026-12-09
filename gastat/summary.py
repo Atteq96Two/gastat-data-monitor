@@ -16,6 +16,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 OUT = ROOT / "catalog" / "summaries"
 MAX_WORDS = 280
+MIN_WORDS = 20
 MIN_BODY_WORDS = 14                   # shorter blocks are headings, figure titles, axis labels and footers
 SKIP_HEAD = re.compile(r"المنهجي[ةه] والجود[ةه]|تعاريف|المنهجية")
 FOOTER = re.compile(r"الهيئة العامة للإحصاء|ص\.ب|الموقع الإلكتروني|البريد الإلكتروني|stats\.gov\.sa")
@@ -128,7 +129,7 @@ def extract(pdf_path):
 STRAY = set("الهرمنيتةىك")
 
 
-ARTIFACT_FIXES = {"فت عد": "فتعد", "وقس م": "وقسم", "قس م": "قسم"}        # words the font's kerning splits in two; each repair was read against the page
+ARTIFACT_FIXES = {"نتاقج": "نتائج", "فت عد": "فتعد", "وقس م": "وقسم", "قس م": "قسم"}        # words the font's kerning splits in two; each repair was read against the page
 
 
 def _join_strays(t):
@@ -142,6 +143,30 @@ def _join_strays(t):
         else:
             out.append(w)
     return " ".join(out)
+
+
+TANWEEN = {"ارتفاعا": "ارتفاعاً", "انخفاضا": "انخفاضاً", "نموا": "نمواً", "وفقا": "وفقاً", "مدفوعا": "مدفوعاً", "تراجعا": "تراجعاً", "مقارنة": "مقارنةً", "أيضا": "أيضاً",
+           "ايضا": "أيضاً", "مرتفعا": "مرتفعاً", "منخفضا": "منخفضاً", "متراجعا": "متراجعاً", "متأثرا": "متأثراً", "موسميا": "موسمياً", "سنويا": "سنوياً", "شهريا": "شهرياً",
+           "ربعيا": "ربعياً", "تقريبا": "تقريباً", "نسبيا": "نسبياً", "تحديدا": "تحديداً", "إجمالا": "إجمالاً"}       # the vowel marks the extraction drops, restored on these whole words only
+TANWEEN.update({"مسجلا": "مسجلاً", "محققا": "محققاً", "ممثلا": "ممثلاً"})
+TANWEEN.update({"و" + k: "و" + v for k, v in list(TANWEEN.items())})        # the same words after the conjunction و (وارتفاعا, وانخفاضا ...)
+_AR = "\u0621-\u064A"
+
+
+def restore_tanween(t):
+    """Fatha tanween on a fixed list of common words (exact whole-word matches); nothing else is touched."""
+    return re.sub(r"(?<![%s])(%s)(?![%s])" % (_AR, "|".join(map(re.escape, sorted(TANWEEN, key=len, reverse=True))), _AR), lambda m: TANWEEN[m.group(1)], t)
+
+
+def space_numbers(t):
+    """A figure set against a word with no space between them ("عام2025") gets its space back."""
+    t = re.sub(r"([\u0621-\u064A])(\d)", r"\1 \2", t)
+    return re.sub(r"(\d)([\u0621-\u064A])", r"\1 \2", t)
+
+
+def numbers_as_on_cards(t):
+    """«%1.7» as the bulletin prints it becomes «1.7%», the way the cards write it."""
+    return re.sub(r"%\s?(\d[\d.,]*\d|\d)", r"\1%", t)
 
 
 def _fix_parens(t):
@@ -179,6 +204,8 @@ def select(doc):
             if not s.strip():
                 continue
             core = re.sub(r"\([^)]*\)", "", s)
+            if re.search(r"([\u0621-\u064A])\1\1", s):
+                continue                                      # a letter three times in a row is a broken extraction (the font of some bulletins), never published
             if not is_title and len(core.split()) <= 12 and not re.search(r"\d", core) and "،" not in core and ":" not in core:
                 continue                                      # a figure caption (a short noun phrase with no figure in it), not a finding
             w = len(s.split()); ws = _norm_words(s)
@@ -189,6 +216,7 @@ def select(doc):
                 continue                                      # the same figures said again
             if words + w > MAX_WORDS:
                 return out, words                             # whole sentences only: stop before the one that does not fit
+            s = restore_tanween(numbers_as_on_cards(space_numbers(s)))
             out.append(s if s.endswith((".", "؟", "!")) else s + "."); words += w; seen.append(ws); nums_seen |= nums
     return out, words
 
@@ -221,28 +249,65 @@ YEAR = re.compile(r"^(19|20)\d\d$")
 
 
 def numbers_in(text):
+    """[(number as written, scale of the word after it)]: "4.1 ملايين" is (4.1, 1e6), "59.5 مليار" (59.5, 1e9), a bare 3.5 (3.5, 1)."""
+    from gastat.verdict import scale_of
     t = re.sub(r"[٠-٩]", lambda m: str(ord(m.group()) - 0x660), text)
     t = t.replace("٫", ".").replace("٬", ",")
     out = []
-    for m in re.finditer(r"(?<![\w.])(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)(?![\w])", t):
+    for m in re.finditer(r"(?<![\w.])(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)(?![\w])(\s+\S+)?", t):
         s = m.group(1)
         if YEAR.match(s):
             continue
-        out.append(s)
+        out.append((s, scale_of(m.group(2) or "")))
     return out
 
 
-def validate(paragraphs, rep):
-    """(ok, unmatched numbers). A number matches a card value when they agree at the number's own decimals (the sign is not compared: the text says "انخفاض")."""
-    vals = card_numbers(rep)
+FACTORS = (1.0, 1e3, 1e6, 1e9, 1e-3, 1e-6, 1e-9)
+
+
+def chart_differences(rep):
+    """|a - b| for every pair of values of ONE series (the points of a line, the cells of a table row, the two measures of a bar): the bulletins state changes in
+    points (3.0 against 3.2 is "0.2 point"). Values of different series are never subtracted, so the set stays small and cannot match a figure by luck."""
+    out = set()
+
+    def group(vs):
+        vs = sorted({round(abs(float(x)), 6) for x in vs if isinstance(x, (int, float)) and not isinstance(x, bool) and abs(x) < 1e5})
+        if 1 < len(vs) <= 80:
+            for i, a in enumerate(vs):
+                for b in vs[i + 1:]:
+                    out.add(round(b - a, 6))
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("points"), list):
+                group([p[1] for p in o["points"] if isinstance(p, (list, tuple)) and len(p) > 1][-8:])
+            if isinstance(o.get("vals"), list):
+                group(o["vals"])
+            if "value" in o and "value2" in o:
+                group([o["value"], o["value2"]])
+            for k, v in o.items():
+                if k not in ("details", "history", "source", "explain"):
+                    walk(v)
+        elif isinstance(o, (list, tuple)):
+            for v in o:
+                walk(v)
+    walk({"h": rep.get("headline") or {}, "c": [{k: v for k, v in c.items() if k != "details"} for c in rep.get("charts", [])]})
+    return out
+
+
+def validate(paragraphs, rep, diffs=None):
+    """(ok, unmatched numbers). A number matches a card value when they are the same quantity at the number's own rounding, whatever the scale it is written
+    in (4,094,293 = 4.1 million = 4.09 on a card in millions; 59,531 million = 59.5 billion), the same scale logic as the verdict engine. The sign is not
+    compared: the text says "انخفاض"."""
+    vals = [abs(v) for v in card_numbers(rep)]
+    diffs = chart_differences(rep) if diffs is None else diffs
     bad = []
-    for s in numbers_in(" ".join(paragraphs)):
-        x = float(s.replace(",", ""))
+    for s, sc in numbers_in(" ".join(paragraphs)):
+        x = float(s.replace(",", "")) * sc
         d = len(s.split(".")[1]) if "." in s else 0
-        tol = 0.5 * 10 ** (-d) + 1e-9
-        # amounts are shown in other units on a card (billions for millions, the text says "4.1 مليون"): compare at ratios of 1000 as well
-        if not any(abs(abs(v) - x) <= tol or abs(abs(v) / 1e3 - x) <= tol or abs(abs(v) / 1e6 - x) <= tol or abs(abs(v) * 1e3 - x) <= tol for v in vals):
-            bad.append(s)
+        tol = 0.5 * 10 ** (-d) * sc + 1e-9 * max(1.0, x)
+        if not any(abs(v * f - x) <= tol for v in vals for f in FACTORS) and not any(abs(v - x) <= tol for v in diffs):
+            bad.append(s + (" (x%g)" % sc if sc != 1 else ""))
     return (not bad), bad
 
 
@@ -264,8 +329,10 @@ def write_for_publication(pub, pdf_path=None):
     import pymupdf
     sents, words = build(pdf_path)
     OUT.mkdir(parents=True, exist_ok=True)
+    import os
     rec = dict(publication_id=str(pub["publication_id"]), title_en=pub.get("title_en", ""), release_date=pub["release_date"], pdf_url=pdf["url"],
-               source="pdf", sentences=sents, words=words, extractor=f"pymupdf {pymupdf.version[0]}")
+               source="pdf", sentences=sents, words=words, extractor=f"pymupdf {pymupdf.version[0]}",
+               extracted_in="github-actions" if os.environ.get("GITHUB_ACTIONS") else "local")
     (OUT / f"{pub['publication_id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
     return rec
 
@@ -277,7 +344,7 @@ if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] != "--all":
 
 
 # ---------------------------------------------------------------- publishing on a card
-PUBLISH = {"cpi", "gdp_na"}            # pilot: the summaries are built and validated for every card but shown on these two until they are approved
+PUBLISH = None                         # None: every card whose summary validates (the pilot on CPI and GDP was approved 2026-12-09)
 SUMMARY_PROBLEMS = []                  # filled by attach(): hidden summaries that need a look (the collector turns them into an alert)
 STATUS = {}                            # card id -> what happened (published, held back for the pilot, hidden and why)
 
@@ -307,23 +374,23 @@ def attach(rep, card_id, registry, quarantine_dir=None):
     tables = pub.get("tables") or {}
     if q.exists() or any(tables.get(k) for k in ("review", "fail", "quarantined_new_layout")):
         st["state"] = "hidden: the card has a table waiting for review"; return
-    # the title and the lead must validate (a headline figure that is not on the card is the alarm); any other sentence quoting a figure that is not on the
-    # card (a detail below levels 1 and 2) is left out rather than published unchecked
+    # the banner (the headline) must validate: a headline figure that is not on the card is the alarm. Every other sentence is checked on its own and left
+    # out when it quotes a figure that is not on the card (a detail below levels 1 and 2), rather than published unchecked
     sents = rec["sentences"]
-    flags = [validate([x], rep) for x in sents]
-    head = flags[:2]
-    if any(not ok for ok, _ in head):
-        bad = [n for ok, b in head for n in b]
-        st["state"] = f"hidden: the title or lead quotes numbers not found on the card: {', '.join(bad)}"
-        SUMMARY_PROBLEMS.append(f"summary of '{card_id}' ({pub['release_date']}) hidden: its headline sentences quote numbers not on the card: {', '.join(bad)}")
+    diffs = chart_differences(rep)
+    flags = [validate([x], rep, diffs) for x in sents]
+    if sents and not flags[0][0]:
+        bad = flags[0][1]
+        st["state"] = f"hidden: the headline sentence quotes numbers not found on the card: {', '.join(bad)}"
+        SUMMARY_PROBLEMS.append(f"summary of '{card_id}' ({pub['release_date']}) hidden: its headline sentence quotes numbers not on the card: {', '.join(bad)}")
         return
     keep = [x for x, (ok, _) in zip(sents, flags) if ok]
     st["left_out"] = len(sents) - len(keep)
     words = sum(len(x.split()) for x in keep)
-    if words < 40:
+    if words < MIN_WORDS or len(keep) < 2:
         st["state"] = f"hidden: too little validated text ({words} words)"; return
     rec = dict(rec, sentences=keep, words=words)
-    if card_id not in PUBLISH:
+    if PUBLISH is not None and card_id not in PUBLISH:
         st["state"] = "validated, not shown yet (pilot)"; st["words"] = rec["words"]; return
     rep["summary"] = dict(title="نظرة سريعة", sentences=rec["sentences"], edition_date=pub["release_date"], source="من نشرة الهيئة العامة للإحصاء", pdf_url=rec["pdf_url"])
     st["state"] = "published"; st["words"] = rec["words"]
@@ -349,3 +416,60 @@ if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--all":
     reg = json.loads((ROOT / "registry" / "publications.json").read_text(encoding="utf-8"))["publications"]
     for k, v in write_all(reg if isinstance(reg, list) else list(reg.values())).items():
         print(k, v)
+
+
+def ensure_latest(registry):
+    """Extract the summary of every card's newest edition that has none yet (the collector runs this on every poll, so a summary is made inside the cloud run even
+    when the edition was ingested before summaries existed). Returns the publication ids written."""
+    from gastat import scope
+    done = []
+    for c in scope.CORE:
+        pub = latest_edition(c["id"], registry)
+        if pub and any(f["type"] == "pdf" for f in pub["files"]) and not (OUT / f"{pub['publication_id']}.json").exists():
+            try:
+                if write_for_publication(pub):
+                    done.append(pub["publication_id"])
+            except Exception as e:  # noqa: BLE001
+                print("summary not extracted for", pub.get("title_en"), e)
+    return done
+
+
+# ---------------------------------------------------------------- «قراءة سريعة» (the home page)
+QR_MIN_WORDS, QR_MAX_WORDS, QR_SECOND_MAX = 150, 700, 60
+LINKS = {"prices": "", "growth": "وننتقل إلى النمو والإنتاج.", "trade": "ثم إلى التجارة والاستثمار الأجنبي.", "labour": "وفي سوق العمل:",
+         "confidence": "وعن الثقة والتوقعات:", "tourism": "ونختم بالسياحة."}          # fixed linking phrases between the theme groups (no statement of ours)
+
+
+def quick_read(reps, groups):
+    """The home page reading: for each card with a published summary its banner sentence and the first following sentence of at most QR_SECOND_MAX words, grouped
+    under the theme headings in the home page order, with the fixed linking phrases between groups. When the text passes QR_MAX_WORDS the longest second
+    sentences are dropped first. Every sentence is validated again against its own card (the same validator)."""
+    picks = []                              # (group index, card id, [sentences])
+    for gi, g in enumerate(groups):
+        for c in g["cards"]:
+            rep = reps.get(c["id"])
+            sm = rep and rep.get("summary")
+            if not sm:
+                continue
+            ss = [s for s in sm["sentences"] if validate([s], rep)[0]]
+            if not ss:
+                continue
+            second = next((s for s in ss[1:] if len(s.split()) <= QR_SECOND_MAX and re.search(r"\d", s)), None)      # a finding with a figure, not a definition
+            picks.append(dict(group=gi, card=c["id"], name=c["name_ar"], first=ss[0], second=second))
+    def total():
+        return sum(len(p["first"].split()) + (len(p["second"].split()) if p["second"] else 0) for p in picks)
+    while total() > QR_MAX_WORDS:
+        cand = [p for p in picks if p["second"]]
+        if not cand:
+            break
+        max(cand, key=lambda p: len(p["second"].split()))["second"] = None
+    words = total()
+    if words < QR_MIN_WORDS:
+        return None
+    out = []
+    for gi, g in enumerate(groups):
+        items = [dict(card=p["card"], name=p["name"], sentences=[p["first"]] + ([p["second"]] if p["second"] else [])) for p in picks if p["group"] == gi]
+        if items:
+            out.append(dict(id=g["id"], name_ar=g["name_ar"], link=LINKS.get(g["id"], ""), items=items))
+    return dict(title="قراءة سريعة", groups=out, words=words,
+                note="مختارة من «نظرة سريعة» في كل بطاقة، وهي من نص نشرات الهيئة العامة للإحصاء كما وردت، وتتجدد مع كل نشرة جديدة.")

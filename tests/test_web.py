@@ -113,5 +113,14 @@ _an = [d for d in _td if "تفصيل سنوي من التقرير السنوي" 
 check(len(_an) == 2 and all(d["period"] == "2025" and "آخر سنة: 2025" in d["title"] for d in _an), "tis: travel and transport details are labelled with the last annual year (2025); a newer annual edition must change the label")
 # a release whose listing carries no domain must not land in data/None/ (the November 2026 Business Confidence edition did, and the card never saw it)
 check(not (ROOT / "data" / "None").exists(), "no data/None folder: every dataset lives under its domain")
+# «نظرة سريعة» and «قراءة سريعة»: numbers written as on the cards (1.7%, never %1.7), a letter never three times in a row (a broken extraction), the home reading 150 to 700 words
+import re as _re
+for _id in ids:
+    _s = _j.loads((_reps / f"{_id}.json").read_text()).get("summary")
+    if _s:
+        _t = " ".join(_s["sentences"])
+        check(not _re.search(r"%\d", _t) and not _re.search(r"([\u0621-\u064A])\1\1", _t) and _s["edition_date"] and _s["pdf_url"].startswith("https://"), f"{_id}: summary reads as on the card, with edition date and PDF link")
+_qr = home.get("quick_read")
+check(_qr and 150 <= _qr["words"] <= 700 and [g["id"] for g in _qr["groups"]] == [g["id"] for g in home["groups"] if g["id"] in [x["id"] for x in _qr["groups"]]], "home: قراءة سريعة has 150 to 700 words and follows the home order of the theme groups")
 print("failures:", len(fails))
 sys.exit(1 if fails else 0)

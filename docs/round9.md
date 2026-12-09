@@ -65,3 +65,36 @@ Step 6: docs/DATA_ACCESS.md (list indicators, load a series, stable paths and id
 | wrt | validated, not shown yet (pilot) | 115 |
 
 Cards with no summary at the moment: **avgprices** (the PDF has no lead paragraph the method reads: 2 words), **rbl** (no PDF bulletin exists), **labor, trade, umrah** (the banner or lead quotes figures that are not on the card, so they are hidden and the collector would alert; a bulletin figure such as 4,094,293 pilgrims is on the card only in millions) — to be decided after your reading. The other cards validate and wait for your approval.
+
+
+## Pilot approved; rollout and step 3 (2026-12-09)
+Changes asked after the pilot: (1) the validator compares a number written at another scale or rounding with the card, using the verdict engine's scale logic (a scale word after the number, thousand, million, billion and their plurals; 4,094,293 = 4.1 million = 4.09 on a card in millions) and accepts a change in points that equals the difference of two values of the SAME series (3.0 against 3.2 is "0.2 point"; values of different series are never subtracted); (2) numbers are written as on the cards (1.7%); (3) fatha tanween restored on a fixed list of whole words (ارتفاعاً، انخفاضاً، نمواً، وفقاً، مدفوعاً، تراجعاً، مقارنةً، أيضاً ... and the same words after و), nothing else changed; also a space where a figure touches a word, and a sentence with a letter three times in a row (a broken extraction in some bulletins' fonts) is dropped.
+
+Design change forced by the first rollout run: only the banner sentence is the alarm (a headline figure not on the card hides the box and the collector alerts); every other sentence is validated on its own and left out when it quotes a figure that is not on the card, rather than hiding the whole summary. A summary needs two validated sentences and 20 words.
+
+Rollout status (all cards): 
+| card | state | words | sentences left out |
+|---|---|---|---|
+| avgprices | hidden: too little validated text (2 words) |  | 0 |
+| bci | published | 159 | 0 |
+| cci | published | 59 | 2 |
+| cpi | published | 210 | 1 |
+| fdi | published | 68 | 4 |
+| gdp_flash | published | 275 | 0 |
+| gdp_na | published | 256 | 0 |
+| ipi | published | 264 | 0 |
+| labor | published | 191 | 1 |
+| ppi | hidden: no summary (the bulletin has no PDF or it could not be read) |  |  |
+| rbl | hidden: no summary (the bulletin has no PDF or it could not be read) |  |  |
+| rei | published | 194 | 0 |
+| tis | published | 94 | 6 |
+| tourism | published | 92 | 3 |
+| trade | published | 158 | 3 |
+| umrah | published | 27 | 10 |
+| wrt | published | 115 | 2 |
+
+Without a summary: **Average Prices** (the bulletin has no lead paragraph the method reads) and **Register-based Labour** (no PDF bulletin exists). **Producer Prices** has no file right now on purpose: its summary file was deleted so that the cloud collector has to extract it (see below).
+
+**«قراءة سريعة»:** `summary.quick_read` takes, for each card with a published summary, the banner sentence and the first following sentence that has a figure and at most 60 words; if the text passes 700 words the longest second sentences are dropped first; groups follow the home page themes with the fixed linking phrases in `summary.LINKS`; each sentence is validated again against its own card; each item links to its card. 675 words now.
+
+**Cloud check:** summary files now carry `extracted_in` ("github-actions" or "local"), and the collector extracts any missing summary of a card's newest edition on every poll (`summary.ensure_latest`). To prove the cloud path before a real edition arrives, the Producer Prices summary was removed from the repository so that the next cloud run has to make it.

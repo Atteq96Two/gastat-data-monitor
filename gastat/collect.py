@@ -7,7 +7,7 @@ Modes
 
 Idempotent: re-running changes nothing unless GASTAT published something new or revised a file.
 """
-import argparse, datetime as dt, hashlib, json, os, pathlib, sys, time, traceback, urllib.request, urllib.parse
+import argparse, os, datetime as dt, hashlib, json, os, pathlib, sys, time, traceback, urllib.request, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "src"))
@@ -199,6 +199,15 @@ def poll(dry_run=False):
         except Exception as e:  # noqa: BLE001
             p["status"] = "failed"; p["last_error"] = str(e)[:300]
             events.append(("error", f"{p['title_en']}: {e}")); traceback.print_exc()
+    if not dry_run:       # a card whose newest edition has no summary yet gets one here, inside the cloud run, and the cards are rebuilt with it
+        try:
+            from gastat import summary as summary_mod3
+            made = summary_mod3.ensure_latest(list(pubs.values()))
+            if made:
+                events.append(("ok", f"summaries extracted for publications {made} ({'in GitHub Actions' if os.environ.get('GITHUB_ACTIONS') else 'locally'})"))
+                webdata.main()
+        except Exception as e:  # noqa: BLE001
+            events.append(("warn", f"summary extraction failed: {e}"))
     if not dry_run:
         new_pubs = sorted(pubs.values(), key=lambda x: (x["release_date"], x["publication_id"]), reverse=True)
         if new_pubs != orig:      # write only on real change: no empty hourly commits

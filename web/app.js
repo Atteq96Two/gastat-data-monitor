@@ -47,6 +47,7 @@ async function init() {
   catch (e) { $('#home').innerHTML = '<p class="empty">تعذّر تحميل البيانات.</p>'; return; }
   const main = $('#home');
   main.innerHTML = '';
+  if (HOME.quick_read) main.append(quickRead(HOME.quick_read));
   for (const g of HOME.groups) {
     const sec = el('section', 'group g-' + g.id);
     sec.append(el('h2', null, g.name_ar));
@@ -56,6 +57,25 @@ async function init() {
   }
   $('#stamp').textContent = 'آخر تحديث: ' + dlabel(HOME.generated_at.slice(0, 10));
   route();
+}
+
+function quickRead(q) {          // «قراءة سريعة»: the first sentences of every card's «نظرة سريعة», grouped by theme; each sentence links to its card
+  const box = el('section', 'qr'); box.setAttribute('aria-label', q.title);
+  box.append(el('h2', null, q.title));
+  for (const g of q.groups) {
+    const blk = el('div', 'qr-g');
+    blk.append(el('h3', null, g.name_ar));
+    if (g.link) blk.append(el('p', 'qr-link', g.link));
+    for (const it of g.items) {
+      const p = el('p', 'qr-t');
+      for (const s of it.sentences) p.append(el('span', null, s.replace(/(\d[\d.,]*%)/g, m => '\u202A' + m + '\u202C') + ' '));
+      const a = el('a', 'qr-src', '← ' + it.name); a.href = '#' + it.card; p.append(a);
+      blk.append(p);
+    }
+    box.append(blk);
+  }
+  box.append(el('div', 'qr-note', q.note));
+  return box;
 }
 
 function card(c, gid) {
@@ -181,7 +201,7 @@ function summaryBox(sm) {         // «نظرة سريعة»: GASTAT's own words
   const box = el('section', 'qs'); box.setAttribute('aria-label', sm.title);
   let when = sm.edition_date; try { when = new Date(sm.edition_date + 'T00:00:00').toLocaleDateString('ar-SA-u-nu-latn-ca-gregory', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { /* keep the ISO date */ }
   box.append(el('h3', null, sm.title));
-  for (const s of sm.sentences) box.append(el('p', null, s.replace(/%(\d[\d.,]*)/g, (m, n) => '\u202A%' + n + '\u202C')));
+  for (const s of sm.sentences) box.append(el('p', null, s.replace(/(\d[\d.,]*%)/g, m => '\u202A' + m + '\u202C')));
   const f = el('div', 'qs-src'); f.innerHTML = `${sm.source} · ${when} · <a href="${sm.pdf_url}" target="_blank" rel="noopener">النشرة (PDF)</a>`;
   box.append(f); return box;
 }

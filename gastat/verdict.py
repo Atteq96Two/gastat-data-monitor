@@ -41,7 +41,7 @@ def _words(s):
     return [w for w in norm(s).replace("|", " ").replace("/", " ").split() if w]
 
 
-SCALES = ((1e12, r"تريليون|trillion"), (1e9, r"مليار|billion|\bbn\b"), (1e6, r"مليون|million|\bmn\b"), (1e3, r"الف|thousand"))
+SCALES = ((1e12, r"تريليون|trillion"), (1e9, r"مليار|مليارات|billion|\bbn\b"), (1e6, r"مليون|ملايين|million|\bmn\b"), (1e3, r"الف|الاف|thousand"))
 
 
 def scale_of(text):

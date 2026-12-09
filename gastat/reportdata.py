@@ -342,7 +342,7 @@ def main():
     today = webdata.today()
     out_dir = WEB / "reports"
     out_dir.mkdir(parents=True, exist_ok=True)
-    cards = []
+    cards, reps = [], {}
     for f in sorted(SPECS.glob("[!_]*.yaml")):
         spec = yaml.safe_load(f.read_text(encoding="utf-8"))
         core = next(c for c in scope.CORE if c["id"] == spec["id"])
@@ -352,6 +352,7 @@ def main():
         summary.attach(rep, spec["id"], pubs)          # «نظرة سريعة»: from the bulletin's own text, validated against this card, or left out
         rel = dt.date.fromisoformat(rep["release_date"])
         rep["new"] = (today - rel).days <= 7
+        reps[rep["id"]] = rep
         webdata.jdump(out_dir / f"{rep['id']}.json", rep)
         hl = rep["headline"]
         face = rep.get("card_face")
@@ -360,8 +361,11 @@ def main():
                           stale=fresh["status"] == "overdue", levels=rep["levels"]))
     home = dict(generated_at=webdata.now_iso(), source_ar=SOURCE_AR,
                 groups=[dict(id=g, name_ar=n, cards=[c for c in cards if c["group"] == g]) for g, n in GROUPS if any(c["group"] == g for c in cards)])
+    qr = summary.quick_read(reps, home["groups"])
+    if qr:
+        home["quick_read"] = qr
     webdata.jdump(WEB / "home.json", home)
-    webdata.jdump(OUT_SUMMARIES / "_status.json", dict(generated_at=webdata.now_iso(), published=sorted(summary.PUBLISH), cards=summary.STATUS))
+    webdata.jdump(OUT_SUMMARIES / "_status.json", dict(generated_at=webdata.now_iso(), published=sorted(k for k, v in summary.STATUS.items() if v.get("state") == "published"), cards=summary.STATUS))
     print("reports:", len(cards))
     return home
 

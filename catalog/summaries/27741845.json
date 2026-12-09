@@ -8,5 +8,6 @@
   "متوسطات أسعار."
  ],
  "words": 2,
- "extractor": "pymupdf 2.2"
+ "extractor": "pymupdf 2.2",
+ "extracted_in": "local"
 }
