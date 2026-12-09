@@ -17,7 +17,7 @@ import pandas as pd                                    # noqa: E402
 from gastat import seriesio                            # noqa: E402
 from gastat.webdata import same_json                   # noqa: E402
 
-JSON_FILES = ["catalog/catalog.json", "catalog/freshness.json", "catalog/latest.json", "catalog/quality.json", "catalog/search_index.json", "web/data/home.json"]
+JSON_FILES = ["catalog/catalog.json", "catalog/freshness.json", "catalog/latest.json", "catalog/quality.json", "catalog/search_index.json", "catalog/summaries/_status.json", "web/data/home.json"]
 
 
 def generated(root):

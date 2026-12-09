@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:21:53+00:00",
+ "generated_at": "2026-12-09T07:17:46+00:00",
  "count": 184,
  "publications": [
   {
@@ -76,7 +76,7 @@
     }
    ],
    "status": "processed",
-   "processed_at": "2026-12-09T06:21:53+00:00",
+   "processed_at": "2026-12-09T07:17:46+00:00",
    "tables": {
     "skipped_navigation": 1,
     "pass": 3
@@ -116,10 +116,17 @@
      "size_bytes": 1255194,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/GDP_Q3_2026_AR+%281%29.xlsx/3859324b-5540-da82-921f-d0441908c1e0",
      "version": "version=1.0&t=1796704832469",
-     "sha256": null
+     "sha256": "40680e25deae41b00140f4a3bca268bdd6f82ced6c5be7a2393621d2d288900f"
     }
    ],
-   "status": "new"
+   "status": "processed",
+   "processed_at": "2026-12-09T07:17:46+00:00",
+   "tables": {
+    "held": 1,
+    "pass": 55
+   },
+   "values_added": 17903,
+   "values_revised": 4987
   },
   {
    "publication_id": 28266122,

@@ -172,9 +172,18 @@ function render3(rep, body) {
     : `<h2 id="sheet-title">${rep.name_ar}</h2><div class="hl"><span class="val">${ltr(rep.card_face.count)}<small class="lab"> سلعة وخدمة</small></span><span class="lab">${plabel(rep.card_face.period)}</span></div>`;
   body.append(head);
   head.append(xButton('تنزيل البطاقة كاملة', ex => ex.downloadCard(rep, xctx(), rep.charts)));
+  if (rep.summary) body.append(summaryBox(rep.summary));
   for (const c of rep.charts) body.append(chart2(c));
   if (rep.differs) body.append(differs(rep.differs));
   if (/[?&]details=1/.test(location.search)) body.querySelectorAll('.dmore > button').forEach(b => b.click());   // review aid: open every details panel
+}
+function summaryBox(sm) {         // «نظرة سريعة»: GASTAT's own words from the bulletin of this edition, checked against the numbers on the card before it is published
+  const box = el('section', 'qs'); box.setAttribute('aria-label', sm.title);
+  let when = sm.edition_date; try { when = new Date(sm.edition_date + 'T00:00:00').toLocaleDateString('ar-SA-u-nu-latn-ca-gregory', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { /* keep the ISO date */ }
+  box.append(el('h3', null, sm.title));
+  for (const s of sm.sentences) box.append(el('p', null, s.replace(/%(\d[\d.,]*)/g, (m, n) => '\u202A%' + n + '\u202C')));
+  const f = el('div', 'qs-src'); f.innerHTML = `${sm.source} · ${when} · <a href="${sm.pdf_url}" target="_blank" rel="noopener">النشرة (PDF)</a>`;
+  box.append(f); return box;
 }
 function detailsControl(list) {
   const wrap = el('div', 'dmore'), btn = el('button', null, 'تفاصيل'), box = el('div', 'l3'); box.hidden = true;

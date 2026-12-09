@@ -22,6 +22,13 @@ period_sources:
 title_sample: القائمة الرئيسية الناتج المحلي الإجمالي حسب الأنشطة الاقتصادية الرئيسة
   بالأسعار الجارية (معدل النمو على أساس سنوي %)
 validation_on_first_run: pass
-notes: []
+notes:
+- '2026-12-09: sheet 3.18 of the Q3 2026 edition is the 24-activity table (tabulation-category
+  level): the sub-activities (ب-1, ب-2, ج-1 to ج-3) are inside their parent activities,
+  so the rows are not additive and a sum of rows never equals the total. The total
+  check is skipped for this layout; the values are checked against the workbook cells
+  by gastat/verify.py.'
 header_fill_right: true
 unit: percent
+skip_checks:
+- totals_reconcile

@@ -1,5 +1,5 @@
 {
- "verified_at": "2026-12-09T06:22:11+00:00",
+ "verified_at": "2026-12-09T07:41:00+00:00",
  "publications": {
   "21692297": {
    "checked": 216,
@@ -37,6 +37,10 @@
    "checked": 84,
    "different": 0
   },
+  "28267931": {
+   "checked": 50816,
+   "different": 0
+  },
   "27267531": {
    "checked": 9325,
    "different": 0
@@ -51,10 +55,6 @@
   },
   "27913795": {
    "checked": 2950,
-   "different": 0
-  },
-  "20851384": {
-   "checked": 31104,
    "different": 0
   },
   "27267583": {
@@ -226,6 +226,6 @@
    "different": 0
   }
  },
- "total_checked": 365973,
+ "total_checked": 385685,
  "total_different": 0
 }

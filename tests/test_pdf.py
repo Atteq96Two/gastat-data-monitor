@@ -16,9 +16,9 @@ CACHE = ROOT / "cache" / "pdf"
 fails, skips = [], []
 LAST_TXT = ""
 FAMILY = {"cpi": r"^Consumer Price Index", "ppi": r"^Producer Price Index", "rei": r"^Real Estate Price Index", "avgprices": r"^Average (Prices|service prices)",
-          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^GDP and National Accounts", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics", "labor": r"^Labou?r Market Statistics", "bci": r"^Business Confidence Index", "cci": r"^Consumer Confidence Index", "tourism": r"^Tourism Establishments Statistics"}
+          "gdp_flash": r"^GDP - Flash", "gdp_na": r"^(GDP and National Accounts|Gross Domestic Product)", "ipi": r"^Industrial Production Index", "tis": r"^International Trade in Services", "trade": r"^International Trade in Goods", "fdi": r"^Foreign Direct Investment", "wrt": r"^Wholesale and Retail Trade", "umrah": r"^Umrah Statistics", "labor": r"^Labou?r Market Statistics", "bci": r"^Business Confidence Index", "cci": r"^Consumer Confidence Index", "tourism": r"^Tourism Establishments Statistics"}
 GROWTH = ("gdp_flash", "gdp_na", "ipi")
-ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": -4.8}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
+ARROW = {"ipi": 15.6, "gdp_flash": 1.3, "gdp_na": 2.3}     # the measure of each growth bulletin: month on month of the index; seasonally adjusted quarter on quarter
 
 
 def check(c, m):

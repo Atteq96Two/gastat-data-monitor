@@ -11,10 +11,11 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from gastat import insights as I, scope, webdata            # noqa: E402
+from gastat import insights as I, scope, summary, webdata            # noqa: E402
 
 WEB = webdata.OUT / "web" / "data"
 SPECS = ROOT / "report_specs"
+OUT_SUMMARIES = webdata.OUT / "catalog" / "summaries"
 SOURCE_AR = "الهيئة العامة للإحصاء"
 GROUPS = [("prices", "الأسعار والتضخم"), ("growth", "النمو والإنتاج"), ("trade", "التجارة والاستثمار الأجنبي"),
           ("labour", "سوق العمل"), ("confidence", "الثقة والتوقعات"), ("tourism", "السياحة")]
@@ -348,6 +349,7 @@ def main():
         fr = fresh_all.get(core["prefix"], {})
         fresh = dict(last_release=fr.get("last_release"), next_release=fr.get("calendar_next"), status=fr.get("status", "current"))
         rep = build_report(spec, fresh)
+        summary.attach(rep, spec["id"], pubs)          # «نظرة سريعة»: from the bulletin's own text, validated against this card, or left out
         rel = dt.date.fromisoformat(rep["release_date"])
         rep["new"] = (today - rel).days <= 7
         webdata.jdump(out_dir / f"{rep['id']}.json", rep)
@@ -359,6 +361,7 @@ def main():
     home = dict(generated_at=webdata.now_iso(), source_ar=SOURCE_AR,
                 groups=[dict(id=g, name_ar=n, cards=[c for c in cards if c["group"] == g]) for g, n in GROUPS if any(c["group"] == g for c in cards)])
     webdata.jdump(WEB / "home.json", home)
+    webdata.jdump(OUT_SUMMARIES / "_status.json", dict(generated_at=webdata.now_iso(), published=sorted(summary.PUBLISH), cards=summary.STATUS))
     print("reports:", len(cards))
     return home
 

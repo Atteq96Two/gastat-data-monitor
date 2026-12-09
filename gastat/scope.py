@@ -14,7 +14,7 @@ CORE = [
     dict(id="avgprices", prefix="average-service-prices-for", name_ar="متوسطات أسعار السلع والخدمات", group="prices", freq="monthly", rx=r"^Average (service )?prices", ingest="all_2026"),
     dict(id="rei", prefix="real-estate-price-index", name_ar="الرقم القياسي لأسعار العقارات", group="prices", freq="quarterly", rx=r"^Real Estate Price Index", ingest="latest"),
     dict(id="gdp_flash", prefix="gdp-flash", name_ar="التقديرات السريعة للناتج المحلي", group="growth", freq="quarterly", rx=r"^GDP\s*-\s*Flash", ingest="latest"),
-    dict(id="gdp_na", prefix="gdp-national-accounts", name_ar="الناتج المحلي والحسابات القومية", group="growth", freq="quarterly", rx=r"^GDP and National Accounts", ingest="latest"),
+    dict(id="gdp_na", prefix="gdp-national-accounts", name_ar="الناتج المحلي والحسابات القومية", group="growth", freq="quarterly", rx=r"^(GDP and National Accounts|Gross Domestic Product)", ingest="latest"),
     dict(id="ipi", prefix="industrial-production-index-1", name_ar="الرقم القياسي للإنتاج الصناعي", group="growth", freq="monthly", rx=r"^Industrial Production Index", ingest="latest"),
     dict(id="trade", prefix="international-trade-in-goods", name_ar="التجارة الدولية للسلع", group="trade", freq="monthly", rx=r"^International Trade in Goods", ingest="latest"),
     dict(id="fdi", prefix="foreign-direct-investment", name_ar="الاستثمار الأجنبي المباشر", group="trade", freq="quarterly", rx=r"^Foreign Direct Investment", ingest="latest"),
@@ -59,3 +59,35 @@ def classify(p):
         return None
     t = p.get("title_en", "")
     return "phase2" if any(re.search(x, t, re.I) for x in PHASE2) else "out_of_scope"
+
+
+_STOPW = {"لعام", "لشهر", "شهر", "للربع", "ربع", "الربع", "عام", "لسنه", "في", "من", "و", "حسب"}
+_PERIOD = {"الاول", "الاولى", "الثاني", "الثانيه", "الثالث", "الثالثه", "الرابع", "الرابعه", "يناير", "فبراير", "مارس", "ابريل", "مايو", "يونيو", "يوليو", "اغسطس", "سبتمبر",
+           "اكتوبر", "نوفمبر", "ديسمبر", "الاولي", "الثانى"}
+
+
+def _title_tokens(t):
+    from gastat.grid import norm
+    return {w for w in norm(t).replace("/", " ").replace("-", " ").split() if w not in _STOPW and not w.isdigit() and len(w) > 2}
+
+
+def renamed_edition(p, registered):
+    """The core family a NOT-matched publication probably belongs to, or None: same frequency, and every word of its Arabic title (period words aside) already
+    occurs in the titles of the family's ingested editions, with at least two words shared. GASTAT renamed the quarterly GDP edition from 'GDP and National
+    Accounts' to 'Gross Domestic Product' in Q3 2026; the scope regex then matched nothing and the release would have waited for ever without a word. The
+    collector raises an alert for every such publication."""
+    if family(p):
+        return None
+    tp = _title_tokens(p.get("title_ar", "")) - _PERIOD
+    if len(tp) < 2:
+        return None
+    for f in CORE + DETAIL:
+        if f["freq"] != p.get("frequency"):
+            continue
+        known = set()
+        for q in registered:
+            if str(q.get("status", "")).startswith("processed") and (family(q) or {}).get("id") == f["id"]:
+                known |= _title_tokens(q.get("title_ar", ""))
+        if known and len(tp & known) >= 2 and tp <= known:
+            return f
+    return None

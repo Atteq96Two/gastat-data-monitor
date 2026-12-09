@@ -22,6 +22,7 @@ CAL_URL = ("https://www.stats.gov.sa/o/headless-delivery/v1.0/content-structures
            "?fields=contentFields,id,friendlyUrlPath,title&pageSize=100&page=1&sort=contentFields/releaseDate:asc"
            "&restrictFields=actions,keywords&filter=contentFields/releaseDate%20ge%20{since}")
 GO_LIVE_FROM = "2026-11-01"       # pilot scope: publications released from this date are ingested; older ones stay metadata-only until backfill is approved
+from gastat import scope as scope_mod
 from gastat.scope import in_scope   # explicit allow-list of the 13 core reports (+ wholesale and non-oil trade as details)
 
 
@@ -131,6 +132,11 @@ def poll(dry_run=False):
                         old["status"] = "revised_file"; new_ids.append(pid)
                         for k2 in ("url", "version", "name"): o[k2] = f[k2]
             for k in ("title_ar", "title_en"): old[k] = rec[k] or old.get(k)
+    for pid in sorted(set(new_ids)):       # a release that looks like an edition of a core family but matches no scope entry (a renamed title)
+        fam = scope_mod.renamed_edition(pubs[pid], list(pubs.values()))
+        if fam:
+            events.append(("error", f"POSSIBLE RENAMED EDITION: '{pubs[pid]['title_en']}' ({pubs[pid]['release_date']}) looks like an edition of '{fam['name_ar']}' "
+                                    f"but matches no scope entry, so it is NOT being ingested. Fix gastat/scope.py (the family's rx)."))
     todo = [pid for pid in set(new_ids) | {p for p, v in pubs.items() if v.get("status") in ("failed", "new")}
             if (pubs[pid]["release_date"] >= GO_LIVE_FROM or pubs[pid].get("seed")) and in_scope(pubs[pid])]
     for pid in sorted(todo, key=lambda x: (pubs[x]["release_date"], str(x))):   # oldest edition first, so the newest numbers are merged last and win
@@ -168,12 +174,21 @@ def poll(dry_run=False):
             elif (qdir / f"{pid}.json").exists():
                 (qdir / f"{pid}.json").unlink()
             p.update(status="processed" if not bad else "processed_with_quarantine", processed_at=run_ts, tables=counts, values_added=added, values_revised=revised)
+            try:   # «نظرة سريعة»: the summary text of the bulletin's PDF (the PDF is only fetched here); a failure never blocks the ingest
+                if scope_mod.family(p) and scope_mod.family(p) in scope_mod.CORE:
+                    from gastat import summary as summary_mod
+                    summary_mod.write_for_publication(p)
+            except Exception as e:  # noqa: BLE001
+                events.append(("warn", f"{p['title_en']}: summary not extracted ({e})"))
             try:   # computed insights for this release; a failure here must never block the ingest
                 ir = insights.write_for_publication(p, run_ts); insights.write_latest()
                 vr = verify.verify([pid])
                 if vr["total_different"]:
                     events.append(("warn", f"{p['title_en']}: {vr['total_different']} stored values differ from the Excel cells"))
                 webdata.main()
+                from gastat import summary as summary_mod2
+                for m in summary_mod2.SUMMARY_PROBLEMS:
+                    events.append(("error", m))
                 events.append(("ok", f"{p['title_en']}: {ir['insight_count']} insights computed"))
             except Exception as e:  # noqa: BLE001
                 events.append(("warn", f"{p['title_en']}: insights not computed ({e})")); traceback.print_exc()
@@ -205,6 +220,14 @@ def poll(dry_run=False):
 # ---------------------------------------------------------------- health
 def health():
     problems = []
+    try:      # releases that look like a core family's edition but match no scope entry (renamed title): they would wait unseen
+        regp = load_json(REG, {"publications": []})["publications"]
+        for p in regp:
+            f = scope_mod.renamed_edition(p, regp) if p.get("status") == "new" else None
+            if f:
+                problems.append(f"possible renamed edition not ingested: '{p['title_en']}' ({p['release_date']}) looks like '{f['name_ar']}'; fix its rx in gastat/scope.py")
+    except Exception as e:  # noqa: BLE001
+        problems.append(f"renamed-edition check failed: {e}")
     try:  # structure of the publications endpoint
         d = fetch_list.get("ar-SA", now_riyadh().date().replace(day=1).isoformat(), (now_riyadh().date() + dt.timedelta(days=40)).isoformat(), 1)
         it = (d.get("items") or [None])[0]
