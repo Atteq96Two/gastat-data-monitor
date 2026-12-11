@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-09T07:17:46+00:00",
- "count": 184,
+ "generated_at": "2026-12-11T02:06:51+00:00",
+ "count": 185,
  "publications": [
+  {
+   "publication_id": 28275766,
+   "slug": "industrial-production-index-october-2026-1",
+   "title_ar": "الرقم القياسي للإنتاج الصناعي لشهر أكتوبر 2026",
+   "title_en": "Industrial Production Index- October 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال قصيرة المدى",
+    "إحصاءات الرقم القياسي للإنتاج الصناعي"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-10",
+   "published_at_utc": "2026-12-10T05:44:00Z",
+   "reference_period": "2026-10",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "IPI Oct 2026-AR.pdf",
+     "size_bytes": 262661,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026-AR.pdf/239ce496-97f0-f318-551c-a0b5f794073d",
+     "version": "version=1.0&t=1796881392285",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "IPI Oct 2026.xlsx",
+     "size_bytes": 271548,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
+     "version": "version=1.0&t=1796881406075",
+     "sha256": "875fb4e0188380cda03959cd2aa971f2dc5f8ecfeb01b594fd19828eaa4f4a1f"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2026-12-11T02:06:51+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 2,
+    "quarantined_new_layout": 1
+   },
+   "values_added": 165,
+   "values_revised": 28
+  },
   {
    "publication_id": 28272093,
    "slug": "warehousing-and-logistics-statistics-2025",

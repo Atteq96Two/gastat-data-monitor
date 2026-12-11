@@ -1,0 +1,20 @@
+{
+ "publication_id": 28275766,
+ "title_en": "Industrial Production Index- October 2026",
+ "release_date": "2026-12-10",
+ "tables": [
+  {
+   "pub": 28275766,
+   "sheet": "3",
+   "block": 0,
+   "dataset_id": "industrial-production-index-1_3",
+   "fingerprint": "9b2902ed98fd",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 884,
+   "title": "السلسلة الزمنية لنتائج الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Time series of the Industrial Production Index results by main economic activities (100=2021)",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

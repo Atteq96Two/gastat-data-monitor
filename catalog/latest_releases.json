@@ -1,6 +1,15 @@
 {
- "generated_at": "2026-12-09T07:17:46+00:00",
+ "generated_at": "2026-12-11T02:06:51+00:00",
  "releases": [
+  {
+   "publication_id": 28275766,
+   "title_ar": "الرقم القياسي للإنتاج الصناعي لشهر أكتوبر 2026",
+   "title_en": "Industrial Production Index- October 2026",
+   "release_date": "2026-12-10",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-10",
+   "status": "processed_with_quarantine"
+  },
   {
    "publication_id": 28272093,
    "title_ar": "إحصاءات التخزين والخدمات اللوجستية 2025",
@@ -26,7 +35,7 @@
    "release_date": "2026-12-08",
    "domain": "Economic Statistics",
    "reference_period": "2026-Q3",
-   "status": "processed_with_quarantine"
+   "status": "processed"
   },
   {
    "publication_id": 28266122,
@@ -261,15 +270,6 @@
    "domain": "Economic Statistics",
    "reference_period": "2025",
    "status": "processed"
-  },
-  {
-   "publication_id": 27323688,
-   "title_ar": "إحصاءات الثروة المعدنية لعام 2025",
-   "title_en": "Mineral Resources Statistics 2025",
-   "release_date": "2026-10-28",
-   "domain": "Environmental and Spatial Statistics",
-   "reference_period": "2025",
-   "status": "out_of_scope"
   }
  ]
 }
