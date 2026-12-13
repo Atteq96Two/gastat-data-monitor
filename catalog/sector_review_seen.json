@@ -1,0 +1,28 @@
+{
+"note": "Labels already reported as not mapped to an economic activity (see docs/sector_review.xlsx).",
+"seen": [
+"business-confidence-index-for | مؤشر ثقة الأعمال لقطاع الخدمات",
+"business-confidence-index-for | مؤشر ثقة الأعمال لقطاع الصناعة",
+"gdp-national-accounts | 2- / أ) / حكومي",
+"gdp-national-accounts | 2- / ب) / غير حكومي",
+"gdp-national-accounts | 2- / ب-1) نفطي",
+"gdp-national-accounts | 2- / ب-2) غير نفطي",
+"international-trade-in-goods | تحف فنية وقطع أثرية",
+"international-trade-in-services | الشخصية الأخرى",
+"international-trade-in-services | الشخصية والثقافية وترفيهية الأخرى",
+"international-trade-in-services | تراخيص إعادة إنتاج و/أو توزيع المنتجات السمعية والبصرية والمنتجات ذات الصلة",
+"international-trade-in-services | خدمات الصيانة والإصلاح",
+"international-trade-in-services | خدمات مصاريف استخدام الملكية الفكرية",
+"international-trade-in-services | رسوم تراخيص للامتيازات والعلامات التجارية",
+"international-trade-in-services-annual | الشخصية الأخرى",
+"international-trade-in-services-annual | الشخصية والثقافية وترفيهية الأخرى",
+"international-trade-in-services-annual | تراخيص إعادة إنتاج و/أو توزيع المنتجات السمعية والبصرية والمنتجات ذات الصلة",
+"international-trade-in-services-annual | خدمات الصيانة والإصلاح",
+"international-trade-in-services-annual | خدمات مصاريف استخدام الملكية الفكرية",
+"international-trade-in-services-annual | رسوم تراخيص للامتيازات والعلامات التجارية",
+"non-oil-trade | تحف فنية وقطع أثرية",
+"producer-price-index-for | الأرقـــام القياســـية / أغسطس 2026",
+"producer-price-index-for | الأرقـــام القياســـية / سبتمبر 2025",
+"producer-price-index-for | الأرقـــام القياســـية / سبتمبر 2026"
+]
+}

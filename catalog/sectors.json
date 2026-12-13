@@ -1,9 +1,10 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "classification": "ISIC Rev. 4 (GASTAT ISIC4)",
  "sectors": [
   {
    "id": "A",
+   "short_ar": "الزراعة",
    "isic": "A",
    "parent": null,
    "letter_ar": "أ",
@@ -36,6 +37,7 @@
   },
   {
    "id": "B",
+   "short_ar": "التعدين",
    "isic": "B",
    "parent": null,
    "letter_ar": "ب",
@@ -70,6 +72,7 @@
   },
   {
    "id": "B_oil",
+   "short_ar": "النفط الخام والغاز الطبيعي",
    "isic": "B",
    "parent": "B",
    "letter_ar": null,
@@ -99,10 +102,11 @@
   },
   {
    "id": "B_other",
+   "short_ar": "أنشطة التعدين الأخرى",
    "isic": "B",
    "parent": "B",
    "letter_ar": null,
-   "name_ar": "التعدين الأخرى والمحاجر",
+   "name_ar": "أنشطة التعدين الأخرى واستغلال المحاجر",
    "name_en": "Other mining and quarrying (ISIC 05, 07, 08)",
    "synonyms_ar": [
     "تعدين",
@@ -120,7 +124,9 @@
    ],
    "names_in_gastat_tables": [
     "أنشطة تعدينية وتحجيرية أخرى",
-    "التعدين والتحجير الأخرى"
+    "التعدين والتحجير الأخرى",
+    "التعدين الأخرى والمحاجر",
+    "أنشطة التعدين الأخرى واستغلال المحاجر"
    ],
    "definition_en": "Mining of coal and lignite (05), metal ores (07) and other mining and quarrying (08), with their support activities (09.9).",
    "definition_ar": null,
@@ -129,6 +135,7 @@
   },
   {
    "id": "C",
+   "short_ar": "الصناعة التحويلية",
    "isic": "C",
    "parent": null,
    "letter_ar": "ج",
@@ -162,6 +169,7 @@
   },
   {
    "id": "D",
+   "short_ar": "الكهرباء والغاز",
    "isic": "D",
    "parent": null,
    "letter_ar": "د",
@@ -187,6 +195,7 @@
   },
   {
    "id": "E",
+   "short_ar": "المياه والصرف والنفايات",
    "isic": "E",
    "parent": null,
    "letter_ar": "هـ",
@@ -216,6 +225,7 @@
   },
   {
    "id": "F",
+   "short_ar": "التشييد",
    "isic": "F",
    "parent": null,
    "letter_ar": "و",
@@ -242,6 +252,7 @@
   },
   {
    "id": "G",
+   "short_ar": "تجارة الجملة والتجزئة",
    "isic": "G",
    "parent": null,
    "letter_ar": "ز",
@@ -271,6 +282,7 @@
   },
   {
    "id": "H",
+   "short_ar": "النقل والتخزين",
    "isic": "H",
    "parent": null,
    "letter_ar": "ح",
@@ -297,6 +309,7 @@
   },
   {
    "id": "I",
+   "short_ar": "الإقامة والطعام",
    "isic": "I",
    "parent": null,
    "letter_ar": "ط",
@@ -329,6 +342,7 @@
   },
   {
    "id": "J",
+   "short_ar": "المعلومات والاتصالات",
    "isic": "J",
    "parent": null,
    "letter_ar": "ي",
@@ -357,6 +371,7 @@
   },
   {
    "id": "K",
+   "short_ar": "المال والتأمين",
    "isic": "K",
    "parent": null,
    "letter_ar": "ك",
@@ -384,6 +399,7 @@
   },
   {
    "id": "L",
+   "short_ar": "العقارات",
    "isic": "L",
    "parent": null,
    "letter_ar": "ل",
@@ -409,6 +425,7 @@
   },
   {
    "id": "M",
+   "short_ar": "الأنشطة المهنية والعلمية",
    "isic": "M",
    "parent": null,
    "letter_ar": "م",
@@ -433,6 +450,7 @@
   },
   {
    "id": "N",
+   "short_ar": "خدمات الدعم الإدارية",
    "isic": "N",
    "parent": null,
    "letter_ar": "ن",
@@ -458,6 +476,7 @@
   },
   {
    "id": "O",
+   "short_ar": "الإدارة العامة والدفاع",
    "isic": "O",
    "parent": null,
    "letter_ar": "س",
@@ -487,6 +506,7 @@
   },
   {
    "id": "P",
+   "short_ar": "التعليم",
    "isic": "P",
    "parent": null,
    "letter_ar": "ع",
@@ -511,6 +531,7 @@
   },
   {
    "id": "Q",
+   "short_ar": "الصحة والعمل الاجتماعي",
    "isic": "Q",
    "parent": null,
    "letter_ar": "ف",
@@ -539,6 +560,7 @@
   },
   {
    "id": "R",
+   "short_ar": "الفنون والترفيه",
    "isic": "R",
    "parent": null,
    "letter_ar": "ص",
@@ -564,6 +586,7 @@
   },
   {
    "id": "S",
+   "short_ar": "الخدمات الأخرى",
    "isic": "S",
    "parent": null,
    "letter_ar": "ق",
@@ -587,6 +610,7 @@
   },
   {
    "id": "T",
+   "short_ar": "الأسر كأرباب عمل",
    "isic": "T",
    "parent": null,
    "letter_ar": "",
@@ -610,6 +634,7 @@
   },
   {
    "id": "U",
+   "short_ar": "المنظمات الدولية",
    "isic": "U",
    "parent": null,
    "letter_ar": "",

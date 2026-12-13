@@ -1,0 +1,25 @@
+fingerprint: 25b719568ff7
+status: reviewed
+first_seen:
+  publication_id: 2713521
+  sheet: 3-9
+  release_date: '2025-03-27'
+label_roles:
+- label_ar
+header_level_types:
+- ar
+- ar
+value_columns: 14
+measure_types:
+- level
+units:
+- ''
+scales:
+- 1
+period_sources:
+- publication
+title_sample: 2024 الإحصاءات السجلية, سوق العمل الربع الرابع المشتركون على رأس العمل
+  الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب ا
+validation_on_first_run: pass
+notes: []
+# Q4 2024 to Q2 2025 layout of the register-based labour tables: same structure as the 2025-2026 editions, the total column is headed «جملة» instead of «الإجمالي» (src/backfill_rbl.py renames it so one series spans every quarter). Checked against the Excel header.

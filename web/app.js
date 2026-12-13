@@ -134,25 +134,25 @@ function secScore(sec, q) {
   return best;
 }
 function sectorBox() {
-  const box = el('section', 'sb'); box.setAttribute('aria-label', 'القطاعات');
-  box.innerHTML = '<h2>القطاعات</h2><p class="sb-sub">اختر قطاعاً (مثل التعدين) لتقرأ قصته بالأرقام من بيانات الهيئة.</p>';
-  const row = el('div', 'sb-row'), wrap = el('div', 'sb-in'), inp = el('input'), list = el('ul', 'sb-list'), btn = el('button', 'chip', 'القطاعات المتاحة');
-  inp.type = 'search'; inp.placeholder = 'ابحث عن قطاع: تعدين، فنادق، بناء…'; inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', 'false'); inp.setAttribute('aria-autocomplete', 'list'); inp.setAttribute('aria-label', 'ابحث عن قطاع'); inp.autocomplete = 'off';
+  const box = el('section', 'sb'); box.setAttribute('aria-label', 'الأنشطة الاقتصادية');
+  box.innerHTML = '<h2>الأنشطة الاقتصادية</h2><p class="sb-sub">اختر نشاطاً (مثل التعدين) لتقرأ قصته بالأرقام من بيانات الهيئة.</p>';
+  const row = el('div', 'sb-row'), wrap = el('div', 'sb-in'), inp = el('input'), list = el('ul', 'sb-list'), btn = el('button', 'chip', 'الأنشطة المتاحة');
+  inp.type = 'search'; inp.placeholder = 'ابحث عن نشاط: تعدين، فنادق، بناء…'; inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', 'false'); inp.setAttribute('aria-autocomplete', 'list'); inp.setAttribute('aria-label', 'ابحث عن نشاط اقتصادي'); inp.autocomplete = 'off';
   list.setAttribute('role', 'listbox'); list.hidden = true; btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
   wrap.append(inp, list); row.append(wrap, btn); box.append(row);
   const all = el('div', 'sb-all'); all.hidden = true; box.append(all);
   let cur = -1, hits = [];
   const go = id => { list.hidden = true; inp.setAttribute('aria-expanded', 'false'); location.hash = 'sector/' + id; };
   const draw = () => {
-    list.innerHTML = ''; hits.forEach((h, i) => { const li = el('li', i === cur ? 'on' : '', `<b>${h.name_ar}</b><small>${h.name_en}</small>`); li.setAttribute('role', 'option'); li.addEventListener('mousedown', e => { e.preventDefault(); go(h.id); }); list.append(li); });
+    list.innerHTML = ''; hits.forEach((h, i) => { const li = el('li', i === cur ? 'on' : '', `<b>${h.short_ar}</b><small>${h.name_ar}${h.parent ? '' : ' · ' + h.coverage}</small>`); li.setAttribute('role', 'option'); li.addEventListener('mousedown', e => { e.preventDefault(); go(h.id); }); list.append(li); });
     list.hidden = !hits.length; inp.setAttribute('aria-expanded', String(!!hits.length));
   };
   inp.addEventListener('input', async () => {
     const q = anorm(inp.value); cur = -1;
     if (!q) { hits = []; return draw(); }
     const ix = await secIndex();
-    hits = ix.sectors.map(s => [s, secScore(s, q)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]);
-    if (!hits.length) { list.innerHTML = '<li class="none">لا يوجد قطاع بهذا الاسم</li>'; list.hidden = false; return; }
+    hits = ix.sectors.map(s => [s, secScore(s, q)]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || (a[0].parent ? 1 : 0) - (b[0].parent ? 1 : 0)).slice(0, 8).map(x => x[0]);
+    if (!hits.length) { list.innerHTML = '<li class="none">لا يوجد نشاط بهذا الاسم</li>'; list.hidden = false; return; }
     draw();
   });
   inp.addEventListener('keydown', e => {
@@ -168,9 +168,9 @@ function sectorBox() {
       const ix = await secIndex();
       for (const s of ix.sectors.filter(x => !x.parent)) {
         const a = el('a', 'sb-chip'); a.href = '#sector/' + s.id;
-        a.innerHTML = `<b>${s.name_ar}</b><small>${ltr(s.sections.length - 1)} من ${ltr(s.sections_total - 1)} أقسام فيها بيانات</small>`;
+        a.innerHTML = `<b>${s.short_ar}</b><small>${s.coverage}</small>`;
         all.append(a);
-        for (const c of s.children || []) { const k = ix.sectors.find(x => x.id === c); const b = el('a', 'sb-chip sub'); b.href = '#sector/' + k.id; b.innerHTML = `<b>${k.name_ar}</b><small>جزء من ${s.name_ar}</small>`; all.append(b); }
+        for (const c of s.children || []) { const k = ix.sectors.find(x => x.id === c); const b = el('a', 'sb-chip sub'); b.href = '#sector/' + k.id; b.innerHTML = `<b>${k.short_ar}</b><small>جزء من ${s.short_ar} · ${k.coverage}</small>`; all.append(b); }
       }
     }
   });
@@ -188,40 +188,51 @@ async function openSector(id) {
     const [s, ix] = await Promise.all([getSector(id), secIndex()]);
     if (ov.hidden) return;
     renderSector(s, ix, body);
-  } catch (e) { body.innerHTML = '<p class="empty">تعذّر تحميل صفحة القطاع.</p>'; }
+  } catch (e) { body.innerHTML = '<p class="empty">تعذّر تحميل صفحة النشاط.</p>'; }
 }
 function renderSector(s, ix, body) {
   body.innerHTML = '';
   const meta = ix.sectors.find(x => x.id === s.id);
   const head = el('div', 'rep-head');
-  head.innerHTML = `<h2 id="sheet-title">${s.name_ar}</h2><p class="sec-en" dir="ltr">${s.name_en} · ISIC4 ${s.isic}</p>`;
+  head.innerHTML = `<h2 id="sheet-title">${s.short_ar}</h2><p class="sec-en" dir="ltr">${s.name_en} · ISIC4 ${s.isic}</p><p class="cov" title="الأقسام التي فيها بيانات منشورة لهذا النشاط، من أصل سبعة أقسام بيانات">${s.coverage.text}</p>`;
   body.append(head);
+  if (s.opening) {
+    const o = el('p', 'sent opening', s.opening.text);
+    const d = el('details', 'refs'); d.innerHTML = `<summary>المصدر</summary>` + s.opening.refs.map(r => `<span>${r[0]} · ورقة ${r[1]} · خلية ${r[2] || '–'} · ${plabel(r[3])}: ${ltr(fmt(r[4], Math.abs(r[4]) >= 1000 ? 0 : 1))}</span>`).join('');
+    o.append(d); body.append(o);
+  }
   const fam = meta.parent ? ix.sectors.find(x => x.id === meta.parent) : meta;          // mining: the whole section and its two parts
   if (fam.children && fam.children.length) {
-    const bar = el('div', 'sec-toggle'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'تفصيل القطاع');
+    const bar = el('div', 'sec-toggle'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'تفصيل النشاط');
     for (const k of [fam.id, ...fam.children]) {
-      const m = ix.sectors.find(x => x.id === k), a = el('a', 'chip', k === fam.id ? `${m.name_ar} (الكل)` : m.name_ar);
+      const m = ix.sectors.find(x => x.id === k), a = el('a', 'chip', k === fam.id ? `${m.short_ar} (الكل)` : m.short_ar);
       a.href = '#sector/' + k; a.setAttribute('aria-pressed', String(k === s.id)); bar.append(a);
     }
-    if (fam.id === 'B') bar.append(el('p', 'sec-note', 'تفصل الهيئة النفط الخام والغاز الطبيعي عن بقية التعدين في الناتج المحلي والتجارة فقط؛ وتبقى بقية الأقسام للتعدين كله.'));
+    if (fam.id === 'B') bar.append(el('p', 'sec-note', 'تفصل الهيئة النفط الخام والغاز الطبيعي عن بقية التعدين في الناتج المحلي والتجارة؛ وفي صفحة التعدين يأتي المجموع أولاً ثم كل نشاط فرعي في سطره.'));
     body.append(bar);
   }
-  const dl = el('div', 'sec-dl'); const a = el('a', 'chip dl', 'تنزيل ملف Excel لهذا القطاع'); a.href = s.xlsx; a.setAttribute('download', ''); dl.append(a);
+  const dl = el('div', 'sec-dl'); const a = el('a', 'chip dl', 'تنزيل ملف Excel لهذا النشاط'); a.href = s.xlsx; a.setAttribute('download', ''); dl.append(a);
   dl.append(el('span', 'sec-dl-n', 'أوراق: كل قسم، ثم «المصادر» و«غير متوفر».')); body.append(dl);
-  CUR = { name_ar: 'قطاع ' + s.name_ar, release_date: s.generated_at ? s.generated_at.slice(0, 10) : '', period: '' };
+  CUR = { name_ar: 'نشاط ' + s.short_ar, release_date: s.generated_at ? s.generated_at.slice(0, 10) : '', period: '' };
   for (const sec of s.sections) {
     const w = el('section', 'ss ss-' + sec.id + (sec.status === 'missing' ? ' na' : ''));
     w.append(el('h3', null, sec.title));
     if (sec.status === 'broader' && sec.broader && sec.broader.length) w.append(el('p', 'tag-broader', 'ضمن مجموعة أوسع: ' + sec.broader.join('، ')));
     if (sec.status === 'missing') { w.append(el('p', 'na-line', sec.missing_line)); body.append(w); continue; }
     for (const x of sec.sentences) {
-      const p = el('p', 'sent', x.text);
+      const p = el('p', 'sent' + (x.missing ? ' na-line' : '') + (x.group ? ' grp' : ''));
+      if (x.group_id) { const g = el('a', 'grp-l', x.group + ': '); g.href = '#sector/' + x.group_id; p.append(g); p.append(document.createTextNode(x.text.startsWith(x.group + ':') ? x.text.slice(x.group.length + 1).trim() : x.text)); } else p.append(document.createTextNode(x.text));
       if (x.broader && sec.status !== 'broader') p.append(el('span', 'tag-broader inline', 'ضمن مجموعة أوسع: ' + x.broader));
       if (x.refs && x.refs.length) {
         const d = el('details', 'refs'); d.innerHTML = `<summary>المصدر</summary>` + x.refs.map(r => `<span>${r[0]} · ورقة ${r[1]} · خلية ${r[2] || '–'} · ${plabel(r[3])}: ${ltr(fmt(r[4], Math.abs(r[4]) >= 1000 ? 0 : 1))}</span>`).join('') + (x.computed ? '<span class="cmp">النسبة أو الفرق محسوب هنا من الأرقام أعلاه، وليس رقماً منشوراً بذاته.</span>' : '');
         p.append(d);
       }
       w.append(p);
+    }
+    if (sec.id === 'what' && sec.children && sec.children.length) {
+      const ch = el('p', 'kids', 'الأنشطة الفرعية: ');
+      sec.children.forEach((k, i) => { const a = el('a', null, k.short); a.href = '#sector/' + k.id; if (i) ch.append(document.createTextNode('، ')); ch.append(a); });
+      w.append(ch);
     }
     if (sec.id === 'what') {
       const d = sec.definition, q = el('div', 'defn');
@@ -407,7 +418,7 @@ function chart2(c) {
   const d = el('div', 'chart');
   d.append(el('h4', null, c.title));
   const meta = ['table', 'table_months', 'table_series', 'bars_pair', 'updown', 'bars', 'bars_filter', 'bars_period', 'waterfall', 'table_filter', 'table_sections', 'trade_matrix', 'trade_cs', 'donuts'].includes(c.kind) ? 'الفترة: ' : 'حتى ';
-  d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${meta}${plabel(c.period)}`));
+  d.append(el('div', 'meta', `${c.unit ? 'الوحدة: ' + c.unit + ' · ' : ''}${c.span ? 'الفترة: ' + c.span : meta + plabel(c.period)}`));
   if (c.kind === 'line') c.selectable ? pickLine(d, c) : fixedLine(d, c);
   else if (c.kind === 'bars') bars(d, c);
   else if (c.kind === 'bars_filter') barsFilter(d, c);

@@ -14,7 +14,7 @@ import pandas as pd
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from gastat import sectors as S, classify as CL            # noqa: E402
+from gastat import sectors as S, classify as CL, sector_rules as R   # noqa: E402
 from gastat.grid import norm, MONTHS_AR                    # noqa: E402
 
 OUT_SECTORS = ROOT / "catalog" / "sectors.json"
@@ -404,7 +404,15 @@ def confidence_of(basis, n_sectors_in_label):
     return "medium"
 
 
+AUDIT = []
+
+
+def clean_label(s_):
+    return re.sub(r"\s*\(R\d+C\d+\)\s*$", "", str(s_ or "")).replace("ـ", "").strip()
+
+
 def build():
+    AUDIT.clear()
     cat, tabs = read_tables()
     trade_dims = {}
     for ds in tabs:
@@ -456,6 +464,18 @@ def build():
         for ds, r in per:
             if f in GATE_FAMILIES and ds not in bearing:
                 r = Res(status="not_sector", matches=[], note="this table's dimension is not the economic activity (education, occupation, age, region, sector type...)")
+            elif r["status"] == "mapped":                  # Round 11: a wider group stands for a sector only when it contains the activity (gastat/sector_rules.py)
+                ok = []
+                for sec, mt, basis in r["matches"]:
+                    if mt == PART:
+                        kept, why = R.allowed(f, clean_label(lab), basis, sec)
+                        AUDIT.append(dict(sector=sec, family=f, label=lab, basis=basis, kept=kept, why=why))
+                        if not kept:
+                            continue
+                    ok.append((sec, mt, basis))
+                if len(ok) != len(r["matches"]):
+                    r = Res(status="mapped" if ok else "classification_without_sector", matches=ok,
+                            note=r["note"] if ok else "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)")
             keep.append((ds, r))
         statuses = [r["status"] for _, r in keep]
         matches = {}
@@ -601,10 +621,17 @@ def write_outputs():
     for sid in order:
         sec = secs[sid]
         d_en, src = definition_line(sid)
-        sectors_out.append(dict(id=sid, isic=sec["isic"], parent=sec.get("parent"), letter_ar=sec.get("letter_ar"), name_ar=sec["name_ar"], name_en=sec["name_en"],
+        sectors_out.append(dict(id=sid, short_ar=sec["short_ar"], isic=sec["isic"], parent=sec.get("parent"), letter_ar=sec.get("letter_ar"), name_ar=sec["name_ar"], name_en=sec["name_en"],
                                 synonyms_ar=sec["synonyms_ar"], names_in_gastat_tables=sec["names_ar"],
                                 definition_en=d_en, definition_ar=None, definition_source=src,
                                 definition_note="GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."))
+    seen_ = {}
+    for a_ in AUDIT:
+        seen_[(a_["sector"], a_["family"], a_["label"], a_["basis"])] = a_
+    (ROOT / "catalog" / "broader_audit.json").write_text(json.dumps(dict(
+        note="Every mapping of a label that is wider than a sector (part_of_broader_group) with the containment decision of gastat/sector_rules.py: kept=false means the mapping was removed.",
+        kept=sum(1 for a_ in seen_.values() if a_["kept"]), removed=sum(1 for a_ in seen_.values() if not a_["kept"]),
+        decisions=[seen_[k] for k in sorted(seen_)]), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     OUT_SECTORS.write_text(json.dumps(dict(generated=dt.date.today().isoformat(), classification="ISIC Rev. 4 (GASTAT ISIC4)", sectors=sectors_out), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     # map JSON
     labs_out = []

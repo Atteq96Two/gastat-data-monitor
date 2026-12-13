@@ -12,7 +12,7 @@ ids = [c["id"] for g in home["groups"] for c in g["cards"]]
 check(len(ids) == len(set(ids)) and ids, "cards are unique")
 size = sum(p.stat().st_size for p in (ROOT / "web").rglob("*") if p.is_file())
 print("web bundle:", round(size / 1e6, 2), "MB")
-check(size < 3_700_000, "web folder under 3.7 MB (it includes the data files the Excel buttons fetch on demand and the 23 sector story pages, about 0.3 MB; the budget was 3.5 MB before round 10)")
+check(size < 3_900_000, "web folder under 3.9 MB (it includes the data files the Excel buttons fetch on demand and the 23 sector story pages, about 0.5 MB with their full histories; the budget was 3.5 MB before round 10, 3.7 MB in round 10)")
 first = sum((ROOT / "web" / f).stat().st_size for f in ("index.html", "app.js", "style.css")) + (W / "home.json").stat().st_size
 print("first load (html + js + css + home.json):", round(first / 1e3), "KB")
 check(first < 150_000, "first load under 150 KB (the Excel code and the history data load on demand)")

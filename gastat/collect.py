@@ -186,6 +186,12 @@ def poll(dry_run=False):
                 if vr["total_different"]:
                     events.append(("warn", f"{p['title_en']}: {vr['total_different']} stored values differ from the Excel cells"))
                 webdata.main()
+                try:   # Round 11, J: a GASTAT label the sector map cannot place is reported, never dropped silently
+                    rep = json.loads((ROOT / "catalog" / "sector_run_report.json").read_text(encoding="utf-8"))
+                    if rep.get("new_unmapped"):
+                        events.append(("warn", f"{len(rep['new_unmapped'])} new label(s) not mapped to an economic activity (listed in docs/sector_review.xlsx): " + "; ".join(rep["new_unmapped"][:5])))
+                except Exception:  # noqa: BLE001
+                    pass
                 from gastat import summary as summary_mod2
                 for m in summary_mod2.SUMMARY_PROBLEMS:
                     events.append(("error", m))

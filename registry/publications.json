@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-11T02:06:51+00:00",
- "count": 185,
+ "count": 189,
  "publications": [
   {
    "publication_id": 28275766,
@@ -7009,6 +7009,162 @@
     "pass": 2
    },
    "values_added": 84,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 2713521,
+   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B9%D8%A7-4",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الرابع لعام 2024",
+   "title_en": "Register-based Labour Market Statistics- Q4, 2024",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل",
+    "إحصاءات سوق العمل السجلية"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2025-03-27",
+   "published_at_utc": "2025-03-27T07:59:00Z",
+   "reference_period": "2024-Q4",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "Register-based_Labour_Market_Statistics-_Q4_2024Ar.xlsx_fixed_2713499",
+     "size_bytes": 659540,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2024Ar.xlsx_fixed_2713499/117ce3a4-375e-aed2-dd1e-50e6e624bd79",
+     "version": "version=1.0&t=1743062437478",
+     "sha256": "7e4700cf9a3412133e29480294d172fbf97bc8c47c3eb0f7ff4e4e80d4de8148"
+    }
+   ],
+   "only_sheets": [
+    "3-8",
+    "3-9",
+    "3-10"
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-12-13T21:41:39+00:00",
+   "tables": {},
+   "values_added": 805,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 3313052,
+   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D9%84%D8%B9%D8%A7%D9%85-20",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الاول لعام 2025",
+   "title_en": "Register-based Labour Market Statistics- Q1, 2025",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل",
+    "إحصاءات سوق العمل السجلية"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2025-06-29",
+   "published_at_utc": "2025-06-28T20:58:00Z",
+   "reference_period": "2025-Q1",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "Register-based_Labour_Market_Statistics-_Q1_2025_Ar_(1).xlsx_fixed_3313040",
+     "size_bytes": 653726,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q1_2025_Ar_%281%29.xlsx_fixed_3313040/74e74341-4faf-5a4c-0789-33ef03e38164",
+     "version": "version=1.0&t=1751144507151",
+     "sha256": "d15d182edcb835adc5e7b83794371068dd46cf886e11c7ae6a23e08cfc8c9cd7"
+    }
+   ],
+   "only_sheets": [
+    "3-8",
+    "3-9",
+    "3-10"
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-12-13T21:41:39+00:00",
+   "tables": {},
+   "values_added": 804,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 3821180,
+   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B9%D8%A7-5",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثاني لعام 2025",
+   "title_en": "Register-based Labour Market Statistics- Q2, 2025",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل",
+    "إحصاءات سوق العمل السجلية"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2025-09-30",
+   "published_at_utc": "2025-09-30T07:53:00Z",
+   "reference_period": "2025-Q2",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958",
+     "size_bytes": 651190,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+     "version": "version=1.0&t=1759218882409",
+     "sha256": "7f7ece51760c05674c98b7b1e60a870ec609c3e49ed4ca77aa9fb9b87f1a59ba"
+    }
+   ],
+   "only_sheets": [
+    "3-8",
+    "3-9",
+    "3-10"
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-12-13T21:41:39+00:00",
+   "tables": {},
+   "values_added": 805,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 10269573,
+   "slug": "register-based-labour-market-statistics-q3-2025",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثالث لعام 2025",
+   "title_en": "Register-based Labour Market Statistics- Q3, 2025",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل",
+    "إحصاءات سوق العمل السجلية"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2025-12-29",
+   "published_at_utc": "2025-12-29T05:31:00Z",
+   "reference_period": "2025-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547",
+     "size_bytes": 652763,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+     "version": "version=1.0&t=1766986401458",
+     "sha256": "8884671afdf3ab99520c957f954fdefba6603b16035789f24c37aeab4c558daf"
+    }
+   ],
+   "only_sheets": [
+    "3-8",
+    "3-9",
+    "3-10"
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-12-13T21:41:39+00:00",
+   "tables": {},
+   "values_added": 805,
    "values_revised": 0
   }
  ]

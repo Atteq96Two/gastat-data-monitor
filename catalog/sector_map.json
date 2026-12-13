@@ -1,17 +1,17 @@
 {
-"generated": "2026-12-13",
+"generated": "2026-12-14",
 "statuses": {
 "consumer_good": 666,
 "not_sector": 1177,
-"mapped": 1110,
+"mapped": 1099,
 "aggregate": 79,
 "unresolved": 23,
-"classification_without_sector": 52
+"classification_without_sector": 63
 },
 "match_types": {
 "sub_activity": 956,
 "exact": 91,
-"part_of_broader_group": 194
+"part_of_broader_group": 143
 },
 "labels": [
 {
@@ -3525,7 +3525,7 @@
 {
 "family": "consumer-price-index",
 "label": "إصلاح وتأجير معدات المعلومات والاتصالات",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_5-1",
@@ -3533,33 +3533,17 @@
 "consumer-price-index_5-3"
 ],
 "n_datasets": 4,
-"matches": [
-{
-"sector": "J",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
 "label": "إصلاح وتأجير معدات المعلومات والاتصالات (إصلاح واستئجار جميع معدات المعلومات والاتصالات)",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1"
 ],
 "n_datasets": 1,
-"matches": [
-{
-"sector": "J",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -4410,7 +4394,7 @@
 {
 "family": "consumer-price-index",
 "label": "التأمين المتعلق بالصحة",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_5-1",
@@ -4418,15 +4402,7 @@
 "consumer-price-index_5-3"
 ],
 "n_datasets": 4,
-"matches": [
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (الصحه)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -4916,7 +4892,7 @@
 {
 "family": "consumer-price-index",
 "label": "الحماية الاجتماعية",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_3-1",
@@ -4926,15 +4902,7 @@
 "consumer-price-index_5-2"
 ],
 "n_datasets": 7,
-"matches": [
-{
-"sector": "O",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (الحمايه الاجتماعيه)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -5881,13 +5849,6 @@
 "confidence": "medium"
 },
 {
-"sector": "N",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (العنايه الشخصيه والحمايه الاجتماعيه والسلع والخدمات الاخرى)",
-"dataset": "consumer-price-index_1-1",
-"confidence": "medium"
-},
-{
 "sector": "S",
 "match_type": "part_of_broader_group",
 "basis": "CPI/COICOP service or division (العنايه الشخصيه والحمايه الاجتماعيه والسلع والخدمات الاخرى)",
@@ -6644,13 +6605,6 @@
 "n_datasets": 8,
 "matches": [
 {
-"sector": "G",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (النقل)",
-"dataset": "consumer-price-index_1-1",
-"confidence": "medium"
-},
-{
 "sector": "H",
 "match_type": "part_of_broader_group",
 "basis": "CPI/COICOP service or division (النقل)",
@@ -6897,27 +6851,12 @@
 {
 "family": "consumer-price-index",
 "label": "تأمين النقل الشخصي",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1"
 ],
 "n_datasets": 1,
-"matches": [
-{
-"sector": "G",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (النقل)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-},
-{
-"sector": "H",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (النقل)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -6955,7 +6894,7 @@
 {
 "family": "consumer-price-index",
 "label": "تشغيل معدات النقل الشخصية",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_3-1",
@@ -6965,22 +6904,7 @@
 "consumer-price-index_5-2"
 ],
 "n_datasets": 7,
-"matches": [
-{
-"sector": "G",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (النقل)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-},
-{
-"sector": "H",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (النقل)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -7658,13 +7582,6 @@
 "basis": "CPI/COICOP service or division (الصيانه والاصلاح)",
 "dataset": "consumer-price-index_2-1",
 "confidence": "medium"
-},
-{
-"sector": "S",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (الصيانه والاصلاح)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
 }
 ]
 },
@@ -7818,20 +7735,12 @@
 {
 "family": "consumer-price-index",
 "label": "خدمات توصيل السلع المعمرة (بما في ذلك الأثاث والمفروشات والسجاد الفضفاض والأجهزة المنزلية والأدوات والمعدات المنزلية ومعدات المعلومات والاتصالات والمركبات والآت الموسيقية)",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1"
 ],
 "n_datasets": 1,
-"matches": [
-{
-"sector": "J",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -8892,7 +8801,7 @@
 {
 "family": "consumer-price-index",
 "label": "قطع غيار وملحقات معدات النقل الشخصية",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_5-1",
@@ -8900,22 +8809,7 @@
 "consumer-price-index_5-3"
 ],
 "n_datasets": 4,
-"matches": [
-{
-"sector": "G",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (النقل)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-},
-{
-"sector": "H",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service word (النقل)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -9482,7 +9376,7 @@
 {
 "family": "consumer-price-index",
 "label": "معدات المعلومات والاتصالات",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_3-1",
@@ -9492,20 +9386,12 @@
 "consumer-price-index_5-2"
 ],
 "n_datasets": 7,
-"matches": [
-{
-"sector": "J",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
 "label": "معدات المعلومات والاتصالات الأخرى وملحقاتها",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "consumer-price-index_2-1",
 "consumer-price-index_5-1",
@@ -9513,15 +9399,7 @@
 "consumer-price-index_5-3"
 ],
 "n_datasets": 4,
-"matches": [
-{
-"sector": "J",
-"match_type": "part_of_broader_group",
-"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
-"dataset": "consumer-price-index_2-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "consumer-price-index",
@@ -10492,23 +10370,9 @@
 "n_datasets": 1,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "oil activities",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
 "sector": "B_oil",
 "match_type": "part_of_broader_group",
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "oil activities include oil refining",
 "dataset": "gdp-flash_sheet",
 "confidence": "medium"
 }
@@ -10540,20 +10404,6 @@
 "basis": "government producers: public administration with the education and health that governments provide",
 "dataset": "gdp-flash_sheet",
 "confidence": "medium"
-},
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
 }
 ],
 "note": "government activities group"
@@ -10568,23 +10418,9 @@
 "n_datasets": 1,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "oil activities",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
 "sector": "B_oil",
 "match_type": "part_of_broader_group",
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "oil activities include oil refining",
 "dataset": "gdp-flash_sheet",
 "confidence": "medium"
 }
@@ -10614,20 +10450,6 @@
 "sector": "O",
 "match_type": "part_of_broader_group",
 "basis": "government producers: public administration with the education and health that governments provide",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
-"dataset": "gdp-flash_sheet",
-"confidence": "medium"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
 "dataset": "gdp-flash_sheet",
 "confidence": "medium"
 }
@@ -10694,23 +10516,9 @@
 "n_datasets": 11,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "oil activities",
-"dataset": "gdp-national-accounts_1-1",
-"confidence": "medium"
-},
-{
 "sector": "B_oil",
 "match_type": "part_of_broader_group",
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
-"dataset": "gdp-national-accounts_1-1",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "oil activities include oil refining",
 "dataset": "gdp-national-accounts_1-1",
 "confidence": "medium"
 }
@@ -10732,23 +10540,9 @@
 "n_datasets": 11,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "oil activities",
-"dataset": "gdp-national-accounts_1-5",
-"confidence": "medium"
-},
-{
 "sector": "B_oil",
 "match_type": "part_of_broader_group",
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
-"dataset": "gdp-national-accounts_1-5",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "oil activities include oil refining",
 "dataset": "gdp-national-accounts_1-5",
 "confidence": "medium"
 }
@@ -10773,20 +10567,6 @@
 "sector": "O",
 "match_type": "part_of_broader_group",
 "basis": "government producers: public administration with the education and health that governments provide",
-"dataset": "gdp-national-accounts_1-5",
-"confidence": "medium"
-},
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
-"dataset": "gdp-national-accounts_1-5",
-"confidence": "medium"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
 "dataset": "gdp-national-accounts_1-5",
 "confidence": "medium"
 }
@@ -10856,20 +10636,6 @@
 "sector": "O",
 "match_type": "part_of_broader_group",
 "basis": "government producers: public administration with the education and health that governments provide",
-"dataset": "gdp-national-accounts_1-1",
-"confidence": "medium"
-},
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
-"dataset": "gdp-national-accounts_1-1",
-"confidence": "medium"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
 "dataset": "gdp-national-accounts_1-1",
 "confidence": "medium"
 }
@@ -10962,20 +10728,6 @@
 "sector": "O",
 "match_type": "part_of_broader_group",
 "basis": "government producers: public administration with the education and health that governments provide",
-"dataset": "gdp-national-accounts_1-3",
-"confidence": "medium"
-},
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
-"dataset": "gdp-national-accounts_1-3",
-"confidence": "medium"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "government producers",
 "dataset": "gdp-national-accounts_1-3",
 "confidence": "medium"
 }
@@ -12260,23 +12012,9 @@
 "n_datasets": 2,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "oil activities",
-"dataset": "industrial-production-index-1_1",
-"confidence": "medium"
-},
-{
 "sector": "B_oil",
 "match_type": "part_of_broader_group",
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
-"dataset": "industrial-production-index-1_1",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "oil activities include oil refining",
 "dataset": "industrial-production-index-1_1",
 "confidence": "medium"
 }
@@ -12772,13 +12510,6 @@
 "basis": "HS section by name (معادن ثمينه)",
 "dataset": "international-trade-in-goods_2",
 "confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (معادن ثمينه)",
-"dataset": "international-trade-in-goods_2",
-"confidence": "medium"
 }
 ]
 },
@@ -13141,13 +12872,6 @@
 "matches": [
 {
 "sector": "A",
-"match_type": "part_of_broader_group",
-"basis": "SITC Rev.4 0",
-"dataset": "international-trade-in-goods_7-1",
-"confidence": "high"
-},
-{
-"sector": "C",
 "match_type": "part_of_broader_group",
 "basis": "SITC Rev.4 0",
 "dataset": "international-trade-in-goods_7-1",
@@ -15224,7 +14948,7 @@
 {
 "family": "international-trade-in-goods",
 "label": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-goods_12-1",
 "international-trade-in-goods_12-2",
@@ -15234,29 +14958,7 @@
 "international-trade-in-goods_14-2"
 ],
 "n_datasets": 6,
-"matches": [
-{
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (لؤلؤ)",
-"dataset": "international-trade-in-goods_12-1",
-"confidence": "medium"
-},
-{
-"sector": "B_other",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (لؤلؤ)",
-"dataset": "international-trade-in-goods_12-1",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (لؤلؤ)",
-"dataset": "international-trade-in-goods_12-1",
-"confidence": "medium"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-goods",
@@ -15590,13 +15292,6 @@
 },
 {
 "sector": "B_other",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (المنتجات المعدنية)",
-"dataset": "international-trade-in-goods_12-1",
-"confidence": "medium"
-},
-{
-"sector": "C",
 "match_type": "part_of_broader_group",
 "basis": "HS section by name (المنتجات المعدنية)",
 "dataset": "international-trade-in-goods_12-1",
@@ -20074,21 +19769,7 @@
 "n_datasets": 1,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "SITC Rev.4 33",
-"dataset": "international-trade-in-goods_7-1",
-"confidence": "high"
-},
-{
 "sector": "B_oil",
-"match_type": "part_of_broader_group",
-"basis": "SITC Rev.4 33",
-"dataset": "international-trade-in-goods_7-1",
-"confidence": "high"
-},
-{
-"sector": "C",
 "match_type": "part_of_broader_group",
 "basis": "SITC Rev.4 33",
 "dataset": "international-trade-in-goods_7-1",
@@ -20303,13 +19984,6 @@
 },
 {
 "sector": "B_other",
-"match_type": "part_of_broader_group",
-"basis": "SITC Rev.4 3",
-"dataset": "international-trade-in-goods_7-1",
-"confidence": "high"
-},
-{
-"sector": "C",
 "match_type": "part_of_broader_group",
 "basis": "SITC Rev.4 3",
 "dataset": "international-trade-in-goods_7-1",
@@ -25023,13 +24697,6 @@
 "basis": "HS section by name (معادن ثمينه)",
 "dataset": "non-oil-trade_2",
 "confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (معادن ثمينه)",
-"dataset": "non-oil-trade_2",
-"confidence": "medium"
 }
 ]
 },
@@ -25732,13 +25399,6 @@
 },
 {
 "sector": "B_other",
-"match_type": "part_of_broader_group",
-"basis": "HS section by name (المنتجات المعدنية)",
-"dataset": "non-oil-trade_2",
-"confidence": "medium"
-},
-{
-"sector": "C",
 "match_type": "part_of_broader_group",
 "basis": "HS section by name (المنتجات المعدنية)",
 "dataset": "non-oil-trade_2",
@@ -27903,23 +27563,9 @@
 "n_datasets": 4,
 "matches": [
 {
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "oil activities",
-"dataset": "producer-price-index-for_3-1",
-"confidence": "medium"
-},
-{
 "sector": "B_oil",
 "match_type": "part_of_broader_group",
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
-"dataset": "producer-price-index-for_3-1",
-"confidence": "medium"
-},
-{
-"sector": "C",
-"match_type": "part_of_broader_group",
-"basis": "oil activities include oil refining",
 "dataset": "producer-price-index-for_3-1",
 "confidence": "medium"
 }
@@ -37452,20 +37098,6 @@
 ],
 "n_datasets": 6,
 "matches": [
-{
-"sector": "B",
-"match_type": "part_of_broader_group",
-"basis": "WPI division 1 (ores and minerals)",
-"dataset": "wholesale-price-index_1-1",
-"confidence": "medium"
-},
-{
-"sector": "B_oil",
-"match_type": "part_of_broader_group",
-"basis": "WPI division 1 (ores and minerals)",
-"dataset": "wholesale-price-index_1-1",
-"confidence": "medium"
-},
 {
 "sector": "B_other",
 "match_type": "part_of_broader_group",

@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = pathlib.Path(os.environ.get("GASTAT_OUT") or ROOT)           # same switch as webdata.py: the release test regenerates into a temp folder
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from gastat import seriesio, sectors as S                    # noqa: E402
+from gastat import seriesio, sectors as S, sector_rules as R    # noqa: E402
 from gastat.insights import ordinal                          # noqa: E402
 from gastat.grid import norm                                 # noqa: E402
 
@@ -21,13 +21,17 @@ BOOKS = OUT / "catalog" / "sector_workbooks"      # the Excel files live beside 
 RAW = "https://raw.githubusercontent.com/Atteq96Two/gastat-data-monitor/main/catalog/sector_workbooks/"
 SERIES = OUT / "catalog" / "series"
 SECTION_ORDER = ["what", "size", "production", "prices", "trade", "employment", "where", "confidence"]
-SECTION_TITLE = dict(what="ما هو القطاع", size="الحجم", production="الإنتاج", prices="الأسعار", trade="التجارة", employment="التوظيف", where="أين", confidence="الثقة")
+DATA_SECTIONS = 7                                   # the sections that carry data (all but «ما هو النشاط»): the coverage indicator counts these
+SECTION_TITLE = dict(what="ما هو النشاط", size="الحجم", production="الإنتاج", prices="الأسعار", trade="التجارة", employment="التوظيف", where="أين", confidence="الثقة")
+TRANSITION = dict(size="", production="وعلى صعيد الإنتاج،", prices="وفي الأسعار،", trade="وفي التجارة الخارجية،", employment="وعلى صعيد التوظيف،", where="ومن حيث التوزيع الجغرافي،", confidence="وفي ثقة الأعمال،")
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 QN = ["الأول", "الثاني", "الثالث", "الرابع"]
+ORD = ["الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس", "السابع", "الثامن", "التاسع", "العاشر", "الحادي عشر", "الثاني عشر", "الثالث عشر", "الرابع عشر", "الخامس عشر",
+       "السادس عشر", "السابع عشر", "الثامن عشر", "التاسع عشر", "العشرون", "الحادي والعشرون", "الثاني والعشرون", "الثالث والعشرون", "الرابع والعشرون", "الخامس والعشرون"]
 RANK = {"exact": 0, "sub_activity": 1, "part_of_broader_group": 2}
-MATCH_AR = {"exact": "مطابق", "sub_activity": "جزء من القطاع", "part_of_broader_group": "ضمن مجموعة أوسع"}
+MATCH_AR = {"exact": "مطابق", "sub_activity": "جزء من النشاط", "part_of_broader_group": "ضمن مجموعة أوسع"}
 REGION_NOTE = "المنطقة الإدارية كما تنشرها الهيئة؛ لا تذكر الهيئة في منهجيتها هل المقصود موقع تسجيل المنشأة أم موقع العمل."
-NA_TEXT = "لا تنشره الهيئة لهذا القطاع"
+NA_TEXT = "لا تنشره الهيئة لهذا النشاط"
 GDP = dict(level="gdp-national-accounts_1-9", cur_growth="gdp-national-accounts_1-10", real_growth="gdp-national-accounts_2-23", real_level="gdp-national-accounts_2-22")
 
 
@@ -45,6 +49,14 @@ def plabel(p):
     if m:
         return f"الربع {QN[int(m[2]) - 1]} {m[1]}"
     return p
+
+
+def pkey(p):
+    """Chronological sort key of a period label (an annual point sorts before the months and quarters of its year)."""
+    m = re.fullmatch(r"(\d{4})(?:-(Q)?(\d+))?", p)
+    if not m:
+        return (0, 0, 0)
+    return (int(m[1]), 0, 0) if not m[3] else (int(m[1]), 1 if m[2] else 2, int(m[3]))
 
 
 def prev_year(p):
@@ -72,21 +84,51 @@ def kind_of(p):
 
 
 def num(v, d=0):
+    """A number for a sentence. A non-zero value is never printed as zero: «أقل من 0.1» instead of «0.0»."""
+    if v != 0 and round(abs(v), d) == 0:
+        return "أقل من " + (f"{10 ** -d:g}" if d else "1")
     return f"{v:,.{d}f}"
+
+
+def mn(v):
+    """An amount in million riyals; below one million it is said in thousands, never as «0 مليون ريال»."""
+    if v == 0:
+        return "صفر ريال"
+    if abs(v) >= 1:
+        return f"{num(v)} مليون ريال"
+    k = v * 1000
+    return f"{num(k)} ألف ريال" if abs(k) >= 1 else "أقل من ألف ريال"
 
 
 def verb(v, eps=0.05):
     return "ارتفع" if v > eps else "انخفض" if v < -eps else "استقر"
 
 
+def verbf(v, eps=0.05):
+    return "ارتفعت" if v > eps else "انخفضت" if v < -eps else "استقرت"
+
+
 def mverb(v, eps=0.05):
     return "ارتفاعاً" if v > eps else "انخفاضاً" if v < -eps else "دون تغيّر يذكر"
+
+
+_MON_RE = re.compile(r"\s*/\s*(?:%s)\b.*$" % "|".join(MONTHS))
+
+
+def colnorm(c, measure):
+    """The part of a column label that identifies the series across tables (month names and cell references dropped; every kind of index column is one)."""
+    c = _MON_RE.sub("", re.sub(r"\s*\([^)]*\)\s*", " ", c)).strip()
+    if measure == "index" and (not c or re.search(r"الرقم القياسي|الأرقام القياسية|المؤشر", c)):
+        return "idx"
+    return c
 
 
 class Store:
     """The stored GASTAT tables and the label map."""
     def __init__(self):
         self.tables = {}
+        self._fs = {}
+        self.conflicts = []
         m = json.loads((ROOT / "catalog" / "sector_map.json").read_text(encoding="utf-8"))
         self.idx = {}
         for e in m["labels"]:
@@ -95,6 +137,7 @@ class Store:
         cat = json.loads((OUT / "catalog" / "catalog.json").read_text(encoding="utf-8"))
         self.meta = {d["dataset_id"]: d for d in cat["datasets"]}
         self.sectors = json.loads((ROOT / "catalog" / "sectors.json").read_text(encoding="utf-8"))["sectors"]
+        self.by_id = {s["id"]: s for s in self.sectors}
 
     @staticmethod
     def _k(l):
@@ -113,6 +156,11 @@ class Store:
         """(match_type, basis) when the row label of a table belongs to the sector."""
         return self.idx.get((self.fam(ds), self._k(row)), {}).get(sid)
 
+    def _item(self, ds, t, i, s, row, c, mt=None):
+        pts = [(p, v, cell) for p, v, cell in zip(t["periods"], s["values"], s["cells"]) if v is not None]
+        return dict(ds=ds, i=i, fam=self.fam(ds), row=clean_label(row), col=clean_label(c), unit=s["unit"], measure=s["measure"], base=s["base"],
+                    mt=mt[0] if mt else None, basis=mt[1] if mt else None, pts=pts, psrc={}, sheet=t["sheet"], raw=s["label"])
+
     def rows(self, ds, sid, col=None, measure=None, types=("exact", "sub_activity", "part_of_broader_group")):
         """Series of a table whose row label belongs to the sector. col: predicate on the column part of the label."""
         t = self.table(ds)
@@ -129,14 +177,13 @@ class Store:
             mt = self.match(ds, row, sid)
             if not mt or mt[0] not in types:
                 continue
-            pts = [(p, v, cell) for p, v, cell in zip(t["periods"], s["values"], s["cells"]) if v is not None]
-            if not pts:
-                continue
-            out.append(dict(ds=ds, i=i, row=clean_label(row), col=clean_label(c), unit=s["unit"], measure=s["measure"], base=s["base"], mt=mt[0], basis=mt[1], pts=pts, sheet=t["sheet"], raw=s["label"]))
+            it = self._item(ds, t, i, s, row, c, mt)
+            if it["pts"]:
+                out.append(it)
         return out
 
     def row_series(self, ds, row_clean, col=None, measure=None):
-        """A series of a table by its exact (cleaned) row label."""
+        """A series of a table by its exact (cleaned) row label (the one with most points), extended to its longest history."""
         t = self.table(ds)
         if not t:
             return None
@@ -150,10 +197,68 @@ class Store:
                 continue
             if col and not col(c):
                 continue
-            pts = [(p, v, cell) for p, v, cell in zip(t["periods"], s["values"], s["cells"]) if v is not None]
-            if pts and (best is None or len(pts) > len(best["pts"])):
-                best = dict(ds=ds, i=i, row=row_clean, col=c, unit=s["unit"], measure=s["measure"], base=s["base"], pts=pts, sheet=t["sheet"], raw=s["label"])
-        return best
+            it = self._item(ds, t, i, s, row_clean, c)
+            if it["pts"] and (best is None or len(it["pts"]) > len(best["pts"])):
+                best = it
+        return self.long(best) if best else None
+
+    # ---- the longest history of a series (round 11, C)
+    ROW_ALIAS = {("industrial-production-index-1", "التعدين واستغلال المحاجر"): "استخراج النفط الخام والغاز الطبيعي"}      # the same series under two names (checked: equal in every shared month)
+
+    def _fam_series(self, fam):
+        if fam not in self._fs:
+            idx = collections.defaultdict(list)
+            for p in sorted(SERIES.glob("*.parquet")):
+                ds = p.stem
+                if self.fam(ds) != fam:
+                    continue
+                t = self.table(ds)
+                for i, s in enumerate(t["series"] if t else []):
+                    parts = [x.strip() for x in s["label"].split(" | ")]
+                    row, c = clean_label(parts[0]), (clean_label(parts[1]) if len(parts) > 1 else "")
+                    idx[(self.ROW_ALIAS.get((fam, row), row), colnorm(c, s["measure"]), s["measure"], "" if s["measure"] == "index" else s["unit"])].append((ds, i))
+            self._fs[fam] = idx
+        return self._fs[fam]
+
+    def long(self, item):
+        """The same series with every point GASTAT published for it in any table of the same family: the fragments of one table (a new series per month) and the same series in another table.
+        A table joins only when it shares periods with this series and every shared period carries exactly the same value; each added point keeps its own table and cell."""
+        if item is None or item["measure"] == "weight":
+            return item
+        pts = {p: (v, c) for p, v, c in item["pts"]}
+        psrc = dict(item.get("psrc", {}))
+        if item["measure"] == "rate" and not all(item["base"] == prev_year(p) for p, _, _ in item["pts"]):
+            return item
+        key = (self.ROW_ALIAS.get((item["fam"], item["row"]), item["row"]), colnorm(item["col"], item["measure"]), item["measure"], "" if item["measure"] == "index" else item["unit"])
+        by_ds = collections.defaultdict(list)
+        for ds, i in self._fam_series(item["fam"]).get(key, []):
+            by_ds[ds].append(i)
+        for ds, idxs in by_ds.items():
+            t = self.table(ds)
+            pool, bad = {}, set()
+            for i in idxs:
+                s = t["series"][i]
+                if (ds, i) == (item["ds"], item["i"]) or (item["measure"] == "rate" and not all(s["base"] == prev_year(p) for p, v, _ in zip(t["periods"], s["values"], s["cells"]) if v is not None)):
+                    continue
+                for p, v, c in zip(t["periods"], s["values"], s["cells"]):
+                    if v is None:
+                        continue
+                    if p in pool and abs(pool[p][0] - v) > 1e-6 * max(1.0, abs(v)):
+                        bad.add(p)
+                    pool.setdefault(p, (v, c))
+            for p in bad:
+                pool.pop(p, None)
+            shared = [p for p in pool if p in pts]
+            if ds != item["ds"] and not shared:
+                continue
+            if any(abs(pts[p][0] - pool[p][0]) > 1e-6 * max(1.0, abs(pool[p][0])) for p in shared):
+                self.conflicts.append((item["ds"], ds, item["row"]))
+                continue
+            for p, (v, c) in pool.items():
+                if p not in pts:
+                    pts[p] = (v, c)
+                    psrc[p] = (ds, t["sheet"])
+        return dict(item, pts=[(p, pts[p][0], pts[p][1]) for p in sorted(pts, key=pkey)], psrc=psrc)
 
 
 def best_types(items):
@@ -177,24 +282,31 @@ def last(item, kind=None):
 
 
 def ref(item, p, v, cell, role="", computed=False):
-    """A source cell of a sentence's number: [dataset id, sheet, cell (R<row>C<col> of that sheet), period, value, role]."""
-    return [item["ds"], item["sheet"], cell, p, v, role]
+    """A source cell of a sentence's number: [dataset id, sheet, cell (R<row>C<col> of that sheet), period, value, role]. A point added from another table keeps that table."""
+    ds, sheet = item.get("psrc", {}).get(p, (item["ds"], item["sheet"]))
+    return [ds, sheet, cell, p, v, role]
 
 
-def chart_line(title, unit, items, ds_for_source, store, n=24, why="", period=None, labels=None):
+def span_of(periods):
+    ps = sorted(set(periods), key=pkey)
+    return (plabel(ps[0]) if len(ps) == 1 else f"{plabel(ps[0])} إلى {plabel(ps[-1])}") if ps else ""
+
+
+def chart_line(title, unit, items, ds_for_source, store, n=None, why="", period=None, labels=None):
     series = []
     for k, it in enumerate(items):
         pts = [[p, v] for p, v, c in it["pts"] if kind_of(p) in ("month", "quarter")]
         if not pts:
             pts = [[p, v] for p, v, c in it["pts"]]
-        series.append(dict(label=(labels[k] if labels else it["row"]), points=pts[-n:]))
-    allp = sorted({p for s in series for p, _ in s["points"]}, key=lambda p: ordinal(p)[0] if ordinal(p) else 0)
+        series.append(dict(label=(labels[k] if labels else it["row"]), points=pts[-n:] if n else pts))
+    allp = sorted({p for s in series for p, _ in s["points"]}, key=pkey)
     src = store.meta.get(ds_for_source, {})
     os_ = [ordinal(p)[0] for p in allp if ordinal(p)]
+    span = span_of(allp)
     if len(series) == 1 and len(os_) >= 2 and os_[-1] - os_[0] + 1 != len(os_) and len(os_) <= 10:      # the table holds scattered periods: bars, never a line across the gap
-        return dict(kind="bars", title=title, unit=unit, period=allp[-1], int=False, bars=[dict(label=plabel(p), value=v) for p, v in series[0]["points"]], why=why or "",
+        return dict(kind="bars", title=title, unit=unit, period=allp[-1], span=span, int=False, bars=[dict(label=plabel(p), value=v) for p, v in series[0]["points"]], why=why or "",
                     note="الجدول المنشور يضم هذه الفترات فقط.", source=dict(file=None, sheet=items[0]["sheet"], release=src.get("release_date"), dataset=ds_for_source))
-    return dict(kind="line", title=title, unit=unit, series=series, period=allp[-1] if allp else None, why=why or "",
+    return dict(kind="line", title=title, unit=unit, series=series, period=allp[-1] if allp else None, span=span, why=why or "",
                 source=dict(file=None, sheet=items[0]["sheet"] if items else None, release=src.get("release_date"), dataset=ds_for_source), default_range=2)
 
 
@@ -202,14 +314,39 @@ def broader_tag(item):
     return item["row"] if item["mt"] == "part_of_broader_group" else None
 
 
+def scope_of(x, short):
+    """(how the sentence names the figure's scope, the classification note). A wider group and a figure from a non-ISIC classification say so inside the sentence."""
+    sysm = R.system_of(x["fam"])
+    tail = f" ({sysm})" if sysm else ""
+    if x["mt"] == "part_of_broader_group":
+        return f"ضمن مجموعة «{x['row']}» التي تشمل هذا النشاط وغيره", tail
+    if x["mt"] == "exact":
+        return f"ل{an(short)}", tail
+    return f"لبند «{x['row']}»", tail
+
+
+def an(name):
+    """«نشاط X», except for a name that already says «أنشطة»."""
+    return name if name.startswith("أنشطة") else f"نشاط {name}"
+
+
 # ------------------------------------------------------------------ sections
 def sec_what(st, sec):
     d = [x for x in st.sectors if x["id"] == sec["id"]][0]
-    sents = [dict(text=f"{d['name_ar']} هو النشاط {d['isic']} في التصنيف الدولي الموحد للأنشطة الاقتصادية (ISIC4) الذي يستند إليه تصنيف الهيئة.", refs=[], kind="definition")]
-    out = dict(id="what", title=SECTION_TITLE["what"], status="ok", sentences=sents,
-               definition=dict(text_en=d["definition_en"], text_ar=d["definition_ar"], source=d["definition_source"], note=d["definition_note"]),
-               names=dict(ar=d["name_ar"], en=d["name_en"], isic=d["isic"], letter_ar=d["letter_ar"]), chart=None, items=[])
-    return out
+    name, par = d["name_ar"], d.get("parent")
+    kids = [x for x in st.sectors if x.get("parent") == sec["id"]]
+    if par:
+        pd_ = st.by_id[par]
+        txt = f"«{name}» جزء من النشاط {d['isic']} ({pd_['name_ar']})، ويقابل {S.DIVISIONS_AR[sec['id']]} في التصنيف الدولي الموحد للأنشطة الاقتصادية (ISIC4) الذي يستند إليه تصنيف الهيئة."
+    else:
+        txt = f"«{name}» هو النشاط {d['isic']} في التصنيف الدولي الموحد للأنشطة الاقتصادية (ISIC4) الذي يستند إليه تصنيف الهيئة."
+    sents = [dict(text=txt, refs=[], kind="definition")]
+    if kids:
+        sents.append(dict(text="ويضم هذا النشاط: " + " و".join(f"«{k['name_ar']}» ({S.DIVISIONS_AR[k['id']]})" for k in kids) + ".", refs=[], kind="definition"))
+    return dict(id="what", title=SECTION_TITLE["what"], status="ok", sentences=sents,
+                definition=dict(text_en=d["definition_en"], text_ar=d["definition_ar"], source=d["definition_source"], note=d["definition_note"]),
+                names=dict(ar=name, short=d["short_ar"], en=d["name_en"], isic=d["isic"], letter_ar=d["letter_ar"]),
+                children=[dict(id=k["id"], name=k["name_ar"], short=k["short_ar"], divisions=S.DIVISIONS_AR[k["id"]]) for k in kids], chart=None, items=[])
 
 
 def na(sec_id, text=NA_TEXT, **kw):
@@ -226,124 +363,156 @@ def gdp_rows(st, sid):
     return out
 
 
+def gdp_peers(st, p):
+    """Every top-level activity with its own exact row in the GDP table at period p (a mixed group is never an exact match, so it never enters the ranking)."""
+    out = []
+    for s in st.sectors:
+        if s.get("parent"):
+            continue
+        r = st.rows(GDP["level"], s["id"], types=("exact",))
+        if r:
+            v, c = at(r[0], p)
+            if v is not None:
+                out.append((s["id"], v, c, r[0]))
+    return out
+
+
 def sec_size(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
+    sid, name = sec["id"], sec["short_ar"]
     r = gdp_rows(st, sid)
-    lvl, rg, cg = (r["level"][:1], r["real_growth"][:1], r["cur_growth"][:1])
+    lvl, rg = r["level"][:1], r["real_growth"][:1]
     if not (lvl or rg):
         return na("size")
-    sents, items, tag = [], [], None
+    sents, items, tag, heads = [], [], None, []
     if lvl:
-        it = lvl[0]
+        it = st.long(lvl[0])
         p, v, c = last(it, "quarter")
         tot = st.row_series(GDP["level"], "الناتج المحلي الإجمالي")
         tv, tc = at(tot, p) if tot else (None, None)
         refs = [ref(it, p, v, c, "value")]
-        txt = f"بلغ الناتج المحلي لقطاع {name} {num(v)} مليون ريال بالأسعار الجارية في {plabel(p)}"
+        txt = f"بلغ الناتج المحلي ل{an(name)} {mn(v)} بالأسعار الجارية في {plabel(p)}"
+        head = f"ناتج محلي بقيمة {mn(v)} في {plabel(p)}"
         if tv:
             share = v / tv * 100
             txt += f"، أي {num(share, 1)}% من الناتج المحلي الإجمالي"
+            head = f"ناتج محلي بقيمة {mn(v)} ({num(share, 1)}% من الناتج المحلي الإجمالي) في {plabel(p)}"
             refs.append(ref(tot, p, tv, tc, "gdp_total", True))
         sents.append(dict(text=txt + ".", refs=refs, computed=bool(tv)))
+        heads.append(dict(key="size", text=head, refs=refs, computed=bool(tv)))
         items.append(it)
         tag = broader_tag(it)
+        peers = gdp_peers(st, p) if not sec.get("parent") else []
+        if len(peers) >= 5 and any(x[0] == sid for x in peers):
+            peers.sort(key=lambda x: -x[1])
+            pos = [x[0] for x in peers].index(sid)
+            sents.append(dict(text=f"وبين {len(peers)} نشاطاً منشورة بياناتها في الجدول نفسه، جاء {an(name)} في المركز {ORD[pos]} من حيث الناتج المحلي في {plabel(p)}.",
+                              refs=[ref(x[3], p, x[1], x[2], "rank_peer") for x in peers], computed=True, kind="rank"))
     if rg:
-        it = rg[0]
+        it = st.long(rg[0])
         p, v, c = last(it, "quarter")
-        sents.append(dict(text=f"{verb(v)} الناتج المحلي الحقيقي لقطاع {name} بنسبة {num(abs(v), 1)}% على أساس سنوي في {plabel(p)}.", refs=[ref(it, p, v, c, "real_growth")]))
+        tot = st.row_series(GDP["real_growth"], "الناتج المحلي الإجمالي")
+        refs = [ref(it, p, v, c, "real_growth")]
+        sents.append(dict(text=f"{verb(v)} الناتج المحلي الحقيقي ل{an(name)} بنسبة {num(abs(v), 1)}% على أساس سنوي في {plabel(p)}.", refs=refs))
+        heads.append(dict(key="growth", text=f"نمو حقيقي {'بنسبة' if v >= 0 else 'سالب بنسبة'} {num(abs(v), 1)}% على أساس سنوي في {plabel(p)}", refs=refs))
         items.append(it)
+        tv, tc = at(tot, p) if tot else (None, None)
+        if tv is not None:
+            sents.append(dict(text=f"مقارنة بالاقتصاد كله، {verb(tv)} الناتج المحلي الإجمالي الحقيقي بنسبة {num(abs(tv), 1)}% في الفترة نفسها.", refs=[ref(tot, p, tv, tc, "gdp_real_growth")]))
     chart = None
     if rg:
         tot = st.row_series(GDP["real_growth"], "الناتج المحلي الإجمالي")
-        its = [rg[0]] + ([tot] if tot else [])
-        chart = chart_line(f"النمو السنوي الحقيقي: {name} والناتج المحلي الإجمالي", "%", its, GDP["real_growth"], st, 20,
+        its = [st.long(rg[0])] + ([tot] if tot else [])
+        chart = chart_line(f"النمو السنوي الحقيقي: {name} والناتج المحلي الإجمالي", "%", its, GDP["real_growth"], st, None,
                            why="كيف ينمو النشاط مقارنة بالاقتصاد كله؟ معدل النمو السنوي بالأسعار الثابتة لكل ربع.", labels=[name, "الناتج المحلي الإجمالي"])
-    return dict(id="size", title=SECTION_TITLE["size"], status="broader" if tag else "ok", broader=tag, sentences=sents, chart=chart, items=items)
+    return dict(id="size", title=SECTION_TITLE["size"], status="broader" if tag else "ok", broader=[tag] if tag else None, sentences=sents, chart=chart, items=items, heads=heads)
 
 
 def sec_production(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
-    ds2, ds3 = "industrial-production-index-1_2", "industrial-production-index-1_1"
+    sid, name = sec["id"], sec["short_ar"]
     cands = []
-    for ds in (ds2, ds3):
+    for ds in ("industrial-production-index-1_2", "industrial-production-index-1_1"):
         idx = st.rows(ds, sid, col=lambda c: c == "المؤشر", types=("exact",))
         if idx:
             cands = [(ds, idx[0])]
             break
     if not cands:
-        return na("production", "لا تنشره الهيئة لهذا القطاع: الرقم القياسي للإنتاج الصناعي يغطي التعدين والصناعة التحويلية والكهرباء والمياه فقط")
+        return na("production", "لا تنشره الهيئة لهذا النشاط: الرقم القياسي للإنتاج الصناعي يغطي التعدين والصناعة التحويلية والكهرباء والمياه فقط")
     ds, ix = cands[0]
     rate = st.row_series(ds, ix["row"], col=lambda c: c == "معدل التغير / سنوي")
-    p, v, c = last(ix)
-    sents = [dict(text=f"سجل الرقم القياسي للإنتاج الصناعي لنشاط {name} {num(v, 1)} نقطة في {plabel(p)}.", refs=[ref(ix, p, v, c, "index")])]
-    items = [ix]
+    ix = st.long(ix)
+    p, v, c = last(ix, "month") or last(ix)
+    sents = [dict(text=f"سجل الرقم القياسي للإنتاج الصناعي ل{an(name)} {num(v, 1)} نقطة في {plabel(p)}.", refs=[ref(ix, p, v, c, "index")])]
+    items, heads = [ix], []
     if rate:
         rv, rc = at(rate, p)
         if rv is not None:
             sents.append(dict(text=f"{verb(rv)} الرقم القياسي بنسبة {num(abs(rv), 1)}% مقارنة بالشهر نفسه من العام السابق ({plabel(prev_year(p))}).", refs=[ref(rate, p, rv, rc, "annual_change")]))
             items.append(rate)
-    long = None
-    for dsl in ("industrial-production-index-1_3", ds):
-        t = st.rows(dsl, sid, col=lambda c: c in ("الرقم القياسي", "المؤشر"), types=("exact",))
-        if t:
-            long = t[0]
-            break
+            heads.append(dict(key="production", text=f"رقم قياسي للإنتاج الصناعي {num(v, 1)} نقطة في {plabel(p)} ({verb(rv)} {num(abs(rv), 1)}% عن الشهر نفسه من العام السابق)",
+                              refs=[ref(ix, p, v, c, "index"), ref(rate, p, rv, rc, "annual_change")]))
+            gen = st.row_series(ds, "الرقم القياسي العام", col=lambda c_: c_ == "المؤشر")
+            grate = st.row_series(ds, "الرقم القياسي العام", col=lambda c_: c_ == "معدل التغير / سنوي")
+            gv, gc = at(grate, p) if grate else (None, None)
+            if gv is not None and sid != "x":
+                sents.append(dict(text=f"مقارنة بالرقم القياسي العام للإنتاج الصناعي الذي {verb(gv)} بنسبة {num(abs(gv), 1)}% في الفترة نفسها.", refs=[ref(grate, p, gv, gc, "general_annual_change")]))
+                items.append(grate)
     note = None
-    if sid == "B":
+    if sid in ("B", "B_oil"):
         note = "رقم التعدين في الرقم القياسي للإنتاج الصناعي يخص استخراج النفط الخام والغاز الطبيعي وحده (القسم 06 هو القسم الفرعي الوحيد الذي تنشره الهيئة ضمن التعدين)."
-    chart = chart_line(f"الرقم القياسي للإنتاج الصناعي: {name}", "نقطة", [long or ix], (long or ix)["ds"], st, 36,
-                       why="هل يرتفع الإنتاج أم ينخفض؟ الرقم القياسي الشهري (سنة الأساس 2023).", labels=[name])
-    return dict(id="production", title=SECTION_TITLE["production"], status="ok", sentences=sents, chart=chart, items=items, note=note)
+    chart = chart_line(f"الرقم القياسي للإنتاج الصناعي: {name}", "نقطة", [ix], ix["ds"], st, None, why="هل يرتفع الإنتاج أم ينخفض؟ الرقم القياسي الشهري (سنة الأساس 2023).", labels=[name])
+    return dict(id="production", title=SECTION_TITLE["production"], status="ok", sentences=sents, chart=chart, items=items, note=note, heads=heads, owner=("B_oil" if sid == "B" else None))
 
 
 def monthly(item):
     return [(p, v, c) for p, v, c in item["pts"] if kind_of(p) == "month"]
 
 
-PRICE_PAIRS = [("producer-price-index-for_2-2", "producer-price-index-for_2-3", "الرقم القياسي لأسعار المنتجين", "المنتجين"),
-               ("consumer-price-index_5-1", "consumer-price-index_5-2", "الرقم القياسي لأسعار المستهلكين", "المستهلكين")]
+PRICE_PAIRS = [("producer-price-index-for_2-2", "producer-price-index-for_2-3", "الرقم القياسي لأسعار المنتجين"),
+               ("producer-price-index-for_3-2", "producer-price-index-for_3-3", "الرقم القياسي لأسعار المنتجين"),
+               ("consumer-price-index_5-1", "consumer-price-index_5-2", "الرقم القياسي لأسعار المستهلكين")]
+WDS = "wholesale-price-index_1-1"
+
+
+def price_rows(st, sid, ds, col=None):
+    """One series per row label (the one with the latest month), extended to its longest history, current to the table's last month with at least 13 months."""
+    t = st.table(ds)
+    tmax = max((q for q in (t["periods"] if t else []) if kind_of(q) == "month"), default=None, key=pkey)
+    byrow = {}
+    for x in st.rows(ds, sid, col=col, measure="index"):
+        m = monthly(x)
+        if m and (x["row"] not in byrow or (pkey(m[-1][0]), len(m)) > byrow[x["row"]][0]):
+            byrow[x["row"]] = ((pkey(m[-1][0]), len(m)), x)
+    out = []
+    for _, x in byrow.values():
+        x = st.long(x)
+        m = monthly(x)
+        if len(m) >= 13 and m[-1][0] == tmax:
+            out.append(x)
+    return out
 
 
 def sec_prices(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
+    sid, name = sec["id"], sec["short_ar"]
     got = []
-    for idx_ds, rate_ds, title, short in PRICE_PAIRS:
-        t = st.table(idx_ds)
-        tmax = max((q for q in (t["periods"] if t else []) if kind_of(q) == "month"), default=None, key=lambda q: ordinal(q)[0])
-        rows = [x for x in st.rows(idx_ds, sid, measure="index") if len(monthly(x)) >= 13 and monthly(x)[-1][0] == tmax]
-        best = [x for x in rows if x["mt"] != "part_of_broader_group"] or best_types(rows)      # the sector's own items (exact and sub-activities); a broader group only when nothing else exists
+    for idx_ds, rate_ds, title in PRICE_PAIRS:
+        rows = price_rows(st, sid, idx_ds)
+        best = [x for x in rows if x["mt"] != "part_of_broader_group"] or best_types(rows)      # the activity's own items; a broader group only when nothing else exists
         best.sort(key=lambda x: RANK[x["mt"]])
-        by = {}
-        for x in best:                     # one series per label: the one with most months
-            if x["row"] not in by or len(monthly(x)) > len(monthly(by[x["row"]])):
-                by[x["row"]] = x
-        for x in list(by.values())[:4]:
-            rt = st.row_series(rate_ds, x["row"], measure="rate")
-            got.append((idx_ds, rate_ds, title, x, rt))
-    wds = "wholesale-price-index_1-1"
-    wt = st.table(wds)
-    if wt:
-        byrow = {}
-        for x in best_types(st.rows(wds, sid, col=lambda c: c.startswith("الأرقام القياسية"), measure="index")):
-            lp = max(ordinal(q)[0] for q, _, _ in x["pts"])
-            if x["row"] not in byrow or lp > byrow[x["row"]][0]:
-                byrow[x["row"]] = (lp, x)
-        for _, x in byrow.values():
-            pts = x["pts"]
-            pl = max((q for q, _, _ in pts), key=lambda q: ordinal(q)[0])
-            cur = [pt for pt in pts if pt[0] == pl]
-            rts = [r for r in st.rows(wds, sid, col=lambda c: "مقارنة مع" in c, measure="rate") if r["row"] == x["row"] and r["base"] == prev_year(pl)]
-            x = dict(x, pts=cur, col="الرقم القياسي")
-            got.append((wds, wds, "الرقم القياسي لأسعار الجملة", x, rts[0] if rts else None))
+        for x in best[:4]:
+            got.append((idx_ds, rate_ds, title, x, st.row_series(rate_ds, x["row"], measure="rate")))
+    for x in best_types(price_rows(st, sid, WDS, col=lambda c: c.startswith("الأرقام القياسية")))[:4]:
+        pl = monthly(x)[-1][0]
+        rts = [r for r in st.rows(WDS, sid, col=lambda c: "مقارنة مع" in c, measure="rate") if r["row"] == x["row"] and r["base"] == prev_year(pl)]
+        got.append((WDS, WDS, "الرقم القياسي لأسعار الجملة", x, rts[0] if rts else None))
     if not got:
-        return na("prices", "لا تنشره الهيئة لهذا القطاع: مؤشرات الأسعار تغطي الصناعة والكهرباء والمياه (المنتجين)، وأبواب الجملة، وبنود الخدمات في أسعار المستهلكين")
+        return na("prices", "لا تنشره الهيئة لهذا النشاط: مؤشرات الأسعار تغطي الصناعة والكهرباء والمياه (المنتجين)، وأبواب الجملة، وبنود الخدمات في أسعار المستهلكين")
     sents, items, tags = [], [], []
-    ranked = sorted(got, key=lambda g: (RANK[g[3]["mt"]], ["producer-price-index-for_2-2", "wholesale-price-index_1-1", "consumer-price-index_5-1"].index(g[0])))[:4]
+    order = ["producer-price-index-for_2-2", "producer-price-index-for_3-2", "wholesale-price-index_1-1", "consumer-price-index_5-1"]
+    ranked = sorted(got, key=lambda g: (RANK[g[3]["mt"]], order.index(g[0])))[:4]
     for idx_ds, rate_ds, title, x, rt in ranked:
-        m = [pt for pt in x["pts"] if kind_of(pt[0]) == "month"]
-        p, v, c = m[-1]
-        what = f"{title} ({x['row']})" if x["mt"] != "exact" or title != "الرقم القياسي لأسعار المنتجين" else f"{title} لقطاع {name}"
-        t = f"سجل {what} {num(v, 1)} نقطة في {plabel(p)}"
+        p, v, c = monthly(x)[-1]
+        scope, tail = scope_of(x, name)
+        t = f"{title} {scope}{tail} هو {num(v, 1)} نقطة في {plabel(p)}"
         refs = [ref(x, p, v, c, "index")]
         comp = False
         if rt and at(rt, p)[0] is not None:
@@ -363,10 +532,10 @@ def sec_prices(st, sec):
         items.append(x)
         if broader_tag(x):
             tags.append(x["row"])
-    long = [g for g in ranked if len(g[3]["pts"]) >= 13][:3]
+    long = [g for g in ranked if len(monthly(g[3])) >= 13][:3]
     chart = None
     if long:
-        chart = chart_line("الأرقام القياسية للأسعار المرتبطة بالنشاط", "نقطة", [g[3] for g in long], long[0][0], st, 24,
+        chart = chart_line("الأرقام القياسية للأسعار المرتبطة بالنشاط", "نقطة", [g[3] for g in long], long[0][0], st, None,
                            labels=[f"{g[2].replace('الرقم القياسي لأسعار ', '')}: {g[3]['row']}" for g in long], why="كيف تتغير الأسعار المرتبطة بهذا النشاط؟ الأرقام القياسية الشهرية (سنة الأساس 2023).")
     status = "ok" if ranked[0][3]["mt"] != "part_of_broader_group" else "broader"
     return dict(id="prices", title=SECTION_TITLE["prices"], status=status, broader=sorted(set(tags)) or None, sentences=sents, chart=chart, items=items)
@@ -377,13 +546,12 @@ SERV_DS = [("international-trade-in-services_export", "international-trade-in-se
 
 
 def sec_trade(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
+    sid, name = sec["id"], sec["short_ar"]
     cand = []
     for ds in TRADE_DS:
-        ex = st.rows(ds, sid, col=lambda c: c.startswith("صادرات"), measure="level")
-        for e in ex:
+        for e in st.rows(ds, sid, col=lambda c: c.startswith("صادرات"), measure="level"):
             im = st.row_series(ds, e["row"], col=lambda c: c.startswith("واردات"), measure="level")
-            cand.append((ds, e, im))
+            cand.append((ds, st.long(e), im))
     best = min((RANK[c[1]["mt"]] for c in cand), default=None)
     cand = [c for c in cand if RANK[c[1]["mt"]] == best]
     cand.sort(key=lambda c: -(last(c[1], "month") or last(c[1]) or (0, 0, 0))[1])
@@ -395,41 +563,46 @@ def sec_trade(st, sec):
     serv = []
     for exd, imd in SERV_DS:
         for e in st.rows(exd, sid, measure="level"):
-            im = st.row_series(imd, e["row"], measure="level")
-            serv.append((exd, e, im))
+            serv.append((exd, st.long(e), st.row_series(imd, e["row"], measure="level")))
     sb = min((RANK[c[1]["mt"]] for c in serv), default=None)
     serv = [c for c in serv if RANK[c[1]["mt"]] == sb]
     serv.sort(key=lambda c: -(last(c[1]) or (0, 0, 0))[1])
     serv = serv[:1] if sb == 2 else serv[:2]
     if not picks and not serv:
-        return na("trade", "لا تنشره الهيئة لهذا القطاع: لا يوجد في جداول التجارة الدولية بند يطابق نشاطه")
-    sents, items, tags = [], [], []
+        return na("trade", "لا تنشره الهيئة لهذا النشاط: لا يوجد في جداول التجارة الدولية بند يطابق نشاطه")
+    sents, items, tags, heads = [], [], [], []
     for ds, e, im in picks[:3]:
         k = "month" if last(e, "month") else None
         p, v, c = last(e, k)
-        t = f"بلغت صادرات السعودية من «{e['row']}» {num(v)} مليون ريال في {plabel(p)}"
+        scope, tail = scope_of(e, name)
+        t = f"بلغت صادرات السعودية من «{e['row']}»{tail} {mn(v)} في {plabel(p)}"
+        if e["mt"] == "part_of_broader_group":
+            t = f"بلغت صادرات السعودية {scope} {mn(v)} في {plabel(p)}{tail}"
         refs = [ref(e, p, v, c, "exports")]
         if im and at(im, p)[0] is not None:
             iv, ic = at(im, p)
-            t += f"، بينما بلغت الواردات {num(iv)} مليون ريال"
+            t += f"، بينما بلغت الواردات {mn(iv)}"
             refs.append(ref(im, p, iv, ic, "imports")); items.append(im)
         q = prev_year(p)
         pv, pc = at(e, q)
         if pv:
             ch = (v / pv - 1) * 100
-            t += f"؛ وكانت الصادرات {num(pv)} مليون ريال في {plabel(q)} ({verb(ch)} بنسبة {num(abs(ch), 1)}%، محسوبة من الرقمين المنشورين)"
+            t += f"؛ وفي {plabel(q)} بلغت الصادرات {mn(pv)}، أي أنها {verbf(ch)} بنسبة {num(abs(ch), 1)}% (محسوبة من الرقمين المنشورين)"
             refs.append(ref(e, q, pv, pc, "exports_year_ago"))
         sents.append(dict(text=t + ".", refs=refs, computed=bool(pv), broader=broader_tag(e)))
+        if not heads:
+            heads.append(dict(key="trade", text=f"صادرات بقيمة {mn(v)} في {plabel(p)}", refs=[ref(e, p, v, c, "exports")]))
         items.append(e)
         if broader_tag(e):
             tags.append(e["row"])
     for exd, e, im in serv:
         p, v, c = last(e)
-        t = f"بلغت صادرات الخدمات «{e['row']}» {num(v)} مليون ريال في {plabel(p)}"
+        scope, tail = scope_of(e, name)
+        t = f"بلغت صادرات الخدمات «{e['row']}»{tail} {mn(v)} في {plabel(p)}"
         refs = [ref(e, p, v, c, "service_exports")]
         if im and at(im, p)[0] is not None:
             iv, ic = at(im, p)
-            t += f"، والواردات {num(iv)} مليون ريال"
+            t += f"، والواردات {mn(iv)}"
             refs.append(ref(im, p, iv, ic, "service_imports")); items.append(im)
         sents.append(dict(text=t + ".", refs=refs, broader=broader_tag(e)))
         items.append(e)
@@ -440,30 +613,29 @@ def sec_trade(st, sec):
         ds, e, im = picks[0]
         its = [e] + ([im] if im else [])
         its = [dict(x, pts=[(p, v, c) for p, v, c in x["pts"] if kind_of(p) == "month"]) for x in its]
-        chart = chart_line(f"الصادرات والواردات: {e['row']}", "مليون ريال", its, ds, st, 24, labels=["الصادرات", "الواردات"][:len(its)],
+        chart = chart_line(f"الصادرات والواردات: {e['row']}", "مليون ريال", its, ds, st, None, labels=["الصادرات", "الواردات"][:len(its)],
                            why="كم تصدّر السعودية وتستورد من هذه المجموعة؟ القيم الشهرية بالمليون ريال.")
     top_mt = (picks[0][1]["mt"] if picks else serv[0][1]["mt"])
-    return dict(id="trade", title=SECTION_TITLE["trade"], status="ok" if top_mt != "part_of_broader_group" else "broader", broader=sorted(set(tags)) or None, sentences=sents, chart=chart, items=items)
+    return dict(id="trade", title=SECTION_TITLE["trade"], status="ok" if top_mt != "part_of_broader_group" else "broader", broader=sorted(set(tags)) or None, sentences=sents, chart=chart, items=items, heads=heads)
 
 
 RBL_NAT, RBL_REG = "register-labour-market_3-8", "register-labour-market_3-9"
 
 
 def rbl_rows(st, sid, ds, col):
-    r = st.rows(ds, sid, col=col, measure="level")
-    return best_types(r)
+    return best_types(st.rows(ds, sid, col=col, measure="level"))
 
 
 def sec_employment(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
+    sid, name = sec["id"], sec["short_ar"]
     tot = rbl_rows(st, sid, RBL_NAT, lambda c: c == "الجنسية / الإجمالي")
     if not tot:
-        return na("employment", "لا تنشره الهيئة لهذا القطاع: جداول سوق العمل لا تذكر هذا النشاط باسمه")
-    t = tot[0]
+        return na("employment", "لا تنشره الهيئة لهذا النشاط: جداول سوق العمل لا تذكر هذا النشاط باسمه")
+    t = st.long(tot[0])
     sau = st.row_series(RBL_NAT, t["row"], col=lambda c: c == "الجنسية / السعوديون / الإجمالي", measure="level")
-    non = st.row_series(RBL_NAT, t["row"], col=lambda c: c == "الجنسية / غير السعوديين / الإجمالي", measure="level")
     p, v, c = last(t)
     sents = [dict(text=f"بلغ عدد المشتركين على رأس العمل في «{t['row']}» {num(v)} مشتركاً في {plabel(p)}.", refs=[ref(t, p, v, c, "total")], broader=broader_tag(t))]
+    heads = [dict(key="employment", text=f"{num(v)} مشتركاً على رأس العمل في {plabel(p)}", refs=[ref(t, p, v, c, "total")])]
     q = prev_period(p)
     pv, pc = at(t, q)
     if pv:
@@ -475,22 +647,17 @@ def sec_employment(st, sec):
         if sv is not None:
             sents.append(dict(text=f"منهم {num(sv)} سعودياً، أي {num(sv / v * 100, 1)}% من المشتركين في {plabel(p)} (النسبة محسوبة من العددين المنشورين).", refs=[ref(sau, p, sv, sc, "saudi"), ref(t, p, v, c, "total")], computed=True))
             items.append(sau)
-            if non:
-                nv, nc = at(non, p)
-                if nv is not None:
-                    items.append(non)
     tag = broader_tag(t)
-    chart = None
     its = [t] + ([sau] if sau else [])
-    chart = chart_line(f"المشتركون على رأس العمل: {t['row']}", "مشترك", its, RBL_NAT, st, 8, labels=["الإجمالي", "السعوديون"][:len(its)], why="كم عدد العاملين في هذا النشاط، وكم منهم سعوديون؟ أرقام الإحصاءات السجلية لكل ربع.")
-    return dict(id="employment", title=SECTION_TITLE["employment"], status="broader" if tag else "ok", broader=[tag] if tag else None, sentences=sents, chart=chart, items=items)
+    chart = chart_line(f"المشتركون على رأس العمل: {t['row']}", "مشترك", its, RBL_NAT, st, None, labels=["الإجمالي", "السعوديون"][:len(its)], why="كم عدد العاملين في هذا النشاط، وكم منهم سعوديون؟ أرقام الإحصاءات السجلية لكل ربع.")
+    return dict(id="employment", title=SECTION_TITLE["employment"], status="broader" if tag else "ok", broader=[tag] if tag else None, sentences=sents, chart=chart, items=items, heads=heads)
 
 
 def sec_where(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
+    sid, name = sec["id"], sec["short_ar"]
     tot = rbl_rows(st, sid, RBL_REG, lambda c: c == "المنطقة الإدارية / الإجمالي")
     if not tot:
-        return na("where", "لا تنشره الهيئة لهذا القطاع: جدول التوظيف حسب المنطقة لا يذكر هذا النشاط باسمه")
+        return na("where", "لا تنشره الهيئة لهذا النشاط: جدول التوظيف حسب المنطقة لا يذكر هذا النشاط باسمه")
     t = tot[0]
     p, v, c = last(t)
     regs = []
@@ -507,23 +674,23 @@ def sec_where(st, sec):
     parts = [f"{reg(r[0])} ({num(r[1])} مشتركاً، {num(r[1] / v * 100, 1)}%)" for r in top]
     sents = [dict(text=f"في {plabel(p)} تركّز العدد الأكبر من المشتركين في «{t['row']}» في {parts[0]}" + ("، ثم " + "، ثم ".join(parts[1:]) if len(parts) > 1 else "") + ".",
                   refs=[ref(r[3], p, r[1], r[2], "region") for r in top] + [ref(t, p, v, c, "total")], computed=True, broader=broader_tag(t))]
-    chart = dict(kind="bars", title=f"المشتركون حسب المنطقة الإدارية: {t['row']}", unit="مشترك", period=p, int=True, bars=[dict(label=r[0], value=r[1]) for r in regs],
+    chart = dict(kind="bars", title=f"المشتركون حسب المنطقة الإدارية: {t['row']}", unit="مشترك", period=p, span=plabel(p), int=True, bars=[dict(label=r[0], value=r[1]) for r in regs],
                  why="أين يعمل المشتركون في هذا النشاط؟", note=REGION_NOTE, source=dict(file=None, sheet=t["sheet"], release=st.meta.get(RBL_REG, {}).get("release_date"), dataset=RBL_REG))
     tag = broader_tag(t)
     return dict(id="where", title=SECTION_TITLE["where"], status="broader" if tag else "ok", broader=[tag] if tag else None, sentences=sents, chart=chart, items=[t] + [r[3] for r in regs], note=REGION_NOTE)
 
 
 def sec_confidence(st, sec):
-    sid, name = sec["id"], sec["name_ar"]
+    sid, name = sec["id"], sec["short_ar"]
     bci = "business-confidence-index-for_2"
     r = st.rows(bci, sid, types=("exact",))
     if not r:
-        return na("confidence", "لا تنشره الهيئة لهذا القطاع: مؤشر ثقة الأعمال ينشر قطاعات الصناعة والخدمات والتشييد فقط")
-    x = r[0]
+        return na("confidence", "لا تنشره الهيئة لهذا النشاط: مؤشر ثقة الأعمال ينشر قطاعات الصناعة والخدمات والتشييد فقط")
+    x = st.long(r[0])
     p, v, c = last(x)
     q = prev_period(p)
     pv, pc = at(x, q)
-    t = f"سجل مؤشر ثقة الأعمال لقطاع {name} {num(v, 1)} نقطة في {plabel(p)}"
+    t = f"سجل مؤشر ثقة الأعمال ل{an(name)} {num(v, 1)} نقطة في {plabel(p)}"
     refs = [ref(x, p, v, c, "bci")]
     comp = False
     if pv is not None:
@@ -531,40 +698,92 @@ def sec_confidence(st, sec):
         t += f"، {mverb(d)} بمقدار {num(abs(d), 1)} نقطة عن {plabel(q)} (محسوبة من الرقمين المنشورين)"
         refs.append(ref(x, q, pv, pc, "bci_prev")); comp = True
     gen = st.row_series(bci, "مؤشر ثقة الأعمال العام")
+    gv, gc = at(gen, p) if gen else (None, None)
+    sents = [dict(text=t + ".", refs=refs, computed=comp)]
+    if gv is not None:
+        sents.append(dict(text=f"مقارنة بالمؤشر العام لثقة الأعمال الذي سجل {num(gv, 1)} نقطة في الفترة نفسها.", refs=[ref(gen, p, gv, gc, "bci_general")]))
     its = [x] + ([gen] if gen else [])
-    chart = chart_line(f"مؤشر ثقة الأعمال: {name}", "نقطة", its, bci, st, 24, labels=[name, "المؤشر العام"][:len(its)], why="هل ترتفع ثقة الشركات أم تتراجع؟ القيمة الشهرية للمؤشر.")
-    return dict(id="confidence", title=SECTION_TITLE["confidence"], status="ok", sentences=[dict(text=t + ".", refs=refs, computed=comp)], chart=chart, items=[x] + ([gen] if gen else []))
+    chart = chart_line(f"مؤشر ثقة الأعمال: {name}", "نقطة", its, bci, st, None, labels=[name, "المؤشر العام"][:len(its)], why="هل ترتفع ثقة الشركات أم تتراجع؟ القيمة الشهرية للمؤشر.")
+    return dict(id="confidence", title=SECTION_TITLE["confidence"], status="ok", sentences=sents, chart=chart, items=its)
 
 
 BUILDERS = dict(what=sec_what, size=sec_size, production=sec_production, prices=sec_prices, trade=sec_trade, employment=sec_employment, where=sec_where, confidence=sec_confidence)
 
 
 # ------------------------------------------------------------------ one sector
-def _compact(sec_out):
-    """Items are kept for the Excel workbook only; the JSON carries a short list of what the sentences and chart used."""
-    items = sec_out.pop("items", [])
-    return items
+def _sig(s):
+    """What a sentence's first figure is: its period and value (two rows of one table with the same number are the same figure)."""
+    return tuple((r[3], round(float(r[4]), 6)) for r in s["refs"][:1])
 
 
 def build_sector(st, sec, with_parent=True):
     sid = sec["id"]
-    sections, books = [], {}
+    sections, books, opening_pool = [], {}, {}
     parent = sec.get("parent")
+    kids = [x for x in st.sectors if x.get("parent") == sid]
     for k in SECTION_ORDER:
         out = BUILDERS[k](st, sec)
-        if out["status"] == "missing" and parent and k != "what":
-            psec = [x for x in st.sectors if x["id"] == parent][0]
+        own_missing = out["status"] == "missing"
+        if own_missing and parent and k != "what":
+            own_fig = R.PARENT_OWNER.get((k, parent))
+            psec = st.by_id[parent]
             po = BUILDERS[k](st, psec)
-            if po["status"] != "missing":
+            if own_fig and own_fig[0] != sid and po["status"] != "missing":
+                out = na(k, f"لا تنشره الهيئة لهذا النشاط: {own_fig[1]}، فرقم التعدين العام هو رقم النشاط الفرعي «{st.by_id[own_fig[0]]['name_ar']}» وليس هذا النشاط")
+            elif po["status"] != "missing":
                 po["status"] = "broader"
                 po["broader"] = [psec["name_ar"]]
                 po["fallback_from"] = parent
-                po["sentences"] = [dict(s, broader=psec["name_ar"]) for s in po["sentences"]]
+                po["heads"] = []
+                lead = f"لا تنشر الهيئة هذا النشاط الفرعي منفصلاً؛ الرقم التالي لنشاط «{psec['name_ar']}» كله: "
+                po["sentences"] = [dict(s, broader=psec["name_ar"], text=(lead + s["text"]) if i == 0 else s["text"]) for i, s in enumerate(po["sentences"])]
                 out = po
+        if kids and k != "what":                # a parent page: the total first, then every sub-activity on its own line
+            lines, kid_status, kid_tags, kid_chart = [], [], [], None
+            for kd in kids:
+                ko = BUILDERS[k](st, kd)
+                kid_status.append(ko["status"])
+                if ko["status"] == "missing":
+                    lines.append(dict(text=f"{kd['short_ar']}: {ko['missing_line']}.", refs=[], group=kd["short_ar"], group_id=kd["id"], missing=True))
+                    continue
+                kid_chart = kid_chart or ko.get("chart")
+                if ko.get("broader"):
+                    kid_tags += ko["broader"]
+                mine = {_sig(s) for s in out["sentences"] if s["refs"]}
+                fresh = [x for x in ko["sentences"] if x["refs"] and _sig(x) not in mine][:2]
+                if not fresh:
+                    lines.append(dict(text=f"{kd['short_ar']}: هو الرقم نفسه الوارد أعلاه.", refs=[], group=kd["short_ar"], group_id=kd["id"], kind="note"))
+                for s in fresh:
+                    lines.append(dict(s, group=kd["short_ar"], group_id=kd["id"]))
+            if own_missing and any(x != "missing" for x in kid_status):
+                out = dict(out, status="ok", sentences=[dict(text=f"لا تنشر الهيئة رقماً ل{an(sec['short_ar'])} كله في هذا القسم؛ وفي ما يلي أنشطته الفرعية.", refs=[], kind="note")],
+                           chart=kid_chart, missing_line=None)
+            if out["status"] != "missing":
+                out["sentences"] = out["sentences"] + lines
+                if kid_tags:
+                    out["status"] = "broader"
+                    out["broader"] = sorted(set((out.get("broader") or []) + kid_tags))
+            elif lines:
+                out["lines_only"] = lines
         books[k] = out.get("items", [])
+        for h in out.pop("heads", []):
+            opening_pool.setdefault(h["key"], h)
         out.pop("items", None)
+        out.pop("owner", None)
+        tr = TRANSITION.get(k)
+        if tr and out["status"] != "missing" and out["sentences"] and out["sentences"][0]["refs"]:
+            s0 = out["sentences"][0]
+            out["sentences"][0] = dict(s0, text=f"{tr} {s0['text']}")
         sections.append(out)
-    return dict(id=sid, name_ar=sec["name_ar"], name_en=sec["name_en"], isic=sec["isic"], parent=parent, sections=sections), books
+    avail = sum(1 for s in sections if s["id"] != "what" and s["status"] != "missing")
+    order = [k for k in ("size", "growth", "employment", "production", "trade") if k in opening_pool][:3]
+    opening = None
+    if order:
+        refs = [r for k in order for r in opening_pool[k]["refs"]]
+        opening = dict(text=f"أبرز الأرقام ل{an(sec['short_ar'])}: " + "؛ ".join(opening_pool[k]["text"] for k in order) + ".", refs=refs,
+                       computed=any(opening_pool[k].get("computed") for k in order))
+    return dict(id=sid, name_ar=sec["name_ar"], short_ar=sec["short_ar"], name_en=sec["name_en"], isic=sec["isic"], parent=parent, opening=opening,
+                coverage=dict(available=avail, total=DATA_SECTIONS, text=f"متوفر {avail} من {DATA_SECTIONS} أقسام"), sections=sections), books
 
 
 # ------------------------------------------------------------------ workbook
@@ -585,12 +804,11 @@ def write_book(path, story, books, st):
         if k == "what":
             ws = wb.create_sheet(s["title"][:31])
             ws.append(["البند", "القيمة"])
-            ws.append(["الاسم بالعربية", story["name_ar"]]); ws.append(["الاسم بالإنجليزية", story["name_en"]]); ws.append(["رمز ISIC4", story["isic"]])
+            ws.append(["الاسم المختصر", story["short_ar"]]); ws.append(["الاسم الرسمي بالعربية", story["name_ar"]]); ws.append(["الاسم بالإنجليزية", story["name_en"]]); ws.append(["رمز ISIC4", story["isic"]])
             ws.append(["التعريف (UN ISIC Rev. 4)", s["definition"]["text_en"]]); ws.append(["مصدر التعريف", s["definition"]["source"]])
             continue
         ws = wb.create_sheet(s["title"][:31])
         ws.append(["السلسلة", "نوع المطابقة", "الجدول", "الورقة", "الفترة", "القيمة", "الوحدة", "الخلية في ملف الهيئة"])
-        n = 0
         seen = set()
         for it in books.get(k, []):
             key = (it["ds"], it["i"])
@@ -598,15 +816,16 @@ def write_book(path, story, books, st):
                 continue
             seen.add(key)
             for p, v, c in it["pts"]:
-                ws.append([it["raw"], MATCH_AR[it["mt"]] if "mt" in it else "", it["ds"], it["sheet"], p, v, it["unit"], c]); n += 1
-            meta = st.meta.get(it["ds"], {})
-            sources.append([k and s["title"], it["ds"], meta.get("publication_title_ar", ""), meta.get("release_date", ""), it["sheet"]])
+                ds_, sh_ = it.get("psrc", {}).get(p, (it["ds"], it["sheet"]))
+                ws.append([it["raw"], MATCH_AR[it["mt"]] if it.get("mt") else "", ds_, sh_, p, v, it["unit"], c])
+                meta = st.meta.get(ds_, {})
+                sources.append([s["title"], ds_, meta.get("publication_title_ar", ""), meta.get("release_date", ""), sh_])
         for c in ws[1]:
             c.font = Font(bold=True)
         ws.column_dimensions["A"].width = 60
         ws.sheet_view.rightToLeft = True
         if s["status"] == "broader":
-            ws.append([]); ws.append(["ملاحظة", "بعض الأرقام هنا ضمن مجموعة أوسع من هذا القطاع: " + "، ".join(s.get("broader") or [])])
+            ws.append([]); ws.append(["ملاحظة", "بعض الأرقام هنا ضمن مجموعة أوسع من هذا النشاط: " + "، ".join(s.get("broader") or [])])
         if s.get("note"):
             ws.append(["ملاحظة", s["note"]])
     ws = wb.create_sheet("المصادر")
@@ -624,9 +843,33 @@ def write_book(path, story, books, st):
     wb.save(path)
 
 
+# ------------------------------------------------------------------ J: labels the sector map cannot place
+def review_unmapped():
+    """Round 11, J. The label map is rebuilt from the stored tables on every real run (never in the release test, which must not write the repository); a label that maps to no activity goes to
+    docs/sector_review.xlsx, and a label not reported before is flagged in catalog/sector_run_report.json (the collector prints it in the run report)."""
+    from gastat import sector_build
+    live = not os.environ.get("GASTAT_OUT")
+    if live:
+        sector_build.write_outputs()
+    m = json.loads((ROOT / "catalog" / "sector_map.json").read_text(encoding="utf-8"))
+    unresolved = sorted(f"{e['family']} | {e['label']}" for e in m["labels"] if e["status"] == "unresolved")
+    seen_p = ROOT / "catalog" / "sector_review_seen.json"
+    seen = set(json.loads(seen_p.read_text(encoding="utf-8")).get("seen", [])) if seen_p.exists() else set()
+    new = [x for x in unresolved if x not in seen]
+    if live and (new or not seen_p.exists()):
+        seen_p.write_text(json.dumps(dict(note="Labels already reported as not mapped to an economic activity (see docs/sector_review.xlsx).", seen=sorted(seen | set(unresolved))), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    rep = dict(unmapped=len(unresolved), new_unmapped=new, review_sheet="docs/sector_review.xlsx")
+    (OUT / "catalog").mkdir(parents=True, exist_ok=True)
+    (OUT / "catalog" / "sector_run_report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if new:
+        print(f"FLAG: {len(new)} label(s) not mapped to any economic activity since the last run (docs/sector_review.xlsx):", "; ".join(new[:10]))
+    return rep
+
+
 # ------------------------------------------------------------------ the whole build
 def main():
     from gastat import webdata
+    review_unmapped()
     st = Store()
     WEB.mkdir(parents=True, exist_ok=True)
     index = []
@@ -647,15 +890,15 @@ def main():
             write_book(xl, story, books, st)
         changed += did
         have = [s["id"] for s in story["sections"] if s["status"] != "missing"]
-        index.append(dict(id=sec["id"], name_ar=sec["name_ar"], name_en=sec["name_en"], isic=sec["isic"], parent=sec.get("parent"),
+        index.append(dict(id=sec["id"], name_ar=sec["name_ar"], short_ar=sec["short_ar"], name_en=sec["name_en"], isic=sec["isic"], parent=sec.get("parent"),
                           children=[x["id"] for x in st.sectors if x.get("parent") == sec["id"]],
-                          terms=sorted({norm(t) for t in [sec["name_ar"], sec["name_en"], *sec["synonyms_ar"], *sec["names_in_gastat_tables"]] if t}),
-                          sections=have, sections_total=len(SECTION_ORDER)))
-    webdata.jdump(WEB / "index.json", dict(generated_at=now, note="Sector index for the search box: `terms` are normalised (gastat.grid.norm) names and synonyms.", sectors=index))
+                          terms=sorted({norm(t) for t in [sec["name_ar"], sec["short_ar"], sec["name_en"], *sec["synonyms_ar"], *sec["names_in_gastat_tables"]] if t}),
+                          sections=have, sections_total=len(SECTION_ORDER), coverage=story["coverage"]["text"]))
+    webdata.jdump(WEB / "index.json", dict(generated_at=now, note="Activity index for the search box: `terms` are normalised (gastat.grid.norm) names and synonyms.", sectors=index))
     for stale in WEB.iterdir():
         if stale.name not in keep:
             stale.unlink()
-    print("sector stories:", len(index), "sectors,", changed, "changed")
+    print("sector stories:", len(index), "activities,", changed, "changed;", len(st.conflicts), "series not joined (values differ in the shared periods)")
 
 
 if __name__ == "__main__":

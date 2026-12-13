@@ -1,0 +1,1559 @@
+{
+"note": "Every mapping of a label that is wider than a sector (part_of_broader_group) with the containment decision of gastat/sector_rules.py: kept=false means the mapping was removed.",
+"kept": 143,
+"removed": 51,
+"decisions": [
+{
+"sector": "A",
+"family": "international-trade-in-goods",
+"label": "أغذية وحيوانات حية",
+"basis": "SITC Rev.4 0",
+"kept": true,
+"why": "الأغذية والحيوانات الحية تحتوي منتجات الزراعة"
+},
+{
+"sector": "A",
+"family": "international-trade-in-goods",
+"label": "الزراعة والحراجة وصيد الأسماك والمواد الغذائية والمشروبات والتبغ، سلع استهلاك وسيط",
+"basis": "BEC main category 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "A",
+"family": "international-trade-in-goods",
+"label": "الزراعة والحراجة وصيد الأسماك والمواد الغذائية والمشروبات والتبغ، سلع ستهلاك نهائي",
+"basis": "BEC main category 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "A",
+"family": "international-trade-in-goods",
+"label": "سلع الزراعة والحراجة وصيد الأسماك والمواد الغذائية والمشروبات والتبغ",
+"basis": "BEC main category 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "A",
+"family": "international-trade-in-goods",
+"label": "منتجات الزراعة والحراجة وصيد الأسماك",
+"basis": "CPC 0",
+"kept": true,
+"why": "القسم 0 في التصنيف المركزي للمنتجات هو منتجات الزراعة وصيد الأسماك"
+},
+{
+"sector": "A",
+"family": "international-trade-in-goods",
+"label": "مواد خام غير صالحة للأكل، باستثناء الوقود",
+"basis": "SITC Rev.4 2",
+"kept": true,
+"why": "المواد الخام غير الغذائية «باستثناء الوقود» تحتوي خامات المعادن والمواد الخام الزراعية ولا تحتوي النفط"
+},
+{
+"sector": "A",
+"family": "wholesale-price-index",
+"label": "منتجات الزراعة وصيد الأسماك",
+"basis": "CPC 0",
+"kept": true,
+"why": "القسم 0 في التصنيف المركزي للمنتجات هو منتجات الزراعة وصيد الأسماك"
+},
+{
+"sector": "B",
+"family": "gdp-flash",
+"label": "-1 / الأنشطة النفطية",
+"basis": "oil activities",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B",
+"family": "gdp-flash",
+"label": "1- / الأنشطة النفطية",
+"basis": "oil activities",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B",
+"family": "gdp-national-accounts",
+"label": "-1 / الأنشطة النفطية",
+"basis": "oil activities",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B",
+"family": "gdp-national-accounts",
+"label": "-1 / القطاع النفطي",
+"basis": "oil activities",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B",
+"family": "gdp-national-accounts",
+"label": "2- / التعدين والتحجير",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B",
+"family": "industrial-production-index-1",
+"label": "الأنشطة النفطية",
+"basis": "oil activities",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+"basis": "HS section by name (معادن ثمينه)",
+"kept": true,
+"why": "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك نهائي",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك وسيط",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "الركازات والمعادن؛ الكهرباء والغاز والماء",
+"basis": "CPC 1",
+"kept": true,
+"why": "القسم 1 في التصنيف المركزي للمنتجات (ركازات ومعادن وكهرباء وغاز وماء) يحتوي هذه الأنشطة"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة",
+"basis": "HS section by name (لؤلؤ)",
+"kept": false,
+"why": "قسم اللؤلؤ والأحجار الكريمة والمجوهرات المقلدة سلع مصنوعة وليس ناتج تعدين"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": true,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "سلع التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "مواد خام غير صالحة للأكل، باستثناء الوقود",
+"basis": "SITC Rev.4 2",
+"kept": true,
+"why": "المواد الخام غير الغذائية «باستثناء الوقود» تحتوي خامات المعادن والمواد الخام الزراعية ولا تحتوي النفط"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "نفط ومنتجات نفطية ومواد متصلة بهما",
+"basis": "SITC Rev.4 33",
+"kept": false,
+"why": "النفط ومنتجاته: يحتوي النفط الخام (وفيه منتجات التكرير التي هي من الصناعة التحويلية)"
+},
+{
+"sector": "B",
+"family": "international-trade-in-goods",
+"label": "وقود معدني، ومزلقات معدنية، وما يتصل بذلك من مواد",
+"basis": "SITC Rev.4 3",
+"kept": true,
+"why": "الوقود المعدني يحتوي النفط الخام والغاز والفحم"
+},
+{
+"sector": "B",
+"family": "non-oil-trade",
+"label": "أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+"basis": "HS section by name (معادن ثمينه)",
+"kept": true,
+"why": "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"
+},
+{
+"sector": "B",
+"family": "non-oil-trade",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": true,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "B",
+"family": "producer-price-index-for",
+"label": "الأنشطة النفطية",
+"basis": "oil activities",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B",
+"family": "wholesale-price-index",
+"label": "الركازات والمعادن",
+"basis": "WPI division 1 (ores and minerals)",
+"kept": false,
+"why": "«الركازات والمعادن» في أسعار الجملة لا تشمل النفط الخام ولا الغاز: تحتوي التعدين الأخرى والمحاجر فقط"
+},
+{
+"sector": "B_oil",
+"family": "gdp-flash",
+"label": "-1 / الأنشطة النفطية",
+"basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
+"kept": true,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B_oil",
+"family": "gdp-flash",
+"label": "1- / الأنشطة النفطية",
+"basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
+"kept": true,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B_oil",
+"family": "gdp-national-accounts",
+"label": "-1 / الأنشطة النفطية",
+"basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
+"kept": true,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B_oil",
+"family": "gdp-national-accounts",
+"label": "-1 / القطاع النفطي",
+"basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
+"kept": true,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B_oil",
+"family": "gdp-national-accounts",
+"label": "2- / أ) / الزيت الخام والغاز الطبيعي",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_oil",
+"family": "industrial-production-index-1",
+"label": "الأنشطة النفطية",
+"basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
+"kept": true,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك نهائي",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك وسيط",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "الركازات والمعادن؛ الكهرباء والغاز والماء",
+"basis": "CPC 1",
+"kept": true,
+"why": "القسم 1 في التصنيف المركزي للمنتجات (ركازات ومعادن وكهرباء وغاز وماء) يحتوي هذه الأنشطة"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": true,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "سلع التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "نفط ومنتجات نفطية ومواد متصلة بهما",
+"basis": "SITC Rev.4 33",
+"kept": true,
+"why": "النفط ومنتجاته: يحتوي النفط الخام (وفيه منتجات التكرير التي هي من الصناعة التحويلية)"
+},
+{
+"sector": "B_oil",
+"family": "international-trade-in-goods",
+"label": "وقود معدني، ومزلقات معدنية، وما يتصل بذلك من مواد",
+"basis": "SITC Rev.4 3",
+"kept": true,
+"why": "الوقود المعدني يحتوي النفط الخام والغاز والفحم"
+},
+{
+"sector": "B_oil",
+"family": "non-oil-trade",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": true,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "B_oil",
+"family": "producer-price-index-for",
+"label": "الأنشطة النفطية",
+"basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
+"kept": true,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "B_oil",
+"family": "wholesale-price-index",
+"label": "الركازات والمعادن",
+"basis": "WPI division 1 (ores and minerals)",
+"kept": false,
+"why": "«الركازات والمعادن» في أسعار الجملة لا تشمل النفط الخام ولا الغاز: تحتوي التعدين الأخرى والمحاجر فقط"
+},
+{
+"sector": "B_other",
+"family": "gdp-national-accounts",
+"label": "2- / ب) / أنشطة تعدينية وتحجيرية أخرى",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+"basis": "HS section by name (معادن ثمينه)",
+"kept": true,
+"why": "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك نهائي",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك وسيط",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "الركازات والمعادن؛ الكهرباء والغاز والماء",
+"basis": "CPC 1",
+"kept": true,
+"why": "القسم 1 في التصنيف المركزي للمنتجات (ركازات ومعادن وكهرباء وغاز وماء) يحتوي هذه الأنشطة"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة",
+"basis": "HS section by name (لؤلؤ)",
+"kept": false,
+"why": "قسم اللؤلؤ والأحجار الكريمة والمجوهرات المقلدة سلع مصنوعة وليس ناتج تعدين"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": true,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "سلع التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "مواد خام غير صالحة للأكل، باستثناء الوقود",
+"basis": "SITC Rev.4 2",
+"kept": true,
+"why": "المواد الخام غير الغذائية «باستثناء الوقود» تحتوي خامات المعادن والمواد الخام الزراعية ولا تحتوي النفط"
+},
+{
+"sector": "B_other",
+"family": "international-trade-in-goods",
+"label": "وقود معدني، ومزلقات معدنية، وما يتصل بذلك من مواد",
+"basis": "SITC Rev.4 3",
+"kept": true,
+"why": "الوقود المعدني يحتوي النفط الخام والغاز والفحم"
+},
+{
+"sector": "B_other",
+"family": "non-oil-trade",
+"label": "أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+"basis": "HS section by name (معادن ثمينه)",
+"kept": true,
+"why": "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"
+},
+{
+"sector": "B_other",
+"family": "non-oil-trade",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": true,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "B_other",
+"family": "wholesale-price-index",
+"label": "الركازات والمعادن",
+"basis": "WPI division 1 (ores and minerals)",
+"kept": true,
+"why": "«الركازات والمعادن» في أسعار الجملة لا تشمل النفط الخام ولا الغاز: تحتوي التعدين الأخرى والمحاجر فقط"
+},
+{
+"sector": "C",
+"family": "gdp-flash",
+"label": "-1 / الأنشطة النفطية",
+"basis": "oil activities include oil refining",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "C",
+"family": "gdp-flash",
+"label": "1- / الأنشطة النفطية",
+"basis": "oil activities include oil refining",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "C",
+"family": "gdp-national-accounts",
+"label": "-1 / الأنشطة النفطية",
+"basis": "oil activities include oil refining",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "C",
+"family": "gdp-national-accounts",
+"label": "-1 / القطاع النفطي",
+"basis": "oil activities include oil refining",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "C",
+"family": "gdp-national-accounts",
+"label": "3- / الصناعات التحويلية",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "gdp-national-accounts",
+"label": "3- / ب) / الصناعات التحويلية ما عدا تكرير الزيت",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "industrial-production-index-1",
+"label": "الأنشطة النفطية",
+"basis": "oil activities include oil refining",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+"basis": "HS section by name (معادن ثمينه)",
+"kept": false,
+"why": "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "أغذية وحيوانات حية",
+"basis": "SITC Rev.4 0",
+"kept": false,
+"why": "الأغذية والحيوانات الحية تحتوي منتجات الزراعة"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "البناء والخشب والزجاج والزجاج والحجر والمعادن الأساسية والمساكن والأجهزة الكهربائية والأثاث، سلع استهلاك نهائي",
+"basis": "BEC main category 3",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "البناء والخشب والزجاج والزجاج والحجر والمعادن الأساسية والمساكن والأجهزة الكهربائية والأثاث، سلع استهلاك وسيط",
+"basis": "BEC main category 3",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك نهائي",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك وسيط",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "الزراعة والحراجة وصيد الأسماك والمواد الغذائية والمشروبات والتبغ، سلع استهلاك وسيط",
+"basis": "BEC main category 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "الزراعة والحراجة وصيد الأسماك والمواد الغذائية والمشروبات والتبغ، سلع ستهلاك نهائي",
+"basis": "BEC main category 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك نهائي",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك وسيط",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "اللؤلؤ والأحجار الكريمة وما شابهها، المجوهرات المقلدة",
+"basis": "HS section by name (لؤلؤ)",
+"kept": false,
+"why": "قسم اللؤلؤ والأحجار الكريمة والمجوهرات المقلدة سلع مصنوعة وليس ناتج تعدين"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": false,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية، سلع استهلاك نهائي",
+"basis": "BEC main category 6",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية، سلع استهلاك وسيط",
+"basis": "BEC main category 6",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "سلع البناء والخشب والزجاج والزجاج والحجر والمعادن الأساسية والمساكن والأجهزة الكهربائية والأثاث",
+"basis": "BEC main category 3",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "سلع التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "سلع الزراعة والحراجة وصيد الأسماك والمواد الغذائية والمشروبات والتبغ",
+"basis": "BEC main category 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "سلع الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "سلع تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية",
+"basis": "BEC main category 6",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "سلع معدات وخدمات النقل، والسفر، والخدمات البريدية",
+"basis": "BEC main category 5",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "معدات وخدمات النقل، والسفر، والخدمات البريدية، سلع استهلاك نهائي",
+"basis": "BEC main category 5",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "معدات وخدمات النقل، والسفر، والخدمات البريدية، سلع استهلاك وسيط",
+"basis": "BEC main category 5",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "نفط ومنتجات نفطية ومواد متصلة بهما",
+"basis": "SITC Rev.4 33",
+"kept": false,
+"why": "النفط ومنتجاته: يحتوي النفط الخام (وفيه منتجات التكرير التي هي من الصناعة التحويلية)"
+},
+{
+"sector": "C",
+"family": "international-trade-in-goods",
+"label": "وقود معدني، ومزلقات معدنية، وما يتصل بذلك من مواد",
+"basis": "SITC Rev.4 3",
+"kept": false,
+"why": "الوقود المعدني يحتوي النفط الخام والغاز والفحم"
+},
+{
+"sector": "C",
+"family": "non-oil-trade",
+"label": "أحجار أو معادن ثمينة ومصنوعاتها، مجوهرات",
+"basis": "HS section by name (معادن ثمينه)",
+"kept": false,
+"why": "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"
+},
+{
+"sector": "C",
+"family": "non-oil-trade",
+"label": "المنتجات المعدنية",
+"basis": "HS section by name (المنتجات المعدنية)",
+"kept": false,
+"why": "قسم «المنتجات المعدنية» (خامات ووقود معدني وملح وحجارة) يحتوي منتجات التعدين"
+},
+{
+"sector": "C",
+"family": "producer-price-index-for",
+"label": "الأنشطة النفطية",
+"basis": "oil activities include oil refining",
+"kept": false,
+"why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها"
+},
+{
+"sector": "D",
+"family": "consumer-price-index",
+"label": "السكن والمياه والكهرباء والغاز وأنواع الوقود الأخرى",
+"basis": "CPI/COICOP service or division (الكهرباء والغاز وانواع الوقود الاخرى)",
+"kept": true,
+"why": "قسم يحتوي الكهرباء والغاز والمياه"
+},
+{
+"sector": "D",
+"family": "consumer-price-index",
+"label": "الكهرباء والغاز وأنواع الوقود الأخرى",
+"basis": "CPI/COICOP service or division (الكهرباء والغاز وانواع الوقود الاخرى)",
+"kept": true,
+"why": "بند الكهرباء والغاز يحتوي ناتج هذا النشاط"
+},
+{
+"sector": "D",
+"family": "gdp-national-accounts",
+"label": "4- / الكهرباء ،الغاز والماء",
+"basis": "sub-activity word; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "D",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك نهائي",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "D",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك وسيط",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "D",
+"family": "international-trade-in-goods",
+"label": "الركازات والمعادن؛ الكهرباء والغاز والماء",
+"basis": "CPC 1",
+"kept": true,
+"why": "القسم 1 في التصنيف المركزي للمنتجات (ركازات ومعادن وكهرباء وغاز وماء) يحتوي هذه الأنشطة"
+},
+{
+"sector": "D",
+"family": "international-trade-in-goods",
+"label": "سلع التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "D",
+"family": "international-trade-in-goods",
+"label": "غاز طبيعي ومصنوع",
+"basis": "SITC Rev.4 34",
+"kept": true,
+"why": "الغاز الطبيعي والمصنوع: يحتوي الغاز الموزع"
+},
+{
+"sector": "E",
+"family": "gdp-national-accounts",
+"label": "4- / الكهرباء ،الغاز والماء",
+"basis": "sub-activity word; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "E",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك نهائي",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "E",
+"family": "international-trade-in-goods",
+"label": "التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات، سلع استهلاك وسيط",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "E",
+"family": "international-trade-in-goods",
+"label": "الركازات والمعادن؛ الكهرباء والغاز والماء",
+"basis": "CPC 1",
+"kept": true,
+"why": "القسم 1 في التصنيف المركزي للمنتجات (ركازات ومعادن وكهرباء وغاز وماء) يحتوي هذه الأنشطة"
+},
+{
+"sector": "E",
+"family": "international-trade-in-goods",
+"label": "سلع التعدين واستغلال المحاجر والمصافي والوقود والكيماويات والكهرباء والمياه ومعالجة النفايات",
+"basis": "BEC main category 2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "F",
+"family": "consumer-price-index",
+"label": "خدمات الصيانة والإصلاح والأمن للمسكن",
+"basis": "CPI/COICOP service or division (الصيانه والاصلاح)",
+"kept": true,
+"why": "صيانة المسكن وإصلاحه عمل يؤديه نشاط التشييد"
+},
+{
+"sector": "F",
+"family": "gdp-national-accounts",
+"label": "5- / التشييد والبناء",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "F",
+"family": "international-trade-in-goods",
+"label": "البناء والخشب والزجاج والزجاج والحجر والمعادن الأساسية والمساكن والأجهزة الكهربائية والأثاث، سلع استهلاك نهائي",
+"basis": "BEC main category 3",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "F",
+"family": "international-trade-in-goods",
+"label": "البناء والخشب والزجاج والزجاج والحجر والمعادن الأساسية والمساكن والأجهزة الكهربائية والأثاث، سلع استهلاك وسيط",
+"basis": "BEC main category 3",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "F",
+"family": "international-trade-in-goods",
+"label": "سلع البناء والخشب والزجاج والزجاج والحجر والمعادن الأساسية والمساكن والأجهزة الكهربائية والأثاث",
+"basis": "BEC main category 3",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "G",
+"family": "consumer-price-index",
+"label": "النقل",
+"basis": "CPI/COICOP service or division (النقل)",
+"kept": false,
+"why": "قسم «النقل» في أسعار المستهلكين يحتوي خدمات النقل؛ وفيه شراء المركبات (تجارة) أيضاً"
+},
+{
+"sector": "G",
+"family": "consumer-price-index",
+"label": "تأمين النقل الشخصي",
+"basis": "CPI/COICOP service word (النقل)",
+"kept": false,
+"why": "بند إنفاق على مركبة شخصية: ليس خدمة النقل ولا تجارة المركبات"
+},
+{
+"sector": "G",
+"family": "consumer-price-index",
+"label": "تشغيل معدات النقل الشخصية",
+"basis": "CPI/COICOP service word (النقل)",
+"kept": false,
+"why": "بند إنفاق على مركبة شخصية: ليس خدمة النقل ولا تجارة المركبات"
+},
+{
+"sector": "G",
+"family": "consumer-price-index",
+"label": "قطع غيار وملحقات معدات النقل الشخصية",
+"basis": "CPI/COICOP service word (النقل)",
+"kept": false,
+"why": "بند إنفاق على مركبة شخصية: ليس خدمة النقل ولا تجارة المركبات"
+},
+{
+"sector": "G",
+"family": "gdp-national-accounts",
+"label": "6- / تجارة الجملة والتجزئة والمطاعم والفنادق",
+"basis": "name inside a longer label; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "G",
+"family": "international-trade-in-services",
+"label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+"basis": "balance-of-payments services code 4.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "G",
+"family": "international-trade-in-services-annual",
+"label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+"basis": "balance-of-payments services code 4.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "H",
+"family": "consumer-price-index",
+"label": "النقل",
+"basis": "CPI/COICOP service or division (النقل)",
+"kept": true,
+"why": "قسم «النقل» في أسعار المستهلكين يحتوي خدمات النقل؛ وفيه شراء المركبات (تجارة) أيضاً"
+},
+{
+"sector": "H",
+"family": "consumer-price-index",
+"label": "تأمين النقل الشخصي",
+"basis": "CPI/COICOP service word (النقل)",
+"kept": false,
+"why": "بند إنفاق على مركبة شخصية: ليس خدمة النقل ولا تجارة المركبات"
+},
+{
+"sector": "H",
+"family": "consumer-price-index",
+"label": "تشغيل معدات النقل الشخصية",
+"basis": "CPI/COICOP service word (النقل)",
+"kept": false,
+"why": "بند إنفاق على مركبة شخصية: ليس خدمة النقل ولا تجارة المركبات"
+},
+{
+"sector": "H",
+"family": "consumer-price-index",
+"label": "قطع غيار وملحقات معدات النقل الشخصية",
+"basis": "CPI/COICOP service word (النقل)",
+"kept": false,
+"why": "بند إنفاق على مركبة شخصية: ليس خدمة النقل ولا تجارة المركبات"
+},
+{
+"sector": "H",
+"family": "gdp-national-accounts",
+"label": "7- / النقل والتخزين والاتصالات",
+"basis": "name inside a longer label; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "H",
+"family": "international-trade-in-goods",
+"label": "سلع معدات وخدمات النقل، والسفر، والخدمات البريدية",
+"basis": "BEC main category 5",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "H",
+"family": "international-trade-in-goods",
+"label": "معدات وخدمات النقل، والسفر، والخدمات البريدية، سلع استهلاك نهائي",
+"basis": "BEC main category 5",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "H",
+"family": "international-trade-in-goods",
+"label": "معدات وخدمات النقل، والسفر، والخدمات البريدية، سلع استهلاك وسيط",
+"basis": "BEC main category 5",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "gdp-national-accounts",
+"label": "6- / تجارة الجملة والتجزئة والمطاعم والفنادق",
+"basis": "name inside a longer label; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "international-trade-in-services",
+"label": "خدمات السفر",
+"basis": "balance-of-payments services code 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "international-trade-in-services",
+"label": "لغرض الأعمال",
+"basis": "balance-of-payments services code 1.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "international-trade-in-services",
+"label": "لغرض شخصي",
+"basis": "balance-of-payments services code 1.2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "international-trade-in-services-annual",
+"label": "خدمات السفر",
+"basis": "balance-of-payments services code 1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "international-trade-in-services-annual",
+"label": "لغرض الأعمال",
+"basis": "balance-of-payments services code 1.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "I",
+"family": "international-trade-in-services-annual",
+"label": "لغرض شخصي",
+"basis": "balance-of-payments services code 1.2",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "J",
+"family": "consumer-price-index",
+"label": "إصلاح وتأجير معدات المعلومات والاتصالات",
+"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
+"kept": false,
+"why": "بند سلع أو إصلاح أو توصيل: ليس خدمات المعلومات والاتصالات"
+},
+{
+"sector": "J",
+"family": "consumer-price-index",
+"label": "إصلاح وتأجير معدات المعلومات والاتصالات (إصلاح واستئجار جميع معدات المعلومات والاتصالات)",
+"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
+"kept": false,
+"why": "بند سلع أو إصلاح أو توصيل: ليس خدمات المعلومات والاتصالات"
+},
+{
+"sector": "J",
+"family": "consumer-price-index",
+"label": "المعلومات والاتصالات",
+"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
+"kept": true,
+"why": "قسم «المعلومات والاتصالات» يحتوي خدمات هذا النشاط"
+},
+{
+"sector": "J",
+"family": "consumer-price-index",
+"label": "خدمات توصيل السلع المعمرة (بما في ذلك الأثاث والمفروشات والسجاد الفضفاض والأجهزة المنزلية والأدوات والمعدات المنزلية ومعدات المعلومات والاتصالات والمركبات والآت الموسيقية)",
+"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
+"kept": false,
+"why": "بند سلع أو إصلاح أو توصيل: ليس خدمات المعلومات والاتصالات"
+},
+{
+"sector": "J",
+"family": "consumer-price-index",
+"label": "معدات المعلومات والاتصالات",
+"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
+"kept": false,
+"why": "بند سلع أو إصلاح أو توصيل: ليس خدمات المعلومات والاتصالات"
+},
+{
+"sector": "J",
+"family": "consumer-price-index",
+"label": "معدات المعلومات والاتصالات الأخرى وملحقاتها",
+"basis": "CPI/COICOP service or division (المعلومات والاتصالات)",
+"kept": false,
+"why": "بند سلع أو إصلاح أو توصيل: ليس خدمات المعلومات والاتصالات"
+},
+{
+"sector": "J",
+"family": "gdp-national-accounts",
+"label": "7- / النقل والتخزين والاتصالات",
+"basis": "sub-activity word; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "J",
+"family": "international-trade-in-goods",
+"label": "تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية، سلع استهلاك نهائي",
+"basis": "BEC main category 6",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "J",
+"family": "international-trade-in-goods",
+"label": "تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية، سلع استهلاك وسيط",
+"basis": "BEC main category 6",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "J",
+"family": "international-trade-in-goods",
+"label": "سلع تكنولوجيا المعلومات والاتصالات والإعلام والكمبيوتر والأعمال التجارية والخدمات المالية",
+"basis": "BEC main category 6",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "K",
+"family": "consumer-price-index",
+"label": "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى",
+"basis": "CPI/COICOP service or division (العنايه الشخصيه والحمايه الاجتماعيه والسلع والخدمات الاخرى)",
+"kept": true,
+"why": "قسم العناية الشخصية والسلع والخدمات الأخرى يحتوي الخدمات الشخصية وخدمات التأمين والمال"
+},
+{
+"sector": "K",
+"family": "gdp-national-accounts",
+"label": "8- / ب) / خدمات المال والتأمين وخدمات الأعمال",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "K",
+"family": "gdp-national-accounts",
+"label": "8- / خدمات المال والتأمين والعقارات وخدمات الأعمال",
+"basis": "name inside a longer label; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "L",
+"family": "gdp-national-accounts",
+"label": "8- / أ) / الأنشطة العقارية",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "L",
+"family": "gdp-national-accounts",
+"label": "8- / خدمات المال والتأمين والعقارات وخدمات الأعمال",
+"basis": "sub-activity word; label names several sectors",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "M",
+"family": "international-trade-in-services",
+"label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+"basis": "balance-of-payments services code 4.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "M",
+"family": "international-trade-in-services",
+"label": "خدمات الأعمال الأخرى",
+"basis": "balance-of-payments services code 4",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "M",
+"family": "international-trade-in-services-annual",
+"label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+"basis": "balance-of-payments services code 4.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "M",
+"family": "international-trade-in-services-annual",
+"label": "خدمات الأعمال الأخرى",
+"basis": "balance-of-payments services code 4",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "N",
+"family": "consumer-price-index",
+"label": "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى",
+"basis": "CPI/COICOP service or division (العنايه الشخصيه والحمايه الاجتماعيه والسلع والخدمات الاخرى)",
+"kept": false,
+"why": "قسم العناية الشخصية والسلع والخدمات الأخرى يحتوي الخدمات الشخصية وخدمات التأمين والمال"
+},
+{
+"sector": "N",
+"family": "international-trade-in-services",
+"label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+"basis": "balance-of-payments services code 4.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "N",
+"family": "international-trade-in-services",
+"label": "خدمات الأعمال الأخرى",
+"basis": "balance-of-payments services code 4",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "N",
+"family": "international-trade-in-services-annual",
+"label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+"basis": "balance-of-payments services code 4.1",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "N",
+"family": "international-trade-in-services-annual",
+"label": "خدمات الأعمال الأخرى",
+"basis": "balance-of-payments services code 4",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "O",
+"family": "consumer-price-index",
+"label": "الحماية الاجتماعية",
+"basis": "CPI/COICOP service or division (الحمايه الاجتماعيه)",
+"kept": false,
+"why": "بند حماية اجتماعية (رعاية)؛ لا يحتوي الإدارة العامة"
+},
+{
+"sector": "O",
+"family": "gdp-flash",
+"label": "-3 / الأنشطة الحكومية",
+"basis": "government producers: public administration with the education and health that governments provide",
+"kept": true,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "O",
+"family": "gdp-flash",
+"label": "3- / الأنشطة الحكومية",
+"basis": "government producers: public administration with the education and health that governments provide",
+"kept": true,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "O",
+"family": "gdp-national-accounts",
+"label": "-2 / أ) / القطاع الحكومي",
+"basis": "government producers: public administration with the education and health that governments provide",
+"kept": true,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "O",
+"family": "gdp-national-accounts",
+"label": "-3 / الأنشطة الحكومية",
+"basis": "government producers: public administration with the education and health that governments provide",
+"kept": true,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "O",
+"family": "gdp-national-accounts",
+"label": "10- / الأنشطة الحكومية",
+"basis": "government producers: public administration with the education and health that governments provide",
+"kept": true,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "O",
+"family": "international-trade-in-goods",
+"label": "الخدمات الحكومية والعسكرية وغيرها، سلع استهلاك نهائي",
+"basis": "BEC main category 8",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "O",
+"family": "international-trade-in-goods",
+"label": "الخدمات الحكومية والعسكرية وغيرها، سلع استهلاك وسيط",
+"basis": "BEC main category 8",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "O",
+"family": "international-trade-in-goods",
+"label": "سلع الخدمات الحكومية والعسكرية وغيرها",
+"basis": "BEC main category 8",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "P",
+"family": "gdp-flash",
+"label": "-3 / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "P",
+"family": "gdp-flash",
+"label": "3- / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "P",
+"family": "gdp-national-accounts",
+"label": "-2 / أ) / القطاع الحكومي",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "P",
+"family": "gdp-national-accounts",
+"label": "-3 / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "P",
+"family": "gdp-national-accounts",
+"label": "10- / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "P",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك نهائي",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "P",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك وسيط",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "P",
+"family": "international-trade-in-goods",
+"label": "سلع الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "P",
+"family": "international-trade-in-services",
+"label": "خدمات الشخصية والثقافية والترفيهية",
+"basis": "balance-of-payments services code 10",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "P",
+"family": "international-trade-in-services-annual",
+"label": "خدمات الشخصية والثقافية والترفيهية",
+"basis": "balance-of-payments services code 10",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "Q",
+"family": "consumer-price-index",
+"label": "التأمين المتعلق بالصحة",
+"basis": "CPI/COICOP service word (الصحه)",
+"kept": false,
+"why": "قسط تأمين: من نشاط التأمين وليس الرعاية الصحية"
+},
+{
+"sector": "Q",
+"family": "consumer-price-index",
+"label": "الصحة",
+"basis": "CPI/COICOP service or division (الصحه)",
+"kept": true,
+"why": "قسم «الصحة» يحتوي خدمات الرعاية الصحية (وفيه أدوية وأجهزة)"
+},
+{
+"sector": "Q",
+"family": "gdp-flash",
+"label": "-3 / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "Q",
+"family": "gdp-flash",
+"label": "3- / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "Q",
+"family": "gdp-national-accounts",
+"label": "-2 / أ) / القطاع الحكومي",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "Q",
+"family": "gdp-national-accounts",
+"label": "-3 / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "Q",
+"family": "gdp-national-accounts",
+"label": "10- / الأنشطة الحكومية",
+"basis": "government producers",
+"kept": false,
+"why": "«الأنشطة الحكومية» تضم الإدارة العامة مع ما تقدمه الحكومة من تعليم وصحة: تحتوي نشاط الإدارة العامة، ولا تمثل التعليم ولا الصحة (فيهما نشاط خاص أيضاً)"
+},
+{
+"sector": "Q",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك نهائي",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "Q",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك وسيط",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "Q",
+"family": "international-trade-in-goods",
+"label": "سلع الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "Q",
+"family": "international-trade-in-services",
+"label": "خدمات الشخصية والثقافية والترفيهية",
+"basis": "balance-of-payments services code 10",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "Q",
+"family": "international-trade-in-services-annual",
+"label": "خدمات الشخصية والثقافية والترفيهية",
+"basis": "balance-of-payments services code 10",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "R",
+"family": "consumer-price-index",
+"label": "الترفيه والرياضة والثقافة",
+"basis": "CPI/COICOP service or division (الترفيه والرياضه والثقافه)",
+"kept": true,
+"why": "قسم «الترفيه والرياضة والثقافة» يحتوي خدمات هذا النشاط"
+},
+{
+"sector": "R",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك نهائي",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "R",
+"family": "international-trade-in-goods",
+"label": "الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة، سلع استهلاك وسيط",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "R",
+"family": "international-trade-in-goods",
+"label": "سلع الصحة والمستحضرات الصيدلانية والتعليم والثقافة والرياضة",
+"basis": "BEC main category 7",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "R",
+"family": "international-trade-in-services",
+"label": "خدمات الشخصية والثقافية والترفيهية",
+"basis": "balance-of-payments services code 10",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "R",
+"family": "international-trade-in-services-annual",
+"label": "خدمات الشخصية والثقافية والترفيهية",
+"basis": "balance-of-payments services code 10",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+},
+{
+"sector": "S",
+"family": "consumer-price-index",
+"label": "العناية الشخصية والحماية الاجتماعية والسلع والخدمات الأخرى",
+"basis": "CPI/COICOP service or division (العنايه الشخصيه والحمايه الاجتماعيه والسلع والخدمات الاخرى)",
+"kept": true,
+"why": "قسم العناية الشخصية والسلع والخدمات الأخرى يحتوي الخدمات الشخصية وخدمات التأمين والمال"
+},
+{
+"sector": "S",
+"family": "consumer-price-index",
+"label": "خدمات الصيانة والإصلاح والأمن للمسكن",
+"basis": "CPI/COICOP service or division (الصيانه والاصلاح)",
+"kept": false,
+"why": "صيانة المسكن وإصلاحه عمل يؤديه نشاط التشييد"
+},
+{
+"sector": "S",
+"family": "gdp-national-accounts",
+"label": "9- / خدمات جماعية واجتماعية وشخصية",
+"basis": "name inside a longer label",
+"kept": true,
+"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه"
+}
+]
+}
