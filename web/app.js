@@ -47,6 +47,7 @@ async function init() {
   catch (e) { $('#home').innerHTML = '<p class="empty">تعذّر تحميل البيانات.</p>'; return; }
   const main = $('#home');
   main.innerHTML = '';
+  main.append(sectorBox());
   if (HOME.quick_read) main.append(quickRead(HOME.quick_read));
   if (HOME.news) main.append(newsBlock(HOME.news));
   if (HOME.releases) main.append(releaseStrip(HOME.releases));
@@ -114,6 +115,124 @@ async function openNews() {
     bar.append(b1, b2, cnt); body.append(bar, list); draw();
     const src = el('p', 'ni-src'); src.innerHTML = `المصدر: <a href="${d.source}" target="_blank" rel="noopener">أخبار الهيئة العامة للإحصاء</a>`; body.append(src);
   } catch (e) { body.innerHTML = '<p class="empty">تعذّر تحميل الأخبار.</p>'; }
+}
+
+/* ------------------------------------------------------------ sectors (round 10): search box, the list of sectors, and the story page of a sector */
+const anorm = s => (s || '').normalize('NFKC').replace(/[ً-ٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+let SECIDX = null;
+const secIndex = () => SECIDX || (SECIDX = fetch('data/sectors/index.json').then(r => r.json()));
+function secScore(sec, q) {
+  const qt = q.split(' ').filter(Boolean); if (!qt.length) return 0;
+  let best = 0; const toks = new Set();
+  for (const t of sec.terms) {
+    const tt = t.split(' '); tt.forEach(x => toks.add(x));
+    if (t === q) best = Math.max(best, 4);
+    else if (t.startsWith(q)) best = Math.max(best, 3);
+    else if (qt.every(w => tt.some(x => x.startsWith(w)))) best = Math.max(best, 2);
+  }
+  if (!best && qt.every(w => [...toks].some(x => x.startsWith(w)))) best = 1;
+  return best;
+}
+function sectorBox() {
+  const box = el('section', 'sb'); box.setAttribute('aria-label', 'القطاعات');
+  box.innerHTML = '<h2>القطاعات</h2><p class="sb-sub">اختر قطاعاً (مثل التعدين) لتقرأ قصته بالأرقام من بيانات الهيئة.</p>';
+  const row = el('div', 'sb-row'), wrap = el('div', 'sb-in'), inp = el('input'), list = el('ul', 'sb-list'), btn = el('button', 'chip', 'القطاعات المتاحة');
+  inp.type = 'search'; inp.placeholder = 'ابحث عن قطاع: تعدين، فنادق، بناء…'; inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', 'false'); inp.setAttribute('aria-autocomplete', 'list'); inp.setAttribute('aria-label', 'ابحث عن قطاع'); inp.autocomplete = 'off';
+  list.setAttribute('role', 'listbox'); list.hidden = true; btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
+  wrap.append(inp, list); row.append(wrap, btn); box.append(row);
+  const all = el('div', 'sb-all'); all.hidden = true; box.append(all);
+  let cur = -1, hits = [];
+  const go = id => { list.hidden = true; inp.setAttribute('aria-expanded', 'false'); location.hash = 'sector/' + id; };
+  const draw = () => {
+    list.innerHTML = ''; hits.forEach((h, i) => { const li = el('li', i === cur ? 'on' : '', `<b>${h.name_ar}</b><small>${h.name_en}</small>`); li.setAttribute('role', 'option'); li.addEventListener('mousedown', e => { e.preventDefault(); go(h.id); }); list.append(li); });
+    list.hidden = !hits.length; inp.setAttribute('aria-expanded', String(!!hits.length));
+  };
+  inp.addEventListener('input', async () => {
+    const q = anorm(inp.value); cur = -1;
+    if (!q) { hits = []; return draw(); }
+    const ix = await secIndex();
+    hits = ix.sectors.map(s => [s, secScore(s, q)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]);
+    if (!hits.length) { list.innerHTML = '<li class="none">لا يوجد قطاع بهذا الاسم</li>'; list.hidden = false; return; }
+    draw();
+  });
+  inp.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { cur = Math.min(hits.length - 1, cur + 1); draw(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { cur = Math.max(0, cur - 1); draw(); e.preventDefault(); }
+    else if (e.key === 'Enter' && hits.length) { go(hits[Math.max(0, cur)].id); e.preventDefault(); }
+    else if (e.key === 'Escape') { list.hidden = true; }
+  });
+  inp.addEventListener('blur', () => setTimeout(() => { list.hidden = true; }, 120));
+  btn.addEventListener('click', async () => {
+    const open = all.hidden; all.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+    if (open && !all.childElementCount) {
+      const ix = await secIndex();
+      for (const s of ix.sectors.filter(x => !x.parent)) {
+        const a = el('a', 'sb-chip'); a.href = '#sector/' + s.id;
+        a.innerHTML = `<b>${s.name_ar}</b><small>${ltr(s.sections.length - 1)} من ${ltr(s.sections_total - 1)} أقسام فيها بيانات</small>`;
+        all.append(a);
+        for (const c of s.children || []) { const k = ix.sectors.find(x => x.id === c); const b = el('a', 'sb-chip sub'); b.href = '#sector/' + k.id; b.innerHTML = `<b>${k.name_ar}</b><small>جزء من ${s.name_ar}</small>`; all.append(b); }
+      }
+    }
+  });
+  return box;
+}
+const SECTOR_CACHE = {};
+const getSector = id => SECTOR_CACHE[id] || (SECTOR_CACHE[id] = fetch(`data/sectors/${id}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+async function openSector(id) {
+  lastFocus = null; hideTip();
+  const ov = $('#overlay'), body = $('#sheet-body'), sheet = $('.sheet', ov);
+  body.innerHTML = '<p class="empty">جارٍ التحميل…</p>';
+  ov.hidden = false; document.body.style.overflow = 'hidden'; sheet.focus({ preventScroll: true });
+  sheet.className = 'sheet g-growth';
+  try {
+    const [s, ix] = await Promise.all([getSector(id), secIndex()]);
+    if (ov.hidden) return;
+    renderSector(s, ix, body);
+  } catch (e) { body.innerHTML = '<p class="empty">تعذّر تحميل صفحة القطاع.</p>'; }
+}
+function renderSector(s, ix, body) {
+  body.innerHTML = '';
+  const meta = ix.sectors.find(x => x.id === s.id);
+  const head = el('div', 'rep-head');
+  head.innerHTML = `<h2 id="sheet-title">${s.name_ar}</h2><p class="sec-en" dir="ltr">${s.name_en} · ISIC4 ${s.isic}</p>`;
+  body.append(head);
+  const fam = meta.parent ? ix.sectors.find(x => x.id === meta.parent) : meta;          // mining: the whole section and its two parts
+  if (fam.children && fam.children.length) {
+    const bar = el('div', 'sec-toggle'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'تفصيل القطاع');
+    for (const k of [fam.id, ...fam.children]) {
+      const m = ix.sectors.find(x => x.id === k), a = el('a', 'chip', k === fam.id ? `${m.name_ar} (الكل)` : m.name_ar);
+      a.href = '#sector/' + k; a.setAttribute('aria-pressed', String(k === s.id)); bar.append(a);
+    }
+    if (fam.id === 'B') bar.append(el('p', 'sec-note', 'تفصل الهيئة النفط الخام والغاز الطبيعي عن بقية التعدين في الناتج المحلي والتجارة فقط؛ وتبقى بقية الأقسام للتعدين كله.'));
+    body.append(bar);
+  }
+  const dl = el('div', 'sec-dl'); const a = el('a', 'chip dl', 'تنزيل ملف Excel لهذا القطاع'); a.href = s.xlsx; a.setAttribute('download', ''); dl.append(a);
+  dl.append(el('span', 'sec-dl-n', 'أوراق: كل قسم، ثم «المصادر» و«غير متوفر».')); body.append(dl);
+  CUR = { name_ar: 'قطاع ' + s.name_ar, release_date: s.generated_at ? s.generated_at.slice(0, 10) : '', period: '' };
+  for (const sec of s.sections) {
+    const w = el('section', 'ss ss-' + sec.id + (sec.status === 'missing' ? ' na' : ''));
+    w.append(el('h3', null, sec.title));
+    if (sec.status === 'broader' && sec.broader && sec.broader.length) w.append(el('p', 'tag-broader', 'ضمن مجموعة أوسع: ' + sec.broader.join('، ')));
+    if (sec.status === 'missing') { w.append(el('p', 'na-line', sec.missing_line)); body.append(w); continue; }
+    for (const x of sec.sentences) {
+      const p = el('p', 'sent', x.text);
+      if (x.broader && sec.status !== 'broader') p.append(el('span', 'tag-broader inline', 'ضمن مجموعة أوسع: ' + x.broader));
+      if (x.refs && x.refs.length) {
+        const d = el('details', 'refs'); d.innerHTML = `<summary>المصدر</summary>` + x.refs.map(r => `<span>${r[0]} · ورقة ${r[1]} · خلية ${r[2] || '–'} · ${plabel(r[3])}: ${ltr(fmt(r[4], Math.abs(r[4]) >= 1000 ? 0 : 1))}</span>`).join('') + (x.computed ? '<span class="cmp">النسبة أو الفرق محسوب هنا من الأرقام أعلاه، وليس رقماً منشوراً بذاته.</span>' : '');
+        p.append(d);
+      }
+      w.append(p);
+    }
+    if (sec.id === 'what') {
+      const d = sec.definition, q = el('div', 'defn');
+      q.innerHTML = `<p dir="ltr" lang="en">${d.text_en}</p><p class="q">${d.text_ar ? d.text_ar : 'التعريف العربي من دليل الهيئة غير متاح بعد؛ النص أعلاه من تصنيف الأمم المتحدة (ISIC Rev. 4) المعتمد أساساً لتصنيف الهيئة.'}</p><p class="q">المصدر: ${d.source}</p>`;
+      w.append(q);
+    }
+    if (sec.chart) { const c = sec.chart; if (c.kind === 'line') c.series.forEach(x => x.points = x.points.map(p => [p[0], p[1]])); w.append(chart2(c)); }
+    if (sec.note) w.append(el('p', 'note', sec.note));
+    body.append(w);
+  }
+  const f = el('p', 'sec-src', `المصدر: الهيئة العامة للإحصاء. كل جملة مبنية من أرقام منشورة في جداولها، والنسب المحسوبة تحمل ملاحظة بذلك.`); body.append(f);
 }
 function quickRead(q) {          // «قراءة سريعة»: the first sentences of every card's «نظرة سريعة», grouped by theme; each sentence links to its card
   const box = el('section', 'qr'); box.setAttribute('aria-label', q.title);
@@ -188,7 +307,7 @@ function closeReport() {
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-close]')) closeReport(); });
 addEventListener('keydown', e => { if (e.key === 'Escape') closeReport(); });
-const route = () => { const id = location.hash.slice(1); if (id === 'news') openNews(); else if (id && HOME.groups.some(g => g.cards.some(c => c.id === id))) openReport(id); };
+const route = () => { const id = location.hash.slice(1); if (id.startsWith('sector/')) openSector(id.slice(7)); else if (id === 'news') openNews(); else if (id && HOME.groups.some(g => g.cards.some(c => c.id === id))) openReport(id); };
 addEventListener('hashchange', () => { if (!location.hash) closeReport(); else route(); });
 
 function render(rep, body) {

@@ -26,6 +26,8 @@ def generated(root):
         files[f"catalog/series/{p.name}"] = p
     for p in sorted((root / "web" / "data" / "reports").glob("*.json")):
         files[f"web/data/reports/{p.name}"] = p
+    for p in sorted((root / "web" / "data" / "sectors").glob("*.json")):         # the sector stories (their .xlsx workbooks are built from the same JSON and are not compared byte by byte)
+        files[f"web/data/sectors/{p.name}"] = p
     return files
 
 

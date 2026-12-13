@@ -274,6 +274,8 @@ def main():
     print("catalog data:", len(cat), "datasets,", len(fresh), "families,", round(sum(p.stat().st_size for p in (WEB / "series").rglob("*.parquet")) / 1e6, 1), "MB of series")
     from gastat import reportdata       # the website's compact chart files, built from report_specs/*.yaml
     reportdata.main()
+    from gastat import sector_story      # one story page per sector (web/data/sectors/), from catalog/series and catalog/sector_map.json
+    sector_story.main()
 
 
 if __name__ == "__main__":

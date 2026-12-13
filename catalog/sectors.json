@@ -1,0 +1,634 @@
+{
+ "generated": "2026-12-13",
+ "classification": "ISIC Rev. 4 (GASTAT ISIC4)",
+ "sectors": [
+  {
+   "id": "A",
+   "isic": "A",
+   "parent": null,
+   "letter_ar": "أ",
+   "name_ar": "الزراعة والحراجة وصيد الأسماك",
+   "name_en": "Agriculture, forestry and fishing",
+   "synonyms_ar": [
+    "زراعة",
+    "مزارع",
+    "فلاحة",
+    "محاصيل",
+    "ثروة حيوانية",
+    "صيد",
+    "أسماك",
+    "غابات",
+    "حراجة",
+    "نخيل",
+    "تمور"
+   ],
+   "names_in_gastat_tables": [
+    "الزراعة والحراجة وصيد الأسماك",
+    "الزراعة والغابات وصيد الأسماك",
+    "الزراعة والغابات والأسماك",
+    "الزراعة والحراجة والأسماك",
+    "الزراعة"
+   ],
+   "definition_en": "This section includes the exploitation of vegetal and animal natural resources, comprising the activities of growing of crops, raising and breeding of animals, harvesting of timber and other plants, animals or animal products from a farm or their natural habitats.",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/A)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "B",
+   "isic": "B",
+   "parent": null,
+   "letter_ar": "ب",
+   "name_ar": "التعدين واستغلال المحاجر",
+   "name_en": "Mining and quarrying",
+   "synonyms_ar": [
+    "تعدين",
+    "مناجم",
+    "منجم",
+    "معادن",
+    "محاجر",
+    "خامات",
+    "ركازات",
+    "ذهب",
+    "فوسفات",
+    "بوكسايت",
+    "نحاس",
+    "معادن ثمينة",
+    "استخراج"
+   ],
+   "names_in_gastat_tables": [
+    "التعدين واستغلال المحاجر",
+    "التعدين والتحجير",
+    "التعدين واستغلال المحاجر",
+    "التعدين",
+    "الركازات والمعادن"
+   ],
+   "definition_en": "This section includes the extraction of minerals occurring naturally as solids (coal and ores), liquids (petroleum) or gases (natural gas)",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/B)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "B_oil",
+   "isic": "B",
+   "parent": "B",
+   "letter_ar": null,
+   "name_ar": "النفط الخام والغاز الطبيعي",
+   "name_en": "Crude petroleum and natural gas (ISIC 06)",
+   "synonyms_ar": [
+    "نفط",
+    "بترول",
+    "زيت خام",
+    "غاز طبيعي",
+    "غاز",
+    "خام",
+    "نفطي",
+    "آبار",
+    "استخراج النفط"
+   ],
+   "names_in_gastat_tables": [
+    "الزيت الخام والغاز الطبيعي",
+    "استخراج النفط الخام والغاز الطبيعي",
+    "النفط الخام والغاز الطبيعي",
+    "الأنشطة النفطية الاستخراجية"
+   ],
+   "definition_en": "Extraction of crude petroleum and natural gas (ISIC division 06), with the support activities for petroleum and gas extraction (09.1).",
+   "definition_ar": null,
+   "definition_source": "ISIC Rev. 4 divisions 05-09 (UN Statistics Division); the oil / other split follows the divisions",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "B_other",
+   "isic": "B",
+   "parent": "B",
+   "letter_ar": null,
+   "name_ar": "التعدين الأخرى والمحاجر",
+   "name_en": "Other mining and quarrying (ISIC 05, 07, 08)",
+   "synonyms_ar": [
+    "تعدين",
+    "مناجم",
+    "معادن",
+    "محاجر",
+    "خامات",
+    "ذهب",
+    "فوسفات",
+    "بوكسايت",
+    "نحاس",
+    "معادن ثمينة",
+    "رمل",
+    "حجر"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة تعدينية وتحجيرية أخرى",
+    "التعدين والتحجير الأخرى"
+   ],
+   "definition_en": "Mining of coal and lignite (05), metal ores (07) and other mining and quarrying (08), with their support activities (09.9).",
+   "definition_ar": null,
+   "definition_source": "ISIC Rev. 4 divisions 05-09 (UN Statistics Division); the oil / other split follows the divisions",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "C",
+   "isic": "C",
+   "parent": null,
+   "letter_ar": "ج",
+   "name_ar": "الصناعة التحويلية",
+   "name_en": "Manufacturing",
+   "synonyms_ar": [
+    "صناعة",
+    "مصانع",
+    "تصنيع",
+    "إنتاج صناعي",
+    "بتروكيماويات",
+    "تكرير",
+    "مصفاة",
+    "أغذية",
+    "كيماويات",
+    "حديد",
+    "ألمنيوم",
+    "إسمنت",
+    "بلاستيك"
+   ],
+   "names_in_gastat_tables": [
+    "الصناعة التحويلية",
+    "الصناعات التحويلية",
+    "الصناعة التحويلية الأخرى",
+    "الصناعات التحويلية الأخرى"
+   ],
+   "definition_en": "This section includes the physical or chemical transformation of materials, substances, or components into new products, although this cannot be used as the single universal criterion for defining manufacturing (see remark on processing of waste below)",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/C)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "D",
+   "isic": "D",
+   "parent": null,
+   "letter_ar": "د",
+   "name_ar": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء",
+   "name_en": "Electricity, gas, steam and air conditioning supply",
+   "synonyms_ar": [
+    "كهرباء",
+    "طاقة",
+    "غاز",
+    "توليد",
+    "شبكة كهرباء",
+    "تكييف"
+   ],
+   "names_in_gastat_tables": [
+    "إمدادات الكهرباء والغاز والبخار وتكييف الهواء",
+    "الكهرباء والغاز والبخار وتكييف الهواء",
+    "إمدادات الكهرباء"
+   ],
+   "definition_en": "This section includes the activity of providing electric power, natural gas, steam, hot water and the like through a permanent infrastructure (network) of lines, mains and pipes",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/D)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "E",
+   "isic": "E",
+   "parent": null,
+   "letter_ar": "هـ",
+   "name_ar": "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات",
+   "name_en": "Water supply; sewerage, waste management and remediation",
+   "synonyms_ar": [
+    "مياه",
+    "ماء",
+    "صرف صحي",
+    "نفايات",
+    "تحلية",
+    "معالجة المياه",
+    "مجاري"
+   ],
+   "names_in_gastat_tables": [
+    "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها",
+    "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات",
+    "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها",
+    "إمدادات المياه وأنشطة المجاري وإدارة الفضلات",
+    "إمدادات المياه",
+    "إمدادات المياه وأنشطة الصرف وإدارة النفايات ومعالجتها"
+   ],
+   "definition_en": "This section includes activities related to the management (including collection, treatment and disposal) of various forms of waste, such as solid or non-solid industrial or household waste, as well as contaminated sites",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/E)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "F",
+   "isic": "F",
+   "parent": null,
+   "letter_ar": "و",
+   "name_ar": "التشييد",
+   "name_en": "Construction",
+   "synonyms_ar": [
+    "بناء",
+    "تشييد",
+    "مقاولات",
+    "إنشاءات",
+    "عمران",
+    "إنشائي",
+    "مقاول"
+   ],
+   "names_in_gastat_tables": [
+    "التشييد",
+    "التشييد والبناء",
+    "البناء والتشييد"
+   ],
+   "definition_en": "This section includes general construction and specialized construction activities for buildings and civil engineering works",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/F)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "G",
+   "isic": "G",
+   "parent": null,
+   "letter_ar": "ز",
+   "name_ar": "تجارة الجملة والتجزئة وإصلاح المركبات",
+   "name_en": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+   "synonyms_ar": [
+    "تجارة",
+    "تجزئة",
+    "جملة",
+    "بيع",
+    "متاجر",
+    "أسواق",
+    "سيارات",
+    "مبيعات",
+    "تجارة إلكترونية"
+   ],
+   "names_in_gastat_tables": [
+    "تجارة الجملة والتجزئة وإصلاح المركبات ذات المحركات والدراجات النارية",
+    "تجارة الجملة والتجزئة، وإصلاح المركبات ذات المحركات والدراجات النارية",
+    "تجارة الجملة والتجزئة",
+    "تجارة الجملة والتجزئة وإصلاح المركبات"
+   ],
+   "definition_en": "This section includes wholesale and retail sale (i.e. sale without transformation) of any type of goods and the rendering of services incidental to the sale of these goods",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/G)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "H",
+   "isic": "H",
+   "parent": null,
+   "letter_ar": "ح",
+   "name_ar": "النقل والتخزين",
+   "name_en": "Transportation and storage",
+   "synonyms_ar": [
+    "نقل",
+    "شحن",
+    "مواصلات",
+    "طيران",
+    "موانئ",
+    "سكك حديدية",
+    "لوجستيات",
+    "تخزين",
+    "بريد"
+   ],
+   "names_in_gastat_tables": [
+    "النقل والتخزين"
+   ],
+   "definition_en": "This section includes the provision of passenger or freight transport, whether scheduled or not, by rail, pipeline, road, water or air and associated activities such as terminal and parking facilities, cargo handling, storage etc",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/H)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "I",
+   "isic": "I",
+   "parent": null,
+   "letter_ar": "ط",
+   "name_ar": "أنشطة خدمات الإقامة والطعام",
+   "name_en": "Accommodation and food service activities",
+   "synonyms_ar": [
+    "مطاعم",
+    "فنادق",
+    "إقامة",
+    "ضيافة",
+    "سياحة",
+    "مقاهي",
+    "طعام",
+    "شقق مخدومة",
+    "سكن سياحي",
+    "إيواء"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة خدمات الإقامة والطعام",
+    "أنشطة الإقامة والخدمات الغذائية",
+    "خدمات الإقامة والطعام",
+    "المطاعم وخدمات الإقامة",
+    "المطاعم والفنادق",
+    "الفنادق والمطاعم"
+   ],
+   "definition_en": "This section includes the provision of short-stay accommodation for visitors and other travellers and the provision of complete meals and drinks fit for immediate consumption",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/I)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "J",
+   "isic": "J",
+   "parent": null,
+   "letter_ar": "ي",
+   "name_ar": "المعلومات والاتصالات",
+   "name_en": "Information and communication",
+   "synonyms_ar": [
+    "اتصالات",
+    "تقنية",
+    "حاسب",
+    "برمجة",
+    "إنترنت",
+    "هاتف",
+    "إعلام",
+    "نشر",
+    "بث"
+   ],
+   "names_in_gastat_tables": [
+    "المعلومات والاتصالات",
+    "المعلومات والإتصالات",
+    "المعلومات والاتصالات"
+   ],
+   "definition_en": "This section includes the production and distribution of information and cultural products, the provision of the means to transmit or distribute these products, as well as data or communications, information technology activities and the processing of data and other information service activities.",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/J)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "K",
+   "isic": "K",
+   "parent": null,
+   "letter_ar": "ك",
+   "name_ar": "الأنشطة المالية وأنشطة التأمين",
+   "name_en": "Financial and insurance activities",
+   "synonyms_ar": [
+    "بنوك",
+    "مصارف",
+    "تأمين",
+    "تمويل",
+    "مالية",
+    "استثمار",
+    "صناديق"
+   ],
+   "names_in_gastat_tables": [
+    "الأنشطة المالية وأنشطة التأمين",
+    "الانشطة المالية وأنشطة التأمين",
+    "التأمين والخدمات المالية",
+    "خدمات المال والتأمين"
+   ],
+   "definition_en": "This section includes financial service activities, including insurance, reinsurance and pension funding activities and activities to support financial services.",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/K)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "L",
+   "isic": "L",
+   "parent": null,
+   "letter_ar": "ل",
+   "name_ar": "الأنشطة العقارية",
+   "name_en": "Real estate activities",
+   "synonyms_ar": [
+    "عقار",
+    "عقارات",
+    "إسكان",
+    "إيجار",
+    "أراضي",
+    "مساكن",
+    "سكن",
+    "تطوير عقاري"
+   ],
+   "names_in_gastat_tables": [
+    "الأنشطة العقارية"
+   ],
+   "definition_en": "This section includes acting as lessors, agents and/or brokers in one or more of the following: selling or buying real estate, renting real estate, providing other real estate services such as appraising real estate or acting as real estate escrow agents",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/L)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "M",
+   "isic": "M",
+   "parent": null,
+   "letter_ar": "م",
+   "name_ar": "الأنشطة المهنية والعلمية والتقنية",
+   "name_en": "Professional, scientific and technical activities",
+   "synonyms_ar": [
+    "استشارات",
+    "هندسة",
+    "محاماة",
+    "محاسبة",
+    "بحث وتطوير",
+    "تصميم",
+    "إعلان"
+   ],
+   "names_in_gastat_tables": [
+    "الأنشطة المهنية والعلمية والتقنية"
+   ],
+   "definition_en": "This section includes specialized professional, scientific and technical activities",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/M)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "N",
+   "isic": "N",
+   "parent": null,
+   "letter_ar": "ن",
+   "name_ar": "أنشطة الخدمات الإدارية وخدمات الدعم",
+   "name_en": "Administrative and support service activities",
+   "synonyms_ar": [
+    "خدمات إدارية",
+    "دعم",
+    "توظيف",
+    "استقدام",
+    "حراسة",
+    "نظافة",
+    "وكالات سفر"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة الخدمات الإدارية وخدمات الدعم",
+    "الخدمات الإدارية وخدمات الدعم"
+   ],
+   "definition_en": "This section includes a variety of activities that support general business operations",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/N)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "O",
+   "isic": "O",
+   "parent": null,
+   "letter_ar": "س",
+   "name_ar": "الإدارة العامة والدفاع والضمان الاجتماعي الإلزامي",
+   "name_en": "Public administration and defence; compulsory social security",
+   "synonyms_ar": [
+    "حكومة",
+    "حكومي",
+    "إدارة عامة",
+    "دفاع",
+    "ضمان اجتماعي",
+    "خدمة مدنية",
+    "موظفو الدولة"
+   ],
+   "names_in_gastat_tables": [
+    "الإدارة العامة والدفاع والضمان الاجتماعي الإلزامي",
+    "الإدارة العامة والدفاع ، الضمان الاجتماعي الإلزامي",
+    "الإدارة العامة والدفاع , الضمان الاجتماعي الالزامي",
+    "الإدارة العامة والدفاع",
+    "الخدمات الحكومية",
+    "خدمات الحكومية"
+   ],
+   "definition_en": "This section includes activities of a governmental nature, normally carried out by the public administration",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/O)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "P",
+   "isic": "P",
+   "parent": null,
+   "letter_ar": "ع",
+   "name_ar": "التعليم",
+   "name_en": "Education",
+   "synonyms_ar": [
+    "تعليم",
+    "مدارس",
+    "جامعات",
+    "تدريب",
+    "معاهد",
+    "دراسة"
+   ],
+   "names_in_gastat_tables": [
+    "التعليم",
+    "خدمات التعليم"
+   ],
+   "definition_en": "This section includes education at any level or for any profession, oral or written as well as by radio and television or other means of communication",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/P)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "Q",
+   "isic": "Q",
+   "parent": null,
+   "letter_ar": "ف",
+   "name_ar": "أنشطة صحة الإنسان والعمل الاجتماعي",
+   "name_en": "Human health and social work activities",
+   "synonyms_ar": [
+    "صحة",
+    "مستشفيات",
+    "طب",
+    "عيادات",
+    "أدوية",
+    "رعاية صحية",
+    "تمريض"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة صحة الإنسان والعمل الاجتماعي",
+    "الأنشطة في مجال صحة الإنسان والعمل الاجتماعي",
+    "أنشطة الصحة البشرية والخدمة الاجتماعية",
+    "الصحة",
+    "الصحة والرفاه"
+   ],
+   "definition_en": "This section includes the provision of health and social work activities",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/Q)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "R",
+   "isic": "R",
+   "parent": null,
+   "letter_ar": "ص",
+   "name_ar": "الفنون والترفيه والتسلية",
+   "name_en": "Arts, entertainment and recreation",
+   "synonyms_ar": [
+    "ترفيه",
+    "رياضة",
+    "ثقافة",
+    "فنون",
+    "ألعاب",
+    "سينما",
+    "تسلية"
+   ],
+   "names_in_gastat_tables": [
+    "الفنون والترفيه والتسلية",
+    "الترفيه والرياضة والثقافة"
+   ],
+   "definition_en": "This section includes a wide range of activities to meet varied cultural, entertainment and recreational interests of the general public, including live performances, operation of museum sites, gambling, sports and recreation activities.",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/R)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "S",
+   "isic": "S",
+   "parent": null,
+   "letter_ar": "ق",
+   "name_ar": "أنشطة الخدمات الأخرى",
+   "name_en": "Other service activities",
+   "synonyms_ar": [
+    "خدمات شخصية",
+    "إصلاح",
+    "عناية شخصية",
+    "جمعيات"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة الخدمات الأخرى",
+    "الأنشطة الأخرى",
+    "خدمات جماعية واجتماعية وشخصية"
+   ],
+   "definition_en": "This section (as a residual category) includes the activities of membership organizations, the repair of computers and personal and household goods and a variety of personal service activities not covered elsewhere in the classification.",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/S)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "T",
+   "isic": "T",
+   "parent": null,
+   "letter_ar": "",
+   "name_ar": "أنشطة الأسر المعيشية كأرباب عمل",
+   "name_en": "Activities of households as employers",
+   "synonyms_ar": [
+    "عمالة منزلية",
+    "أسر",
+    "خدم",
+    "سائق خاص"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة الأسر المعيشية",
+    "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة",
+    "العمالة المنزلية"
+   ],
+   "definition_en": "No section-level note in ISIC Rev. 4: the section covers divisions 97 (households as employers of domestic personnel) and 98 (undifferentiated goods- and services-producing activities of households for own use).",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/T)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  },
+  {
+   "id": "U",
+   "isic": "U",
+   "parent": null,
+   "letter_ar": "",
+   "name_ar": "أنشطة المنظمات والهيئات غير الخاضعة للولاية القضائية الوطنية",
+   "name_en": "Activities of extraterritorial organizations and bodies",
+   "synonyms_ar": [
+    "منظمات دولية",
+    "سفارات",
+    "بعثات",
+    "هيئات أجنبية"
+   ],
+   "names_in_gastat_tables": [
+    "أنشطة المنظمات والهيئات غير الخاضعة للولاية القضائية الوطنية",
+    "أنشطة المنظمات والهيئات الأجنبية"
+   ],
+   "definition_en": "Activities of extraterritorial organizations and bodies such as the United Nations and its specialized agencies, regional bodies, the European Community, OECD and OPEC (ISIC class 9900).",
+   "definition_ar": null,
+   "definition_source": "UN Statistics Division, ISIC Rev. 4, section explanatory note (https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/27/U)",
+   "definition_note": "GASTAT's own ISIC4 guide text could not be fetched (dynamic site). The English line is the UN ISIC Rev. 4 section note; the Arabic line is pending."
+  }
+ ]
+}

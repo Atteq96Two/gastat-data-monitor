@@ -97,3 +97,11 @@ console.log(cpi.headline.label, cpi.headline.value, cpi.headline.unit, cpi.headl
 ```
 
 The series files are Parquet (zstd). In JavaScript read them with a Parquet library that supports zstd (for example `hyparquet` with `hyparquet-compressors`); this project does not test that route, so for numbers in JavaScript the card files above are the supported one.
+
+## Sectors (round 10)
+
+- `catalog/sectors.json`: the 23 sectors (ISIC Rev. 4 sections A to U, and mining split into crude oil and gas `B_oil` and other mining `B_other`), Arabic and English names, Arabic synonyms, one definition line with its source (UN ISIC Rev. 4 section note; the Arabic line is pending GASTAT's own guide text).
+- `catalog/sector_map.json`: every row or column label of the stored tables, mapped to zero or more sectors with `match_type` (`exact`, `sub_activity`, `part_of_broader_group`) and the `basis` rule; labels that are not a sector dimension, are aggregates or could not be resolved say so in `status`.
+- `web/data/sectors/<id>.json` and `index.json`: the story page of each sector (eight sections; each sentence lists its source cells as `[dataset id, sheet, cell, period, value, role]`), built by `gastat/sector_story.py` inside `webdata.py`.
+- `catalog/sector_workbooks/<id>.xlsx`: one workbook per sector (a sheet per section, «المصادر», «غير متوفر»).
+- `docs/sector_coverage.xlsx` and `docs/sector_review.xlsx`: coverage per sector and section, and the labels not resolved with confidence (written by `gastat/sector_build.py`).
