@@ -18,5 +18,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
+      - name: poppler (pdftotext, needed by the bulletin tests)
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
       - name: Gate (pipeline steps not stubbed, all tests pass)
         run: python -I tests/run_all.py
