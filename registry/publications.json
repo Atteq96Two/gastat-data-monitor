@@ -37,12 +37,11 @@
      "sha256": "875fb4e0188380cda03959cd2aa971f2dc5f8ecfeb01b594fd19828eaa4f4a1f"
     }
    ],
-   "status": "processed_with_quarantine",
+   "status": "processed",
    "processed_at": "2026-12-11T02:06:51+00:00",
    "tables": {
-    "skipped_navigation": 1,
-    "pass": 2,
-    "quarantined_new_layout": 1
+    "pass": 3,
+    "skipped_navigation": 1
    },
    "values_added": 165,
    "values_revised": 28

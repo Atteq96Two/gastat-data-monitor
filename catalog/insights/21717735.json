@@ -35,17 +35,20 @@
     {
      "period": "2026-06",
      "value": 109.9524618337,
-     "cell": "Time serise!R6C19"
+     "cell": "Time serise!R6C19",
+     "publication_id": "21717735"
     },
     {
      "period": "2026-05",
      "value": 113.4551490349,
-     "cell": "Time serise!R6C18"
+     "cell": "Time serise!R6C18",
+     "publication_id": "21717735"
     },
     {
      "period": "2025-06",
      "value": 112.14,
-     "cell": "Time serise!R6C7"
+     "cell": "Time serise!R6C7",
+     "publication_id": "21717735"
     }
    ],
    "is_total": true,

@@ -1,0 +1,981 @@
+{
+ "publication_id": "3821180",
+ "datasets": 3,
+ "insight_count": 24,
+ "headline_ids": [
+  "3821180-001",
+  "3821180-002",
+  "3821180-007",
+  "3821180-008",
+  "3821180-016",
+  "3821180-017"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 1,053,859 في الربع الثاني 2025، مقابل 1,185,943 (-11.14%) في الربع الأول 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 1,053,859 in Q2 2025, versus 1,185,943 (-11.14%) in Q1 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 1053859.0,
+    "period": "2025-Q2",
+    "prev_value": 1185943.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -132084.0,
+    "prev_pct": -11.1374661345
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 1053859.0,
+     "cell": "3-10!R29C3",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 1185943.0,
+     "cell": "3-10!R29C3",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 483,497 في الربع الثاني 2025، مقابل 442,287 (+9.32%) في الربع الأول 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 483,497 in Q2 2025, versus 442,287 (+9.32%) in Q1 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 483497.0,
+    "period": "2025-Q2",
+    "prev_value": 442287.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 41210.0,
+    "prev_pct": 9.3174793743
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 483497.0,
+     "cell": "3-10!R29C10",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 442287.0,
+     "cell": "3-10!R29C10",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 690,910 في الربع الثاني 2025، مقابل 723,365 (-4.49%) في الربع الأول 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 690,910 in Q2 2025, versus 723,365 (-4.49%) in Q1 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 690910.0,
+    "period": "2025-Q2",
+    "prev_value": 723365.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -32455.0,
+    "prev_pct": -4.4866699384
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 690910.0,
+     "cell": "3-10!R29C9",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 723365.0,
+     "cell": "3-10!R29C9",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-003",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 2,499,756 في الربع الثاني 2025، مقابل 2,401,552 (+4.09%) في الربع الأول 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 2,499,756 in Q2 2025, versus 2,401,552 (+4.09%) in Q1 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 2499756.0,
+    "period": "2025-Q2",
+    "prev_value": 2401552.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 98204.0,
+    "prev_pct": 4.0891889911
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 2499756.0,
+     "cell": "3-10!R29C4",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 2401552.0,
+     "cell": "3-10!R29C4",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-004",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 66,291 في الربع الثاني 2025، مقابل 67,931 (-2.41%) في الربع الأول 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 66,291 in Q2 2025, versus 67,931 (-2.41%) in Q1 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 66291.0,
+    "period": "2025-Q2",
+    "prev_value": 67931.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -1640.0,
+    "prev_pct": -2.4142144235
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 66291.0,
+     "cell": "3-10!R29C2",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 67931.0,
+     "cell": "3-10!R29C2",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 1,211,812 في الربع الثاني 2025، مقابل 1,184,090 (+2.34%) في الربع الأول 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 1,211,812 in Q2 2025, versus 1,184,090 (+2.34%) in Q1 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 1211812.0,
+    "period": "2025-Q2",
+    "prev_value": 1184090.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 27722.0,
+    "prev_pct": 2.3412071718
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 1211812.0,
+     "cell": "3-10!R29C8",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 1184090.0,
+     "cell": "3-10!R29C8",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الجوف: 72,607 في الربع الثاني 2025، مقابل 74,116 (-2.04%) في الربع الأول 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الجوف: 72,607 in Q2 2025, versus 74,116 (-2.04%) in Q1 2025.",
+   "numbers": {
+    "value": 72607.0,
+    "period": "2025-Q2",
+    "prev_value": 74116.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -1509.0,
+    "prev_pct": -2.0359976253
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 72607.0,
+     "cell": "3-9!R29C14",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 74116.0,
+     "cell": "3-9!R29C14",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | المنطقة الإدارية / الجوف",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / نجران: 166,292 في الربع الثاني 2025، مقابل 163,306 (+1.83%) في الربع الأول 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / نجران: 166,292 in Q2 2025, versus 163,306 (+1.83%) in Q1 2025.",
+   "numbers": {
+    "value": 166292.0,
+    "period": "2025-Q2",
+    "prev_value": 163306.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 2986.0,
+    "prev_pct": 1.828469254
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 166292.0,
+     "cell": "3-9!R29C12",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 163306.0,
+     "cell": "3-9!R29C12",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | المنطقة الإدارية / نجران",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-008",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الباحة: 45,322 في الربع الثاني 2025، مقابل 45,992 (-1.46%) في الربع الأول 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الباحة: 45,322 in Q2 2025, versus 45,992 (-1.46%) in Q1 2025.",
+   "numbers": {
+    "value": 45322.0,
+    "period": "2025-Q2",
+    "prev_value": 45992.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -670.0,
+    "prev_pct": -1.4567750913
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 45322.0,
+     "cell": "3-9!R29C13",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 45992.0,
+     "cell": "3-9!R29C13",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | المنطقة الإدارية / الباحة",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الرياض: 6,156,588 في الربع الثاني 2025، مقابل 6,096,447 (+0.99%) في الربع الأول 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الرياض: 6,156,588 in Q2 2025, versus 6,096,447 (+0.99%) in Q1 2025.",
+   "numbers": {
+    "value": 6156588.0,
+    "period": "2025-Q2",
+    "prev_value": 6096447.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 60141.0,
+    "prev_pct": 0.9864926243
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 6156588.0,
+     "cell": "3-9!R29C2",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 6096447.0,
+     "cell": "3-9!R29C2",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | المنطقة الإدارية / الرياض",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / حائل: 174,470 في الربع الثاني 2025، مقابل 173,102 (+0.79%) في الربع الأول 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / حائل: 174,470 in Q2 2025, versus 173,102 (+0.79%) in Q1 2025.",
+   "numbers": {
+    "value": 174470.0,
+    "period": "2025-Q2",
+    "prev_value": 173102.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 1368.0,
+    "prev_pct": 0.7902854964
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 174470.0,
+     "cell": "3-9!R29C9",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 173102.0,
+     "cell": "3-9!R29C9",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | المنطقة الإدارية / حائل",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / المنطقة الشرقية: 2,417,310 في الربع الثاني 2025، مقابل 2,401,120 (+0.67%) في الربع الأول 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / المنطقة الشرقية: 2,417,310 in Q2 2025, versus 2,401,120 (+0.67%) in Q1 2025.",
+   "numbers": {
+    "value": 2417310.0,
+    "period": "2025-Q2",
+    "prev_value": 2401120.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 16190.0,
+    "prev_pct": 0.6742686746
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 2417310.0,
+     "cell": "3-9!R29C6",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 2401120.0,
+     "cell": "3-9!R29C6",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "الإجمالي | المنطقة الإدارية / المنطقة الشرقية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-012",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية / الإجمالي: 279,477 في الربع الثاني 2025، مقابل 109 (+256,301%) في الربع الأول 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية / الإجمالي: 279,477 in Q2 2025, versus 109 (+256,301%) in Q1 2025.",
+   "numbers": {
+    "value": 279477.0,
+    "period": "2025-Q2",
+    "prev_value": 109.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 279368.0,
+    "prev_pct": 256300.9174311926
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 279477.0,
+     "cell": "3-10!R26C13",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 109.0,
+     "cell": "3-10!R26C13",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية: 56,295 في الربع الثاني 2025، مقابل 20 (+281,375%) في الربع الأول 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية: 56,295 in Q2 2025, versus 20 (+281,375%) in Q1 2025.",
+   "numbers": {
+    "value": 56295.0,
+    "period": "2025-Q2",
+    "prev_value": 20.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 56275.0,
+    "prev_pct": 281375.0
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 56295.0,
+     "cell": "3-10!R26C4",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 20.0,
+     "cell": "3-10!R26C4",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-014",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الخدمات الأخرى | الفئات العمرية: 20 في الربع الثاني 2025، مقابل 54,461 (-99.96%) في الربع الأول 2025.",
+   "text_en": "أنشطة الخدمات الأخرى | الفئات العمرية: 20 in Q2 2025, versus 54,461 (-99.96%) in Q1 2025.",
+   "numbers": {
+    "value": 20.0,
+    "period": "2025-Q2",
+    "prev_value": 54461.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -54441.0,
+    "prev_pct": -99.9632764731
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 20.0,
+     "cell": "3-10!R25C4",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 54461.0,
+     "cell": "3-10!R25C4",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة الخدمات الأخرى | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-015",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / السعوديون / اناث: 11,518 في الربع الثاني 2025، مقابل 5,075 (+126.96%) في الربع الأول 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / السعوديون / اناث: 11,518 in Q2 2025, versus 5,075 (+126.96%) in Q1 2025.",
+   "numbers": {
+    "value": 11518.0,
+    "period": "2025-Q2",
+    "prev_value": 5075.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 6443.0,
+    "prev_pct": 126.9556650246
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 11518.0,
+     "cell": "3-8!R29C3",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 5075.0,
+     "cell": "3-8!R29C3",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة أخرى | الجنسية / السعوديون / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "3821180-016",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / السعوديون / الإجمالي: 23,247 في الربع الثاني 2025، مقابل 10,916 (+112.96%) في الربع الأول 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / السعوديون / الإجمالي: 23,247 in Q2 2025, versus 10,916 (+112.96%) in Q1 2025.",
+   "numbers": {
+    "value": 23247.0,
+    "period": "2025-Q2",
+    "prev_value": 10916.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 12331.0,
+    "prev_pct": 112.9626236717
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 23247.0,
+     "cell": "3-8!R29C4",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 10916.0,
+     "cell": "3-8!R29C4",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة أخرى | الجنسية / السعوديون / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "3821180-017",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / السعوديون / ذكور: 11,729 في الربع الثاني 2025، مقابل 5,841 (+100.8%) في الربع الأول 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / السعوديون / ذكور: 11,729 in Q2 2025, versus 5,841 (+100.8%) in Q1 2025.",
+   "numbers": {
+    "value": 11729.0,
+    "period": "2025-Q2",
+    "prev_value": 5841.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 5888.0,
+    "prev_pct": 100.8046567369
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 11729.0,
+     "cell": "3-8!R29C2",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 5841.0,
+     "cell": "3-8!R29C2",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة أخرى | الجنسية / السعوديون / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "3821180-018",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الخدمات الأخرى | الفئات العمرية / الإجمالي: 113 في الربع الثاني 2025، مقابل 281,093 (-99.96%) في الربع الأول 2025.",
+   "text_en": "أنشطة الخدمات الأخرى | الفئات العمرية / الإجمالي: 113 in Q2 2025, versus 281,093 (-99.96%) in Q1 2025.",
+   "numbers": {
+    "value": 113.0,
+    "period": "2025-Q2",
+    "prev_value": 281093.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -280980.0,
+    "prev_pct": -99.9597997816
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 113.0,
+     "cell": "3-10!R25C13",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 281093.0,
+     "cell": "3-10!R25C13",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة الخدمات الأخرى | الفئات العمرية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "3821180-019",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة أخرى | الجنسية / الإجمالي / اناث: 18,412 في الربع الثاني 2025، مقابل 11,165 (+64.91%) في الربع الأول 2025.",
+   "text_en": "أنشطة أخرى | الجنسية / الإجمالي / اناث: 18,412 in Q2 2025, versus 11,165 (+64.91%) in Q1 2025.",
+   "numbers": {
+    "value": 18412.0,
+    "period": "2025-Q2",
+    "prev_value": 11165.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 7247.0,
+    "prev_pct": 64.908195253
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 18412.0,
+     "cell": "3-8!R29C9",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 11165.0,
+     "cell": "3-8!R29C9",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "أنشطة أخرى | الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "3821180-020",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "غير محدد | المنطقة الإدارية / الرياض: 494,000 في الربع الثاني 2025، مقابل 467,947 (+5.57%) في الربع الأول 2025.",
+   "text_en": "غير محدد | المنطقة الإدارية / الرياض: 494,000 in Q2 2025, versus 467,947 (+5.57%) in Q1 2025.",
+   "numbers": {
+    "value": 494000.0,
+    "period": "2025-Q2",
+    "prev_value": 467947.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 26053.0,
+    "prev_pct": 5.5675108506
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 494000.0,
+     "cell": "3-9!R28C2",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 467947.0,
+     "cell": "3-9!R28C2",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "غير محدد | المنطقة الإدارية / الرياض",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-021",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "التعليم | المنطقة الإدارية / الإجمالي: 279,110 في الربع الثاني 2025، مقابل 292,239 (-4.49%) في الربع الأول 2025.",
+   "text_en": "التعليم | المنطقة الإدارية / الإجمالي: 279,110 in Q2 2025, versus 292,239 (-4.49%) in Q1 2025.",
+   "numbers": {
+    "value": 279110.0,
+    "period": "2025-Q2",
+    "prev_value": 292239.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -13129.0,
+    "prev_pct": -4.4925557506
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 279110.0,
+     "cell": "3-9!R22C15",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 292239.0,
+     "cell": "3-9!R22C15",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "التعليم | المنطقة الإدارية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-022",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "غير محدد | المنطقة الإدارية / الإجمالي: 603,934 في الربع الثاني 2025، مقابل 580,785 (+3.99%) في الربع الأول 2025.",
+   "text_en": "غير محدد | المنطقة الإدارية / الإجمالي: 603,934 in Q2 2025, versus 580,785 (+3.99%) in Q1 2025.",
+   "numbers": {
+    "value": 603934.0,
+    "period": "2025-Q2",
+    "prev_value": 580785.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": 23149.0,
+    "prev_pct": 3.9858123058
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 603934.0,
+     "cell": "3-9!R28C15",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 580785.0,
+     "cell": "3-9!R28C15",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "غير محدد | المنطقة الإدارية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-023",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q2",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "التعليم | المنطقة الإدارية / الرياض: 165,926 في الربع الثاني 2025، مقابل 171,575 (-3.29%) في الربع الأول 2025.",
+   "text_en": "التعليم | المنطقة الإدارية / الرياض: 165,926 in Q2 2025, versus 171,575 (-3.29%) in Q1 2025.",
+   "numbers": {
+    "value": 165926.0,
+    "period": "2025-Q2",
+    "prev_value": 171575.0,
+    "prev_period": "2025-Q1",
+    "prev_diff": -5649.0,
+    "prev_pct": -3.2924377095
+   },
+   "evidence": [
+    {
+     "period": "2025-Q2",
+     "value": 165926.0,
+     "cell": "3-9!R22C2",
+     "publication_id": "3821180"
+    },
+    {
+     "period": "2025-Q1",
+     "value": 171575.0,
+     "cell": "3-9!R22C2",
+     "publication_id": "3313052"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+   "series_label": "التعليم | المنطقة الإدارية / الرياض",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثاني المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "3821180-024",
+   "headline": false
+  }
+ ],
+ "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثاني لعام 2025",
+ "title_en": "Register-based Labour Market Statistics- Q2, 2025",
+ "release_date": "2025-09-30",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-14T02:42:36+00:00"
+}

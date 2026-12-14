@@ -36,17 +36,20 @@
     {
      "period": "2024-12",
      "value": 115.61,
-     "cell": "Time serise!R6C25"
+     "cell": "Time serise!R6C25",
+     "publication_id": "10330545"
     },
     {
      "period": "2024-11",
      "value": 111.19,
-     "cell": "Time serise!R6C24"
+     "cell": "Time serise!R6C24",
+     "publication_id": "10330545"
     },
     {
      "period": "2023-12",
      "value": 110.7180953542,
-     "cell": "Time serise!R6C13"
+     "cell": "Time serise!R6C13",
+     "publication_id": "10330545"
     }
    ],
    "is_total": true,
@@ -85,17 +88,20 @@
     {
      "period": "2024-12",
      "value": 130.77,
-     "cell": "Time serise!R7C25"
+     "cell": "Time serise!R7C25",
+     "publication_id": "10330545"
     },
     {
      "period": "2024-11",
      "value": 125.84,
-     "cell": "Time serise!R7C24"
+     "cell": "Time serise!R7C24",
+     "publication_id": "10330545"
     },
     {
      "period": "2023-12",
      "value": 122.8205769379,
-     "cell": "Time serise!R7C13"
+     "cell": "Time serise!R7C13",
+     "publication_id": "10330545"
     }
    ],
    "is_total": false,

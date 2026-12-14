@@ -1,12 +1,25 @@
 """Regression: the engine must reproduce the user's reference tidy CSV (values and measure types) from the Education 2025 workbook.
-Run: python3 tests/test_education_regression.py <path to Education and Training Statistics 2025 AR.xlsx>"""
+Run: python3 -I tests/test_education_regression.py [path to the workbook]   (without a path it uses the registered Education and Training Statistics 2025 workbook, downloaded from GASTAT once into cache/)"""
 import sys, csv, warnings, collections, pathlib, openpyxl
 warnings.filterwarnings("ignore")
 ROOT = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT))
 from gastat.grid import Grid
 from gastat.detect import segment, describe_block
 from gastat.extract import extract_block
-wb = openpyxl.load_workbook(sys.argv[1], data_only=True); pub = dict(reference_period="2025", period_type="year")
+def workbook_path():
+    if len(sys.argv) > 1:
+        return sys.argv[1]
+    import json
+    from gastat import collect
+    f = ROOT / "cache" / "files" / "10556691" / "source.xlsx"
+    if not f.exists():
+        reg = json.loads((ROOT / "registry" / "publications.json").read_text(encoding="utf-8"))["publications"]
+        xl = next(x for p in reg if p["publication_id"] == 10556691 for x in p["files"] if x["type"] == "xlsx")
+        f.parent.mkdir(parents=True, exist_ok=True); f.write_bytes(collect.http_get(xl["url"].replace(" ", "%20"), binary=True))
+    return str(f)
+
+
+wb = openpyxl.load_workbook(workbook_path(), data_only=True); pub = dict(reference_period="2025", period_type="year")
 eng, mt = collections.defaultdict(list), collections.defaultdict(set)
 for ws in wb.worksheets:
     g = Grid(ws); infos, c0, blocks = segment(g)

@@ -40,17 +40,20 @@
     {
      "period": "2026-09",
      "value": 101.2797,
-     "cell": "3!R28C54"
+     "cell": "3!R28C54",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 87.6505,
-     "cell": "3!R28C53"
+     "cell": "3!R28C53",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 113.689,
-     "cell": "3!R28C41"
+     "cell": "3!R28C41",
+     "publication_id": "27743334"
     }
    ],
    "is_total": true,
@@ -87,17 +90,20 @@
     {
      "period": "2026-09",
      "value": 101.2797,
-     "cell": "1!R31C4"
+     "cell": "1!R31C4",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 87.6505,
-     "cell": "1!R31C5"
+     "cell": "1!R31C5",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 113.689,
-     "cell": "1!R31C6"
+     "cell": "1!R31C6",
+     "publication_id": "27743334"
     }
    ],
    "is_total": true,
@@ -139,17 +145,20 @@
     {
      "period": "2026-09",
      "value": 134.3376,
-     "cell": "3!R15C54"
+     "cell": "3!R15C54",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 133.4838,
-     "cell": "3!R15C53"
+     "cell": "3!R15C53",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 134.1595,
-     "cell": "3!R15C41"
+     "cell": "3!R15C41",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -188,17 +197,20 @@
     {
      "period": "2026-09",
      "value": 88.8646,
-     "cell": "3!R13C54"
+     "cell": "3!R13C54",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 68.4204,
-     "cell": "3!R13C53"
+     "cell": "3!R13C53",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 105.7841,
-     "cell": "3!R13C41"
+     "cell": "3!R13C41",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -237,17 +249,20 @@
     {
      "period": "2026-09",
      "value": 163.8815,
-     "cell": "3!R26C54"
+     "cell": "3!R26C54",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 165.8667,
-     "cell": "3!R26C53"
+     "cell": "3!R26C53",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 154.0254,
-     "cell": "3!R26C41"
+     "cell": "3!R26C41",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -284,17 +299,20 @@
     {
      "period": "2026-09",
      "value": 88.8646,
-     "cell": "1!R16C4"
+     "cell": "1!R16C4",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 68.4204,
-     "cell": "1!R16C5"
+     "cell": "1!R16C5",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 105.7841,
-     "cell": "1!R16C6"
+     "cell": "1!R16C6",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -334,17 +352,20 @@
     {
      "period": "2026-09",
      "value": 163.8815,
-     "cell": "1!R29C4"
+     "cell": "1!R29C4",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-08",
      "value": 165.8667,
-     "cell": "1!R29C5"
+     "cell": "1!R29C5",
+     "publication_id": "27743334"
     },
     {
      "period": "2025-09",
      "value": 154.0254,
-     "cell": "1!R29C6"
+     "cell": "1!R29C6",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -377,12 +398,14 @@
     {
      "period": "2026-09",
      "value": 0.2988,
-     "cell": "1!R16C8"
+     "cell": "1!R16C8",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-09",
      "value": -0.1599,
-     "cell": "1!R16C7"
+     "cell": "1!R16C7",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -412,12 +435,14 @@
     {
      "period": "2026-09",
      "value": 74.97534,
-     "cell": "1!R15C3"
+     "cell": "1!R15C3",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-09",
      "value": 0.45401,
-     "cell": "1!R21C3"
+     "cell": "1!R21C3",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -450,12 +475,14 @@
     {
      "period": "2026-09",
      "value": 0.2988,
-     "cell": "2!R17C8"
+     "cell": "2!R17C8",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-09",
      "value": -0.1599,
-     "cell": "2!R17C7"
+     "cell": "2!R17C7",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -485,12 +512,14 @@
     {
      "period": "2026-09",
      "value": 61.44089,
-     "cell": "2!R16C3"
+     "cell": "2!R16C3",
+     "publication_id": "27743334"
     },
     {
      "period": "2026-09",
      "value": 0.45401,
-     "cell": "2!R20C3"
+     "cell": "2!R20C3",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,

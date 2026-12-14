@@ -15,11 +15,25 @@ from gastat.insights import fmt   # noqa: E402
 wbs, fails, checked = {}, [], collections.Counter()
 
 
+def source_file(pid):
+    """The published workbook the insight was read from. cache/ is not in git, so a clean checkout downloads it from GASTAT (the registered file, sha256 checked)."""
+    f = ROOT / "cache" / "files" / str(pid) / "source.xlsx"
+    if not f.exists():
+        import hashlib
+        from gastat import collect
+        reg = json.loads((ROOT / "registry" / "publications.json").read_text(encoding="utf-8"))["publications"]
+        xl = next(x for p in reg if str(p["publication_id"]) == str(pid) for x in p["files"] if x["type"] == "xlsx")
+        data = collect.http_get(xl["url"].replace(" ", "%20"), binary=True)
+        assert not xl.get("sha256") or hashlib.sha256(data).hexdigest() == xl["sha256"], f"{pid}: the published file differs from the registered version"
+        f.parent.mkdir(parents=True, exist_ok=True); f.write_bytes(data)
+    return f
+
+
 def cell(pid, ref):
     sheet, rc = ref.rsplit("!", 1)
     r, c = map(int, re.fullmatch(r"R(\d+)C(\d+)", rc).groups())
     if pid not in wbs:
-        wbs[pid] = openpyxl.load_workbook(ROOT / "cache" / "files" / str(pid) / "source.xlsx", data_only=True)
+        wbs[pid] = openpyxl.load_workbook(source_file(pid), data_only=True)
     return wbs[pid][sheet].cell(row=r, column=c).value
 
 
@@ -33,7 +47,7 @@ for f in sorted((ROOT / "catalog" / "insights").glob("*.json")):
         frac = i["unit"] == "fraction"
         raw, rawl = {}, []
         for e in ev:
-            v = cell(pid, e["cell"])
+            v = cell(e.get("publication_id", pid), e["cell"])      # the earlier period of a comparison can come from an earlier edition, so each evidence cell names its own publication
             try:
                 v = float(str(v).replace(",", ""))
             except Exception:

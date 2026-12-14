@@ -29,12 +29,14 @@
     {
      "period": "2025-11",
      "value": 10481.71363,
-     "cell": "6.1!R7C3"
+     "cell": "6.1!R7C3",
+     "publication_id": "11071628"
     },
     {
      "period": "2025-11",
      "value": 0.656673,
-     "cell": "6.1!R138C3"
+     "cell": "6.1!R138C3",
+     "publication_id": "11071628"
     }
    ],
    "is_total": false,
@@ -64,12 +66,14 @@
     {
      "period": "2025-11",
      "value": 14.974593,
-     "cell": "6.1!R24C12"
+     "cell": "6.1!R24C12",
+     "publication_id": "11071628"
     },
     {
      "period": "2025-11",
      "value": 0.0,
-     "cell": "6.1!R123C12"
+     "cell": "6.1!R123C12",
+     "publication_id": "11071628"
     }
    ],
    "is_total": false,
@@ -99,12 +103,14 @@
     {
      "period": "2025-11",
      "value": 27.520254,
-     "cell": "6.1!R12C13"
+     "cell": "6.1!R12C13",
+     "publication_id": "11071628"
     },
     {
      "period": "2025-11",
      "value": 0.0,
-     "cell": "6.1!R123C13"
+     "cell": "6.1!R123C13",
+     "publication_id": "11071628"
     }
    ],
    "is_total": false,
@@ -134,12 +140,14 @@
     {
      "period": "2025-11",
      "value": 20669.336326,
-     "cell": "6.2!R7C3"
+     "cell": "6.2!R7C3",
+     "publication_id": "11071628"
     },
     {
      "period": "2025-11",
      "value": 0.451245,
-     "cell": "6.2!R130C3"
+     "cell": "6.2!R130C3",
+     "publication_id": "11071628"
     }
    ],
    "is_total": false,
@@ -169,12 +177,14 @@
     {
      "period": "2025-11",
      "value": 305.386451,
-     "cell": "6.2!R23C6"
+     "cell": "6.2!R23C6",
+     "publication_id": "11071628"
     },
     {
      "period": "2025-11",
      "value": 0.0,
-     "cell": "6.2!R47C6"
+     "cell": "6.2!R47C6",
+     "publication_id": "11071628"
     }
    ],
    "is_total": false,
@@ -204,12 +214,14 @@
     {
      "period": "2025-11",
      "value": 455.706042,
-     "cell": "6.2!R12C5"
+     "cell": "6.2!R12C5",
+     "publication_id": "11071628"
     },
     {
      "period": "2025-11",
      "value": 0.0,
-     "cell": "6.2!R65C5"
+     "cell": "6.2!R65C5",
+     "publication_id": "11071628"
     }
    ],
    "is_total": false,

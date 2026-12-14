@@ -197,7 +197,7 @@ def series_insight(rows, focus_period, pid, dataset_id):
     v = cur["value"]
     mt = cur["measure_type"]
     pct_type = mt in PERCENT_TYPES
-    nums, ev = {"value": v, "period": focus_period}, [dict(period=focus_period, value=cur["value_raw"], cell=cur["source_cell"])]
+    nums, ev = {"value": v, "period": focus_period}, [dict(period=focus_period, value=cur["value_raw"], cell=cur["source_cell"], publication_id=str(cur["publication_id"]))]
     parts_ar, parts_en = [], []
     ok_unit = unit_ok(cur)
     base_ar = f" مقارنة مع {period_label(cur['base_period'], 'ar')}" if cur["base_period"] else ""
@@ -213,7 +213,7 @@ def series_insight(rows, focus_period, pid, dataset_id):
             return
         d = v - other["value"]
         nums[key + "_value"] = other["value"]; nums[key + "_period"] = other["period"]
-        ev.append(dict(period=other["period"], value=other["value_raw"], cell=other["source_cell"]))
+        ev.append(dict(period=other["period"], value=other["value_raw"], cell=other["source_cell"], publication_id=str(other["publication_id"])))
         if pct_type or mt == "ratio":
             nums[key + "_diff"] = d
             du_ar, du_en = diff_unit(cur, "ar"), diff_unit(cur, "en")
@@ -286,7 +286,7 @@ def cross_section(members, dataset_id):
             f"in {period_label(hi['period'], 'en')}.")
     return dict(kind="cross_section", score=1, movement=0, dataset_id=dataset_id, sheet=hi["sheet"], period=hi["period"], measure_type=hi["measure_type"], unit=hi["unit"],
                 unit_ok=True, text_ar=t_ar, text_en=t_en, numbers=dict(items=len(ms), highest=hi["value"], lowest=lo["value"], period=hi["period"]),
-                evidence=[dict(period=hi["period"], value=hi["value_raw"], cell=hi["source_cell"]), dict(period=lo["period"], value=lo["value_raw"], cell=lo["source_cell"])],
+                evidence=[dict(period=hi["period"], value=hi["value_raw"], cell=hi["source_cell"], publication_id=str(hi["publication_id"])), dict(period=lo["period"], value=lo["value_raw"], cell=lo["source_cell"], publication_id=str(lo["publication_id"]))],
                 is_total=False, source_file_url=hi["source_file_url"], series_label=ctx_ar, table_title=hi.get("table_title", ""))
 
 

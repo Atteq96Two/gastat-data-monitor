@@ -1,14 +1,68 @@
 {
  "publication_id": "28275766",
- "datasets": 2,
- "insight_count": 10,
+ "datasets": 3,
+ "insight_count": 14,
  "headline_ids": [
   "28275766-001",
   "28275766-002",
-  "28275766-006",
-  "28275766-008"
+  "28275766-003",
+  "28275766-005",
+  "28275766-010",
+  "28275766-012"
  ],
  "insights": [
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "industrial-production-index-1_3",
+   "sheet": "3",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | الرقم القياسي: 117.49 نقطة في أكتوبر 2026، مقابل 100.22 (+17.23%) في سبتمبر 2026، ومقابل 115.11 (+2.07%) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ 2021).",
+   "text_en": "General index | الرقم القياسي: 117.49 points in October 2026, versus 100.22 (+17.23%) in September 2026, and versus 115.11 (+2.07%) in October 2025, the highest in the available data (since 2021).",
+   "numbers": {
+    "value": 117.4873,
+    "period": "2026-10",
+    "prev_value": 100.2197,
+    "prev_period": "2026-09",
+    "prev_diff": 17.2676,
+    "prev_pct": 17.2297462475,
+    "yoy_value": 115.1092,
+    "yoy_period": "2025-10",
+    "yoy_diff": 2.3781,
+    "yoy_pct": 2.065951288,
+    "history_start": "2021",
+    "history_observations": 51
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 117.4873,
+     "cell": "3!R28C55",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2026-09",
+     "value": 100.2197,
+     "cell": "3!R28C54",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2025-10",
+     "value": 115.1092,
+     "cell": "3!R28C42",
+     "publication_id": "28275766"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
+   "series_label": "الرقم القياسي العام | الرقم القياسي",
+   "table_title": "السلسلة الزمنية لنتائج الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Time series of the Industrial Production Index results by main economic activities (100=2021) 100=2021",
+   "id": "28275766-001",
+   "headline": true
+  },
   {
    "kind": "series_change",
    "flag": "",
@@ -36,17 +90,20 @@
     {
      "period": "2026-10",
      "value": 117.4873,
-     "cell": "1!R31C4"
+     "cell": "1!R31C4",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": 100.2197,
-     "cell": "1!R31C5"
+     "cell": "1!R31C5",
+     "publication_id": "28275766"
     },
     {
      "period": "2025-10",
      "value": 115.1092,
-     "cell": "1!R31C6"
+     "cell": "1!R31C6",
+     "publication_id": "28275766"
     }
    ],
    "is_total": true,
@@ -56,7 +113,7 @@
    "also_in_tables": [
     "industrial-production-index-1_2"
    ],
-   "id": "28275766-001",
+   "id": "28275766-002",
    "headline": true
   },
   {
@@ -81,12 +138,14 @@
     {
      "period": "2026-10",
      "value": 0.0207,
-     "cell": "1!R31C7"
+     "cell": "1!R31C7",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": -0.1092,
-     "cell": "1!R31C7"
+     "cell": "1!R31C7",
+     "publication_id": "27743334"
     }
    ],
    "is_total": true,
@@ -96,7 +155,7 @@
    "also_in_tables": [
     "industrial-production-index-1_2"
    ],
-   "id": "28275766-002",
+   "id": "28275766-003",
    "headline": true
   },
   {
@@ -121,12 +180,14 @@
     {
      "period": "2026-10",
      "value": 0.1723,
-     "cell": "1!R31C8"
+     "cell": "1!R31C8",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": 0.1555,
-     "cell": "1!R31C8"
+     "cell": "1!R31C8",
+     "publication_id": "27743334"
     }
    ],
    "is_total": true,
@@ -136,8 +197,60 @@
    "also_in_tables": [
     "industrial-production-index-1_2"
    ],
-   "id": "28275766-003",
+   "id": "28275766-004",
    "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "industrial-production-index-1_3",
+   "sheet": "3",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها | الرقم القياسي: 144 نقطة في أكتوبر 2026، مقابل 140.51 (+2.49%) في سبتمبر 2026، ومقابل 132.01 (+9.09%) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ 2021).",
+   "text_en": "Water supply; sewerage, waste management and remediation activities | الرقم القياسي: 144 points in October 2026, versus 140.51 (+2.49%) in September 2026, and versus 132.01 (+9.09%) in October 2025, the highest in the available data (since 2021).",
+   "numbers": {
+    "value": 144.0045,
+    "period": "2026-10",
+    "prev_value": 140.5087,
+    "prev_period": "2026-09",
+    "prev_diff": 3.4958,
+    "prev_pct": 2.4879598203,
+    "yoy_value": 132.0083,
+    "yoy_period": "2025-10",
+    "yoy_diff": 11.9962,
+    "yoy_pct": 9.0874588946,
+    "history_start": "2021",
+    "history_observations": 51
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 144.0045,
+     "cell": "3!R27C55",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2026-09",
+     "value": 140.5087,
+     "cell": "3!R27C54",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2025-10",
+     "value": 132.0083,
+     "cell": "3!R27C42",
+     "publication_id": "28275766"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
+   "series_label": "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها | الرقم القياسي",
+   "table_title": "السلسلة الزمنية لنتائج الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Time series of the Industrial Production Index results by main economic activities (100=2021) 100=2021",
+   "id": "28275766-005",
+   "headline": true
   },
   {
    "kind": "revision",
@@ -148,18 +261,122 @@
    "unit": "",
    "unit_ok": true,
    "is_total": false,
-   "text_ar": "عُدّلت 28 قيمة منشورة سابقاً في جدولين. أكبر تعديل نسبي: صنع فحم الكوك والمنتجات النفطية المكررة (2026-09) من 96.52 إلى 86.83.",
-   "text_en": "28 previously published values were revised across 2 tables. Largest relative change: صنع فحم الكوك والمنتجات النفطية المكررة (2026-09) from 96.52 to 86.83.",
+   "text_ar": "عُدّلت 67 قيمة منشورة سابقاً في 3 جداول. أكبر تعديل نسبي: صنع فحم الكوك والمنتجات النفطية المكررة (2026-09) من 96.52 إلى 86.83.",
+   "text_en": "67 previously published values were revised across 3 tables. Largest relative change: صنع فحم الكوك والمنتجات النفطية المكررة (2026-09) from 96.52 to 86.83.",
    "numbers": {
-    "revised_values": 28,
-    "tables": 2,
+    "revised_values": 67,
+    "tables": 3,
     "old": 96.5165,
     "new": 86.826
    },
    "evidence": [],
    "series_label": "صنع فحم الكوك والمنتجات النفطية المكررة",
    "table_title": "",
-   "id": "28275766-004",
+   "id": "28275766-006",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "industrial-production-index-1_3",
+   "sheet": "3",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "استخراج النفط الخام والغاز الطبيعي | الرقم القياسي: 115.85 نقطة في أكتوبر 2026، مقابل 88.86 (+30.37%) في سبتمبر 2026، ومقابل 109.71 (+5.6%) في أكتوبر 2025.",
+   "text_en": "Extraction of crude petroleum and natural gas | الرقم القياسي: 115.85 points in October 2026, versus 88.86 (+30.37%) in September 2026, and versus 109.71 (+5.6%) in October 2025.",
+   "numbers": {
+    "value": 115.852,
+    "period": "2026-10",
+    "prev_value": 88.8646,
+    "prev_period": "2026-09",
+    "prev_diff": 26.9874,
+    "prev_pct": 30.369123363,
+    "yoy_value": 109.7051,
+    "yoy_period": "2025-10",
+    "yoy_diff": 6.1469,
+    "yoy_pct": 5.6031123439,
+    "history_observations": 51,
+    "history_start": "2021"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 115.852,
+     "cell": "3!R13C55",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2026-09",
+     "value": 88.8646,
+     "cell": "3!R13C54",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2025-10",
+     "value": 109.7051,
+     "cell": "3!R13C42",
+     "publication_id": "28275766"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
+   "series_label": "استخراج النفط الخام والغاز الطبيعي | الرقم القياسي",
+   "table_title": "السلسلة الزمنية لنتائج الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Time series of the Industrial Production Index results by main economic activities (100=2021) 100=2021",
+   "id": "28275766-007",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "industrial-production-index-1_3",
+   "sheet": "3",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء | الرقم القياسي: 152.85 نقطة في أكتوبر 2026، مقابل 163.73 (-6.64%) في سبتمبر 2026، ومقابل 145.08 (+5.36%) في أكتوبر 2025.",
+   "text_en": "Electricity, gas, steam and air conditioning supply | الرقم القياسي: 152.85 points in October 2026, versus 163.73 (-6.64%) in September 2026, and versus 145.08 (+5.36%) in October 2025.",
+   "numbers": {
+    "value": 152.8493,
+    "period": "2026-10",
+    "prev_value": 163.729,
+    "prev_period": "2026-09",
+    "prev_diff": -10.8797,
+    "prev_pct": -6.644943779,
+    "yoy_value": 145.078,
+    "yoy_period": "2025-10",
+    "yoy_diff": 7.7713,
+    "yoy_pct": 5.3566357408,
+    "history_observations": 51,
+    "history_start": "2021"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 152.8493,
+     "cell": "3!R26C55",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2026-09",
+     "value": 163.729,
+     "cell": "3!R26C54",
+     "publication_id": "28275766"
+    },
+    {
+     "period": "2025-10",
+     "value": 145.078,
+     "cell": "3!R26C42",
+     "publication_id": "28275766"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
+   "series_label": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء | الرقم القياسي",
+   "table_title": "السلسلة الزمنية لنتائج الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Time series of the Industrial Production Index results by main economic activities (100=2021) 100=2021",
+   "id": "28275766-008",
    "headline": false
   },
   {
@@ -189,24 +406,27 @@
     {
      "period": "2026-10",
      "value": 115.852,
-     "cell": "1!R16C4"
+     "cell": "1!R16C4",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": 88.8646,
-     "cell": "1!R16C5"
+     "cell": "1!R16C5",
+     "publication_id": "28275766"
     },
     {
      "period": "2025-10",
      "value": 109.7051,
-     "cell": "1!R16C6"
+     "cell": "1!R16C6",
+     "publication_id": "28275766"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
    "series_label": "استخراج النفط الخام والغاز الطبيعي | المؤشر",
    "table_title": "الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Industrial Production Index by Main Economic Activities أكتوبر 2026 100=2021 الوزن المؤشر معدل التغير",
-   "id": "28275766-005",
+   "id": "28275766-009",
    "headline": false
   },
   {
@@ -236,24 +456,27 @@
     {
      "period": "2026-10",
      "value": 115.852,
-     "cell": "2!R16C4"
+     "cell": "2!R16C4",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": 88.8646,
-     "cell": "2!R16C5"
+     "cell": "2!R16C5",
+     "publication_id": "28275766"
     },
     {
      "period": "2025-10",
      "value": 109.7051,
-     "cell": "2!R16C6"
+     "cell": "2!R16C6",
+     "publication_id": "28275766"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
    "series_label": "التعدين واستغلال المحاجر | المؤشر",
    "table_title": "الرقم القياسي للإنتاج الصناعي حسب التصنيف الوطني للأنشطة الاقتصادية (ISIC4) Industrial Production Index by ISIC4 أكتوبر 2026 100=2021 الوزن المؤشر معدل التغير",
-   "id": "28275766-006",
+   "id": "28275766-010",
    "headline": true
   },
   {
@@ -278,19 +501,21 @@
     {
      "period": "2026-10",
      "value": 0.056,
-     "cell": "1!R16C7"
+     "cell": "1!R16C7",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": -0.1599,
-     "cell": "1!R16C7"
+     "cell": "1!R16C7",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
    "series_label": "استخراج النفط الخام والغاز الطبيعي | معدل التغير / سنوي",
    "table_title": "الرقم القياسي للإنتاج الصناعي حسب الأنشطة الاقتصادية الرئيسة Industrial Production Index by Main Economic Activities أكتوبر 2026 100=2021 الوزن المؤشر معدل التغير",
-   "id": "28275766-007",
+   "id": "28275766-011",
    "headline": false
   },
   {
@@ -315,19 +540,21 @@
     {
      "period": "2026-10",
      "value": 0.056,
-     "cell": "2!R16C7"
+     "cell": "2!R16C7",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": -0.1599,
-     "cell": "2!R16C7"
+     "cell": "2!R16C7",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
    "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/IPI+Oct+2026.xlsx/9a16aa86-5ae0-2b0b-98b4-8a8fb73f07b6",
    "series_label": "التعدين واستغلال المحاجر | معدل التغير / سنوي",
    "table_title": "الرقم القياسي للإنتاج الصناعي حسب التصنيف الوطني للأنشطة الاقتصادية (ISIC4) Industrial Production Index by ISIC4 أكتوبر 2026 100=2021 الوزن المؤشر معدل التغير",
-   "id": "28275766-008",
+   "id": "28275766-012",
    "headline": true
   },
   {
@@ -352,12 +579,14 @@
     {
      "period": "2026-10",
      "value": -0.0502,
-     "cell": "1!R20C8"
+     "cell": "1!R20C8",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": 0.0377,
-     "cell": "1!R20C8"
+     "cell": "1!R20C8",
+     "publication_id": "27743334"
     }
    ],
    "is_total": false,
@@ -367,7 +596,7 @@
    "also_in_tables": [
     "industrial-production-index-1_2"
    ],
-   "id": "28275766-009",
+   "id": "28275766-013",
    "headline": false
   },
   {
@@ -397,17 +626,20 @@
     {
      "period": "2026-10",
      "value": 152.8493,
-     "cell": "1!R29C4"
+     "cell": "1!R29C4",
+     "publication_id": "28275766"
     },
     {
      "period": "2026-09",
      "value": 163.729,
-     "cell": "1!R29C5"
+     "cell": "1!R29C5",
+     "publication_id": "28275766"
     },
     {
      "period": "2025-10",
      "value": 145.078,
-     "cell": "1!R29C6"
+     "cell": "1!R29C6",
+     "publication_id": "28275766"
     }
    ],
    "is_total": false,
@@ -417,7 +649,7 @@
    "also_in_tables": [
     "industrial-production-index-1_2"
    ],
-   "id": "28275766-010",
+   "id": "28275766-014",
    "headline": false
   }
  ],
@@ -426,5 +658,5 @@
  "release_date": "2026-12-10",
  "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
  "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
- "generated_at": "2026-12-11T02:06:51+00:00"
+ "generated_at": "2026-12-14T02:41:39+00:00"
 }

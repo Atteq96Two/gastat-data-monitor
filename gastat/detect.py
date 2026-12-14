@@ -137,6 +137,9 @@ def segment(g):
             spans_all = bool(vcols_all) and all(g.k(up, c) != "empty" for c in vcols_all)
             if inf["distinct"] == 1 and inf["first"] is not None and (inf["first"] < c0 or spans_all):
                 break  # a title (starts in label area or spans every value column)
+            if inf["distinct"] == 1 and BASE_NOTE.fullmatch(clean(g.cells[up][valcells[0]]) if valcells else ""):
+                up -= 1      # a lone base-period note («100=2021») floating above the last column is a unit note, not a header row (IPI October 2026 added one)
+                continue
             hdr.insert(0, up)
             up -= 1
         # title context: text rows above header until previous block end
@@ -193,6 +196,9 @@ def build_col_tokens(g, hdr, val_cols, fill_right=False, stars=False):
                 toks.append(tok)
         col_tokens[c] = toks
     return col_tokens
+
+
+BASE_NOTE = re.compile(r"\(?\s*\d+\s*=\s*\d{4}\s*\)?")
 
 
 def _month_in(v):

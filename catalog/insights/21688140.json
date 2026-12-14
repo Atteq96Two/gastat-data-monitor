@@ -40,17 +40,20 @@
     {
      "period": "2026-Q2",
      "value": -61316.1880509351,
-     "cell": "Trade Balance - الميزان التجاري!R54C3"
+     "cell": "Trade Balance - الميزان التجاري!R54C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": -40124.1763647136,
-     "cell": "Trade Balance - الميزان التجاري!R54C4"
+     "cell": "Trade Balance - الميزان التجاري!R54C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": -68702.0575967177,
-     "cell": "Trade Balance - الميزان التجاري!R54C7"
+     "cell": "Trade Balance - الميزان التجاري!R54C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": true,
@@ -89,17 +92,20 @@
     {
      "period": "2026-Q2",
      "value": 59531.0940695923,
-     "cell": "Export-الصادرات!R55C3"
+     "cell": "Export-الصادرات!R55C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 71303.4556647925,
-     "cell": "Export-الصادرات!R55C4"
+     "cell": "Export-الصادرات!R55C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 59989.7327916082,
-     "cell": "Export-الصادرات!R55C7"
+     "cell": "Export-الصادرات!R55C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": true,
@@ -138,17 +144,20 @@
     {
      "period": "2026-Q2",
      "value": 120847.2821205274,
-     "cell": "Import-الواردات!R55C3"
+     "cell": "Import-الواردات!R55C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 111427.6320295061,
-     "cell": "Import-الواردات!R55C4"
+     "cell": "Import-الواردات!R55C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 128691.790388326,
-     "cell": "Import-الواردات!R55C7"
+     "cell": "Import-الواردات!R55C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": true,
@@ -187,17 +196,20 @@
     {
      "period": "2026-Q2",
      "value": 6.6166730875,
-     "cell": "Trade Balance - الميزان التجاري!R44C3"
+     "cell": "Trade Balance - الميزان التجاري!R44C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": -15.0173246654,
-     "cell": "Trade Balance - الميزان التجاري!R44C4"
+     "cell": "Trade Balance - الميزان التجاري!R44C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": -78.6356463361,
-     "cell": "Trade Balance - الميزان التجاري!R44C7"
+     "cell": "Trade Balance - الميزان التجاري!R44C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -236,17 +248,20 @@
     {
      "period": "2026-Q2",
      "value": -403.2559107057,
-     "cell": "Trade Balance - الميزان التجاري!R15C3"
+     "cell": "Trade Balance - الميزان التجاري!R15C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": -961.0529515679,
-     "cell": "Trade Balance - الميزان التجاري!R15C4"
+     "cell": "Trade Balance - الميزان التجاري!R15C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": -1146.8990240499,
-     "cell": "Trade Balance - الميزان التجاري!R15C7"
+     "cell": "Trade Balance - الميزان التجاري!R15C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -285,17 +300,20 @@
     {
      "period": "2026-Q2",
      "value": -4562.9737416021,
-     "cell": "Trade Balance - الميزان التجاري!R26C3"
+     "cell": "Trade Balance - الميزان التجاري!R26C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": -3661.9560379413,
-     "cell": "Trade Balance - الميزان التجاري!R26C4"
+     "cell": "Trade Balance - الميزان التجاري!R26C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": -3641.8000369081,
-     "cell": "Trade Balance - الميزان التجاري!R26C7"
+     "cell": "Trade Balance - الميزان التجاري!R26C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -334,17 +352,20 @@
     {
      "period": "2026-Q2",
      "value": 5003.019,
-     "cell": "Import-الواردات!R27C3"
+     "cell": "Import-الواردات!R27C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 4150.4381443906,
-     "cell": "Import-الواردات!R27C4"
+     "cell": "Import-الواردات!R27C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 4012.7312763704,
-     "cell": "Import-الواردات!R27C7"
+     "cell": "Import-الواردات!R27C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -383,17 +404,20 @@
     {
      "period": "2026-Q2",
      "value": 1736.105092,
-     "cell": "Import-الواردات!R16C3"
+     "cell": "Import-الواردات!R16C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 2172.65220729,
-     "cell": "Import-الواردات!R16C4"
+     "cell": "Import-الواردات!R16C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 2294.566140271,
-     "cell": "Import-الواردات!R16C7"
+     "cell": "Import-الواردات!R16C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -432,17 +456,20 @@
     {
      "period": "2026-Q2",
      "value": 3682.476,
-     "cell": "Import-الواردات!R22C3"
+     "cell": "Import-الواردات!R22C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 3073.7657080745,
-     "cell": "Import-الواردات!R22C4"
+     "cell": "Import-الواردات!R22C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 3629.2447669573,
-     "cell": "Import-الواردات!R22C7"
+     "cell": "Import-الواردات!R22C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -481,17 +508,20 @@
     {
      "period": "2026-Q2",
      "value": 321.1905209247,
-     "cell": "Export-الصادرات!R43C3"
+     "cell": "Export-الصادرات!R43C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 284.4169262041,
-     "cell": "Export-الصادرات!R43C4"
+     "cell": "Export-الصادرات!R43C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 222.5686203808,
-     "cell": "Export-الصادرات!R43C7"
+     "cell": "Export-الصادرات!R43C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -530,17 +560,20 @@
     {
      "period": "2026-Q2",
      "value": 718.4345948698,
-     "cell": "Export-الصادرات!R42C3"
+     "cell": "Export-الصادرات!R42C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 645.5479025179,
-     "cell": "Export-الصادرات!R42C4"
+     "cell": "Export-الصادرات!R42C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 491.5994313684,
-     "cell": "Export-الصادرات!R42C7"
+     "cell": "Export-الصادرات!R42C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -579,17 +612,20 @@
     {
      "period": "2026-Q2",
      "value": 183.7516730875,
-     "cell": "Export-الصادرات!R45C3"
+     "cell": "Export-الصادرات!R45C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 166.5469755341,
-     "cell": "Export-الصادرات!R45C4"
+     "cell": "Export-الصادرات!R45C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 80.9995732898,
-     "cell": "Export-الصادرات!R45C7"
+     "cell": "Export-الصادرات!R45C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -628,17 +664,20 @@
     {
      "period": "2026-Q2",
      "value": -103.7461762889,
-     "cell": "Trade Balance - الميزان التجاري!R16C3"
+     "cell": "Trade Balance - الميزان التجاري!R16C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 8.8137886919,
-     "cell": "Trade Balance - الميزان التجاري!R16C4"
+     "cell": "Trade Balance - الميزان التجاري!R16C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": -169.4934661284,
-     "cell": "Trade Balance - الميزان التجاري!R16C7"
+     "cell": "Trade Balance - الميزان التجاري!R16C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -677,17 +716,20 @@
     {
      "period": "2026-Q2",
      "value": -181.0528266714,
-     "cell": "Trade Balance - الميزان التجاري!R10C3"
+     "cell": "Trade Balance - الميزان التجاري!R10C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": -52.2949986381,
-     "cell": "Trade Balance - الميزان التجاري!R10C4"
+     "cell": "Trade Balance - الميزان التجاري!R10C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": -407.9247429505,
-     "cell": "Trade Balance - الميزان التجاري!R10C7"
+     "cell": "Trade Balance - الميزان التجاري!R10C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -726,17 +768,20 @@
     {
      "period": "2026-Q2",
      "value": 1693.9,
-     "cell": "Import-الواردات!R21C3"
+     "cell": "Import-الواردات!R21C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 1107.1323561337,
-     "cell": "Import-الواردات!R21C4"
+     "cell": "Import-الواردات!R21C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 1186.4072505963,
-     "cell": "Import-الواردات!R21C7"
+     "cell": "Import-الواردات!R21C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -775,17 +820,20 @@
     {
      "period": "2026-Q2",
      "value": 516.5038445411,
-     "cell": "Export-الصادرات!R21C3"
+     "cell": "Export-الصادرات!R21C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 347.6953921467,
-     "cell": "Export-الصادرات!R21C4"
+     "cell": "Export-الصادرات!R21C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 311.9389564054,
-     "cell": "Export-الصادرات!R21C7"
+     "cell": "Export-الصادرات!R21C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,
@@ -824,17 +872,20 @@
     {
      "period": "2026-Q2",
      "value": 1825.2694104454,
-     "cell": "Export-الصادرات!R33C3"
+     "cell": "Export-الصادرات!R33C3",
+     "publication_id": "21688140"
     },
     {
      "period": "2026-Q1",
      "value": 2615.0,
-     "cell": "Export-الصادرات!R33C4"
+     "cell": "Export-الصادرات!R33C4",
+     "publication_id": "21688140"
     },
     {
      "period": "2025-Q2",
      "value": 1621.7817442862,
-     "cell": "Export-الصادرات!R33C7"
+     "cell": "Export-الصادرات!R33C7",
+     "publication_id": "21688140"
     }
    ],
    "is_total": false,

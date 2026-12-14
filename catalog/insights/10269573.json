@@ -1,0 +1,1221 @@
+{
+ "publication_id": "10269573",
+ "datasets": 3,
+ "insight_count": 30,
+ "headline_ids": [
+  "10269573-001",
+  "10269573-002",
+  "10269573-003",
+  "10269573-004",
+  "10269573-005",
+  "10269573-012"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 1,149,430 في الربع الثالث 2025، مقابل 1,053,859 (+9.07%) في الربع الثاني 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 1,149,430 in Q3 2025, versus 1,053,859 (+9.07%) in Q2 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 1149430.0,
+    "period": "2025-Q3",
+    "prev_value": 1053859.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 95571.0,
+    "prev_pct": 9.0686704768
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 1149430.0,
+     "cell": "3-10!R29C3",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 1053859.0,
+     "cell": "3-10!R29C3",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 744,255 في الربع الثالث 2025، مقابل 690,910 (+7.72%) في الربع الثاني 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 744,255 in Q3 2025, versus 690,910 (+7.72%) in Q2 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 744255.0,
+    "period": "2025-Q3",
+    "prev_value": 690910.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 53345.0,
+    "prev_pct": 7.7209766829
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 744255.0,
+     "cell": "3-10!R29C9",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 690910.0,
+     "cell": "3-10!R29C9",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / اناث: 517,644 في الربع الثالث 2025، مقابل 492,376 (+5.13%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / اناث: 517,644 in Q3 2025, versus 492,376 (+5.13%) in Q2 2025.",
+   "numbers": {
+    "value": 517644.0,
+    "period": "2025-Q3",
+    "prev_value": 492376.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 25268.0,
+    "prev_pct": 5.1318504557
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 517644.0,
+     "cell": "3-8!R30C6",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 492376.0,
+     "cell": "3-8!R30C6",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الرياض: 6,450,682 في الربع الثالث 2025، مقابل 6,156,588 (+4.78%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الرياض: 6,450,682 in Q3 2025, versus 6,156,588 (+4.78%) in Q2 2025.",
+   "numbers": {
+    "value": 6450682.0,
+    "period": "2025-Q3",
+    "prev_value": 6156588.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 294094.0,
+    "prev_pct": 4.7768991526
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 6450682.0,
+     "cell": "3-9!R29C2",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 6156588.0,
+     "cell": "3-9!R29C2",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | المنطقة الإدارية / الرياض",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / اناث: 1,725,774 في الربع الثالث 2025، مقابل 1,673,368 (+3.13%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / اناث: 1,725,774 in Q3 2025, versus 1,673,368 (+3.13%) in Q2 2025.",
+   "numbers": {
+    "value": 1725774.0,
+    "period": "2025-Q3",
+    "prev_value": 1673368.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 52406.0,
+    "prev_pct": 3.1317677881
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 1725774.0,
+     "cell": "3-8!R30C9",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 1673368.0,
+     "cell": "3-8!R30C9",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / اناث",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-005",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الإجمالي: 10,222,651 في الربع الثالث 2025، مقابل 9,912,639 (+3.13%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الإجمالي: 10,222,651 in Q3 2025, versus 9,912,639 (+3.13%) in Q2 2025.",
+   "numbers": {
+    "value": 10222651.0,
+    "period": "2025-Q3",
+    "prev_value": 9912639.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 310012.0,
+    "prev_pct": 3.1274416429
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 10222651.0,
+     "cell": "3-8!R30C7",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 9912639.0,
+     "cell": "3-8!R30C7",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 2,577,721 في الربع الثالث 2025، مقابل 2,499,756 (+3.12%) في الربع الثاني 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 2,577,721 in Q3 2025, versus 2,499,756 (+3.12%) in Q2 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 2577721.0,
+    "period": "2025-Q3",
+    "prev_value": 2499756.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 77965.0,
+    "prev_pct": 3.1189044051
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 2577721.0,
+     "cell": "3-10!R29C4",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 2499756.0,
+     "cell": "3-10!R29C4",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-007",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / ذكور: 9,705,007 في الربع الثالث 2025، مقابل 9,420,263 (+3.02%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / ذكور: 9,705,007 in Q3 2025, versus 9,420,263 (+3.02%) in Q2 2025.",
+   "numbers": {
+    "value": 9705007.0,
+    "period": "2025-Q3",
+    "prev_value": 9420263.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 284744.0,
+    "prev_pct": 3.0226756939
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 9705007.0,
+     "cell": "3-8!R30C5",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 9420263.0,
+     "cell": "3-8!R30C5",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 2,372,073 في الربع الثالث 2025، مقابل 2,302,687 (+3.01%) في الربع الثاني 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 2,372,073 in Q3 2025, versus 2,302,687 (+3.01%) in Q2 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 2372073.0,
+    "period": "2025-Q3",
+    "prev_value": 2302687.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 69386.0,
+    "prev_pct": 3.0132623322
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 2372073.0,
+     "cell": "3-10!R29C5",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 2302687.0,
+     "cell": "3-10!R29C5",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية / الإجمالي: 13,226,769 في الربع الثالث 2025، مقابل 12,871,615 (+2.76%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الفئات العمرية / الإجمالي: 13,226,769 in Q3 2025, versus 12,871,615 (+2.76%) in Q2 2025.",
+   "numbers": {
+    "value": 13226769.0,
+    "period": "2025-Q3",
+    "prev_value": 12871615.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 355154.0,
+    "prev_pct": 2.7592030992
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 13226769.0,
+     "cell": "3-10!R29C13",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 12871615.0,
+     "cell": "3-10!R29C13",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الفئات العمرية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي: 13,226,769 في الربع الثالث 2025، مقابل 12,871,615 (+2.76%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي: 13,226,769 in Q3 2025, versus 12,871,615 (+2.76%) in Q2 2025.",
+   "numbers": {
+    "value": 13226769.0,
+    "period": "2025-Q3",
+    "prev_value": 12871615.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 355154.0,
+    "prev_pct": 2.7592030992
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 13226769.0,
+     "cell": "3-8!R30C10",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 12871615.0,
+     "cell": "3-8!R30C10",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الجنسية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الإجمالي: 13,226,769 في الربع الثالث 2025، مقابل 12,871,615 (+2.76%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الإجمالي: 13,226,769 in Q3 2025, versus 12,871,615 (+2.76%) in Q2 2025.",
+   "numbers": {
+    "value": 13226769.0,
+    "period": "2025-Q3",
+    "prev_value": 12871615.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 355154.0,
+    "prev_pct": 2.7592030992
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 13226769.0,
+     "cell": "3-9!R29C15",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 12871615.0,
+     "cell": "3-9!R29C15",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | المنطقة الإدارية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-012",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / ذكور: 11,500,995 في الربع الثالث 2025، مقابل 11,198,247 (+2.7%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / ذكور: 11,500,995 in Q3 2025, versus 11,198,247 (+2.7%) in Q2 2025.",
+   "numbers": {
+    "value": 11500995.0,
+    "period": "2025-Q3",
+    "prev_value": 11198247.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 302748.0,
+    "prev_pct": 2.7035302936
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 11500995.0,
+     "cell": "3-8!R30C8",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 11198247.0,
+     "cell": "3-8!R30C8",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-013",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الفئات العمرية: 1,238,301 في الربع الثالث 2025، مقابل 1,211,812 (+2.19%) في الربع الثاني 2025 (الجدول: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "text_en": "الإجمالي | الفئات العمرية: 1,238,301 in Q3 2025, versus 1,211,812 (+2.19%) in Q2 2025 (table: 2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة...).",
+   "numbers": {
+    "value": 1238301.0,
+    "period": "2025-Q3",
+    "prev_value": 1211812.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 26489.0,
+    "prev_pct": 2.1859001231
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 1238301.0,
+     "cell": "3-10!R29C8",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 1211812.0,
+     "cell": "3-10!R29C8",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-014",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / المنطقة الشرقية: 2,454,425 في الربع الثالث 2025، مقابل 2,417,310 (+1.54%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / المنطقة الشرقية: 2,454,425 in Q3 2025, versus 2,417,310 (+1.54%) in Q2 2025.",
+   "numbers": {
+    "value": 2454425.0,
+    "period": "2025-Q3",
+    "prev_value": 2417310.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 37115.0,
+    "prev_pct": 1.5353843735
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 2454425.0,
+     "cell": "3-9!R29C6",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 2417310.0,
+     "cell": "3-9!R29C6",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | المنطقة الإدارية / المنطقة الشرقية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الجوف: 73,542 في الربع الثالث 2025، مقابل 72,607 (+1.29%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الجوف: 73,542 in Q3 2025, versus 72,607 (+1.29%) in Q2 2025.",
+   "numbers": {
+    "value": 73542.0,
+    "period": "2025-Q3",
+    "prev_value": 72607.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 935.0,
+    "prev_pct": 1.2877546242
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 73542.0,
+     "cell": "3-9!R29C14",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 72607.0,
+     "cell": "3-9!R29C14",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | المنطقة الإدارية / الجوف",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-016",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / المدينة المنورة: 415,864 في الربع الثالث 2025، مقابل 411,852 (+0.97%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / المدينة المنورة: 415,864 in Q3 2025, versus 411,852 (+0.97%) in Q2 2025.",
+   "numbers": {
+    "value": 415864.0,
+    "period": "2025-Q3",
+    "prev_value": 411852.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 4012.0,
+    "prev_pct": 0.9741363402
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 415864.0,
+     "cell": "3-9!R29C4",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 411852.0,
+     "cell": "3-9!R29C4",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | المنطقة الإدارية / المدينة المنورة",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | المنطقة الإدارية / الباحة: 44,958 في الربع الثالث 2025، مقابل 45,322 (-0.8%) في الربع الثاني 2025.",
+   "text_en": "الإجمالي | المنطقة الإدارية / الباحة: 44,958 in Q3 2025, versus 45,322 (-0.8%) in Q2 2025.",
+   "numbers": {
+    "value": 44958.0,
+    "period": "2025-Q3",
+    "prev_value": 45322.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": -364.0,
+    "prev_pct": -0.803141962
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 44958.0,
+     "cell": "3-9!R29C13",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 45322.0,
+     "cell": "3-9!R29C13",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "الإجمالي | المنطقة الإدارية / الباحة",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-018",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الخدمات الأخرى | الفئات العمرية: 32,283 في الربع الثالث 2025، مقابل 3 (+1,076,000%) في الربع الثاني 2025.",
+   "text_en": "أنشطة الخدمات الأخرى | الفئات العمرية: 32,283 in Q3 2025, versus 3 (+1,076,000%) in Q2 2025.",
+   "numbers": {
+    "value": 32283.0,
+    "period": "2025-Q3",
+    "prev_value": 3.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 32280.0,
+    "prev_pct": 1076000.0
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 32283.0,
+     "cell": "3-10!R25C3",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 3.0,
+     "cell": "3-10!R25C3",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "أنشطة الخدمات الأخرى | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-019",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الخدمات الأخرى | الفئات العمرية / الإجمالي: 305,985 في الربع الثالث 2025، مقابل 113 (+270,683%) في الربع الثاني 2025.",
+   "text_en": "أنشطة الخدمات الأخرى | الفئات العمرية / الإجمالي: 305,985 in Q3 2025, versus 113 (+270,683%) in Q2 2025.",
+   "numbers": {
+    "value": 305985.0,
+    "period": "2025-Q3",
+    "prev_value": 113.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 305872.0,
+    "prev_pct": 270683.185840708
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 305985.0,
+     "cell": "3-10!R25C13",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 113.0,
+     "cell": "3-10!R25C13",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "أنشطة الخدمات الأخرى | الفئات العمرية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-020",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الخدمات الأخرى | الفئات العمرية / 65+: 3,446 في الربع الثالث 2025، مقابل 2 (+172,200%) في الربع الثاني 2025.",
+   "text_en": "أنشطة الخدمات الأخرى | الفئات العمرية / 65+: 3,446 in Q3 2025, versus 2 (+172,200%) in Q2 2025.",
+   "numbers": {
+    "value": 3446.0,
+    "period": "2025-Q3",
+    "prev_value": 2.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 3444.0,
+    "prev_pct": 172200.0
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 3446.0,
+     "cell": "3-10!R25C12",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 2.0,
+     "cell": "3-10!R25C12",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "أنشطة الخدمات الأخرى | الفئات العمرية / 65+",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-021",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "التعدين واستغلال المحاجر | المنطقة الإدارية / مكة المكرمة: 42,930 في الربع الثالث 2025، مقابل 9,978 (+330.25%) في الربع الثاني 2025.",
+   "text_en": "التعدين واستغلال المحاجر | المنطقة الإدارية / مكة المكرمة: 42,930 in Q3 2025, versus 9,978 (+330.25%) in Q2 2025.",
+   "numbers": {
+    "value": 42930.0,
+    "period": "2025-Q3",
+    "prev_value": 9978.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 32952.0,
+    "prev_pct": 330.2465423933
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 42930.0,
+     "cell": "3-9!R8C3",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 9978.0,
+     "cell": "3-9!R8C3",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "التعدين واستغلال المحاجر | المنطقة الإدارية / مكة المكرمة",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-022",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-10",
+   "sheet": "3-10",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية: 3 في الربع الثالث 2025، مقابل 23,006 (-99.99%) في الربع الثاني 2025.",
+   "text_en": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية: 3 in Q3 2025, versus 23,006 (-99.99%) in Q2 2025.",
+   "numbers": {
+    "value": 3.0,
+    "period": "2025-Q3",
+    "prev_value": 23006.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": -23003.0,
+    "prev_pct": -99.9869599235
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 3.0,
+     "cell": "3-10!R26C3",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 23006.0,
+     "cell": "3-10!R26C3",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "أنشطة الأسر المعيشية التي تستخدم أفرادا أو إنتاج سلع وخدمات غير مميزة خاصة | الفئات العمرية",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الفئات العمرية والمجموعات الرئيسة للأنشطة الاقتصادية جدول (3-10) الفئات العمرية",
+   "id": "10269573-023",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المعلومات والإتصالات | الجنسية / السعوديون / ذكور: 61,036 في الربع الثالث 2025، مقابل 38,416 (+58.88%) في الربع الثاني 2025.",
+   "text_en": "المعلومات والإتصالات | الجنسية / السعوديون / ذكور: 61,036 in Q3 2025, versus 38,416 (+58.88%) in Q2 2025.",
+   "numbers": {
+    "value": 61036.0,
+    "period": "2025-Q3",
+    "prev_value": 38416.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 22620.0,
+    "prev_pct": 58.8817159517
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 61036.0,
+     "cell": "3-8!R17C2",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 38416.0,
+     "cell": "3-8!R17C2",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "المعلومات والإتصالات | الجنسية / السعوديون / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-024",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "التعدين واستغلال المحاجر | المنطقة الإدارية / الرياض: 19,717 في الربع الثالث 2025، مقابل 39,814 (-50.48%) في الربع الثاني 2025.",
+   "text_en": "التعدين واستغلال المحاجر | المنطقة الإدارية / الرياض: 19,717 in Q3 2025, versus 39,814 (-50.48%) in Q2 2025.",
+   "numbers": {
+    "value": 19717.0,
+    "period": "2025-Q3",
+    "prev_value": 39814.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": -20097.0,
+    "prev_pct": -50.4772190687
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 19717.0,
+     "cell": "3-9!R8C2",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 39814.0,
+     "cell": "3-9!R8C2",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "التعدين واستغلال المحاجر | المنطقة الإدارية / الرياض",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-025",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | الجنسية / غير السعوديين / ذكور: 71,361 في الربع الثالث 2025، مقابل 138,828 (-48.6%) في الربع الثاني 2025.",
+   "text_en": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | الجنسية / غير السعوديين / ذكور: 71,361 in Q3 2025, versus 138,828 (-48.6%) in Q2 2025.",
+   "numbers": {
+    "value": 71361.0,
+    "period": "2025-Q3",
+    "prev_value": 138828.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": -67467.0,
+    "prev_pct": -48.5975451638
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 71361.0,
+     "cell": "3-8!R12C5",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 138828.0,
+     "cell": "3-8!R12C5",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | الجنسية / غير السعوديين / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-026",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المعلومات والإتصالات | الجنسية / الإجمالي / ذكور: 133,714 في الربع الثالث 2025، مقابل 90,311 (+48.06%) في الربع الثاني 2025.",
+   "text_en": "المعلومات والإتصالات | الجنسية / الإجمالي / ذكور: 133,714 in Q3 2025, versus 90,311 (+48.06%) in Q2 2025.",
+   "numbers": {
+    "value": 133714.0,
+    "period": "2025-Q3",
+    "prev_value": 90311.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 43403.0,
+    "prev_pct": 48.0594833409
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 133714.0,
+     "cell": "3-8!R17C8",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 90311.0,
+     "cell": "3-8!R17C8",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "المعلومات والإتصالات | الجنسية / الإجمالي / ذكور",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-027",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-8",
+   "sheet": "3-8",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | الجنسية / غير السعوديين / الإجمالي: 74,058 في الربع الثالث 2025، مقابل 142,277 (-47.95%) في الربع الثاني 2025.",
+   "text_en": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | الجنسية / غير السعوديين / الإجمالي: 74,058 in Q3 2025, versus 142,277 (-47.95%) in Q2 2025.",
+   "numbers": {
+    "value": 74058.0,
+    "period": "2025-Q3",
+    "prev_value": 142277.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": -68219.0,
+    "prev_pct": -47.9480168966
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 74058.0,
+     "cell": "3-8!R12C7",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 142277.0,
+     "cell": "3-8!R12C7",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب الجنسية والجنس و المجموعات الرئيسية للانشطة الاقتصادية جدول (3-8) الجنسية",
+   "id": "10269573-028",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | المنطقة الإدارية / الإجمالي: 96,453 في الربع الثالث 2025، مقابل 178,993 (-46.11%) في الربع الثاني 2025.",
+   "text_en": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | المنطقة الإدارية / الإجمالي: 96,453 in Q3 2025, versus 178,993 (-46.11%) in Q2 2025.",
+   "numbers": {
+    "value": 96453.0,
+    "period": "2025-Q3",
+    "prev_value": 178993.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": -82540.0,
+    "prev_pct": -46.1135351662
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 96453.0,
+     "cell": "3-9!R11C15",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 178993.0,
+     "cell": "3-9!R11C15",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "إمدادات المياه وأنشطة المجاري وإدارة الفضلات ومعالجتها | المنطقة الإدارية / الإجمالي",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-029",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "register-labour-market_3-9",
+   "sheet": "3-9",
+   "period": "2025-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "المعلومات والإتصالات | المنطقة الإدارية / الرياض: 148,888 في الربع الثالث 2025، مقابل 102,838 (+44.78%) في الربع الثاني 2025.",
+   "text_en": "المعلومات والإتصالات | المنطقة الإدارية / الرياض: 148,888 in Q3 2025, versus 102,838 (+44.78%) in Q2 2025.",
+   "numbers": {
+    "value": 148888.0,
+    "period": "2025-Q3",
+    "prev_value": 102838.0,
+    "prev_period": "2025-Q2",
+    "prev_diff": 46050.0,
+    "prev_pct": 44.7791672339
+   },
+   "evidence": [
+    {
+     "period": "2025-Q3",
+     "value": 148888.0,
+     "cell": "3-9!R16C2",
+     "publication_id": "10269573"
+    },
+    {
+     "period": "2025-Q2",
+     "value": 102838.0,
+     "cell": "3-9!R16C2",
+     "publication_id": "3821180"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+   "series_label": "المعلومات والإتصالات | المنطقة الإدارية / الرياض",
+   "table_title": "2025 الإحصاءات السجلية, سوق العمل الربع الثالث المشتركون على رأس العمل الخاضعون لأنظمة ولوائح التأمينات الاجتماعية حسب المنطقة الادارية و المجموعات الرئيسة للأنشطة الاقتصادية جدول (3-9) المنطقة الإدارية",
+   "id": "10269573-030",
+   "headline": false
+  }
+ ],
+ "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثالث لعام 2025",
+ "title_en": "Register-based Labour Market Statistics- Q3, 2025",
+ "release_date": "2025-12-29",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-14T02:42:36+00:00"
+}

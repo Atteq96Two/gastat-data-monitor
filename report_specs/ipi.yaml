@@ -9,8 +9,8 @@ headline:
   unit_ar: "%"
   derived_yoy_of: {dataset: industrial-production-index-1_3, name: "^الرقم القياسي العام \\| الرقم القياسي", measure: index, period_type: month}
   change: {mode: rate_series, basis_ar: "التغير الشهري للرقم العام، عن الشهر السابق", series: {dataset: industrial-production-index-1_2, name: "^الرقم القياسي العام", measure: rate, col: "شهري", period_type: month}}
-  press_release_value: -10.9    # GASTAT press release, September 2026 (year on year)
-  press_release_change: 15.6    # GASTAT bulletin, September 2026: monthly change of the general index +15.6%
+  press_release_value: 2.1      # GASTAT press release, October 2026 (year on year): +2.1%
+  press_release_change: 17.2    # GASTAT bulletin, October 2026: monthly change of the general index +17.2%
 charts:
   - kind: ipi
     what: panels
