@@ -11,7 +11,7 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from gastat import insights as I, scope, summary, webdata            # noqa: E402
+from gastat import insights as I, scope, specvars, summary, webdata            # noqa: E402
 
 WEB = webdata.OUT / "web" / "data"
 SPECS = ROOT / "report_specs"
@@ -367,7 +367,7 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     cards, reps = [], {}
     for f in sorted(SPECS.glob("[!_]*.yaml")):
-        spec = yaml.safe_load(f.read_text(encoding="utf-8"))
+        spec = specvars.resolve(yaml.safe_load(f.read_text(encoding="utf-8")))          # date ranges in the texts are read from the stored tables
         core = next(c for c in scope.CORE if c["id"] == spec["id"])
         fr = fresh_all.get(core["prefix"], {})
         fresh = dict(last_release=fr.get("last_release"), next_release=fr.get("calendar_next"), status=fr.get("status", "current"))

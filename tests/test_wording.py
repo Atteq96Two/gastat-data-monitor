@@ -263,5 +263,27 @@ for f in sorted((ROOT / "web" / "data" / "reports").glob("*.json")):
         card_bad.append((f.stem, sorted(claims), sorted(ok)))
 check(f"9. every base year written on a card ({n_cards} cards) matches the base year in the title of a table the card reads", n_cards and not card_bad, str(card_bad[:3]))
 
+# ------------------------------------------------------------------ 10. a date range in a card's text is read from the stored table (gastat/specvars.py)
+from gastat import specvars as SV                                            # noqa: E402
+import yaml                                                                  # noqa: E402
+MON = "يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر"
+RANGE = re.compile(rf"(?:منذ|من|تبدأ في|إصدارات|حتى|إلى)\s+(?:(?:{MON})\s+|الربع \S+\s+)?(?:19|20)\d\d")
+# written dates that are not the table's own range: a display window chosen for the chart, or a dated event the bulletin states
+ALLOWED = [("fdi.yaml", "من الربع الأول 2025"), ("ipi.yaml", "من يناير 2024"), ("trade.yaml", "من سبتمبر 2025"), ("gdp_na.yaml", "اعتباراً من الربع الثالث 2026")]
+typed = []
+for f in sorted((ROOT / "report_specs").glob("[!_]*.yaml")):
+    for n, ln in enumerate(f.read_text(encoding="utf-8").split("\n"), 1):
+        if re.match(r"\s*(-\s*)?(why_ar|note_ar|title_ar|basis_ar|tab):", ln):
+            for m in RANGE.finditer(ln):
+                if not any(f.name == a and b in ln for a, b in ALLOWED) and m.group(0).strip() != "إلى 200":
+                    typed.append((f.name, n, m.group(0)))
+check(f"10. no card text types a date range ({len(ALLOWED)} chart windows / dated events are the only exceptions)", not typed, str(typed[:4]))
+unres = [f.name for f in sorted((ROOT / "report_specs").glob("[!_]*.yaml")) if "{{" in json.dumps(SV.resolve(yaml.safe_load(f.read_text(encoding="utf-8"))), ensure_ascii=False)]
+check("10. every {{token}} of every spec resolves from a stored table", not unres, str(unres))
+left = [f.name for f in (ROOT / "web" / "data" / "reports").glob("*.json") if "{{" in f.read_text(encoding="utf-8")]
+check("10. no unresolved token on any generated card", not left, str(left))
+tour = json.loads((ROOT / "web" / "data" / "reports" / "tourism.json").read_text(encoding="utf-8"))
+check("10. the tourism regional note reads its start and its quarter count from the table", any("الربع الثاني 2025" in x and "5 أرباع" in x for x in strings(tour)))
+
 print("failures:", fails)
 sys.exit(1 if fails else 0)

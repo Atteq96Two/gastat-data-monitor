@@ -119,7 +119,7 @@ charts:
       name: ^الجنسية / السعوديين / الإجمالي$
       measure: rate
       period_type: quarter
-    tab: البطالة بين السعوديين منذ 2021
+    tab: البطالة بين السعوديين منذ {{from_y:labor-market-statistics_4-1}}
     dots: true
   - kind: line
     title_ar: 'معدل البطالة: السعوديون وغير السعوديين'
