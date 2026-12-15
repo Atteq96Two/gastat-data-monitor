@@ -1,7 +1,7 @@
 {
 "note": "Every mapping of a label that is wider than a sector (part_of_broader_group) with the containment decision of gastat/sector_rules.py: kept=false means the mapping was removed. published_on lists the pages (sector/section) whose sentences show a kept decision; an empty list means kept in the map but not shown.",
-"kept": 137,
-"removed": 57,
+"kept": 121,
+"removed": 73,
 "decisions": [
 {
 "sector": "A",
@@ -1006,20 +1006,16 @@
 "family": "international-trade-in-services",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
 "basis": "balance-of-payments services code 4.1",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": [
-"G/trade"
-]
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "G",
 "family": "international-trade-in-services-annual",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
 "basis": "balance-of-payments services code 4.1",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "H",
@@ -1282,36 +1278,32 @@
 "family": "international-trade-in-services",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
 "basis": "balance-of-payments services code 4.1",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "M",
 "family": "international-trade-in-services",
 "label": "خدمات الأعمال الأخرى",
 "basis": "balance-of-payments services code 4",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "M",
 "family": "international-trade-in-services-annual",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
 "basis": "balance-of-payments services code 4.1",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "M",
 "family": "international-trade-in-services-annual",
 "label": "خدمات الأعمال الأخرى",
 "basis": "balance-of-payments services code 4",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "N",
@@ -1326,38 +1318,32 @@
 "family": "international-trade-in-services",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
 "basis": "balance-of-payments services code 4.1",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "N",
 "family": "international-trade-in-services",
 "label": "خدمات الأعمال الأخرى",
 "basis": "balance-of-payments services code 4",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": [
-"N/trade"
-]
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "N",
 "family": "international-trade-in-services-annual",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
 "basis": "balance-of-payments services code 4.1",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "N",
 "family": "international-trade-in-services-annual",
 "label": "خدمات الأعمال الأخرى",
 "basis": "balance-of-payments services code 4",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "O",
@@ -1511,18 +1497,16 @@
 "family": "international-trade-in-services",
 "label": "خدمات الشخصية والثقافية والترفيهية",
 "basis": "balance-of-payments services code 10",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "P",
 "family": "international-trade-in-services-annual",
 "label": "خدمات الشخصية والثقافية والترفيهية",
 "basis": "balance-of-payments services code 10",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "Q",
@@ -1613,18 +1597,16 @@
 "family": "international-trade-in-services",
 "label": "خدمات الشخصية والثقافية والترفيهية",
 "basis": "balance-of-payments services code 10",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "Q",
 "family": "international-trade-in-services-annual",
 "label": "خدمات الشخصية والثقافية والترفيهية",
 "basis": "balance-of-payments services code 10",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "R",
@@ -1667,18 +1649,16 @@
 "family": "international-trade-in-services",
 "label": "خدمات الشخصية والثقافية والترفيهية",
 "basis": "balance-of-payments services code 10",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "R",
 "family": "international-trade-in-services-annual",
 "label": "خدمات الشخصية والثقافية والترفيهية",
 "basis": "balance-of-payments services code 10",
-"kept": true,
-"why": "اسم المجموعة يذكر النشاط في عنوانها نفسه",
-"published_on": []
+"kept": false,
+"why": "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"
 },
 {
 "sector": "S",
@@ -1707,6 +1687,6 @@
 "published_on": []
 }
 ],
-"published": 6,
-"kept_not_published": 131
+"published": 4,
+"kept_not_published": 117
 }

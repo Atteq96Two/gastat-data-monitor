@@ -3,15 +3,15 @@
 "statuses": {
 "consumer_good": 666,
 "not_sector": 1177,
-"mapped": 1093,
+"mapped": 1087,
 "aggregate": 79,
 "unresolved": 23,
-"classification_without_sector": 69
+"classification_without_sector": 75
 },
 "match_types": {
 "sub_activity": 956,
 "exact": 91,
-"part_of_broader_group": 137
+"part_of_broader_group": 121
 },
 "labels": [
 {
@@ -20368,36 +20368,14 @@
 {
 "family": "international-trade-in-services",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-services_export",
 "international-trade-in-services_import",
 "international-trade-in-services_trade-balance"
 ],
 "n_datasets": 3,
-"matches": [
-{
-"sector": "G",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4.1",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-},
-{
-"sector": "M",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4.1",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-},
-{
-"sector": "N",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4.1",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-services",
@@ -20581,29 +20559,14 @@
 {
 "family": "international-trade-in-services",
 "label": "خدمات الأعمال الأخرى",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-services_export",
 "international-trade-in-services_import",
 "international-trade-in-services_trade-balance"
 ],
 "n_datasets": 3,
-"matches": [
-{
-"sector": "M",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-},
-{
-"sector": "N",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-services",
@@ -20720,36 +20683,14 @@
 {
 "family": "international-trade-in-services",
 "label": "خدمات الشخصية والثقافية والترفيهية",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-services_export",
 "international-trade-in-services_import",
 "international-trade-in-services_trade-balance"
 ],
 "n_datasets": 3,
-"matches": [
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 10",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 10",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-},
-{
-"sector": "R",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 10",
-"dataset": "international-trade-in-services_export",
-"confidence": "high"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-services",
@@ -21256,36 +21197,14 @@
 {
 "family": "international-trade-in-services-annual",
 "label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-services-annual_export",
 "international-trade-in-services-annual_import",
 "international-trade-in-services-annual_trade-balance"
 ],
 "n_datasets": 3,
-"matches": [
-{
-"sector": "G",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4.1",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-},
-{
-"sector": "M",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4.1",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-},
-{
-"sector": "N",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4.1",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-services-annual",
@@ -21469,29 +21388,14 @@
 {
 "family": "international-trade-in-services-annual",
 "label": "خدمات الأعمال الأخرى",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-services-annual_export",
 "international-trade-in-services-annual_import",
 "international-trade-in-services-annual_trade-balance"
 ],
 "n_datasets": 3,
-"matches": [
-{
-"sector": "M",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-},
-{
-"sector": "N",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 4",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-services-annual",
@@ -21608,36 +21512,14 @@
 {
 "family": "international-trade-in-services-annual",
 "label": "خدمات الشخصية والثقافية والترفيهية",
-"status": "mapped",
+"status": "classification_without_sector",
 "datasets": [
 "international-trade-in-services-annual_export",
 "international-trade-in-services-annual_import",
 "international-trade-in-services-annual_trade-balance"
 ],
 "n_datasets": 3,
-"matches": [
-{
-"sector": "P",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 10",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-},
-{
-"sector": "Q",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 10",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-},
-{
-"sector": "R",
-"match_type": "part_of_broader_group",
-"basis": "balance-of-payments services code 10",
-"dataset": "international-trade-in-services-annual_export",
-"confidence": "high"
-}
-]
+"note": "the wider group does not contain any activity of the sector map (gastat/sector_rules.py)"
 },
 {
 "family": "international-trade-in-services-annual",

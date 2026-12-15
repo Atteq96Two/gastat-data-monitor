@@ -30,6 +30,10 @@ RULES = [
     # source, so the mapping is removed (the page would otherwise assert a fact GASTAT does not state).
     (lambda f, l, b: f.startswith("international-trade-in-services") and b in ("balance-of-payments services code 1", "balance-of-payments services code 1.1", "balance-of-payments services code 1.2"), set(),
      "جدول الهيئة يفصّل «خدمات السفر» حسب غرض السفر فقط (لغرض الأعمال، لغرض شخصي) ولا يذكر أن الإقامة أو الطعام ضمنها؛ المصدر لا ينص على الاحتواء فلا نعدّها لهذا النشاط"),
+    # Owner decision (Round 12): the same class as travel. These services groups are named by kind of service (other business services, trade-related business services, personal / cultural /
+    # recreational), and the table does not say which activities they contain, so the mapping is removed rather than asserted.
+    (lambda f, l, b: f.startswith("international-trade-in-services") and b in ("balance-of-payments services code 4", "balance-of-payments services code 4.1", "balance-of-payments services code 10"), set(),
+     "المصدر لا ينص على أن هذه المجموعة من الخدمات تحتوي نشاطاً بعينه (اسمها نوع خدمة لا اسم نشاط)؛ لا نعدّها لأي نشاط"),
     (lambda f, l, b: b == "SITC Rev.4 3", {"B", "B_oil", "B_other"}, "الوقود المعدني يحتوي النفط الخام والغاز والفحم"),
     (lambda f, l, b: b == "SITC Rev.4 33", {"B_oil"}, "النفط ومنتجاته: يحتوي النفط الخام (وفيه منتجات التكرير التي هي من الصناعة التحويلية)"),
     (lambda f, l, b: b == "SITC Rev.4 34", {"D"}, "الغاز الطبيعي والمصنوع: يحتوي الغاز الموزع"),
@@ -151,8 +155,8 @@ TEMPLATE_CLAIMS = [
      "صارت: صف التعدين في الجدول هو صف «استخراج النفط الخام والغاز الطبيعي» نفسه؛ والتطابق في الأشهر المشتركة يفحصه الاختبار (ROW_ALIAS)"),
     ("صفحات الأنشطة: خدمات السفر على نشاط الإقامة والطعام", "«ضمن مجموعة خدمات السفر التي تشمل هذا النشاط وغيره»", "removed",
      "جدول الهيئة يفصّل السفر حسب الغرض (أعمال/شخصي) ولا يذكر الإقامة أو الطعام؛ المصدر لا ينص على الاحتواء فأُزيل الربط (القرار: إزالة لا إبقاء)"),
-    ("صفحات الأنشطة: عبارة «التي تشمل هذا النشاط وغيره»", "تقرر احتواء المجموعة للنشاط؛ مصدر الحكم قواعد sector_rules.RULES (تصنيفات الأمم المتحدة CPC/SITC/HS وCOICOP) لا خلية من الهيئة", "open",
-     "الحالات الخمس الباقية من الصنف نفسه كـ«خدمات السفر»: «خدمات الأعمال الأخرى» ← M وN، «المتعلقة بالتجارة…» ← G وM وN، «خدمات الشخصية والثقافية والترفيهية» ← P وQ وR (في خدمات ميزان المدفوعات): الاسم لا يذكر النشاط كاملاً. لم تُغيَّر لأن الطلب خصّ السفر؛ بانتظار قرارك"),
+    ("صفحات الأنشطة: عبارة «التي تشمل هذا النشاط وغيره»", "حكم الاحتواء مصدره قواعد sector_rules.RULES (تصنيفات الأمم المتحدة CPC/SITC/HS وCOICOP) لا خلية من الهيئة", "removed",
+     "الحالات من صنف «خدمات السفر» أُزيلت بقرارك: «خدمات الأعمال الأخرى» (M وN) و«المتعلقة بالتجارة…» (G وM وN) و«خدمات الشخصية والثقافية والترفيهية» (P وQ وR) في خدمات ميزان المدفوعات. تبقى قواعد السلع والأسعار (تصنيفات الأمم المتحدة) وهي مسجلة بأسبابها في broader_audit.json"),
     ("صفحات الأنشطة: «يستند إليه تصنيف الهيئة» (ISIC4)", "تعريف النشاط بالتصنيف الدولي ISIC4", "sourced",
      "عنوان جدول أسعار المنتجين 2.2 يذكر ISIC، وcatalog/classification.json يسجل التصنيف لكل جدول"),
     ("بطاقات: أسماء سنة الأساس 2023 / 2021", "«2023 = 100» (أسعار المستهلكين والمنتجين والناتج والعقار والتجارة الخارجية والجملة والتجزئة) و«2021 = 100» (الإنتاج الصناعي)", "sourced",
