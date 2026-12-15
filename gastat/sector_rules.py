@@ -26,6 +26,10 @@ RULES = [
      "قسم الأحجار والمعادن الثمينة يحتوي منتجات تعدين المعادن الثمينة (ويضم معها المجوهرات)"),
     (lambda f, l, b: b.startswith("HS section by name (لؤلؤ"), set(),
      "قسم اللؤلؤ والأحجار الكريمة والمجوهرات المقلدة سلع مصنوعة وليس ناتج تعدين"),
+    # Round 12: the services table splits «خدمات السفر» by purpose of travel only (business / personal); it never says that accommodation or food is inside it. Containment is not stated by the
+    # source, so the mapping is removed (the page would otherwise assert a fact GASTAT does not state).
+    (lambda f, l, b: f.startswith("international-trade-in-services") and b in ("balance-of-payments services code 1", "balance-of-payments services code 1.1", "balance-of-payments services code 1.2"), set(),
+     "جدول الهيئة يفصّل «خدمات السفر» حسب غرض السفر فقط (لغرض الأعمال، لغرض شخصي) ولا يذكر أن الإقامة أو الطعام ضمنها؛ المصدر لا ينص على الاحتواء فلا نعدّها لهذا النشاط"),
     (lambda f, l, b: b == "SITC Rev.4 3", {"B", "B_oil", "B_other"}, "الوقود المعدني يحتوي النفط الخام والغاز والفحم"),
     (lambda f, l, b: b == "SITC Rev.4 33", {"B_oil"}, "النفط ومنتجاته: يحتوي النفط الخام (وفيه منتجات التكرير التي هي من الصناعة التحويلية)"),
     (lambda f, l, b: b == "SITC Rev.4 34", {"D"}, "الغاز الطبيعي والمصنوع: يحتوي الغاز الموزع"),
@@ -66,6 +70,44 @@ PARENT_OWNER = {
     ("production", "B"): ("B_oil", "الرقم القياسي للإنتاج الصناعي لا ينشر من التعدين إلا القسم 06 (استخراج النفط الخام والغاز الطبيعي)"),
 }
 
+# ------------------------------------------------------------------ 2b. the reasons a page gives for a missing figure (Round 12: every string in one place, each a plain fact about the stored tables)
+# A reason says what the stored table does or does not contain; it never states the coverage of a GASTAT index from memory.
+NOT_PUBLISHED = "لا تنشره الهيئة لهذا النشاط"
+REASONS = dict(
+    size=NOT_PUBLISHED + ": جدول الناتج المحلي لا يتضمن صفاً لهذا النشاط",
+    production=NOT_PUBLISHED + ": جدول الرقم القياسي للإنتاج الصناعي لا يتضمن صفاً لهذا النشاط",
+    prices=NOT_PUBLISHED + ": جداول الأرقام القياسية للأسعار (المنتجين والجملة والمستهلكين) لا تتضمن صفاً مطابقاً لهذا النشاط",
+    trade="لا تنشر الهيئة بنداً لتجارة السلع أو الخدمات خاصاً بهذا النشاط",         # only the absence is stated: no group is described or defined on the page
+    employment=NOT_PUBLISHED + ": جداول سوق العمل لا تذكر هذا النشاط باسمه",
+    where=NOT_PUBLISHED + ": جدول التوظيف حسب المنطقة لا يذكر هذا النشاط باسمه",
+    confidence=NOT_PUBLISHED + ": جدول مؤشر ثقة الأعمال لا يتضمن صفاً لهذا النشاط",
+)
+# a sub-activity whose parent has the figure: the table has the parent's row only
+SUB_UNDER_PARENT = NOT_PUBLISHED + " منفصلاً: الرقم أعلاه لنشاط «%s» كله"
+# the parent's published row stands for one sub-activity only (the source says so); the other sub-activity gets this reason (PARENT_OWNER text)
+OWNER_REASON = NOT_PUBLISHED + ": %s"
+
+# ------------------------------------------------------------------ 2c. a sentence that compares with a wider figure is a full sentence with its own verb
+COMPARE_PREFIX = "وللمقارنة، "
+COMPARE_TEMPLATES = [re.compile(r"^مقارنة بالاقتصاد كله، (?:ارتفع|انخفض|استقر) .+ بنسبة [\d.,]+% في الفترة نفسها\.$"),
+                     re.compile(r"^وللمقارنة، (?:ارتفع|انخفض|استقر) .+ بنسبة [\d.,]+% في الفترة نفسها\.$"),
+                     re.compile(r"^وللمقارنة، (?:ارتفع|انخفض|استقر) .+ في الفترة نفسها\.$"),
+                     re.compile(r"^وللمقارنة، سجل .+ [\d.,]+ نقطة في الفترة نفسها\.$")]
+FRAGMENT_RE = re.compile(r"^\s*مقارنة\s+ب(?![^،]*،\s*(?:ارتفع|انخفض|استقر|سجل)\b)")            # «مقارنة بـ…» with no main verb after the comma: never a sentence of its own
+
+# ------------------------------------------------------------------ 2d. base year: read from the source table title, never written in a template
+BASE_RE = re.compile(r"(?<!\d)(\d{4})\s*=\s*100|100\s*=\s*(\d{4})(?!\d)")
+BASE_CLAIM_RE = re.compile(r"(?<!\d)(\d{4})\s*=\s*100|100\s*=\s*(\d{4})(?!\d)|سنة (?:ال)?أساس\w*\s*\(?\s*(\d{4})|سنة الأساس\s*(\d{4})")
+
+
+def base_year_of(meta):
+    """{year, field, title} when the table's own title (English or Arabic) states «100=YYYY» / «YYYY=100»; None when the source does not state a base year."""
+    for k in ("title_en", "title_ar"):
+        m = BASE_RE.search((meta or {}).get(k) or "")
+        if m:
+            return dict(year=int([g for g in m.groups() if g][0]), field=k, title=meta[k])
+    return None
+
 # ------------------------------------------------------------------ 3. wording
 CAUSAL_WORDS = ["لذلك", "بسبب", "مما أدى", "أدى إلى", "أدت إلى", "نتيجة", "بفضل", "جراء", "ناجم", "ناجمة", "يعزى", "تعزى", "يرجع", "ترجع", "بالتالي", "وبذلك", "لأن", "إثر", "نظراً", "حيث إن"]
 AGREEMENT_ERRORS = [
@@ -93,3 +135,30 @@ def system_of(family):
         if family.startswith(k):
             return v
     return None
+
+
+# ------------------------------------------------------------------ 4. Round 12, item 9: fixed template text that states a fact, and where each fact comes from
+# One row per finding of the scan of every fixed text on the sector pages (gastat/sector_story.py, this file) and, by pattern, on the cards (report_specs/*.yaml, _glossary.yaml, web/app.js).
+# status: fixed (the text now reads the fact from the source) | removed | sourced (the fact is quoted or read from a GASTAT cell / title) | open (listed for the owner's decision)
+TEMPLATE_CLAIMS = [
+    ("صفحات الأنشطة: عنوان الرسم", "«سنة الأساس 2023» مكتوبة في قالب الرسم لـ 22 نشاطاً (الإنتاج والأسعار)", "fixed",
+     "جدول الإنتاج الصناعي عنوانه 100=2021، أما 2023 فلأسعار المنتجين والجملة: السنة تُقرأ الآن من عنوان جدول كل سلسلة، وتُحذف حين لا يذكرها العنوان (أسعار المستهلكين 5.1، ثقة الأعمال)"),
+    ("صفحات الأنشطة: ملاحظة المنطقة", "«لا تذكر الهيئة في منهجيتها هل المقصود موقع تسجيل المنشأة أم موقع العمل» (ادعاء غياب عن منهجية لم تُقرأ كلها)", "removed",
+     "بقي «المنطقة الإدارية كما تنشرها الهيئة في الجدول»"),
+    ("صفحات الأنشطة: أسباب عدم النشر", "«الرقم القياسي للإنتاج الصناعي يغطي التعدين والصناعة التحويلية والكهرباء والمياه فقط» و«مؤشر ثقة الأعمال ينشر قطاعات الصناعة والخدمات والتشييد فقط» و«مؤشرات الأسعار تغطي…»", "fixed",
+     "أسباب تغطية مكتوبة من الذاكرة، وبعضها يناقض الصفحة (التعدين الأخرى): صارت كل الأسباب وقائع عن صفوف الجدول المخزن (لا صف لهذا النشاط)، في sector_rules.REASONS"),
+    ("صفحات الأنشطة: ملاحظة التعدين في الإنتاج", "«القسم 06 هو القسم الفرعي الوحيد الذي تنشره الهيئة ضمن التعدين»", "fixed",
+     "صارت: صف التعدين في الجدول هو صف «استخراج النفط الخام والغاز الطبيعي» نفسه؛ والتطابق في الأشهر المشتركة يفحصه الاختبار (ROW_ALIAS)"),
+    ("صفحات الأنشطة: خدمات السفر على نشاط الإقامة والطعام", "«ضمن مجموعة خدمات السفر التي تشمل هذا النشاط وغيره»", "removed",
+     "جدول الهيئة يفصّل السفر حسب الغرض (أعمال/شخصي) ولا يذكر الإقامة أو الطعام؛ المصدر لا ينص على الاحتواء فأُزيل الربط (القرار: إزالة لا إبقاء)"),
+    ("صفحات الأنشطة: عبارة «التي تشمل هذا النشاط وغيره»", "تقرر احتواء المجموعة للنشاط؛ مصدر الحكم قواعد sector_rules.RULES (تصنيفات الأمم المتحدة CPC/SITC/HS وCOICOP) لا خلية من الهيئة", "open",
+     "الحالات الخمس الباقية من الصنف نفسه كـ«خدمات السفر»: «خدمات الأعمال الأخرى» ← M وN، «المتعلقة بالتجارة…» ← G وM وN، «خدمات الشخصية والثقافية والترفيهية» ← P وQ وR (في خدمات ميزان المدفوعات): الاسم لا يذكر النشاط كاملاً. لم تُغيَّر لأن الطلب خصّ السفر؛ بانتظار قرارك"),
+    ("صفحات الأنشطة: «يستند إليه تصنيف الهيئة» (ISIC4)", "تعريف النشاط بالتصنيف الدولي ISIC4", "sourced",
+     "عنوان جدول أسعار المنتجين 2.2 يذكر ISIC، وcatalog/classification.json يسجل التصنيف لكل جدول"),
+    ("بطاقات: أسماء سنة الأساس 2023 / 2021", "«2023 = 100» (أسعار المستهلكين والمنتجين والناتج والعقار والتجارة الخارجية والجملة والتجزئة) و«2021 = 100» (الإنتاج الصناعي)", "sourced",
+     "كل سنة تطابق عنوان جدول من جداول البطاقة نفسها في الفهرس؛ يفحص tests/test_wording.py ذلك الآن"),
+    ("بطاقات: نطاقات زمنية مكتوبة في النص", "السياحة «لا تنشر الهيئة … إلا في إصدارات الربع الثاني 2025 وما بعده»، التجارة «ينشر جدول الهيئة الأقسام من يناير 2025 فقط»، الإنتاج «السلسلة الشهرية تبدأ في يناير 2023»، أسعار المستهلكين «من أغسطس 2025/2026/2027»", "open",
+     "وقائع عن مدى البيانات المخزنة مكتوبة يدوياً في ملفات المواصفات؛ قد تتقادم حين تضيف الهيئة فترات. لم تُغيَّر هذه الجولة؛ تُقرأ من الجداول في جولة لاحقة إن أردت"),
+    ("بطاقات: مسرد المصطلحات", "28 مدخلاً بلا اقتباس حرفي (تعريفات الناتج والتجارة والعمل والثقة…)", "sourced",
+     "كل مدخل يذكر المستند الذي استُمد منه (تقرير المنهجية أو نشرة أو ورقة المقدمة) في source_ar"),
+]

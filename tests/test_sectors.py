@@ -60,7 +60,10 @@ check("mining prices: the ores-and-minerals wholesale group sits on the other-mi
       and any(x.get("group_id") == "B_other" and "الركازات" in x["text"] and "التي تشمل هذا النشاط وغيره" in x["text"] for x in sec_of("B", "prices")["sentences"]))
 check("the oil and other-mining parts exist and fall back to the whole mining section where the source does not split it", sec_of("B_oil", "employment")["status"] == "broader" and sec_of("B_oil", "size")["status"] == "ok")
 check("accommodation and food: CPI restaurant items", all(w in texts("I", "prices") for w in ("المطاعم", "خدمات الإقامة")))
-check("accommodation and food: tourism-linked items (travel services) and employment", "السفر" in texts("I", "trade") or "لغرض" in texts("I", "trade"))
+# Round 12 (approved by the owner): «خدمات السفر» is no longer shown for this activity. GASTAT's services table splits it by purpose of travel (business / personal) and never says it
+# contains accommodation or food, so the source does not state the containment. The page says only that no item is published for this activity, and describes no travel group.
+check("accommodation and food: no travel-services group on the trade section; it says only that GASTAT publishes no trade item for this activity",
+      "السفر" not in texts("I", "trade") and "لغرض" not in texts("I", "trade") and sec_of("I", "trade")["status"] == "missing" and sec_of("I", "trade")["missing_line"] == "لا تنشر الهيئة بنداً لتجارة السلع أو الخدمات خاصاً بهذا النشاط")
 
 # ---- every number in a sentence equals a stored GASTAT cell (or is derived from such cells, and said to be)
 cache = {}

@@ -37,19 +37,36 @@ import pandas as pd
 revs = pd.read_parquet(ROOT / "registry" / "revisions.parquet")
 revs = revs[revs["dataset_id"] == "industrial-production-index-1_3"]
 alias = {"التعدين واستغلال المحاجر": "التعدين واستغلال المحاجر", "الصناعة التحويلية": "الصناعة التحويلية", "إمدادات الكهرباء والغاز والبخار وتكييف الهواء": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء", "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات": "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها"}
+# the latest published value of a month: the newest edition of the time-series sheet (sheet 3) that prints it. Manufacturing (ISIC4) is the weighted average of refining and the rest of
+# manufacturing with GASTAT's own weights (the card's rule, stated in reportv2._ipi_frame), so it is recomputed here from the same latest published values.
+t3 = pd.read_parquet(ROOT / "data/economic/industrial-production-index-1_3.parquet")
+def latest3(name, p, what="index"):
+    g = t3[(t3["row_label_ar"] == name) & (t3["period"] == p) & (t3["measure_type"] == what)].sort_values("release_date")
+    return float(g["value"].iloc[-1]) if len(g) else None
+REF, MAN = "صنع فحم الكوك والمنتجات النفطية المكررة", "الصناعة التحويلية"
+wr, wm_ = latest3(REF, "2026-09", "weight"), latest3(MAN, "2026-09", "weight")
+parts = {"التعدين واستغلال المحاجر": ["استخراج النفط الخام والغاز الطبيعي"], "الصناعة التحويلية": [REF, MAN], "إمدادات الكهرباء والغاز والبخار وتكييف الهواء": ["إمدادات الكهرباء والغاز والبخار وتكييف الهواء"],
+         "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات": ["إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها"]}
+def latest_published(label, p):
+    if label == "الصناعة التحويلية":
+        a, b = latest3(REF, p), latest3(MAN, p)
+        return None if a is None or b is None else (wr * a + wm_ * b) / (wr + wm_)
+    return latest3(parts[label][0], p)
 for row in tab["rows"]:
     g = t2[t2["row_label_ar"] == alias[row["label"]]]
     for p, v in zip(tab["periods"], row["vals"]):
+        # item 10: whatever GASTAT revised, the card shows the latest published value, exactly (to the four decimals GASTAT prints), never a value within a tolerance of it
+        exp = latest_published(row["label"], p)
+        check(exp is not None and abs(round(exp, 4) - v) < 1e-9, f"ipi: {row['label']} {p} card {v} vs latest published {exp}")
         pg = g[(g["period"] == p) & (g["col_label_ar"] == "المؤشر")]
         if len(pg):
-            # Sheet 2 prints only the latest months; the card computes every month from the newest time series (sheet 3). A month the newest
-            # edition no longer prints keeps the earlier edition's value, and if GASTAT revised the underlying series after that edition
-            # (logged in registry/revisions.parquet) the computed value legitimately differs from it.
+            # Sheet 2 prints only the latest months; a month the newest edition no longer prints keeps the earlier edition's value. Where that value differs from the card, GASTAT must have
+            # revised the underlying series after that edition (logged in registry/revisions.parquet); the card then carries the revised value (checked exactly above).
             pub, rel = float(pg["value"].iloc[-1]), str(pg["release_date"].iloc[-1])
             if abs(pub - v) < 0.001:
                 continue
-            rv = revs[(revs["period"] == p) & (revs["new_release"] > rel)]
-            check(len(rv) > 0 and abs(pub - v) < 0.5, f"ipi: {row['label']} {p} computed {v} vs published {pub} (edition of {rel}) and no later revision logged for that month")
+            rv = revs[(revs["period"] == p) & (revs["new_release"] > rel) & (revs["row"].isin(parts[row["label"]]))]
+            check(len(rv) > 0, f"ipi: {row['label']} {p} computed {v} vs published {pub} (edition of {rel}) and no later revision logged for that month")
     last = tab["periods"][-1]
     for col, key in (("معدل التغير / سنوي", "yoy"), ("معدل التغير / شهري", "mom")):
         pub = g[(g["period"] == last) & (g["col_label_ar"] == col)]["value"].iloc[-1] * 100

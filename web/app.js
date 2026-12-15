@@ -220,7 +220,7 @@ function renderSector(s, ix, body) {
     if (sec.status === 'broader' && sec.broader && sec.broader.length) w.append(el('p', 'tag-broader', 'ضمن مجموعة أوسع: ' + sec.broader.join('، ')));
     if (sec.status === 'missing') { w.append(el('p', 'na-line', sec.missing_line)); body.append(w); continue; }
     for (const x of sec.sentences) {
-      const p = el('p', 'sent' + (x.missing ? ' na-line' : '') + (x.group ? ' grp' : ''));
+      const p = el('p', 'sent' + (x.missing ? ' na-line' : '') + (x.group ? ' grp' : '') + (x.component ? ' comp' : ''));
       if (x.group_id) { const g = el('a', 'grp-l', x.group + ': '); g.href = '#sector/' + x.group_id; p.append(g); p.append(document.createTextNode(x.text.startsWith(x.group + ':') ? x.text.slice(x.group.length + 1).trim() : x.text)); } else p.append(document.createTextNode(x.text));
       if (x.broader && sec.status !== 'broader') p.append(el('span', 'tag-broader inline', 'ضمن مجموعة أوسع: ' + x.broader));
       if (x.refs && x.refs.length) {

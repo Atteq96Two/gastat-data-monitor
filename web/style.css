@@ -304,5 +304,5 @@ details.sec .tblwrap{padding:4px 6px}
 
 .cov{display:inline-block;margin:6px 0 0;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--ink-3);background:var(--surface-2)}
 .sent.opening{font-weight:600;line-height:1.9;margin:12px 0 18px}
-.sent.grp{margin-inline-start:14px;border-inline-start:3px solid var(--line);padding-inline-start:10px}.grp-l{font-weight:700;text-decoration:none;color:var(--ink)}.grp-l:hover{text-decoration:underline}
+.sent.grp{margin-inline-start:14px;border-inline-start:3px solid var(--line);padding-inline-start:10px}.grp-l{font-weight:700;text-decoration:none;color:var(--ink)}.grp-l:hover{text-decoration:underline}.sent.comp{margin-inline-start:24px;border-inline-start:2px solid var(--line);padding-inline-start:10px;font-size:.96em}
 .kids{margin:6px 0;font-size:14px}.kids a{color:var(--growth)}
