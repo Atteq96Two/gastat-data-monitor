@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-11T02:06:51+00:00",
+ "generated_at": "2026-12-15T05:47:54+00:00",
  "releases": [
+  {
+   "publication_id": 28280998,
+   "title_ar": "الرقم القياسي لأسعار المنتجين أكتوبر 2026",
+   "title_en": "Producer Price Index for October 2026",
+   "release_date": "2026-12-15",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-10",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 28280946,
+   "title_ar": "الرقم القياسي لأسعار الجملة لشهر نوفمبر 2026",
+   "title_en": "Wholesale Price Index – November 2026",
+   "release_date": "2026-12-15",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-11",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 28280894,
+   "title_ar": "الرقم القياسي لأسعار المستهلك لشهر نوفمبر 2026",
+   "title_en": "Consumer Price Index – November 2026",
+   "release_date": "2026-12-15",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-11",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 28265058,
+   "title_ar": "متوسطات أسعار السلع والخدمات لشهر نوفمبر 2026",
+   "title_en": "Average service prices for November 2026",
+   "release_date": "2026-12-15",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-11",
+   "status": "processed"
+  },
+  {
+   "publication_id": 28284587,
+   "title_ar": "إحصاءات الأمن الغذائي 2025",
+   "title_en": "Food Security Statistics 2025",
+   "release_date": "2026-12-14",
+   "domain": "Environmental and Spatial Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
   {
    "publication_id": 28275766,
    "title_ar": "الرقم القياسي للإنتاج الصناعي لشهر أكتوبر 2026",
@@ -8,7 +53,7 @@
    "release_date": "2026-12-10",
    "domain": "Economic Statistics",
    "reference_period": "2026-10",
-   "status": "processed_with_quarantine"
+   "status": "processed"
   },
   {
    "publication_id": 28272093,
@@ -224,51 +269,6 @@
    "release_date": "2026-11-09",
    "domain": "Economic Statistics",
    "reference_period": "2026-10",
-   "status": "processed"
-  },
-  {
-   "publication_id": 27548335,
-   "title_ar": "إحصاءات النقل على الطرق لعام 2025",
-   "title_en": "Road Transport Statistics 2025",
-   "release_date": "2026-11-05",
-   "domain": "Environmental and Spatial Statistics",
-   "reference_period": "2025",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27489192,
-   "title_ar": "إحصاءات نفاذ واستخدام تقنية المعلومات والاتصالات للأسر والأفراد لعام 2026",
-   "title_en": "ICT Access and Usage Statistics by Households and Individuals 2026",
-   "release_date": "2026-11-01",
-   "domain": "Economic Statistics",
-   "reference_period": "2026",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27489085,
-   "title_ar": "التقديرات السريعة للناتج المحلي الإجمالي للربع الثالث 2026",
-   "title_en": "GDP - Flash Estimate Q3/2026",
-   "release_date": "2026-11-01",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-Q3",
-   "status": "processed"
-  },
-  {
-   "publication_id": 27407577,
-   "title_ar": "إحصاءات الأعمال الهيكلية لعام 2025",
-   "title_en": "Structural Business Statistics 2025",
-   "release_date": "2026-10-29",
-   "domain": "Economic Statistics",
-   "reference_period": "2025",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27354142,
-   "title_ar": "التجارة الدولية في الخدمات لعام 2025",
-   "title_en": "International Trade in Services, 2025",
-   "release_date": "2026-10-29",
-   "domain": "Economic Statistics",
-   "reference_period": "2025",
    "status": "processed"
   }
  ]

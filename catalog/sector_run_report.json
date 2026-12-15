@@ -1,5 +1,8 @@
 {
- "unmapped": 23,
- "new_unmapped": [],
+ "unmapped": 25,
+ "new_unmapped": [
+  "producer-price-index-for | الأرقـــام القياســـية / أكتوبر 2025",
+  "producer-price-index-for | الأرقـــام القياســـية / أكتوبر 2026"
+ ],
  "review_sheet": "docs/sector_review.xlsx"
 }

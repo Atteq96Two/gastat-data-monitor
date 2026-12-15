@@ -1,0 +1,13 @@
+{
+ "publication_id": "28265058",
+ "title_en": "Average service prices for November 2026",
+ "release_date": "2026-12-15",
+ "pdf_url": "https://www.stats.gov.sa/documents/20117/2435267/Average+Prices+of+Goods+and+Services+Nov+2026+AR_EN.pdf/175b0eb9-cf85-f6b4-2b14-ad3a955b2ad6",
+ "source": "pdf",
+ "sentences": [
+  "متوسطات أسعار."
+ ],
+ "words": 2,
+ "extractor": "pymupdf 2.2",
+ "extracted_in": "github-actions"
+}

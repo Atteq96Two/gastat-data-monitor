@@ -1,0 +1,404 @@
+{
+ "publication_id": "28280946",
+ "datasets": 6,
+ "insight_count": 9,
+ "headline_ids": [
+  "28280946-001",
+  "28280946-002",
+  "28280946-003",
+  "28280946-004",
+  "28280946-005",
+  "28280946-008",
+  "28280946-009"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "wholesale-price-index_1-1",
+   "sheet": "1.1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | الأرقام القياسية / نوفمبر: 112.02 نقطة في نوفمبر 2026، ومقابل 105.79 (+5.89%) في نوفمبر 2025.",
+   "text_en": "General index | Index Numbers / Nov: 112.02 points in November 2026, and versus 105.79 (+5.89%) in November 2025.",
+   "numbers": {
+    "value": 112.0190086619,
+    "period": "2026-11",
+    "yoy_value": 105.7930470756,
+    "yoy_period": "2025-11",
+    "yoy_diff": 6.2259615864,
+    "yoy_pct": 5.8850385337
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 112.0190086619,
+     "cell": "1.1!R14C6",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2025-11",
+     "value": 105.7930470756,
+     "cell": "1.1!R14C4",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "الرقم القياسي العام | الأرقام القياسية / نوفمبر",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار الجملة حسب الأبواب الرئيسة Summary of Wholesale Price Indices and Rates of ChangeBy Main Divisions 2023=100 Index Numbers Rate of Change in Nov 2026 Compared with (%)",
+   "also_in_tables": [
+    "wholesale-price-index_1-1",
+    "wholesale-price-index_1-2"
+   ],
+   "id": "28280946-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "wholesale-price-index_1-1",
+   "sheet": "1.1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "المجموع دون الطاقة | الأرقام القياسية / نوفمبر: 106.15 نقطة في نوفمبر 2026، ومقابل 100.63 (+5.48%) في نوفمبر 2025.",
+   "text_en": "General Price Index Excluding Energy | Index Numbers / Nov: 106.15 points in November 2026, and versus 100.63 (+5.48%) in November 2025.",
+   "numbers": {
+    "value": 106.1463921074,
+    "period": "2026-11",
+    "yoy_value": 100.6302024623,
+    "yoy_period": "2025-11",
+    "yoy_diff": 5.516189645,
+    "yoy_pct": 5.4816441884
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 106.1463921074,
+     "cell": "1.1!R38C6",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2025-11",
+     "value": 100.6302024623,
+     "cell": "1.1!R38C4",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "المجموع دون الطاقة | الأرقام القياسية / نوفمبر",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار الجملة حسب مؤشرات الطاقة Summary of Wholesale Price Indices and Rates of Change by Energy Indices 2023=100 Index Numbers Rate of Change in Nov 2026 Compared with (%)",
+   "id": "28280946-002",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "wholesale-price-index_2-3",
+   "sheet": "2.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "المنطقة الشرقية: 6.95% في نوفمبر 2026، مقابل 5.31% (+1.64 نقطة مئوية) في أكتوبر 2026، ومقابل 3.48% (+3.48 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "Eastern Province / معدل التغير السنوي Annual Rate of Change: 6.95% in November 2026, versus 5.31% (+1.64 percentage points) in October 2026, and versus 3.48% (+3.48 percentage points) in November 2025.",
+   "numbers": {
+    "value": 6.953334652,
+    "period": "2026-11",
+    "prev_value": 5.3149642467,
+    "prev_period": "2026-10",
+    "prev_diff": 1.6383704053,
+    "yoy_value": 3.4772084584,
+    "yoy_period": "2025-11",
+    "yoy_diff": 3.4761261935,
+    "history_observations": 35,
+    "history_start": "2024-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 6.953334652,
+     "cell": "2.3!R48C11",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-10",
+     "value": 5.3149642467,
+     "cell": "2.3!R47C11",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2025-11",
+     "value": 3.4772084584,
+     "cell": "2.3!R35C11",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "المنطقة الشرقية",
+   "table_title": "السلسة الزمنية لمعدلات التغيّر السنوية حسب المناطق الإدارية Time Series of Annual Rates of Change by Administrative Region 2023=100 معدل التغير السنوي Annual Rate of Change",
+   "id": "28280946-003",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "wholesale-price-index_2-2",
+   "sheet": "2.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "جازان: 0.35% في نوفمبر 2026، مقابل 1.72% (-1.37 نقطة مئوية) في أكتوبر 2026، ومقابل -0.31% (+0.66 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "November | Jazan: 0.35% in November 2026, versus 1.72% (-1.37 percentage points) in October 2026, and versus -0.31% (+0.66 percentage points) in November 2025.",
+   "numbers": {
+    "value": 0.3485137568,
+    "period": "2026-11",
+    "prev_value": 1.72007801,
+    "prev_period": "2026-10",
+    "prev_diff": -1.3715642532,
+    "yoy_value": -0.3095047148,
+    "yoy_period": "2025-11",
+    "yoy_diff": 0.6580184716,
+    "history_observations": 46,
+    "history_start": "2023-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.3485137568,
+     "cell": "2.2!R57C16",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-10",
+     "value": 1.72007801,
+     "cell": "2.2!R56C16",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2025-11",
+     "value": -0.3095047148,
+     "cell": "2.2!R45C16",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "جازان",
+   "table_title": "معدل التغير الشهري Monthly Rate of Change",
+   "id": "28280946-004",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "wholesale-price-index_2-2",
+   "sheet": "2.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الرياض: 0.52% في نوفمبر 2026، مقابل 0.42% (+0.1 نقطة مئوية) في أكتوبر 2026، ومقابل -0.67% (+1.19 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "November | Riyadh: 0.52% in November 2026, versus 0.42% (+0.1 percentage points) in October 2026, and versus -0.67% (+1.19 percentage points) in November 2025.",
+   "numbers": {
+    "value": 0.5195057392,
+    "period": "2026-11",
+    "prev_value": 0.4208018584,
+    "prev_period": "2026-10",
+    "prev_diff": 0.0987038808,
+    "yoy_value": -0.6717960659,
+    "yoy_period": "2025-11",
+    "yoy_diff": 1.1913018051,
+    "history_observations": 46,
+    "history_start": "2023-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.5195057392,
+     "cell": "2.2!R57C7",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.4208018584,
+     "cell": "2.2!R56C7",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2025-11",
+     "value": -0.6717960659,
+     "cell": "2.2!R45C7",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "الرياض",
+   "table_title": "معدل التغير الشهري Monthly Rate of Change",
+   "id": "28280946-005",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-price-index_1-1",
+   "sheet": "1.1",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 5 بنود هو سلع اخرى قابلة للنقل،فيما عدا المنتجات المعدنية والآلات والمعدات (1.66%) والأدنى هو المنتجات المعدنية والآلات والمعدات (-0.53%) في نوفمبر 2026 (الجدول: ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار الجملة حسب الأبواب الرئيسة).",
+   "text_en": "Highest of 5 items is Other transportable goods, except metal products, machinery and equipment (1.66%), lowest is Metal products, machinery and equipment (-0.53%) in November 2026 (table: Summary of Wholesale Price Indices and Rates of ChangeBy Main Divisions 2023=100 Index...).",
+   "numbers": {
+    "items": 5,
+    "highest": 1.6602475791,
+    "lowest": -0.5333541624,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1.6602475791,
+     "cell": "1.1!R18C8",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-11",
+     "value": -0.5333541624,
+     "cell": "1.1!R19C8",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار الجملة حسب الأبواب الرئيسة Summary of Wholesale Price Indices and Rates of ChangeBy Main Divisions 2023=100 Index Numbers Rate of Change in Nov 2026 Compared with (%)",
+   "id": "28280946-006",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-price-index_1-1",
+   "sheet": "1.1",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 5 بنود هو سلع اخرى قابلة للنقل،فيما عدا المنتجات المعدنية والآلات والمعدات (10.95%) والأدنى هو المنتجات المعدنية والآلات والمعدات (-0.97%) في نوفمبر 2026 (الجدول: ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار الجملة حسب الأبواب الرئيسة).",
+   "text_en": "Highest of 5 items is Other transportable goods, except metal products, machinery and equipment (10.95%), lowest is Metal products, machinery and equipment (-0.97%) in November 2026 (table: Summary of Wholesale Price Indices and Rates of ChangeBy Main Divisions 2023=100 Index...).",
+   "numbers": {
+    "items": 5,
+    "highest": 10.9548353781,
+    "lowest": -0.9650436456,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 10.9548353781,
+     "cell": "1.1!R18C7",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-11",
+     "value": -0.9650436456,
+     "cell": "1.1!R19C7",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار الجملة حسب الأبواب الرئيسة Summary of Wholesale Price Indices and Rates of ChangeBy Main Divisions 2023=100 Index Numbers Rate of Change in Nov 2026 Compared with (%)",
+   "id": "28280946-007",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-price-index_1-2",
+   "sheet": "1.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 535 بنداً هو بوليمرات كلوريد فينيل او اوليفينات مهلجنة اخرى (13%) والأدنى هو مجموعات أسلاك اشعال وغيرها من مجموعات الأسلاك (-11.08%) في نوفمبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات).",
+   "text_en": "Highest of 535 items is Polymers of vinyl chloride or other halogenated olefins, in primary forms (13%), lowest is Ignition wiring sets and other wiring sets (-11.08%) in November 2026 (table: Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate...).",
+   "numbers": {
+    "items": 535,
+    "highest": 12.9987452949,
+    "lowest": -11.0847455898,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 12.9987452949,
+     "cell": "1.2!R316C9",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-11",
+     "value": -11.0847455898,
+     "cell": "1.2!R501C9",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate of Change in Nov 2026 Compared with (%)",
+   "id": "28280946-008",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "wholesale-price-index_1-2",
+   "sheet": "1.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 535 بنداً هو مواد كحوليه، ومواد فينولية، ومواد كحولية-فينولية (57.74%) والأدنى هو فلزات ثمينة قاعدية وفلزات مكسوة بفلزات ثمينة (-17.81%) في نوفمبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات).",
+   "text_en": "Highest of 535 items is Alcohols, phenols and phenol-alcohols (57.74%), lowest is Base metals clad with precious metals (-17.81%) in November 2026 (table: Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate...).",
+   "numbers": {
+    "items": 535,
+    "highest": 57.7351753043,
+    "lowest": -17.8099262516,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 57.7351753043,
+     "cell": "1.2!R297C8",
+     "publication_id": "28280946"
+    },
+    {
+     "period": "2026-11",
+     "value": -17.8099262516,
+     "cell": "1.2!R433C8",
+     "publication_id": "28280946"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+   "series_label": "",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate of Change in Nov 2026 Compared with (%)",
+   "id": "28280946-009",
+   "headline": true
+  }
+ ],
+ "title_ar": "الرقم القياسي لأسعار الجملة لشهر نوفمبر 2026",
+ "title_en": "Wholesale Price Index – November 2026",
+ "release_date": "2026-12-15",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-15T05:47:54+00:00"
+}

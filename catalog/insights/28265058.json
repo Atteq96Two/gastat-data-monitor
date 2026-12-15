@@ -1,0 +1,325 @@
+{
+ "publication_id": "28265058",
+ "datasets": 4,
+ "insight_count": 8,
+ "headline_ids": [
+  "28265058-001",
+  "28265058-002",
+  "28265058-003",
+  "28265058-004",
+  "28265058-005",
+  "28265058-008"
+ ],
+ "insights": [
+  {
+   "kind": "mover_down",
+   "flag": "low",
+   "dataset_id": "average-service-prices-for_3",
+   "sheet": "3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع و الخدمات GOODS AND SERVICES | خيار محلي: -6.79% في نوفمبر 2026، مقابل -2.15% (-4.64 نقطة مئوية) في أكتوبر 2026، وهي الأدنى في البيانات المتاحة (منذ يناير 2026).",
+   "text_en": "السلع و الخدمات GOODS AND SERVICES | Local Cucumbers | نسبة التغير Percent Change: -6.79% in November 2026, versus -2.15% (-4.64 percentage points) in October 2026, the lowest in the available data (since January 2026).",
+   "numbers": {
+    "value": -6.79,
+    "period": "2026-11",
+    "prev_value": -2.15,
+    "prev_period": "2026-10",
+    "prev_diff": -4.64,
+    "history_start": "2026-01",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -6.79,
+     "cell": "3!R9C2",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-10",
+     "value": -2.15,
+     "cell": "3!R12C2",
+     "publication_id": "27741845"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع و الخدمات GOODS AND SERVICES | خيار محلي",
+   "table_title": "السلع والخدمات التي سجلت أكبر نسبة انخفاض خلال شهر نوفمبر 2026 م مقارنة بشهر أكتوبر 2026م Goods and services that recorded the highest percentage decrease during Nov 2026 comparing to Oct 2026 البنود نسبة التغير Percent Change Items",
+   "id": "28265058-001",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "average-service-prices-for_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع و الخدمات GOODS AND SERVICES | دخن: 5.17% في نوفمبر 2026، مقابل 1.42% (+3.75 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "السلع و الخدمات GOODS AND SERVICES | Millet | نسبة التغير Percent Change: 5.17% in November 2026, versus 1.42% (+3.75 percentage points) in October 2026.",
+   "numbers": {
+    "value": 5.17,
+    "period": "2026-11",
+    "prev_value": 1.42,
+    "prev_period": "2026-10",
+    "prev_diff": 3.75
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 5.17,
+     "cell": "2!R12C2",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-10",
+     "value": 1.42,
+     "cell": "2!R16C2",
+     "publication_id": "27741845"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع و الخدمات GOODS AND SERVICES | دخن",
+   "table_title": "السلع والخدمات التي سجلت أكبر نسبة ارتفاع خلال شهر نوفمبر 2026 م مقارنة بشهر أكتوبر 2026م Goods and services that recorded the highest percentage increase during Nov 2026 comparing to Oct 2026 البنود نسبة التغير Percent Change Items",
+   "id": "28265058-002",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "average-service-prices-for_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS | حديد تسليح 10 مم وطني: 0.15% في نوفمبر 2026، مقابل 1% (-0.85 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS | 10mm national Reinforcing iron | نسبة التغير Percent Change: 0.15% in November 2026, versus 1% (-0.85 percentage points) in October 2026.",
+   "numbers": {
+    "value": 0.15,
+    "period": "2026-11",
+    "prev_value": 1.0,
+    "prev_period": "2026-10",
+    "prev_diff": -0.85
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.15,
+     "cell": "2!R36C2",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-10",
+     "value": 1.0,
+     "cell": "2!R29C2",
+     "publication_id": "27741845"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع الإنشائية CONSTRUCTIONAL GOODS | حديد تسليح 10 مم وطني",
+   "table_title": "السلع والخدمات التي سجلت أكبر نسبة ارتفاع خلال شهر نوفمبر 2026 م مقارنة بشهر أكتوبر 2026م Goods and services that recorded the highest percentage increase during Nov 2026 comparing to Oct 2026 البنود نسبة التغير Percent Change Items",
+   "id": "28265058-003",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "average-service-prices-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses: الأعلى بين 25 بنداً هو طماطم محلي (11.85%) والأدنى هو كوسة محلية (-13.25%) في نوفمبر 2026.",
+   "text_en": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses: Highest of 25 items is Local tomatoes (11.85%), lowest is Local Zucchini (-13.25%) in November 2026.",
+   "numbers": {
+    "items": 25,
+    "highest": 11.85,
+    "lowest": -13.25,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 11.85,
+     "cell": "1!R87C7",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-11",
+     "value": -13.25,
+     "cell": "1!R90C7",
+     "publication_id": "28265058"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses",
+   "table_title": "متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، نوفمبر 2026م Average Prices and Monthly & Annual Changes in the Kingdom, Nov 2026 Average Prices Percent Change From Nov 2026 to",
+   "id": "28265058-004",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "average-service-prices-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 37 بنداً هو كيابل كهربائية 300 مم وطني (3.3%) والأدنى هو كيابل ربط الحديد صيني (-1.51%) في نوفمبر 2026 (الجدول: متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، نوفمبر 2026م).",
+   "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 37 items is 300mm national Electrical cables (3.3%), lowest is Chinese Iron-binding cables (-1.51%) in November 2026 (table: Average Prices and Monthly & Annual Changes in the Kingdom, Nov 2026 Average Prices...).",
+   "numbers": {
+    "items": 37,
+    "highest": 3.3,
+    "lowest": -1.51,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 3.3,
+     "cell": "1!R173C7",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-11",
+     "value": -1.51,
+     "cell": "1!R162C7",
+     "publication_id": "28265058"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع الإنشائية CONSTRUCTIONAL GOODS",
+   "table_title": "متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، نوفمبر 2026م Average Prices and Monthly & Annual Changes in the Kingdom, Nov 2026 Average Prices Percent Change From Nov 2026 to",
+   "id": "28265058-005",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "average-service-prices-for_1",
+   "sheet": "1",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 37 بنداً هو كيابل ربط الحديد صيني (31.26%) والأدنى هو خرسانة عادي 250 ك (-2.3%) في نوفمبر 2026 (الجدول: متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، نوفمبر 2026م).",
+   "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 37 items is Chinese Iron-binding cables (31.26%), lowest is 250 K Normal Concrete (-2.3%) in November 2026 (table: Average Prices and Monthly & Annual Changes in the Kingdom, Nov 2026 Average Prices...).",
+   "numbers": {
+    "items": 37,
+    "highest": 31.26,
+    "lowest": -2.3,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 31.26,
+     "cell": "1!R162C8",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-11",
+     "value": -2.3,
+     "cell": "1!R154C8",
+     "publication_id": "28265058"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع الإنشائية CONSTRUCTIONAL GOODS",
+   "table_title": "متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، نوفمبر 2026م Average Prices and Monthly & Annual Changes in the Kingdom, Nov 2026 Average Prices Percent Change From Nov 2026 to",
+   "id": "28265058-006",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "average-service-prices-for_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 3 بنود هو بلوك أسود مقاس 20 سم (0.62%) والأدنى هو خشب تشيلي (0.17%) في نوفمبر 2026.",
+   "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 3 items is 20cm black Block (0.62%), lowest is Chilian Wood (0.17%) in November 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 0.62,
+    "lowest": 0.17,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.62,
+     "cell": "2!R30C2",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-11",
+     "value": 0.17,
+     "cell": "2!R35C2",
+     "publication_id": "28265058"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع الإنشائية CONSTRUCTIONAL GOODS",
+   "table_title": "السلع والخدمات التي سجلت أكبر نسبة ارتفاع خلال شهر نوفمبر 2026 م مقارنة بشهر أكتوبر 2026م Goods and services that recorded the highest percentage increase during Nov 2026 comparing to Oct 2026 البنود نسبة التغير Percent Change Items",
+   "id": "28265058-007",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "average-service-prices-for_3",
+   "sheet": "3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 4 بنود هو مخلوط (رمل وبحص) (-0.34%) والأدنى هو كيابل ربط الحديد صيني (-1.51%) في نوفمبر 2026.",
+   "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 4 items is Mixed Sand (sand and pebble) (-0.34%), lowest is Chinese Iron-binding cables (-1.51%) in November 2026.",
+   "numbers": {
+    "items": 4,
+    "highest": -0.34,
+    "lowest": -1.51,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.34,
+     "cell": "3!R34C2",
+     "publication_id": "28265058"
+    },
+    {
+     "period": "2026-11",
+     "value": -1.51,
+     "cell": "3!R22C2",
+     "publication_id": "28265058"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+   "series_label": "السلع الإنشائية CONSTRUCTIONAL GOODS",
+   "table_title": "السلع والخدمات التي سجلت أكبر نسبة انخفاض خلال شهر نوفمبر 2026 م مقارنة بشهر أكتوبر 2026م Goods and services that recorded the highest percentage decrease during Nov 2026 comparing to Oct 2026 البنود نسبة التغير Percent Change Items",
+   "id": "28265058-008",
+   "headline": true
+  }
+ ],
+ "title_ar": "متوسطات أسعار السلع والخدمات لشهر نوفمبر 2026",
+ "title_en": "Average service prices for November 2026",
+ "release_date": "2026-12-15",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-15T05:47:54+00:00"
+}

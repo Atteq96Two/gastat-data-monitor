@@ -1,0 +1,1536 @@
+{
+ "publication_id": "28280894",
+ "datasets": 8,
+ "insight_count": 34,
+ "headline_ids": [
+  "28280894-001",
+  "28280894-002",
+  "28280894-003",
+  "28280894-004",
+  "28280894-013",
+  "28280894-014",
+  "28280894-015",
+  "28280894-016",
+  "28280894-018",
+  "28280894-019"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | تبوك: 1.47% في نوفمبر 2026، مقابل 0.99% (+0.48 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Tabouk: 1.47% in November 2026, versus 0.99% (+0.48 percentage points) in October 2026.",
+   "numbers": {
+    "value": 1.4701944508,
+    "period": "2026-11",
+    "prev_value": 0.9911077634,
+    "prev_period": "2026-10",
+    "prev_diff": 0.4790866873
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1.4701944508,
+     "cell": "3.2!R12C10",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.9911077634,
+     "cell": "3.2!R12C10",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | تبوك",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / حائل: 0.38% في نوفمبر 2026، مقابل -0.06% (+0.44 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | Hail: 0.38% in November 2026, versus -0.06% (+0.44 percentage points) in October 2026.",
+   "numbers": {
+    "value": 0.3802973248,
+    "period": "2026-11",
+    "prev_value": -0.0607663603,
+    "prev_period": "2026-10",
+    "prev_diff": 0.4410636851
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.3802973248,
+     "cell": "3.3!R12C11",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.0607663603,
+     "cell": "3.3!R12C11",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / حائل",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | عسير: 1.73% في نوفمبر 2026، مقابل 1.3% (+0.43 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Aseer: 1.73% in November 2026, versus 1.3% (+0.43 percentage points) in October 2026.",
+   "numbers": {
+    "value": 1.7281600992,
+    "period": "2026-11",
+    "prev_value": 1.2952313674,
+    "prev_period": "2026-10",
+    "prev_diff": 0.4329287318
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1.7281600992,
+     "cell": "3.2!R12C9",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 1.2952313674,
+     "cell": "3.2!R12C9",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | عسير",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / عسير: 0.28% في نوفمبر 2026، مقابل -0.11% (+0.39 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | Aseer: 0.28% in November 2026, versus -0.11% (+0.39 percentage points) in October 2026.",
+   "numbers": {
+    "value": 0.2806926633,
+    "period": "2026-11",
+    "prev_value": -0.1134985981,
+    "prev_period": "2026-10",
+    "prev_diff": 0.3941912614
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.2806926633,
+     "cell": "3.3!R12C9",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.1134985981,
+     "cell": "3.3!R12C9",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / عسير",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / الرياض: -0.09% في نوفمبر 2026، مقابل 0.24% (-0.33 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | Riyadh: -0.09% in November 2026, versus 0.24% (-0.33 percentage points) in October 2026.",
+   "numbers": {
+    "value": -0.090183083,
+    "period": "2026-11",
+    "prev_value": 0.2447578341,
+    "prev_period": "2026-10",
+    "prev_diff": -0.3349409172
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.090183083,
+     "cell": "3.3!R12C4",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.2447578341,
+     "cell": "3.3!R12C4",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / الرياض",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | حائل: 1.72% في نوفمبر 2026، مقابل 1.39% (+0.33 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Hail: 1.72% in November 2026, versus 1.39% (+0.33 percentage points) in October 2026.",
+   "numbers": {
+    "value": 1.7210180763,
+    "period": "2026-11",
+    "prev_value": 1.3947224019,
+    "prev_period": "2026-10",
+    "prev_diff": 0.3262956744
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1.7210180763,
+     "cell": "3.2!R12C11",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 1.3947224019,
+     "cell": "3.2!R12C11",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | حائل",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | المنطقة الشرقية: 2.08% في نوفمبر 2026، مقابل 1.76% (+0.32 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Eastern Province: 2.08% in November 2026, versus 1.76% (+0.32 percentage points) in October 2026.",
+   "numbers": {
+    "value": 2.0785798783,
+    "period": "2026-11",
+    "prev_value": 1.7622405995,
+    "prev_period": "2026-10",
+    "prev_diff": 0.3163392788
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2.0785798783,
+     "cell": "3.2!R12C8",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 1.7622405995,
+     "cell": "3.2!R12C8",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | المنطقة الشرقية",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-007",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | الحدود الشمالية: 2.67% في نوفمبر 2026، مقابل 2.95% (-0.28 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Northern Borders: 2.67% in November 2026, versus 2.95% (-0.28 percentage points) in October 2026.",
+   "numbers": {
+    "value": 2.6686576201,
+    "period": "2026-11",
+    "prev_value": 2.9524585043,
+    "prev_period": "2026-10",
+    "prev_diff": -0.2838008842
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2.6686576201,
+     "cell": "3.2!R12C12",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 2.9524585043,
+     "cell": "3.2!R12C12",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | الحدود الشمالية",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | القصي: -2.02% في نوفمبر 2026، مقابل -1.74% (-0.28 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Al Qassim: -2.02% in November 2026, versus -1.74% (-0.28 percentage points) in October 2026.",
+   "numbers": {
+    "value": -2.0199234198,
+    "period": "2026-11",
+    "prev_value": -1.736166382,
+    "prev_period": "2026-10",
+    "prev_diff": -0.2837570378
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -2.0199234198,
+     "cell": "3.2!R12C7",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -1.736166382,
+     "cell": "3.2!R12C7",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | القصي",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / الحدود الشمالية: 0% في نوفمبر 2026، مقابل -0.29% (+0.28 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | Northern Borders: 0% in November 2026, versus -0.29% (+0.28 percentage points) in October 2026.",
+   "numbers": {
+    "value": -0.0044343041,
+    "period": "2026-11",
+    "prev_value": -0.2874225562,
+    "prev_period": "2026-10",
+    "prev_diff": 0.2829882521
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.0044343041,
+     "cell": "3.3!R12C12",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.2874225562,
+     "cell": "3.3!R12C12",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / الحدود الشمالية",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / المنطقة الشرقية: 0.35% في نوفمبر 2026، مقابل 0.09% (+0.26 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | Eastern Province: 0.35% in November 2026, versus 0.09% (+0.26 percentage points) in October 2026.",
+   "numbers": {
+    "value": 0.3460093819,
+    "period": "2026-11",
+    "prev_value": 0.085402283,
+    "prev_period": "2026-10",
+    "prev_diff": 0.260607099
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.3460093819,
+     "cell": "3.3!R12C8",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.085402283,
+     "cell": "3.3!R12C8",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / المنطقة الشرقية",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / مكة المكرمة: 0.18% في نوفمبر 2026، مقابل -0.02% (+0.2 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "General Index | Makkah: 0.18% in November 2026, versus -0.02% (+0.2 percentage points) in October 2026.",
+   "numbers": {
+    "value": 0.1756150063,
+    "period": "2026-11",
+    "prev_value": -0.0220474427,
+    "prev_period": "2026-10",
+    "prev_diff": 0.1976624489
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.1756150063,
+     "cell": "3.3!R12C5",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.0220474427,
+     "cell": "3.3!R12C5",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / مكة المكرمة",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-012",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "consumer-price-index_5-2",
+   "sheet": "5.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإيجارات التقديرية للسكن: 2.97% في نوفمبر 2026، مقابل 3.14% (-0.17 نقطة مئوية) في أكتوبر 2026، ومقابل 5.3% (-2.33 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2024).",
+   "text_en": "IMPUTED RENTALS FOR HOUSING: 2.97% in November 2026, versus 3.14% (-0.17 percentage points) in October 2026, and versus 5.3% (-2.33 percentage points) in November 2025, the lowest in the available data (since January 2024).",
+   "numbers": {
+    "value": 2.9707165885,
+    "period": "2026-11",
+    "prev_value": 3.1376150894,
+    "prev_period": "2026-10",
+    "prev_diff": -0.1668985009,
+    "yoy_value": 5.2969215741,
+    "yoy_period": "2025-11",
+    "yoy_diff": -2.3262049856,
+    "history_start": "2024-01",
+    "history_observations": 35
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2.9707165885,
+     "cell": "5.2!R178C41",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 3.1376150894,
+     "cell": "5.2!R177C41",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 5.2969215741,
+     "cell": "5.2!R165C41",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الإيجارات التقديرية للسكن",
+   "table_title": "سلسلة معدل التغيّر السنوي حسب فئات الإنفاق ، 2014-2026 Annual Rate of Change Series By Expenditure Category 2014-2026",
+   "id": "28280894-013",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "consumer-price-index_5-2",
+   "sheet": "5.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإيجارات التقديرية للسكن للمالكين: 2.97% في نوفمبر 2026، مقابل 3.14% (-0.17 نقطة مئوية) في أكتوبر 2026، ومقابل 5.3% (-2.33 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2024).",
+   "text_en": "Imputed rentals of owner-occupiers for main residence: 2.97% in November 2026, versus 3.14% (-0.17 percentage points) in October 2026, and versus 5.3% (-2.33 percentage points) in November 2025, the lowest in the available data (since January 2024).",
+   "numbers": {
+    "value": 2.9707165885,
+    "period": "2026-11",
+    "prev_value": 3.1376150894,
+    "prev_period": "2026-10",
+    "prev_diff": -0.1668985009,
+    "yoy_value": 5.2969215741,
+    "yoy_period": "2025-11",
+    "yoy_diff": -2.3262049856,
+    "history_start": "2024-01",
+    "history_observations": 35
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2.9707165885,
+     "cell": "5.2!R178C42",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 3.1376150894,
+     "cell": "5.2!R177C42",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 5.2969215741,
+     "cell": "5.2!R165C42",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الإيجارات التقديرية للسكن للمالكين",
+   "table_title": "سلسلة معدل التغيّر السنوي حسب فئات الإنفاق ، 2014-2026 Annual Rate of Change Series By Expenditure Category 2014-2026",
+   "id": "28280894-014",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-price-index_5-1",
+   "sheet": "5.1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "باقة العطلات: 117.1 نقطة في نوفمبر 2026، مقابل 114.42 (+2.34%) في أكتوبر 2026، ومقابل 109.09 (+7.34%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+   "text_en": "Package holidays: 117.1 points in November 2026, versus 114.42 (+2.34%) in October 2026, and versus 109.09 (+7.34%) in November 2025, the highest in the available data (since January 2013).",
+   "numbers": {
+    "value": 117.0975773051,
+    "period": "2026-11",
+    "prev_value": 114.416033091,
+    "prev_period": "2026-10",
+    "prev_diff": 2.6815442141,
+    "prev_pct": 2.343678715,
+    "yoy_value": 109.0936231585,
+    "yoy_period": "2025-11",
+    "yoy_diff": 8.0039541466,
+    "yoy_pct": 7.3367754365,
+    "history_start": "2013-01",
+    "history_observations": 167
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 117.0975773051,
+     "cell": "5.1!R191C147",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 114.416033091,
+     "cell": "5.1!R190C147",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 109.0936231585,
+     "cell": "5.1!R178C147",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "باقة العطلات",
+   "table_title": "سلسلة الأرقام القياسية حسب فئات الإنفاق ، 2013-2026 Index Series by Expenditure Category, 2013-2026",
+   "id": "28280894-015",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-price-index_5-1",
+   "sheet": "5.1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "عروض العطلات: 117.1 نقطة في نوفمبر 2026، مقابل 114.42 (+2.34%) في أكتوبر 2026، ومقابل 109.09 (+7.34%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+   "text_en": "PACKAGE HOLIDAYS: 117.1 points in November 2026, versus 114.42 (+2.34%) in October 2026, and versus 109.09 (+7.34%) in November 2025, the highest in the available data (since January 2013).",
+   "numbers": {
+    "value": 117.0975773051,
+    "period": "2026-11",
+    "prev_value": 114.416033091,
+    "prev_period": "2026-10",
+    "prev_diff": 2.6815442141,
+    "prev_pct": 2.343678715,
+    "yoy_value": 109.0936231585,
+    "yoy_period": "2025-11",
+    "yoy_diff": 8.0039541466,
+    "yoy_pct": 7.3367754365,
+    "history_start": "2013-01",
+    "history_observations": 167
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 117.0975773051,
+     "cell": "5.1!R191C146",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 114.416033091,
+     "cell": "5.1!R190C146",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 109.0936231585,
+     "cell": "5.1!R178C146",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "عروض العطلات",
+   "table_title": "سلسلة الأرقام القياسية حسب فئات الإنفاق ، 2013-2026 Index Series by Expenditure Category, 2013-2026",
+   "id": "28280894-016",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-price-index_5-1",
+   "sheet": "5.1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "التأمين المرتبط بالنقل: 116.76 نقطة في نوفمبر 2026، مقابل 114.99 (+1.53%) في أكتوبر 2026، ومقابل 107.43 (+8.68%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+   "text_en": "Insurance connected with transport: 116.76 points in November 2026, versus 114.99 (+1.53%) in October 2026, and versus 107.43 (+8.68%) in November 2025, the highest in the available data (since January 2013).",
+   "numbers": {
+    "value": 116.7582755715,
+    "period": "2026-11",
+    "prev_value": 114.9937638941,
+    "prev_period": "2026-10",
+    "prev_diff": 1.7645116774,
+    "prev_pct": 1.5344411885,
+    "yoy_value": 107.4322996114,
+    "yoy_period": "2025-11",
+    "yoy_diff": 9.3259759601,
+    "yoy_pct": 8.6807933869,
+    "history_start": "2013-01",
+    "history_observations": 167
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 116.7582755715,
+     "cell": "5.1!R191C169",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 114.9937638941,
+     "cell": "5.1!R190C169",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 107.4322996114,
+     "cell": "5.1!R178C169",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "التأمين المرتبط بالنقل",
+   "table_title": "سلسلة الأرقام القياسية حسب فئات الإنفاق ، 2013-2026 Index Series by Expenditure Category, 2013-2026",
+   "id": "28280894-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-price-index_4-1",
+   "sheet": "4.1 ",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الأرقام القياسية Index Numbers / حائل: 106.11 نقطة في نوفمبر 2026، مقابل 105.71 (+0.38%) في أكتوبر 2026، ومقابل 104.32 (+1.72%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+   "text_en": "Hail: 106.11 points in November 2026, versus 105.71 (+0.38%) in October 2026, and versus 104.32 (+1.72%) in November 2025, the highest in the available data (since January 2013).",
+   "numbers": {
+    "value": 106.1106277574,
+    "period": "2026-11",
+    "prev_value": 105.7086207008,
+    "prev_period": "2026-10",
+    "prev_diff": 0.4020070566,
+    "prev_pct": 0.3802973248,
+    "yoy_value": 104.3153418674,
+    "yoy_period": "2025-11",
+    "yoy_diff": 1.7952858899,
+    "yoy_pct": 1.7210180763,
+    "history_start": "2013-01",
+    "history_observations": 167
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 106.1106277574,
+     "cell": "4.1 !R192C13",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 105.7086207008,
+     "cell": "4.1 !R191C13",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 104.3153418674,
+     "cell": "4.1 !R179C13",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الأرقام القياسية Index Numbers / حائل",
+   "table_title": "سلسلة الأرقام القياسية حسب المنطقة، 2013-2026 Regional Index Series, 2013-2026 العام Year الشهر Month الأرقام القياسية Index Numbers",
+   "id": "28280894-018",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-price-index_4-1",
+   "sheet": "4.1 ",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الأرقام القياسية Index Numbers / المنطقة الشرقية: 104.82 نقطة في نوفمبر 2026، مقابل 104.45 (+0.35%) في أكتوبر 2026، ومقابل 102.68 (+2.08%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+   "text_en": "Eastern Province: 104.82 points in November 2026, versus 104.45 (+0.35%) in October 2026, and versus 102.68 (+2.08%) in November 2025, the highest in the available data (since January 2013).",
+   "numbers": {
+    "value": 104.8153035065,
+    "period": "2026-11",
+    "prev_value": 104.4538832706,
+    "prev_period": "2026-10",
+    "prev_diff": 0.3614202359,
+    "prev_pct": 0.3460093819,
+    "yoy_value": 102.6809969648,
+    "yoy_period": "2025-11",
+    "yoy_diff": 2.1343065417,
+    "yoy_pct": 2.0785798783,
+    "history_start": "2013-01",
+    "history_observations": 167
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 104.8153035065,
+     "cell": "4.1 !R192C10",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 104.4538832706,
+     "cell": "4.1 !R191C10",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 102.6809969648,
+     "cell": "4.1 !R179C10",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الأرقام القياسية Index Numbers / المنطقة الشرقية",
+   "table_title": "سلسلة الأرقام القياسية حسب المنطقة، 2013-2026 Regional Index Series, 2013-2026 العام Year الشهر Month الأرقام القياسية Index Numbers",
+   "id": "28280894-019",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "consumer-price-index_4-1",
+   "sheet": "4.1 ",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "الأرقام القياسية Index Numbers / المدينة المنورة: 108.03 نقطة في نوفمبر 2026، مقابل 107.78 (+0.23%) في أكتوبر 2026، ومقابل 106.35 (+1.58%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+   "text_en": "Madinah: 108.03 points in November 2026, versus 107.78 (+0.23%) in October 2026, and versus 106.35 (+1.58%) in November 2025, the highest in the available data (since January 2013).",
+   "numbers": {
+    "value": 108.0260870604,
+    "period": "2026-11",
+    "prev_value": 107.7777720663,
+    "prev_period": "2026-10",
+    "prev_diff": 0.2483149941,
+    "prev_pct": 0.2303953675,
+    "yoy_value": 106.3459737154,
+    "yoy_period": "2025-11",
+    "yoy_diff": 1.6801133449,
+    "yoy_pct": 1.5798560926,
+    "history_start": "2013-01",
+    "history_observations": 167
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 108.0260870604,
+     "cell": "4.1 !R192C8",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 107.7777720663,
+     "cell": "4.1 !R191C8",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 106.3459737154,
+     "cell": "4.1 !R179C8",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الأرقام القياسية Index Numbers / المدينة المنورة",
+   "table_title": "سلسلة الأرقام القياسية حسب المنطقة، 2013-2026 Regional Index Series, 2013-2026 العام Year الشهر Month الأرقام القياسية Index Numbers",
+   "id": "28280894-020",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "consumer-price-index_5-3",
+   "sheet": "5.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "أدوات ومعدات المنزل والحديقة: -0.45% في نوفمبر 2026، ومقابل 0.07% (-0.53 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ نوفمبر 2013).",
+   "text_en": "TOOLS AND EQUIPMENT FOR HOUSE AND GARDEN: -0.45% in November 2026, and versus 0.07% (-0.53 percentage points) in November 2025, the lowest in the available data (since November 2013).",
+   "numbers": {
+    "value": -0.4533901091,
+    "period": "2026-11",
+    "yoy_value": 0.0742942398,
+    "yoy_period": "2025-11",
+    "yoy_diff": -0.5276843489,
+    "history_start": "2013-11",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.4533901091,
+     "cell": "5.3!R177C69",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0742942398,
+     "cell": "5.3!R165C69",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "أدوات ومعدات المنزل والحديقة",
+   "table_title": "سلسلة معدل التغيّر الشهري حسب فئات الإنفاق، 2013-2026 Monthly Rate of Change Series By Expenditure Category, 2013-2026",
+   "id": "28280894-021",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "consumer-price-index_5-3",
+   "sheet": "5.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "إصلاح وتأجير معدات المعلومات والاتصالات: -0.24% في نوفمبر 2026، ومقابل 1.03% (-1.27 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ نوفمبر 2013).",
+   "text_en": "Repair and rental of information and communication equipment: -0.24% in November 2026, and versus 1.03% (-1.27 percentage points) in November 2025, the lowest in the available data (since November 2013).",
+   "numbers": {
+    "value": -0.2418952278,
+    "period": "2026-11",
+    "yoy_value": 1.0264746361,
+    "yoy_period": "2025-11",
+    "yoy_diff": -1.2683698639,
+    "history_start": "2013-11",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.2418952278,
+     "cell": "5.3!R177C119",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 1.0264746361,
+     "cell": "5.3!R165C119",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "إصلاح وتأجير معدات المعلومات والاتصالات",
+   "table_title": "سلسلة معدل التغيّر الشهري حسب فئات الإنفاق، 2013-2026 Monthly Rate of Change Series By Expenditure Category, 2013-2026",
+   "id": "28280894-022",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "consumer-price-index_5-3",
+   "sheet": "5.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الأدوات غير الآلية والملحقات المتنوعة: -0.65% في نوفمبر 2026، ومقابل 0.09% (-0.74 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ نوفمبر 2013).",
+   "text_en": "Non-motorized tools and miscellaneous accessories: -0.65% in November 2026, and versus 0.09% (-0.74 percentage points) in November 2025, the lowest in the available data (since November 2013).",
+   "numbers": {
+    "value": -0.6519476691,
+    "period": "2026-11",
+    "yoy_value": 0.0905809045,
+    "yoy_period": "2025-11",
+    "yoy_diff": -0.7425285736,
+    "history_start": "2013-11",
+    "history_observations": 14
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.6519476691,
+     "cell": "5.3!R177C71",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0905809045,
+     "cell": "5.3!R165C71",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الأدوات غير الآلية والملحقات المتنوعة",
+   "table_title": "سلسلة معدل التغيّر الشهري حسب فئات الإنفاق، 2013-2026 Monthly Rate of Change Series By Expenditure Category, 2013-2026",
+   "id": "28280894-023",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "consumer-price-index_5-2",
+   "sheet": "5.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "المجوهرات والساعات: 0.71% في نوفمبر 2026، مقابل 5.14% (-4.43 نقطة مئوية) في أكتوبر 2026، ومقابل 21.61% (-20.9 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "Jewellery and watches: 0.71% in November 2026, versus 5.14% (-4.43 percentage points) in October 2026, and versus 21.61% (-20.9 percentage points) in November 2025.",
+   "numbers": {
+    "value": 0.7135104023,
+    "period": "2026-11",
+    "prev_value": 5.1392167727,
+    "prev_period": "2026-10",
+    "prev_diff": -4.4257063704,
+    "yoy_value": 21.6127346687,
+    "yoy_period": "2025-11",
+    "yoy_diff": -20.8992242665,
+    "history_observations": 155,
+    "history_start": "2014-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.7135104023,
+     "cell": "5.2!R178C179",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 5.1392167727,
+     "cell": "5.2!R177C179",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 21.6127346687,
+     "cell": "5.2!R165C179",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "المجوهرات والساعات",
+   "table_title": "سلسلة معدل التغيّر السنوي حسب فئات الإنفاق ، 2014-2026 Annual Rate of Change Series By Expenditure Category 2014-2026",
+   "id": "28280894-024",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "consumer-price-index_5-2",
+   "sheet": "5.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الخضروات والدرنات والموز والبقوليات المطهوة: 2.81% في نوفمبر 2026، مقابل -0.18% (+2.98 نقطة مئوية) في أكتوبر 2026، ومقابل 2.67% (+0.13 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "Cooked vegetables, tubers, bananas and pulses: 2.81% in November 2026, versus -0.18% (+2.98 percentage points) in October 2026, and versus 2.67% (+0.13 percentage points) in November 2025.",
+   "numbers": {
+    "value": 2.8066323906,
+    "period": "2026-11",
+    "prev_value": -0.1778225857,
+    "prev_period": "2026-10",
+    "prev_diff": 2.9844549764,
+    "yoy_value": 2.6736480575,
+    "yoy_period": "2025-11",
+    "yoy_diff": 0.1329843331,
+    "history_observations": 155,
+    "history_start": "2014-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2.8066323906,
+     "cell": "5.2!R178C14",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.1778225857,
+     "cell": "5.2!R177C14",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 2.6736480575,
+     "cell": "5.2!R165C14",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الخضروات والدرنات والموز والبقوليات المطهوة",
+   "table_title": "سلسلة معدل التغيّر السنوي حسب فئات الإنفاق ، 2014-2026 Annual Rate of Change Series By Expenditure Category 2014-2026",
+   "id": "28280894-025",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "consumer-price-index_4-2",
+   "sheet": "4.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "تبوك: 1.47% في نوفمبر 2026، مقابل 0.99% (+0.48 نقطة مئوية) في أكتوبر 2026، ومقابل 0.64% (+0.83 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "معدل التغيّر (%) Rate of Change (%) / Tabouk: 1.47% in November 2026, versus 0.99% (+0.48 percentage points) in October 2026, and versus 0.64% (+0.83 percentage points) in November 2025.",
+   "numbers": {
+    "value": 1.4701944508,
+    "period": "2026-11",
+    "prev_value": 0.9911077634,
+    "prev_period": "2026-10",
+    "prev_diff": 0.4790866873,
+    "yoy_value": 0.6382613211,
+    "yoy_period": "2025-11",
+    "yoy_diff": 0.8319331297,
+    "history_observations": 155,
+    "history_start": "2014-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1.4701944508,
+     "cell": "4.2!R179C12",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.9911077634,
+     "cell": "4.2!R178C12",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.6382613211,
+     "cell": "4.2!R166C12",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "تبوك",
+   "table_title": "سلسلة معدل التغيّر السنوي حسب المنطقة، 2014-2026 Regional Annual Rate Of Change Series, 2014-2026 العام Year الشهر Month معدل التغيّر (%) Rate of Change (%)",
+   "id": "28280894-026",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "consumer-price-index_4-3",
+   "sheet": "4.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "حائل: 0.38% في نوفمبر 2026، مقابل -0.06% (+0.44 نقطة مئوية) في أكتوبر 2026، ومقابل 0.06% (+0.32 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "November | معدل التغيّر (%) Rate of Change (%) / Hail: 0.38% in November 2026, versus -0.06% (+0.44 percentage points) in October 2026, and versus 0.06% (+0.32 percentage points) in November 2025.",
+   "numbers": {
+    "value": 0.3802973248,
+    "period": "2026-11",
+    "prev_value": -0.0607663603,
+    "prev_period": "2026-10",
+    "prev_diff": 0.4410636851,
+    "yoy_value": 0.0583023484,
+    "yoy_period": "2025-11",
+    "yoy_diff": 0.3219949764,
+    "history_observations": 166,
+    "history_start": "2013-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.3802973248,
+     "cell": "4.3!R178C13",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.0607663603,
+     "cell": "4.3!R177C13",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.0583023484,
+     "cell": "4.3!R166C13",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "حائل",
+   "table_title": "سلسلة معدل التغيّر الشهري حسب المنطقة، 2013-2026 Regional Monthly Rate Of Change Series, 2013-2026 العام Year الشهر Month معدل التغيّر (%) Rate of Change (%)",
+   "id": "28280894-027",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "consumer-price-index_4-3",
+   "sheet": "4.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الرياض: -0.09% في نوفمبر 2026، مقابل 0.24% (-0.33 نقطة مئوية) في أكتوبر 2026، ومقابل 0.14% (-0.23 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "November | معدل التغيّر (%) Rate of Change (%) / Riyadh: -0.09% in November 2026, versus 0.24% (-0.33 percentage points) in October 2026, and versus 0.14% (-0.23 percentage points) in November 2025.",
+   "numbers": {
+    "value": -0.090183083,
+    "period": "2026-11",
+    "prev_value": 0.2447578341,
+    "prev_period": "2026-10",
+    "prev_diff": -0.3349409172,
+    "yoy_value": 0.143611769,
+    "yoy_period": "2025-11",
+    "yoy_diff": -0.2337948521,
+    "history_observations": 166,
+    "history_start": "2013-02"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.090183083,
+     "cell": "4.3!R178C6",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.2447578341,
+     "cell": "4.3!R177C6",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 0.143611769,
+     "cell": "4.3!R166C6",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الرياض",
+   "table_title": "سلسلة معدل التغيّر الشهري حسب المنطقة، 2013-2026 Regional Monthly Rate Of Change Series, 2013-2026 العام Year الشهر Month معدل التغيّر (%) Rate of Change (%)",
+   "id": "28280894-028",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "consumer-price-index_4-2",
+   "sheet": "4.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الحدود الشمالية: 2.67% في نوفمبر 2026، مقابل 2.95% (-0.28 نقطة مئوية) في أكتوبر 2026، ومقابل 1.63% (+1.04 نقطة مئوية) في نوفمبر 2025.",
+   "text_en": "معدل التغيّر (%) Rate of Change (%) / Northern Borders: 2.67% in November 2026, versus 2.95% (-0.28 percentage points) in October 2026, and versus 1.63% (+1.04 percentage points) in November 2025.",
+   "numbers": {
+    "value": 2.6686576201,
+    "period": "2026-11",
+    "prev_value": 2.9524585043,
+    "prev_period": "2026-10",
+    "prev_diff": -0.2838008842,
+    "yoy_value": 1.6286961668,
+    "yoy_period": "2025-11",
+    "yoy_diff": 1.0399614533,
+    "history_observations": 155,
+    "history_start": "2014-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2.6686576201,
+     "cell": "4.2!R179C14",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 2.9524585043,
+     "cell": "4.2!R178C14",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 1.6286961668,
+     "cell": "4.2!R166C14",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الحدود الشمالية",
+   "table_title": "سلسلة معدل التغيّر السنوي حسب المنطقة، 2014-2026 Regional Annual Rate Of Change Series, 2014-2026 العام Year الشهر Month معدل التغيّر (%) Rate of Change (%)",
+   "id": "28280894-029",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "consumer-price-index_5-1",
+   "sheet": "5.1",
+   "period": "2026-11",
+   "measure_type": "index",
+   "unit": "index",
+   "unit_ok": true,
+   "text_ar": "التبغ: 99.87 نقطة في نوفمبر 2026، مقابل 99.83 (+0.04%) في أكتوبر 2026، ومقابل 99.74 (+0.14%) في نوفمبر 2025.",
+   "text_en": "TOBACCO: 99.87 points in November 2026, versus 99.83 (+0.04%) in October 2026, and versus 99.74 (+0.14%) in November 2025.",
+   "numbers": {
+    "value": 99.8725391445,
+    "period": "2026-11",
+    "prev_value": 99.8297432804,
+    "prev_period": "2026-10",
+    "prev_diff": 0.0427958641,
+    "prev_pct": 0.0428688512,
+    "yoy_value": 99.7350141559,
+    "yoy_period": "2025-11",
+    "yoy_diff": 0.1375249886,
+    "yoy_pct": 0.1378903786,
+    "history_observations": 167,
+    "history_start": "2013-01"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 99.8725391445,
+     "cell": "5.1!R191C28",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 99.8297432804,
+     "cell": "5.1!R190C28",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2025-11",
+     "value": 99.7350141559,
+     "cell": "5.1!R178C28",
+     "publication_id": "28280894"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "التبغ",
+   "table_title": "سلسلة الأرقام القياسية حسب فئات الإنفاق ، 2013-2026 Index Series by Expenditure Category, 2013-2026",
+   "id": "28280894-030",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "خدمات نقل الركاب | تبوك: 29.17% في نوفمبر 2026، مقابل 17.55% (+11.62 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "PASSENGER TRANSPORT SERVICES | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Tabouk: 29.17% in November 2026, versus 17.55% (+11.62 percentage points) in October 2026.",
+   "numbers": {
+    "value": 29.169278448,
+    "period": "2026-11",
+    "prev_value": 17.5501384395,
+    "prev_period": "2026-10",
+    "prev_diff": 11.6191400086
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 29.169278448,
+     "cell": "3.2!R43C10",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 17.5501384395,
+     "cell": "3.2!R43C10",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "خدمات نقل الركاب | تبوك",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-031",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "خدمات نقل الركاب | معدل التغيّر الشهري(%) Monthly Change Rate (%) / عسير: 7.26% في نوفمبر 2026، مقابل -1.63% (+8.89 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "PASSENGER TRANSPORT SERVICES | Aseer: 7.26% in November 2026, versus -1.63% (+8.89 percentage points) in October 2026.",
+   "numbers": {
+    "value": 7.2603347617,
+    "period": "2026-11",
+    "prev_value": -1.6282113073,
+    "prev_period": "2026-10",
+    "prev_diff": 8.8885460691
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 7.2603347617,
+     "cell": "3.3!R43C9",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": -1.6282113073,
+     "cell": "3.3!R43C9",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "خدمات نقل الركاب | معدل التغيّر الشهري(%) Monthly Change Rate (%) / عسير",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-032",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-2",
+   "sheet": "3.2",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأمتعة الشخصية الأخرى | حائل: 1.65% في نوفمبر 2026، مقابل 9.21% (-7.56 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "OTHER PERSONAL EFFECTS | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Hail: 1.65% in November 2026, versus 9.21% (-7.56 percentage points) in October 2026.",
+   "numbers": {
+    "value": 1.6507663611,
+    "period": "2026-11",
+    "prev_value": 9.2122239005,
+    "prev_period": "2026-10",
+    "prev_diff": -7.5614575394
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1.6507663611,
+     "cell": "3.2!R71C11",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 9.2122239005,
+     "cell": "3.2!R71C11",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "الأمتعة الشخصية الأخرى | حائل",
+   "table_title": "معدل التغيّر السنوي حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Anuual Rate of Change by Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر السنوي (%) IAnnual rate of change (%) Expenditure Categ",
+   "id": "28280894-033",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "consumer-price-index_3-3",
+   "sheet": "3.3",
+   "period": "2026-11",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "السلع الثقافية | معدل التغيّر الشهري(%) Monthly Change Rate (%) / تبوك: 0% في نوفمبر 2026، مقابل 7.1% (-7.1 نقطة مئوية) في أكتوبر 2026.",
+   "text_en": "CULTURAL GOODS | Tabouk: 0% in November 2026, versus 7.1% (-7.1 percentage points) in October 2026.",
+   "numbers": {
+    "value": -0.0,
+    "period": "2026-11",
+    "prev_value": 7.1008317593,
+    "prev_period": "2026-10",
+    "prev_diff": -7.1008317593
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": -0.0,
+     "cell": "3.3!R53C10",
+     "publication_id": "28280894"
+    },
+    {
+     "period": "2026-10",
+     "value": 7.1008317593,
+     "cell": "3.3!R53C10",
+     "publication_id": "27800375"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+   "series_label": "السلع الثقافية | معدل التغيّر الشهري(%) Monthly Change Rate (%) / تبوك",
+   "table_title": "معدل التغيّر الشهري حسب المنطقة وفئة الإنفاق،نوفمبر 2026م Monthly Rate Of Change By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات معدل التغيّر الشهري(%) Monthly Change Rate (%) Expenditure Category",
+   "id": "28280894-034",
+   "headline": false
+  }
+ ],
+ "title_ar": "الرقم القياسي لأسعار المستهلك لشهر نوفمبر 2026",
+ "title_en": "Consumer Price Index – November 2026",
+ "release_date": "2026-12-15",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-15T05:47:54+00:00"
+}

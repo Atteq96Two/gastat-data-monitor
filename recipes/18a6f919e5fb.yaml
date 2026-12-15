@@ -1,0 +1,36 @@
+fingerprint: 18a6f919e5fb
+status: pending_review
+first_seen:
+  publication_id: 28280946
+  sheet: '3.2'
+  release_date: '2026-12-15'
+label_roles:
+- year
+- month
+- label_ar
+- label_en
+- code
+header_level_types:
+- mixed
+- ar
+- en
+value_columns: 170
+measure_types:
+- rate
+units:
+- cardboard
+- percent_or_fraction
+- التوربينات
+- المكرونة macaroni and noodles
+- النسج الخاصة  except special fabrics
+- النسج الخاصة except special fabrics
+- مجففة
+scales:
+- 1
+- 1000.0
+period_sources:
+- publication
+title_sample: السلسلة الزمنية لمعدلات التغيّر الشهرية حسب تصنيف المنتجات Time Series
+  of Monthly Rates of Change by Product Classificat
+validation_on_first_run: pass
+notes: []

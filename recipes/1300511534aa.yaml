@@ -1,0 +1,28 @@
+fingerprint: 1300511534aa
+status: pending_review
+first_seen:
+  publication_id: 28280998
+  sheet: '3.4'
+  release_date: '2026-12-15'
+label_roles:
+- year
+- label_ar
+- code
+header_level_types:
+- mixed
+- ar
+- en
+value_columns: 3
+measure_types:
+- rate
+units:
+- index_base_2023
+- percent_or_fraction
+scales:
+- 1
+period_sources:
+- publication
+title_sample: سلسلة التغيّر الشهري حسب الأنشطة النفطية وغير النفطية Monthly Change
+  Rate Series by Oil and Non-Oil Activities
+validation_on_first_run: pass
+notes: []

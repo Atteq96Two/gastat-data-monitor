@@ -1,0 +1,35 @@
+fingerprint: 3d3b483b1465
+status: pending_review
+first_seen:
+  publication_id: 28280894
+  sheet: '2.1'
+  release_date: '2026-12-15'
+label_roles:
+- level
+- code
+- label_ar
+- label_en
+- code
+header_level_types:
+- ar
+- mixed
+- date
+- date
+- date
+value_columns: 6
+measure_types:
+- index
+- rate
+- weight
+units:
+- index_base_2023
+- percent
+scales:
+- 1
+period_sources:
+- header
+- sheet_title
+title_sample: الأرقام القياسية ومعدلات التغيّرحسب فئات الإنفاق، نوفمبر 2026م Indices
+  And Rates Of Change By Expenditure Category, Nove
+validation_on_first_run: pass
+notes: []

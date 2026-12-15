@@ -372,10 +372,7 @@
 "basis": "oil activities: GASTAT groups crude oil and gas with oil refining",
 "kept": true,
 "why": "«الأنشطة النفطية» تضم استخراج النفط الخام والغاز الطبيعي مع تكرير النفط: تحتوي هذا النشاط الفرعي، ولا تحتوي التعدين كله ولا الصناعة التحويلية كلها",
-"published_on": [
-"B/prices",
-"B_oil/prices"
-]
+"published_on": []
 },
 {
 "sector": "B_oil",
@@ -1687,6 +1684,6 @@
 "published_on": []
 }
 ],
-"published": 4,
-"kept_not_published": 117
+"published": 3,
+"kept_not_published": 118
 }

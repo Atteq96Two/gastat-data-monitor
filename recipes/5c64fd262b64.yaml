@@ -1,0 +1,27 @@
+fingerprint: 5c64fd262b64
+status: pending_review
+first_seen:
+  publication_id: 28280998
+  sheet: '3.2'
+  release_date: '2026-12-15'
+label_roles:
+- year
+- code
+- label_ar
+- label_en
+header_level_types:
+- ar
+- en
+value_columns: 3
+measure_types:
+- index
+units:
+- index
+scales:
+- 1
+period_sources:
+- publication
+title_sample: سلسلة الأرقام القياسية حسب الأنشطة النفطية وغير النفطية Index Series
+  by Oil and Non-Oil Activities 100=2023
+validation_on_first_run: pass
+notes: []

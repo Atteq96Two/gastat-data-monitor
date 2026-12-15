@@ -1,0 +1,405 @@
+{
+ "publication_id": "28280998",
+ "datasets": 4,
+ "insight_count": 10,
+ "headline_ids": [
+  "28280998-001",
+  "28280998-002",
+  "28280998-003",
+  "28280998-005",
+  "28280998-006",
+  "28280998-008",
+  "28280998-009"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "producer-price-index-for_3-3",
+   "sheet": "3.3",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "index_base_2023",
+   "unit_ok": true,
+   "text_ar": "الأنشطة غير النفطية: 6.2% في أكتوبر 2026، مقابل 5.66% (+0.54 نقطة مئوية) في سبتمبر 2026، ومقابل 1.05% (+5.15 نقطة مئوية) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2024).",
+   "text_en": "Non-Oil Activities: 6.2% in October 2026, versus 5.66% (+0.54 percentage points) in September 2026, and versus 1.05% (+5.15 percentage points) in October 2025, the highest in the available data (since January 2024).",
+   "numbers": {
+    "value": 6.2037847879,
+    "period": "2026-10",
+    "prev_value": 5.6592174625,
+    "prev_period": "2026-09",
+    "prev_diff": 0.5445673253,
+    "yoy_value": 1.0548855669,
+    "yoy_period": "2025-10",
+    "yoy_diff": 5.148899221,
+    "history_start": "2024-01",
+    "history_observations": 34
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 6.2037847879,
+     "cell": "3.3!R47C7",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-09",
+     "value": 5.6592174625,
+     "cell": "3.3!R46C7",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2025-10",
+     "value": 1.0548855669,
+     "cell": "3.3!R34C7",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "الأنشطة غير النفطية",
+   "table_title": "سلسلة التغيّر السنوي حسب الأنشطة النفطية وغير النفطية Annual Rate of Change Series by Oil and Non-Oil Activities",
+   "id": "28280998-001",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_1-1",
+   "sheet": "1.1",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 3 بنود هو الصناعة التحويلية (9.52%) والأدنى هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (3.3%) في أكتوبر 2026 (الجدول: ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين).",
+   "text_en": "Highest of 3 items is Manufacturing (9.52%), lowest is Water supply; sewerage, waste management and remediation (3.3%) in October 2026 (table: Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers...).",
+   "numbers": {
+    "items": 3,
+    "highest": 9.5154199432,
+    "lowest": 3.295826154,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 9.5154199432,
+     "cell": "1.1!R16C7",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 3.295826154,
+     "cell": "1.1!R18C7",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers Percentage change in Oct 2026 compared to",
+   "id": "28280998-002",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_1-1",
+   "sheet": "1.1",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 3 بنود هو الصناعة التحويلية (2.65%) والأدنى هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (0.2%) في أكتوبر 2026 (الجدول: ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين).",
+   "text_en": "Highest of 3 items is Manufacturing (2.65%), lowest is Water supply; sewerage, waste management and remediation (0.2%) in October 2026 (table: Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers...).",
+   "numbers": {
+    "items": 3,
+    "highest": 2.6499111915,
+    "lowest": 0.1978085831,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 2.6499111915,
+     "cell": "1.1!R16C8",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.1978085831,
+     "cell": "1.1!R18C8",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers Percentage change in Oct 2026 compared to",
+   "id": "28280998-003",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_1-1",
+   "sheet": "1.1",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأرقـــام القياســـية / أكتوبر 2026: الأعلى بين 3 بنود هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (121.58%) والأدنى هو إمدادات الكهرباء والغاز والبخار وتكييف الهواء (102.94%) في أكتوبر 2026.",
+   "text_en": "Index Numbers: Highest of 3 items is Water supply; sewerage, waste management and remediation (121.58%), lowest is Electricity, gas, steam and air conditioning supply (102.94%) in October 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 121.5844136218,
+    "lowest": 102.9418796618,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 121.5844136218,
+     "cell": "1.1!R18C6",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 102.9418796618,
+     "cell": "1.1!R17C6",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "الأرقـــام القياســـية / أكتوبر 2026",
+   "table_title": "ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers Percentage change in Oct 2026 compared to",
+   "id": "28280998-004",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_2-1",
+   "sheet": "2.1",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 18 بنداً هو صنع المنتجات النفطية المكررة (14.87%) والأدنى هو الأنشطة الاقتصادية الأخرى (-5.25%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية).",
+   "text_en": "Highest of 18 items is Manufacture of refined petroleum products (14.87%), lowest is Other Economic Activities (-5.25%) in October 2026 (table: Indices and Change Rates According to the International Standard Industrial...).",
+   "numbers": {
+    "items": 18,
+    "highest": 14.8683986334,
+    "lowest": -5.2538595531,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 14.8683986334,
+     "cell": "2.1!R21C8",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": -5.2538595531,
+     "cell": "2.1!R30C8",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية Indices and Change Rates According to the International Standard Industrial Classification of Economic Activities 100=2023 Index Numbers Percentage chan",
+   "id": "28280998-005",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_2-1",
+   "sheet": "2.1",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 18 بنداً هو صنع المنتجات النفطية المكررة (6.06%) والأدنى هو الأنشطة الاقتصادية الأخرى (-0.94%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية).",
+   "text_en": "Highest of 18 items is Manufacture of refined petroleum products (6.06%), lowest is Other Economic Activities (-0.94%) in October 2026 (table: Indices and Change Rates According to the International Standard Industrial...).",
+   "numbers": {
+    "items": 18,
+    "highest": 6.0614458003,
+    "lowest": -0.94483556,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 6.0614458003,
+     "cell": "2.1!R21C9",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": -0.94483556,
+     "cell": "2.1!R30C9",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية Indices and Change Rates According to the International Standard Industrial Classification of Economic Activities 100=2023 Index Numbers Percentage chan",
+   "id": "28280998-006",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_2-1",
+   "sheet": "2.1",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأرقـــام القياســـية / أكتوبر 2026: الأعلى بين 18 بنداً هو صنع المنتجات النفطية المكررة (122.74%) والأدنى هو صُنع المنسوجات (96.57%) في أكتوبر 2026.",
+   "text_en": "Index Numbers: Highest of 18 items is Manufacture of refined petroleum products (122.74%), lowest is Manufacture of textiles (96.57%) in October 2026.",
+   "numbers": {
+    "items": 18,
+    "highest": 122.7383975364,
+    "lowest": 96.5728746024,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 122.7383975364,
+     "cell": "2.1!R21C7",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 96.5728746024,
+     "cell": "2.1!R18C7",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "الأرقـــام القياســـية / أكتوبر 2026",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية Indices and Change Rates According to the International Standard Industrial Classification of Economic Activities 100=2023 Index Numbers Percentage chan",
+   "id": "28280998-007",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_3-1",
+   "sheet": "3.1",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 3 بنود هو الأنشطة النفطية (41.58%) والأدنى هو الأنشطة غير النفطية (6.2%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية).",
+   "text_en": "Highest of 3 items is Oil Activities (41.58%), lowest is Non-Oil Activities (6.2%) in October 2026 (table: Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers...).",
+   "numbers": {
+    "items": 3,
+    "highest": 41.5825141229,
+    "lowest": 6.2037847879,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 41.5825141229,
+     "cell": "3.1!R15C6",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 6.2037847879,
+     "cell": "3.1!R16C6",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers Percentage change in Oct 2026 compared to",
+   "id": "28280998-008",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_3-1",
+   "sheet": "3.1",
+   "period": "2026-10",
+   "measure_type": "rate",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأعلى بين 3 بنود هو الأنشطة النفطية (2.93%) والأدنى هو الأنشطة غير النفطية (0.86%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية).",
+   "text_en": "Highest of 3 items is Oil Activities (2.93%), lowest is Non-Oil Activities (0.86%) in October 2026 (table: Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers...).",
+   "numbers": {
+    "items": 3,
+    "highest": 2.9306122401,
+    "lowest": 0.8625013556,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 2.9306122401,
+     "cell": "3.1!R15C7",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.8625013556,
+     "cell": "3.1!R16C7",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers Percentage change in Oct 2026 compared to",
+   "id": "28280998-009",
+   "headline": true
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "producer-price-index-for_3-1",
+   "sheet": "3.1",
+   "period": "2026-10",
+   "measure_type": "index",
+   "unit": "percent",
+   "unit_ok": true,
+   "text_ar": "الأرقـــام القياســـية / أكتوبر 2026: الأعلى بين 3 بنود هو الأنشطة النفطية (119.31%) والأدنى هو الأنشطة غير النفطية (108.18%) في أكتوبر 2026.",
+   "text_en": "Index Numbers: Highest of 3 items is Oil Activities (119.31%), lowest is Non-Oil Activities (108.18%) in October 2026.",
+   "numbers": {
+    "items": 3,
+    "highest": 119.3139653178,
+    "lowest": 108.1785639274,
+    "period": "2026-10"
+   },
+   "evidence": [
+    {
+     "period": "2026-10",
+     "value": 119.3139653178,
+     "cell": "3.1!R15C5",
+     "publication_id": "28280998"
+    },
+    {
+     "period": "2026-10",
+     "value": 108.1785639274,
+     "cell": "3.1!R16C5",
+     "publication_id": "28280998"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+   "series_label": "الأرقـــام القياســـية / أكتوبر 2026",
+   "table_title": "الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers Percentage change in Oct 2026 compared to",
+   "id": "28280998-010",
+   "headline": false
+  }
+ ],
+ "title_ar": "الرقم القياسي لأسعار المنتجين أكتوبر 2026",
+ "title_en": "Producer Price Index for October 2026",
+ "release_date": "2026-12-15",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-15T05:47:54+00:00"
+}

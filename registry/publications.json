@@ -1,7 +1,226 @@
 {
- "generated_at": "2026-12-11T02:06:51+00:00",
- "count": 189,
+ "generated_at": "2026-12-15T05:47:54+00:00",
+ "count": 194,
  "publications": [
+  {
+   "publication_id": 28280998,
+   "slug": "producer-price-index-for-october-2026",
+   "title_ar": "الرقم القياسي لأسعار المنتجين أكتوبر 2026",
+   "title_en": "Producer Price Index for October 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات  الرقم القياسي لأسعار المنتجين",
+    "إحصاءات الأسعار"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-15",
+   "published_at_utc": "2026-12-15T05:42:00Z",
+   "reference_period": "2026-10",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "PPI Oct 2026-AR.pdf",
+     "size_bytes": 223887,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026-AR.pdf/2aff7458-7794-4290-db61-d21093e73591",
+     "version": "version=1.0&t=1797140784785",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "PPI Oct 2026 AR-EN.xlsx",
+     "size_bytes": 243876,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb",
+     "version": "version=1.0&t=1797140799305",
+     "sha256": "c98e3cb959f6a49e7b3ab3e394aaae6a2149f9c51341febf893ec956c51632da"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2026-12-15T05:47:54+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 4,
+    "quarantined_new_layout": 5
+   },
+   "values_added": 135,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 28280946,
+   "slug": "wholesale-price-index-november-2026-1",
+   "title_ar": "الرقم القياسي لأسعار الجملة لشهر نوفمبر 2026",
+   "title_en": "Wholesale Price Index – November 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات أسعار الجملة",
+    "إحصاءات الأسعار"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-15",
+   "published_at_utc": "2026-12-15T05:42:00Z",
+   "reference_period": "2026-11",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "WPI Nov 2026-AR.pdf",
+     "size_bytes": 224649,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/WPI+Nov+2026-AR.pdf/4097e9f5-fe5e-e090-150e-787f5a6fbb75",
+     "version": "version=1.0&t=1797140406786",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "WPI_Tables_Nov  2026-AR-EN.xlsx",
+     "size_bytes": 1387800,
+     "url": "https://www.stats.gov.sa/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85",
+     "version": "version=1.0&t=1797140419294",
+     "sha256": "dcdd2fddeb7a95a03a8aee08b8a25e2fddcd0fb8d8741a8730fce1e42c38b1d1"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2026-12-15T05:47:54+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 7,
+    "held": 2,
+    "quarantined_new_layout": 3
+   },
+   "values_added": 2228,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 28280894,
+   "slug": "consumer-price-index-november-2026-1",
+   "title_ar": "الرقم القياسي لأسعار المستهلك لشهر نوفمبر 2026",
+   "title_en": "Consumer Price Index – November 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات أسعار المستهلك",
+    "إحصاءات الأسعار"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-15",
+   "published_at_utc": "2026-12-15T05:43:00Z",
+   "reference_period": "2026-11",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "CPI-Nov 2026-AR.pdf",
+     "size_bytes": 244589,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/CPI-Nov+2026-AR.pdf/9df3b175-affb-1f06-dbb8-64dca796b5cb",
+     "version": "version=1.0&t=1797140078407",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "CPI Tables-Nov 2026-AR-EN (1).xlsx",
+     "size_bytes": 1541174,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509",
+     "version": "version=1.0&t=1797140114344",
+     "sha256": "dbb659b497caa41341ec772764ea7cbc709523d532fc8d77b4909bde892c1647"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2026-12-15T05:47:54+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "quarantined_new_layout": 5,
+    "skipped_decoration": 1,
+    "pass": 8
+   },
+   "values_added": 2314,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 28265058,
+   "slug": "average-service-prices-for-november-2026",
+   "title_ar": "متوسطات أسعار السلع والخدمات لشهر نوفمبر 2026",
+   "title_en": "Average service prices for November 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأسعار",
+    "إحصاءات متوسطات الأسعار"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-15",
+   "published_at_utc": "2026-12-15T05:43:00Z",
+   "reference_period": "2026-11",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Average Prices of Goods and Services Nov 2026 AR_EN.pdf",
+     "size_bytes": 1320290,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Average+Prices+of+Goods+and+Services+Nov+2026+AR_EN.pdf/175b0eb9-cf85-f6b4-2b14-ad3a955b2ad6",
+     "version": "version=1.0&t=1797223940133",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "APGSTables-Nov2026-AR-EN (1).xlsx",
+     "size_bytes": 191941,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66",
+     "version": "version=1.0&t=1797223985723",
+     "sha256": "f84490f8f7e0880bcad102b15570efa34d1e4dab3c70e07d3fd62dc56532e3b2"
+    }
+   ],
+   "status": "processed",
+   "processed_at": "2026-12-15T05:47:54+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 4
+   },
+   "values_added": 794,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 28284587,
+   "slug": "food-security-statistics-2025-1",
+   "title_ar": "إحصاءات الأمن الغذائي 2025",
+   "title_en": "Food Security Statistics 2025",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات الأمن الغذائي",
+    "إحصاءات الزراعة",
+    "الإحصاءات المكانية والموارد"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-14",
+   "published_at_utc": "2026-12-14T05:40:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Food Security Statistics 2025 AR.pdf",
+     "size_bytes": 286699,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Food+Security+Statistics+2025+AR.pdf/079d2764-2abf-4f5c-0fdf-4c5db384403c",
+     "version": "version=1.0&t=1797226703512",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Food Security Statistics 2025 AR (1).xlsx",
+     "size_bytes": 284226,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Food+Security+Statistics+2025+AR+%281%29.xlsx/f244d1fe-0258-9d73-c464-6f3d52fc6408",
+     "version": "version=1.0&t=1797226716912",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28275766,
    "slug": "industrial-production-index-october-2026-1",
@@ -1789,8 +2008,8 @@
   {
    "publication_id": 23161649,
    "slug": "culture-and-entertainment-report-2025",
-   "title_ar": "تقرير الثقافة والترفيه 2025",
-   "title_en": "Culture and Entertainment Report 2025",
+   "title_ar": "تقرير الثقافة والترفيه - السجلات الإدارية 2025",
+   "title_en": "Culture and Entertainment Statistics-Administrative records data  2025",
    "domain_id": "social",
    "domain_ar": "الإحصاءات الاجتماعية",
    "domain_en": "Social Statistics",
@@ -6961,6 +7180,45 @@
    }
   },
   {
+   "publication_id": 10269573,
+   "slug": "register-based-labour-market-statistics-q3-2025",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثالث لعام 2025",
+   "title_en": "Register-based Labour Market Statistics- Q3, 2025",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل",
+    "إحصاءات سوق العمل السجلية"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2025-12-29",
+   "published_at_utc": "2025-12-29T05:31:00Z",
+   "reference_period": "2025-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547",
+     "size_bytes": 652763,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
+     "version": "version=1.0&t=1766986401458",
+     "sha256": "8884671afdf3ab99520c957f954fdefba6603b16035789f24c37aeab4c558daf"
+    }
+   ],
+   "only_sheets": [
+    "3-8",
+    "3-9",
+    "3-10"
+   ],
+   "seed": true,
+   "status": "processed",
+   "processed_at": "2026-12-13T21:41:39+00:00",
+   "tables": {},
+   "values_added": 805,
+   "values_revised": 0
+  },
+  {
    "publication_id": 8251097,
    "slug": "%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2025",
    "title_ar": "إحصاءات المنشآت السياحية للربع الثاني 2025",
@@ -7011,10 +7269,10 @@
    "values_revised": 0
   },
   {
-   "publication_id": 2713521,
-   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B9%D8%A7-4",
-   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الرابع لعام 2024",
-   "title_en": "Register-based Labour Market Statistics- Q4, 2024",
+   "publication_id": 3821180,
+   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B9%D8%A7-5",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثاني لعام 2025",
+   "title_en": "Register-based Labour Market Statistics- Q2, 2025",
    "domain_id": "social",
    "domain_ar": "الإحصاءات الاجتماعية",
    "domain_en": "Social Statistics",
@@ -7023,18 +7281,18 @@
     "إحصاءات سوق العمل السجلية"
    ],
    "frequency": "quarterly",
-   "release_date": "2025-03-27",
-   "published_at_utc": "2025-03-27T07:59:00Z",
-   "reference_period": "2024-Q4",
+   "release_date": "2025-09-30",
+   "published_at_utc": "2025-09-30T07:53:00Z",
+   "reference_period": "2025-Q2",
    "period_type": "quarter",
    "files": [
     {
      "type": "xlsx",
-     "name": "Register-based_Labour_Market_Statistics-_Q4_2024Ar.xlsx_fixed_2713499",
-     "size_bytes": 659540,
-     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2024Ar.xlsx_fixed_2713499/117ce3a4-375e-aed2-dd1e-50e6e624bd79",
-     "version": "version=1.0&t=1743062437478",
-     "sha256": "7e4700cf9a3412133e29480294d172fbf97bc8c47c3eb0f7ff4e4e80d4de8148"
+     "name": "Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958",
+     "size_bytes": 651190,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
+     "version": "version=1.0&t=1759218882409",
+     "sha256": "7f7ece51760c05674c98b7b1e60a870ec609c3e49ed4ca77aa9fb9b87f1a59ba"
     }
    ],
    "only_sheets": [
@@ -7089,10 +7347,10 @@
    "values_revised": 0
   },
   {
-   "publication_id": 3821180,
-   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B9%D8%A7-5",
-   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثاني لعام 2025",
-   "title_en": "Register-based Labour Market Statistics- Q2, 2025",
+   "publication_id": 2713521,
+   "slug": "%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D9%8A%D9%8E%D9%91%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B9%D8%A7-4",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الرابع لعام 2024",
+   "title_en": "Register-based Labour Market Statistics- Q4, 2024",
    "domain_id": "social",
    "domain_ar": "الإحصاءات الاجتماعية",
    "domain_en": "Social Statistics",
@@ -7101,57 +7359,18 @@
     "إحصاءات سوق العمل السجلية"
    ],
    "frequency": "quarterly",
-   "release_date": "2025-09-30",
-   "published_at_utc": "2025-09-30T07:53:00Z",
-   "reference_period": "2025-Q2",
+   "release_date": "2025-03-27",
+   "published_at_utc": "2025-03-27T07:59:00Z",
+   "reference_period": "2024-Q4",
    "period_type": "quarter",
    "files": [
     {
      "type": "xlsx",
-     "name": "Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958",
-     "size_bytes": 651190,
-     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q2_2025_AR.xlsx_fixed_3820958/deea86df-1c66-d2f0-873a-3274a17b8bf7",
-     "version": "version=1.0&t=1759218882409",
-     "sha256": "7f7ece51760c05674c98b7b1e60a870ec609c3e49ed4ca77aa9fb9b87f1a59ba"
-    }
-   ],
-   "only_sheets": [
-    "3-8",
-    "3-9",
-    "3-10"
-   ],
-   "seed": true,
-   "status": "processed",
-   "processed_at": "2026-12-13T21:41:39+00:00",
-   "tables": {},
-   "values_added": 805,
-   "values_revised": 0
-  },
-  {
-   "publication_id": 10269573,
-   "slug": "register-based-labour-market-statistics-q3-2025",
-   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثالث لعام 2025",
-   "title_en": "Register-based Labour Market Statistics- Q3, 2025",
-   "domain_id": "social",
-   "domain_ar": "الإحصاءات الاجتماعية",
-   "domain_en": "Social Statistics",
-   "subjects_ar": [
-    "إحصاءات سوق العمل",
-    "إحصاءات سوق العمل السجلية"
-   ],
-   "frequency": "quarterly",
-   "release_date": "2025-12-29",
-   "published_at_utc": "2025-12-29T05:31:00Z",
-   "reference_period": "2025-Q3",
-   "period_type": "quarter",
-   "files": [
-    {
-     "type": "xlsx",
-     "name": "Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547",
-     "size_bytes": 652763,
-     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q3_2025_AR.xlsx_fixed_10269547/a6f3a5cf-622b-94a4-8eb1-e623781dc337",
-     "version": "version=1.0&t=1766986401458",
-     "sha256": "8884671afdf3ab99520c957f954fdefba6603b16035789f24c37aeab4c558daf"
+     "name": "Register-based_Labour_Market_Statistics-_Q4_2024Ar.xlsx_fixed_2713499",
+     "size_bytes": 659540,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based_Labour_Market_Statistics-_Q4_2024Ar.xlsx_fixed_2713499/117ce3a4-375e-aed2-dd1e-50e6e624bd79",
+     "version": "version=1.0&t=1743062437478",
+     "sha256": "7e4700cf9a3412133e29480294d172fbf97bc8c47c3eb0f7ff4e4e80d4de8148"
     }
    ],
    "only_sheets": [

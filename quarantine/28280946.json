@@ -1,0 +1,46 @@
+{
+ "publication_id": 28280946,
+ "title_en": "Wholesale Price Index – November 2026",
+ "release_date": "2026-12-15",
+ "tables": [
+  {
+   "pub": 28280946,
+   "sheet": "3.1",
+   "block": 0,
+   "dataset_id": "wholesale-price-index_3-1",
+   "fingerprint": "34d02410096f",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 24178,
+   "title": " العام Year الشهر Month",
+   "measure_types": [],
+   "recipe": "pending_review"
+  },
+  {
+   "pub": 28280946,
+   "sheet": "3.2",
+   "block": 0,
+   "dataset_id": "wholesale-price-index_3-2",
+   "fingerprint": "18a6f919e5fb",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 22292,
+   "title": "السلسلة الزمنية لمعدلات التغيّر الشهرية حسب تصنيف المنتجات Time Series of Monthly Rates of Change by Product Classification العام Year الشهر Month",
+   "measure_types": [],
+   "recipe": "pending_review"
+  },
+  {
+   "pub": 28280946,
+   "sheet": "3.3",
+   "block": 0,
+   "dataset_id": "wholesale-price-index_3-3",
+   "fingerprint": "34d02410096f",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 21968,
+   "title": "السلسلة الزمنية لمعدلات التغيّر السنوية حسب تصنيف المنتجات Time Series of Annual Rates of Change by Product Classification العام Year الشهر Month",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

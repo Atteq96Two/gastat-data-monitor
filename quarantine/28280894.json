@@ -1,0 +1,72 @@
+{
+ "publication_id": 28280894,
+ "title_en": "Consumer Price Index – November 2026",
+ "release_date": "2026-12-15",
+ "tables": [
+  {
+   "pub": 28280894,
+   "sheet": "1.1 ",
+   "block": 0,
+   "dataset_id": "consumer-price-index_1-1",
+   "fingerprint": "185410be45ea",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 84,
+   "title": "ملخص الأرقام القياسية ومعدلات التغيّرحسب أقسام الإنفاق، نوفمبر 2026م Indices and Rates of Changes Summary by Expenditure Divisions, November 2026 2023=100 Index Numbers Percent Change in November 2026",
+   "measure_types": [],
+   "recipe": "pending_review"
+  },
+  {
+   "pub": 28280894,
+   "sheet": "1.1 ",
+   "block": 1,
+   "dataset_id": "consumer-price-index_1-1",
+   "fingerprint": "b7bba4fa4b52",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 24,
+   "title": "* يتم تحديث الأوزان بداية كل عام بناء على منهجية السلاسل المتحركة * Weights are updated at the beginning of each year based on the chain-linking methodology. ملخص الأرقام القياسية الأساسية ومعدلات الت",
+   "measure_types": [],
+   "recipe": "pending_review"
+  },
+  {
+   "pub": 28280894,
+   "sheet": "1.1 ",
+   "block": 2,
+   "dataset_id": "consumer-price-index_1-1",
+   "fingerprint": "37e35472ac23",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 36,
+   "title": "* يتم تحديث الأوزان بداية كل عام بناء على منهجية السلاسل المتحركة * Weights are updated at the beginning of each year based on the chain-linking methodology. ملخص الأرقام القياسية للسلع والخدمات ومعدل",
+   "measure_types": [],
+   "recipe": "pending_review"
+  },
+  {
+   "pub": 28280894,
+   "sheet": "2.1",
+   "block": 0,
+   "dataset_id": "consumer-price-index_2-1",
+   "fingerprint": "3d3b483b1465",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 4416,
+   "title": "الأرقام القياسية ومعدلات التغيّرحسب فئات الإنفاق، نوفمبر 2026م Indices And Rates Of Change By Expenditure Category, November 2026 2023=100 Index Numbers Percent Change in November 2026 from Level",
+   "measure_types": [],
+   "recipe": "pending_review"
+  },
+  {
+   "pub": 28280894,
+   "sheet": "3.1",
+   "block": 0,
+   "dataset_id": "consumer-price-index_3-1",
+   "fingerprint": "5b118562c7aa",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 866,
+   "title": "الأرقام القياسية حسب المنطقة وفئة الإنفاق، نوفمبر 2026م Indices By Region And Expenditure Category, November 2026 2023=100 فئة الإنفاق: الأقسام و المجموعات الأرقام القياسية Index Numbers Expenditure C",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

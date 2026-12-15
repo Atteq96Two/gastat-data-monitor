@@ -1,0 +1,36 @@
+fingerprint: 34d02410096f
+status: pending_review
+first_seen:
+  publication_id: 28280946
+  sheet: '3.1'
+  release_date: '2026-12-15'
+label_roles:
+- year
+- code
+- label_ar
+- label_en
+- code
+header_level_types:
+- mixed
+- ar
+- en
+value_columns: 170
+measure_types:
+- level
+- unknown
+units:
+- ''
+- cardboard
+- التوربينات
+- المكرونة macaroni and noodles
+- النسج الخاصة  except special fabrics
+- النسج الخاصة except special fabrics
+- مجففة
+scales:
+- 1
+- 1000.0
+period_sources:
+- publication
+title_sample: ' العام Year الشهر Month'
+validation_on_first_run: review
+notes: []
