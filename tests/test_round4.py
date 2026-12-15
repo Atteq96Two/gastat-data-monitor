@@ -33,13 +33,23 @@ for rid in ("gdp_flash", "gdp_na"):
 ipi = json.loads((W / "ipi.json").read_text(encoding="utf-8"))
 t2 = pq.read_table(ROOT / "data/economic/industrial-production-index-1_2.parquet").to_pandas()
 tab = next(c for c in ipi["charts"] if c["kind"] == "table_months" and c["rows"][0]["label"].startswith("التعدين"))
+import pandas as pd
+revs = pd.read_parquet(ROOT / "registry" / "revisions.parquet")
+revs = revs[revs["dataset_id"] == "industrial-production-index-1_3"]
 alias = {"التعدين واستغلال المحاجر": "التعدين واستغلال المحاجر", "الصناعة التحويلية": "الصناعة التحويلية", "إمدادات الكهرباء والغاز والبخار وتكييف الهواء": "إمدادات الكهرباء والغاز والبخار وتكييف الهواء", "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات": "إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات ومعالجتها"}
 for row in tab["rows"]:
     g = t2[t2["row_label_ar"] == alias[row["label"]]]
     for p, v in zip(tab["periods"], row["vals"]):
-        pub = g[(g["period"] == p) & (g["col_label_ar"] == "المؤشر")]["value"]
-        if len(pub):
-            check(abs(float(pub.iloc[-1]) - v) < 0.001, f"ipi: {row['label']} {p} computed {v} vs published {float(pub.iloc[-1])}")
+        pg = g[(g["period"] == p) & (g["col_label_ar"] == "المؤشر")]
+        if len(pg):
+            # Sheet 2 prints only the latest months; the card computes every month from the newest time series (sheet 3). A month the newest
+            # edition no longer prints keeps the earlier edition's value, and if GASTAT revised the underlying series after that edition
+            # (logged in registry/revisions.parquet) the computed value legitimately differs from it.
+            pub, rel = float(pg["value"].iloc[-1]), str(pg["release_date"].iloc[-1])
+            if abs(pub - v) < 0.001:
+                continue
+            rv = revs[(revs["period"] == p) & (revs["new_release"] > rel)]
+            check(len(rv) > 0 and abs(pub - v) < 0.5, f"ipi: {row['label']} {p} computed {v} vs published {pub} (edition of {rel}) and no later revision logged for that month")
     last = tab["periods"][-1]
     for col, key in (("معدل التغير / سنوي", "yoy"), ("معدل التغير / شهري", "mom")):
         pub = g[(g["period"] == last) & (g["col_label_ar"] == col)]["value"].iloc[-1] * 100
