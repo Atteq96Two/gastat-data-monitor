@@ -1,7 +1,7 @@
 """Phase 2 runner: detect, extract and validate every data sheet of the selected publications."""
 import json, re, sys, pathlib, warnings, csv, collections, datetime as dt, yaml, openpyxl
 from .grid import Grid, norm
-from .detect import segment, describe_block, fingerprint
+from .detect import segment, describe_block, fingerprint, month_variants, without_base_note
 from .extract import extract_block, matrix_rows
 from .validate import validate_table
 warnings.filterwarnings("ignore")
@@ -43,6 +43,19 @@ def write_draft_recipe(fp, pub, sheet, d, rows, meta, status):
     (ROOT / "recipes" / f"{fp}.yaml").write_text(yaml.safe_dump(rec, allow_unicode=True, sort_keys=False))
 
 
+def known_layout(g, infos, c0, b):
+    """(block description, fingerprint, recipe) of a block, looking also for the recipe the same header has under another English month."""
+    d = describe_block(g, infos, c0, b)
+    fp, parts = fingerprint(g, infos, c0, b, d)
+    recipe = load_recipe(fp)
+    if recipe is None or recipe.get("status") == "pending_review":
+        for other in month_variants(parts):
+            r2 = load_recipe(other)
+            if r2 and r2.get("status") != "pending_review":
+                return d, other, r2
+    return d, fp, recipe
+
+
 def process(pub, xlsx, strict=False):
     wb = openpyxl.load_workbook(xlsx, data_only=True)
     tables, all_rows = [], []
@@ -58,9 +71,12 @@ def process(pub, xlsx, strict=False):
             tables.append(dict(pub=pub["publication_id"], sheet=ws.title, dataset_id=sheet_id, status="skipped_navigation", checks=[], rows=0))
             continue
         for bi, b in enumerate(blocks):
-            d = describe_block(g, infos, c0, b)
-            fp, _ = fingerprint(g, infos, c0, b, d)
-            recipe = load_recipe(fp)
+            d, fp, recipe = known_layout(g, infos, c0, b)
+            bare = without_base_note(g, c0, b) if recipe is None or recipe.get("status") == "pending_review" else None
+            if bare:
+                d2, fp2, recipe2 = known_layout(g, infos, c0, bare)
+                if recipe2 and recipe2.get("status") != "pending_review":
+                    b, d, fp, recipe = bare, d2, fp2, recipe2
             if recipe and recipe.get("matrix"):
                 rows, meta = matrix_rows(g, pub, ws.title, bi, recipe)
             else:

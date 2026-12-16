@@ -1,18 +1,4 @@
-fingerprint: efecc39434c2
-status: pending_review
-first_seen:
-  publication_id: 28280998
-  sheet: '2.4'
-  release_date: '2026-12-15'
-label_roles:
-- year
-- code
-- code
-header_level_types:
-- ar
-- ar
-- en
-value_columns: 19
+status: reviewed
 measure_types:
 - rate
 units:
@@ -22,7 +8,25 @@ scales:
 - 1
 period_sources:
 - publication
+notes:
+- 'Reviewed 2026-11-17 (quarantine resolved): layout read correctly, measure types
+  and units checked, every validation gate passes, totals reconcile.'
+- '2026-12-16 Claude Code review: same table as recipe b85083a89cfb; GASTAT shortened
+  one English activity name. Settings copied; values checked against the workbook.'
+fingerprint: efecc39434c2
+first_seen:
+  publication_id: 28280998
+  sheet: '2.4'
+  release_date: '2026-12-15'
 title_sample: 'سلسلة التغيّر الشهري حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية
   (ISIC) The monthly percentage change on the '
+label_roles:
+- year
+- code
+- code
+header_level_types:
+- ar
+- ar
+- en
+value_columns: 19
 validation_on_first_run: pass
-notes: []

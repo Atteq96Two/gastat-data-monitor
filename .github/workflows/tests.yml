@@ -1,9 +1,13 @@
 name: tests
-# Every push and pull request: no pipeline step stubbed or skipped, every test file loads and passes (tests/run_all.py).
+# Every push, pull request and collector/health run: no pipeline step stubbed or skipped, every test file loads and passes (tests/run_all.py).
 on:
   push:
     branches: [main]
   pull_request:
+  # the collector and the daily health job push their commits with the workflow token, which starts no "push" run: check what they committed
+  workflow_run:
+    workflows: [collect, health]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read

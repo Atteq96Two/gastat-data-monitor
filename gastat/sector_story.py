@@ -571,7 +571,7 @@ def sec_prices(st, sec):
     for x in best_types(price_rows(st, sid, WDS, col=lambda c: c.startswith("الأرقام القياسية")))[:4]:
         pl = monthly(x)[-1][0]
         rts = [r for r in st.rows(WDS, sid, col=lambda c: "مقارنة مع" in c, measure="rate") if r["row"] == x["row"] and r["base"] == prev_year(pl)]
-        got.append((WDS, WDS, "الرقم القياسي لأسعار الجملة", x, rts[0] if rts else None))
+        got.append((WDS, WDS, "الرقم القياسي لأسعار الجملة", x, st.long(rts[0]) if rts else None))
     if not got:
         return na("prices", R.REASONS["prices"])
     sents, items, tags = [], [], []

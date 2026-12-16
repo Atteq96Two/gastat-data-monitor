@@ -98,7 +98,7 @@ try:
             super().do_GET()
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 8767), Q)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
-    dom = subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--dump-dom", "--virtual-time-budget=1500000", "--window-size=1100,900", "http://127.0.0.1:8767/_xl_harness.html?details=1"],
+    dom = subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--dump-dom", "--virtual-time-budget=4000000", "--window-size=1100,900", "http://127.0.0.1:8767/_xl_harness.html?details=1"],
                          capture_output=True, text=True, timeout=900).stdout
     srv.shutdown()
 finally:

@@ -10,8 +10,8 @@ headline:
   unit_ar: "%"
   series: {dataset: producer-price-index-for_2-3, name: "^الرقم القياسي العام$", measure: rate, period_type: month}
   change: {mode: rate_series, basis_ar: "التغير الشهري، عن الشهر السابق", series: {dataset: producer-price-index-for_2-4, name: "^الرقم القياسي العام$", measure: rate, period_type: month}}
-  press_release_value: 6.6      # GASTAT bulletin, September 2026: annual change +6.6%
-  press_release_change: 1.7     # GASTAT bulletin, September 2026: monthly change +1.7%
+  press_release_value: 9.1      # GASTAT bulletin, October 2026: annual change +9.1%
+  press_release_change: 2.6     # GASTAT bulletin, October 2026: monthly change +2.6%
 charts:
   - kind: line
     title_ar: "التغير السنوي لأسعار المنتجين: الرقم العام والأبواب الرئيسة"

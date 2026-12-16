@@ -137,9 +137,6 @@ def segment(g):
             spans_all = bool(vcols_all) and all(g.k(up, c) != "empty" for c in vcols_all)
             if inf["distinct"] == 1 and inf["first"] is not None and (inf["first"] < c0 or spans_all):
                 break  # a title (starts in label area or spans every value column)
-            if inf["distinct"] == 1 and BASE_NOTE.fullmatch(clean(g.cells[up][valcells[0]]) if valcells else ""):
-                up -= 1      # a lone base-period note («100=2021») floating above the last column is a unit note, not a header row (IPI October 2026 added one)
-                continue
             hdr.insert(0, up)
             up -= 1
         # title context: text rows above header until previous block end
@@ -201,6 +198,16 @@ def build_col_tokens(g, hdr, val_cols, fill_right=False, stars=False):
 BASE_NOTE = re.compile(r"\(?\s*\d+\s*=\s*\d{4}\s*\)?")
 
 
+def without_base_note(g, c0, b):
+    """The same block with lone base-period notes («100=2021») taken out of its header rows, or None if it has none. Some sheets have always carried such a note,
+    and their recipes count it as a header row; IPI added one in October 2026. So a block is read with the note first, and without it only to find a known layout."""
+    def lone(r):
+        vals = [clean(g.cells[r][c]) for c in range(c0, g.c1 + 1) if g.k(r, c) != "empty"]
+        return len(set(vals)) == 1 and bool(BASE_NOTE.fullmatch(vals[0]))
+    hdr = [r for r in b["header"] if not lone(r)]
+    return dict(b, header=hdr) if len(hdr) < len(b["header"]) else None
+
+
 def _month_in(v):
     ws = [w for w in re.split(r"[\s/]+", clean(v)) if w]
     if len(ws) > 2:                                       # a sentence that merely mentions a month ("annual change in August") is a label
@@ -236,13 +243,15 @@ def describe_block(g, infos, c0, b):  # c1 is carried on the grid
             role = "level"
         elif re.search(r"(العام|السنه|year)", nh) and txt and all(re.fullmatch(r"20\d\d|19\d\d", t) for t in txt[:60]):
             role = "year"
-        elif re.search(r"(الشهر|month)", nh) and txt and all(re.fullmatch(r"\d{1,2}", t) for t in txt[:60]):
+        elif re.search(r"(الشهر|month)", nh) and not re.search(r"رمز|code", nh) and txt and all(re.fullmatch(r"\d{1,2}", t) for t in txt[:60]):
+            # a column headed «رمز / code» stays a code column even when its values are 1..12 (PPI sheet 2.2 dropped the «-» rows that used to say so)
             role = "month"
         elif re.search(r"كود|رمز|code", nh):
             role = "code"
         elif re.search(r"وحد|unit", nh):
             role = "unit"
-        elif txt and all(re.fullmatch(r"[\d.\-]{1,8}|[A-Za-z]{1,3}[\d.]*|[ء-ي]", t) for t in txt[: 40]):
+        elif txt and all(re.fullmatch(r"[\d.\-]{1,8}|[A-Za-z]{1,3}[\d.]*|[ء-ي]", t) for t in txt[: 40]) and not (re.search(r"(الشهر|month)", nh) and all(_month_in(t) for t in txt[:40])):
+            # (month names spelled in three letters, «Jun», are labels, not codes: the column keeps its role when GASTAT shortens «June»)
             role = "code"
         else:
             sc = [script(t) for t in txt]
@@ -301,4 +310,21 @@ def fingerprint(g, infos, c0, b, d):
         parts.append(f"R:{hr['type']}:{sorted(toks)}")
     for x in d["label_cols"]:
         parts.append("LH:" + re.sub(r"\d+", "N", norm(x["header"])))
-    return hashlib.sha1(json.dumps(parts, ensure_ascii=False).encode()).hexdigest()[:12], parts
+    return _hash(parts), parts
+
+
+def _hash(parts):
+    return hashlib.sha1(json.dumps(parts, ensure_ascii=False).encode()).hexdigest()[:12]
+
+
+# What is left of an English month name after MONTH_TOKEN takes its three-letter start ("october" -> "MONTHober"). The leftover is part of every stored
+# fingerprint, so it stays in the hash; the same header in another month is found through these variants instead.
+MONTH_REST = ("", "uary", "ruary", "ch", "il", "e", "y", "ust", "tember", "ober", "ember")
+_EN_MONTH_YEAR = re.compile(r"(?<=[a-z,] )MONTH(?:uary|ruary|ch|il|e|y|ust|tember|ober|ember)?(?= YEAR)")
+
+
+def month_variants(parts):
+    """The fingerprints the same header structure has when its English month is a different one."""
+    if not any(_EN_MONTH_YEAR.search(x) for x in parts):
+        return []
+    return [_hash([_EN_MONTH_YEAR.sub("MONTH" + rest, x) for x in parts]) for rest in MONTH_REST]
