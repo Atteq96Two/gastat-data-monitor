@@ -149,7 +149,10 @@ for rid in ("cpi", "ppi", "rei", "avgprices") + GROWTH + ("tis", "trade", "fdi",
             for g in dv["groups"]:
                 for it in g["items"]:
                     for i in cols:
-                        # a price changes hands between editions only by revision; a changed unit is not compared
+                        # a price changes hands between editions only by revision; a changed unit is not compared: a price from before a unit break
+                        # (the picker's own "breaks") is for another pack size, and the bulletin prints «-» for that month
+                        if any(i < b <= last for b in it["breaks"]):
+                            continue
                         items.append((f"{it['label']} / {P[i]}", it["prices"][i], 1))   # the bulletin prints prices with one decimal
         check(pk["count"] == len({it["label"] for dv in pk["divisions"] for g in dv["groups"] for it in g["items"] if it["prices"][last] is not None}), "avgprices: card count equals the items priced in the latest month")
     # one label of the trade bulletin's Figure 2 (re-exports, Sep 2025: 13) is drawn as vertical text that pdftotext does not return; it was read from the rendered page
