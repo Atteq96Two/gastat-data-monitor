@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-15T05:47:54+00:00",
- "count": 194,
+ "generated_at": "2026-12-17T12:08:12+00:00",
+ "count": 195,
  "publications": [
+  {
+   "publication_id": 28284730,
+   "slug": "energy-efficiency-statistics-2025",
+   "title_ar": "إحصاءات كفاءة الطاقة 2025",
+   "title_en": "Energy Efficiency Statistics 2025",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات الطاقة",
+    "إحصاءات كفاءة الطاقة",
+    "الإحصاءات المكانية والموارد"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-17",
+   "published_at_utc": "2026-12-17T05:41:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Energy Efficiency Statistics 2025 AR (3).pdf",
+     "size_bytes": 373523,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Energy+Efficiency+Statistics+2025+AR+%283%29.pdf/ae6db6b9-9f26-714a-9357-b846ef0106c5",
+     "version": "version=1.0&t=1797484091569",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Energy Efficiency Statistics 2025 AR (5).xlsx",
+     "size_bytes": 206302,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Energy+Efficiency+Statistics+2025+AR+%285%29.xlsx/89f883da-0cb2-8948-10b9-c707529b397f",
+     "version": "version=1.0&t=1797484102489",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28280998,
    "slug": "producer-price-index-for-october-2026",
