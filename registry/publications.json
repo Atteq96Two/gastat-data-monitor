@@ -1,7 +1,44 @@
 {
- "generated_at": "2026-12-17T12:08:12+00:00",
- "count": 195,
+ "generated_at": "2026-12-20T07:31:56+00:00",
+ "count": 196,
  "publications": [
+  {
+   "publication_id": 28354478,
+   "slug": "short-term-business-indicators-statistics-october-2026",
+   "title_ar": "إحصاءات مؤشرات الأعمال قصيرة المدى لشهر أكتوبر 2026",
+   "title_en": "Short-Term Business Indicators Statistics - October 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال قصيرة المدى",
+    "إحصاءات مؤشر الاعمال قصيرة المدى"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-20",
+   "published_at_utc": "2026-12-20T05:39:00Z",
+   "reference_period": "2026-10",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "STS October 2026 - AR.pdf",
+     "size_bytes": 301767,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/STS+October+2026+-+AR.pdf/02eca583-abc8-747d-3c69-b0409e672d9f",
+     "version": "version=1.0&t=1797742213893",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "STS Oct 2026 (1).xlsx",
+     "size_bytes": 409561,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/STS+Oct+2026+%281%29.xlsx/bcfbdbba-777b-243e-d605-a9e340cf37fb",
+     "version": "version=1.0&t=1797742229836",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28284730,
    "slug": "energy-efficiency-statistics-2025",
