@@ -1,7 +1,119 @@
 {
- "generated_at": "2026-12-20T07:31:56+00:00",
- "count": 196,
+ "generated_at": "2026-12-25T16:03:13+00:00",
+ "count": 199,
  "publications": [
+  {
+   "publication_id": 28448199,
+   "slug": "non-oil-international-trade-in-goods-statistics-for-saudi-arabia-in-november-2026",
+   "title_ar": "إحصاءات التجارة الدولية غير البترولية في السلع للمملكة العربية السعودية لشهر نوفمبر 2026",
+   "title_en": "Non oil International trade in goods statistics for Saudi Arabia in November 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات التجارة الدولية",
+    "التجارة الدولية للسلع"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-24",
+   "published_at_utc": "2026-12-24T05:38:00Z",
+   "reference_period": "2026-11",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "ITR_non-oil_Nov2026.xlsx",
+     "size_bytes": 515145,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+     "version": "version=1.0&t=1798090595211",
+     "sha256": "a829256dbb75ec5527b1cc6cddbdcf02233cb08bc4abbcc13af7d045c8ba1305"
+    }
+   ],
+   "status": "processed",
+   "processed_at": "2026-12-25T16:03:13+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "pass": 5,
+    "held": 7
+   },
+   "values_added": 422,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 28448158,
+   "slug": "international-trade-in-goods-october-2026",
+   "title_ar": "التجارة الدولية في السلع أكتوبر 2026",
+   "title_en": "International Trade in Goods, October 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات التجارة الدولية",
+    "التجارة الدولية للسلع"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-24",
+   "published_at_utc": "2026-12-24T05:35:00Z",
+   "reference_period": "2026-10",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "ITR Oct2026 AR.pdf",
+     "size_bytes": 175666,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR+Oct2026+AR.pdf/acd9ed08-1b92-eee6-5fe4-114673cbbe9a",
+     "version": "version=1.0&t=1798090459930",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "ITR_Oct2026 (1).xlsx",
+     "size_bytes": 244,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Oct2026+%281%29.xlsx/2ce825db-c4b8-7fd3-f501-3edfa8bac663",
+     "version": "version=1.0&t=1798090476451",
+     "sha256": "6cce38aa9cea850a5558f6af3a51241622b4583b877a719575f80f237b255168"
+    }
+   ],
+   "status": "failed",
+   "last_error": "File is not a zip file"
+  },
+  {
+   "publication_id": 28394334,
+   "slug": "construction-cost-index-for-november-2026",
+   "title_ar": "الرقم القياسي لتكاليف البناء لشهر نوفمبر  2026",
+   "title_en": "Construction Cost Index for November 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأسعار",
+    "إحصاءات الرقم القياسي لتكاليف البناء"
+   ],
+   "frequency": "monthly",
+   "release_date": "2026-12-22",
+   "published_at_utc": "2026-12-22T05:57:00Z",
+   "reference_period": "2026-11",
+   "period_type": "month",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "CCI Nov 2026-AR.pdf",
+     "size_bytes": 232731,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/CCI+Nov+2026-AR.pdf/20303f10-3157-b12d-2b5e-b4b0b324cfef",
+     "version": "version=1.0&t=1797918811576",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "CCI-Nov 2026-AR-EN (1).xlsx",
+     "size_bytes": 215191,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/CCI-Nov+2026-AR-EN+%281%29.xlsx/89077033-9eaa-69df-6837-0232bcc5e75c",
+     "version": "version=1.0&t=1797918876213",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28354478,
    "slug": "short-term-business-indicators-statistics-october-2026",

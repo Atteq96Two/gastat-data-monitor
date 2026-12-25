@@ -1,6 +1,33 @@
 {
- "generated_at": "2026-12-20T07:31:56+00:00",
+ "generated_at": "2026-12-25T16:03:13+00:00",
  "releases": [
+  {
+   "publication_id": 28448199,
+   "title_ar": "إحصاءات التجارة الدولية غير البترولية في السلع للمملكة العربية السعودية لشهر نوفمبر 2026",
+   "title_en": "Non oil International trade in goods statistics for Saudi Arabia in November 2026",
+   "release_date": "2026-12-24",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-11",
+   "status": "processed"
+  },
+  {
+   "publication_id": 28448158,
+   "title_ar": "التجارة الدولية في السلع أكتوبر 2026",
+   "title_en": "International Trade in Goods, October 2026",
+   "release_date": "2026-12-24",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-10",
+   "status": "failed"
+  },
+  {
+   "publication_id": 28394334,
+   "title_ar": "الرقم القياسي لتكاليف البناء لشهر نوفمبر  2026",
+   "title_en": "Construction Cost Index for November 2026",
+   "release_date": "2026-12-22",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-11",
+   "status": "new"
+  },
   {
    "publication_id": 28354478,
    "title_ar": "إحصاءات مؤشرات الأعمال قصيرة المدى لشهر أكتوبر 2026",
@@ -243,33 +270,6 @@
    "domain": "Environmental and Spatial Statistics",
    "reference_period": "2025",
    "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27800375,
-   "title_ar": "الرقم القياسي لأسعار المستهلك لشهر أكتوبر 2026",
-   "title_en": "Consumer Price Index – October 2026",
-   "release_date": "2026-11-15",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-10",
-   "status": "processed"
-  },
-  {
-   "publication_id": 27800282,
-   "title_ar": "الرقم القياسي لأسعار الجملة لشهر أكتوبر 2026",
-   "title_en": "Wholesale Price Index – October 2026",
-   "release_date": "2026-11-15",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-10",
-   "status": "processed"
-  },
-  {
-   "publication_id": 27741845,
-   "title_ar": "متوسطات أسعار السلع والخدمات لشهر أكتوبر 2026",
-   "title_en": "Average service prices for October 2026",
-   "release_date": "2026-11-15",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-10",
-   "status": "processed"
   }
  ]
 }

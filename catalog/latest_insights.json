@@ -2,6 +2,282 @@
  "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
  "releases": [
   {
+   "publication_id": "28280998",
+   "title_ar": "الرقم القياسي لأسعار المنتجين أكتوبر 2026",
+   "title_en": "Producer Price Index for October 2026",
+   "release_date": "2026-12-15",
+   "insight_count": 10,
+   "headlines": [
+    {
+     "id": "28280998-001",
+     "kind": "series_change",
+     "text_ar": "الأنشطة غير النفطية: 6.2% في أكتوبر 2026، مقابل 5.66% (+0.54 نقطة مئوية) في سبتمبر 2026، ومقابل 1.05% (+5.15 نقطة مئوية) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2024).",
+     "text_en": "Non-Oil Activities: 6.2% in October 2026, versus 5.66% (+0.54 percentage points) in September 2026, and versus 1.05% (+5.15 percentage points) in October 2025, the highest in the available data (since January 2024).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_3-3"
+    },
+    {
+     "id": "28280998-002",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 3 بنود هو الصناعة التحويلية (9.52%) والأدنى هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (3.3%) في أكتوبر 2026 (الجدول: ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين).",
+     "text_en": "Highest of 3 items is Manufacturing (9.52%), lowest is Water supply; sewerage, waste management and remediation (3.3%) in October 2026 (table: Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers...).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_1-1"
+    },
+    {
+     "id": "28280998-003",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 3 بنود هو الصناعة التحويلية (2.65%) والأدنى هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (0.2%) في أكتوبر 2026 (الجدول: ملخص الأرقام القياسية ومعدلات التغيّر للرقم القياسي لأسعار المنتجين).",
+     "text_en": "Highest of 3 items is Manufacturing (2.65%), lowest is Water supply; sewerage, waste management and remediation (0.2%) in October 2026 (table: Summary of Producer Price Index Indices and Rate of Change 100=2023 Index Numbers...).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_1-1"
+    },
+    {
+     "id": "28280998-005",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 18 بنداً هو صنع المنتجات النفطية المكررة (14.87%) والأدنى هو الأنشطة الاقتصادية الأخرى (-5.25%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية).",
+     "text_en": "Highest of 18 items is Manufacture of refined petroleum products (14.87%), lowest is Other Economic Activities (-5.25%) in October 2026 (table: Indices and Change Rates According to the International Standard Industrial...).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_2-1"
+    },
+    {
+     "id": "28280998-006",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 18 بنداً هو صنع المنتجات النفطية المكررة (6.06%) والأدنى هو الأنشطة الاقتصادية الأخرى (-0.94%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب التصنيف الصناعي الدولي الموحَّد للأنشطة الاقتصادية).",
+     "text_en": "Highest of 18 items is Manufacture of refined petroleum products (6.06%), lowest is Other Economic Activities (-0.94%) in October 2026 (table: Indices and Change Rates According to the International Standard Industrial...).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_2-1"
+    },
+    {
+     "id": "28280998-008",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 3 بنود هو الأنشطة النفطية (41.58%) والأدنى هو الأنشطة غير النفطية (6.2%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية).",
+     "text_en": "Highest of 3 items is Oil Activities (41.58%), lowest is Non-Oil Activities (6.2%) in October 2026 (table: Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers...).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_3-1"
+    },
+    {
+     "id": "28280998-009",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 3 بنود هو الأنشطة النفطية (2.93%) والأدنى هو الأنشطة غير النفطية (0.86%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب الأنشطة النفطية وغير النفطية).",
+     "text_en": "Highest of 3 items is Oil Activities (2.93%), lowest is Non-Oil Activities (0.86%) in October 2026 (table: Indices and Rates of Change by Oil and Non-Oil Activities 100=2023 Index Numbers...).",
+     "period": "2026-10",
+     "dataset_id": "producer-price-index-for_3-1"
+    }
+   ]
+  },
+  {
+   "publication_id": "28280946",
+   "title_ar": "الرقم القياسي لأسعار الجملة لشهر نوفمبر 2026",
+   "title_en": "Wholesale Price Index – November 2026",
+   "release_date": "2026-12-15",
+   "insight_count": 9,
+   "headlines": [
+    {
+     "id": "28280946-001",
+     "kind": "series_change",
+     "text_ar": "الرقم القياسي العام | الأرقام القياسية / نوفمبر: 112.02 نقطة في نوفمبر 2026، ومقابل 105.79 (+5.89%) في نوفمبر 2025.",
+     "text_en": "General index | Index Numbers / Nov: 112.02 points in November 2026, and versus 105.79 (+5.89%) in November 2025.",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_1-1"
+    },
+    {
+     "id": "28280946-002",
+     "kind": "series_change",
+     "text_ar": "المجموع دون الطاقة | الأرقام القياسية / نوفمبر: 106.15 نقطة في نوفمبر 2026، ومقابل 100.63 (+5.48%) في نوفمبر 2025.",
+     "text_en": "General Price Index Excluding Energy | Index Numbers / Nov: 106.15 points in November 2026, and versus 100.63 (+5.48%) in November 2025.",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_1-1"
+    },
+    {
+     "id": "28280946-003",
+     "kind": "mover_up",
+     "text_ar": "المنطقة الشرقية: 6.95% في نوفمبر 2026، مقابل 5.31% (+1.64 نقطة مئوية) في أكتوبر 2026، ومقابل 3.48% (+3.48 نقطة مئوية) في نوفمبر 2025.",
+     "text_en": "Eastern Province / معدل التغير السنوي Annual Rate of Change: 6.95% in November 2026, versus 5.31% (+1.64 percentage points) in October 2026, and versus 3.48% (+3.48 percentage points) in November 2025.",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_2-3"
+    },
+    {
+     "id": "28280946-004",
+     "kind": "mover_down",
+     "text_ar": "جازان: 0.35% في نوفمبر 2026، مقابل 1.72% (-1.37 نقطة مئوية) في أكتوبر 2026، ومقابل -0.31% (+0.66 نقطة مئوية) في نوفمبر 2025.",
+     "text_en": "November | Jazan: 0.35% in November 2026, versus 1.72% (-1.37 percentage points) in October 2026, and versus -0.31% (+0.66 percentage points) in November 2025.",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_2-2"
+    },
+    {
+     "id": "28280946-005",
+     "kind": "mover_up",
+     "text_ar": "الرياض: 0.52% في نوفمبر 2026، مقابل 0.42% (+0.1 نقطة مئوية) في أكتوبر 2026، ومقابل -0.67% (+1.19 نقطة مئوية) في نوفمبر 2025.",
+     "text_en": "November | Riyadh: 0.52% in November 2026, versus 0.42% (+0.1 percentage points) in October 2026, and versus -0.67% (+1.19 percentage points) in November 2025.",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_2-2"
+    },
+    {
+     "id": "28280946-008",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 535 بنداً هو بوليمرات كلوريد فينيل او اوليفينات مهلجنة اخرى (13%) والأدنى هو مجموعات أسلاك اشعال وغيرها من مجموعات الأسلاك (-11.08%) في نوفمبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات).",
+     "text_en": "Highest of 535 items is Polymers of vinyl chloride or other halogenated olefins, in primary forms (13%), lowest is Ignition wiring sets and other wiring sets (-11.08%) in November 2026 (table: Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate...).",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_1-2"
+    },
+    {
+     "id": "28280946-009",
+     "kind": "cross_section",
+     "text_ar": "الأعلى بين 535 بنداً هو مواد كحوليه، ومواد فينولية، ومواد كحولية-فينولية (57.74%) والأدنى هو فلزات ثمينة قاعدية وفلزات مكسوة بفلزات ثمينة (-17.81%) في نوفمبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات).",
+     "text_en": "Highest of 535 items is Alcohols, phenols and phenol-alcohols (57.74%), lowest is Base metals clad with precious metals (-17.81%) in November 2026 (table: Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate...).",
+     "period": "2026-11",
+     "dataset_id": "wholesale-price-index_1-2"
+    }
+   ]
+  },
+  {
+   "publication_id": "28280894",
+   "title_ar": "الرقم القياسي لأسعار المستهلك لشهر نوفمبر 2026",
+   "title_en": "Consumer Price Index – November 2026",
+   "release_date": "2026-12-15",
+   "insight_count": 34,
+   "headlines": [
+    {
+     "id": "28280894-001",
+     "kind": "series_change",
+     "text_ar": "الرقم القياسي العام | تبوك: 1.47% في نوفمبر 2026، مقابل 0.99% (+0.48 نقطة مئوية) في أكتوبر 2026.",
+     "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Tabouk: 1.47% in November 2026, versus 0.99% (+0.48 percentage points) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_3-2"
+    },
+    {
+     "id": "28280894-002",
+     "kind": "series_change",
+     "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / حائل: 0.38% في نوفمبر 2026، مقابل -0.06% (+0.44 نقطة مئوية) في أكتوبر 2026.",
+     "text_en": "General Index | Hail: 0.38% in November 2026, versus -0.06% (+0.44 percentage points) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_3-3"
+    },
+    {
+     "id": "28280894-003",
+     "kind": "series_change",
+     "text_ar": "الرقم القياسي العام | عسير: 1.73% في نوفمبر 2026، مقابل 1.3% (+0.43 نقطة مئوية) في أكتوبر 2026.",
+     "text_en": "General Index | معدل التغيّر السنوي (%) IAnnual rate of change (%) / Aseer: 1.73% in November 2026, versus 1.3% (+0.43 percentage points) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_3-2"
+    },
+    {
+     "id": "28280894-004",
+     "kind": "series_change",
+     "text_ar": "الرقم القياسي العام | معدل التغيّر الشهري(%) Monthly Change Rate (%) / عسير: 0.28% في نوفمبر 2026، مقابل -0.11% (+0.39 نقطة مئوية) في أكتوبر 2026.",
+     "text_en": "General Index | Aseer: 0.28% in November 2026, versus -0.11% (+0.39 percentage points) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_3-3"
+    },
+    {
+     "id": "28280894-013",
+     "kind": "series_change",
+     "text_ar": "الإيجارات التقديرية للسكن: 2.97% في نوفمبر 2026، مقابل 3.14% (-0.17 نقطة مئوية) في أكتوبر 2026، ومقابل 5.3% (-2.33 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2024).",
+     "text_en": "IMPUTED RENTALS FOR HOUSING: 2.97% in November 2026, versus 3.14% (-0.17 percentage points) in October 2026, and versus 5.3% (-2.33 percentage points) in November 2025, the lowest in the available data (since January 2024).",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_5-2"
+    },
+    {
+     "id": "28280894-014",
+     "kind": "series_change",
+     "text_ar": "الإيجارات التقديرية للسكن للمالكين: 2.97% في نوفمبر 2026، مقابل 3.14% (-0.17 نقطة مئوية) في أكتوبر 2026، ومقابل 5.3% (-2.33 نقطة مئوية) في نوفمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2024).",
+     "text_en": "Imputed rentals of owner-occupiers for main residence: 2.97% in November 2026, versus 3.14% (-0.17 percentage points) in October 2026, and versus 5.3% (-2.33 percentage points) in November 2025, the lowest in the available data (since January 2024).",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_5-2"
+    },
+    {
+     "id": "28280894-015",
+     "kind": "series_change",
+     "text_ar": "باقة العطلات: 117.1 نقطة في نوفمبر 2026، مقابل 114.42 (+2.34%) في أكتوبر 2026، ومقابل 109.09 (+7.34%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+     "text_en": "Package holidays: 117.1 points in November 2026, versus 114.42 (+2.34%) in October 2026, and versus 109.09 (+7.34%) in November 2025, the highest in the available data (since January 2013).",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_5-1"
+    },
+    {
+     "id": "28280894-016",
+     "kind": "series_change",
+     "text_ar": "عروض العطلات: 117.1 نقطة في نوفمبر 2026، مقابل 114.42 (+2.34%) في أكتوبر 2026، ومقابل 109.09 (+7.34%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+     "text_en": "PACKAGE HOLIDAYS: 117.1 points in November 2026, versus 114.42 (+2.34%) in October 2026, and versus 109.09 (+7.34%) in November 2025, the highest in the available data (since January 2013).",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_5-1"
+    },
+    {
+     "id": "28280894-018",
+     "kind": "series_change",
+     "text_ar": "الأرقام القياسية Index Numbers / حائل: 106.11 نقطة في نوفمبر 2026، مقابل 105.71 (+0.38%) في أكتوبر 2026، ومقابل 104.32 (+1.72%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+     "text_en": "Hail: 106.11 points in November 2026, versus 105.71 (+0.38%) in October 2026, and versus 104.32 (+1.72%) in November 2025, the highest in the available data (since January 2013).",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_4-1"
+    },
+    {
+     "id": "28280894-019",
+     "kind": "series_change",
+     "text_ar": "الأرقام القياسية Index Numbers / المنطقة الشرقية: 104.82 نقطة في نوفمبر 2026، مقابل 104.45 (+0.35%) في أكتوبر 2026، ومقابل 102.68 (+2.08%) في نوفمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
+     "text_en": "Eastern Province: 104.82 points in November 2026, versus 104.45 (+0.35%) in October 2026, and versus 102.68 (+2.08%) in November 2025, the highest in the available data (since January 2013).",
+     "period": "2026-11",
+     "dataset_id": "consumer-price-index_4-1"
+    }
+   ]
+  },
+  {
+   "publication_id": "28265058",
+   "title_ar": "متوسطات أسعار السلع والخدمات لشهر نوفمبر 2026",
+   "title_en": "Average service prices for November 2026",
+   "release_date": "2026-12-15",
+   "insight_count": 8,
+   "headlines": [
+    {
+     "id": "28265058-001",
+     "kind": "mover_down",
+     "text_ar": "السلع و الخدمات GOODS AND SERVICES | خيار محلي: -6.79% في نوفمبر 2026، مقابل -2.15% (-4.64 نقطة مئوية) في أكتوبر 2026، وهي الأدنى في البيانات المتاحة (منذ يناير 2026).",
+     "text_en": "السلع و الخدمات GOODS AND SERVICES | Local Cucumbers | نسبة التغير Percent Change: -6.79% in November 2026, versus -2.15% (-4.64 percentage points) in October 2026, the lowest in the available data (since January 2026).",
+     "period": "2026-11",
+     "dataset_id": "average-service-prices-for_3"
+    },
+    {
+     "id": "28265058-002",
+     "kind": "mover_up",
+     "text_ar": "السلع و الخدمات GOODS AND SERVICES | دخن: 5.17% في نوفمبر 2026، مقابل 1.42% (+3.75 نقطة مئوية) في أكتوبر 2026.",
+     "text_en": "السلع و الخدمات GOODS AND SERVICES | Millet | نسبة التغير Percent Change: 5.17% in November 2026, versus 1.42% (+3.75 percentage points) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "average-service-prices-for_2"
+    },
+    {
+     "id": "28265058-003",
+     "kind": "mover_down",
+     "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS | حديد تسليح 10 مم وطني: 0.15% في نوفمبر 2026، مقابل 1% (-0.85 نقطة مئوية) في أكتوبر 2026.",
+     "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS | 10mm national Reinforcing iron | نسبة التغير Percent Change: 0.15% in November 2026, versus 1% (-0.85 percentage points) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "average-service-prices-for_2"
+    },
+    {
+     "id": "28265058-004",
+     "kind": "cross_section",
+     "text_ar": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses: الأعلى بين 25 بنداً هو طماطم محلي (11.85%) والأدنى هو كوسة محلية (-13.25%) في نوفمبر 2026.",
+     "text_en": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses: Highest of 25 items is Local tomatoes (11.85%), lowest is Local Zucchini (-13.25%) in November 2026.",
+     "period": "2026-11",
+     "dataset_id": "average-service-prices-for_1"
+    },
+    {
+     "id": "28265058-005",
+     "kind": "cross_section",
+     "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 37 بنداً هو كيابل كهربائية 300 مم وطني (3.3%) والأدنى هو كيابل ربط الحديد صيني (-1.51%) في نوفمبر 2026 (الجدول: متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، نوفمبر 2026م).",
+     "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 37 items is 300mm national Electrical cables (3.3%), lowest is Chinese Iron-binding cables (-1.51%) in November 2026 (table: Average Prices and Monthly & Annual Changes in the Kingdom, Nov 2026 Average Prices...).",
+     "period": "2026-11",
+     "dataset_id": "average-service-prices-for_1"
+    },
+    {
+     "id": "28265058-008",
+     "kind": "cross_section",
+     "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 4 بنود هو مخلوط (رمل وبحص) (-0.34%) والأدنى هو كيابل ربط الحديد صيني (-1.51%) في نوفمبر 2026.",
+     "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 4 items is Mixed Sand (sand and pebble) (-0.34%), lowest is Chinese Iron-binding cables (-1.51%) in November 2026.",
+     "period": "2026-11",
+     "dataset_id": "average-service-prices-for_3"
+    }
+   ]
+  },
+  {
    "publication_id": "28275766",
    "title_ar": "الرقم القياسي للإنتاج الصناعي لشهر أكتوبر 2026",
    "title_en": "Industrial Production Index- October 2026",
@@ -436,330 +712,6 @@
      "text_en": "Grand Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
      "period": "2026-09",
      "dataset_id": "international-trade-in-goods_4"
-    }
-   ]
-  },
-  {
-   "publication_id": "27913795",
-   "title_ar": "الرقم القياسي لأسعار المنتجين سبتمبر 2026",
-   "title_en": "Producer Price Index for September 2026",
-   "release_date": "2026-11-16",
-   "insight_count": 19,
-   "headlines": [
-    {
-     "id": "27913795-001",
-     "kind": "series_change",
-     "text_ar": "صُنع المنسوجات: -4.35% في سبتمبر 2026، مقابل 0.32% (-4.67 نقطة مئوية) في أغسطس 2026، ومقابل 0.02% (-4.37 نقطة مئوية) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ فبراير 2023).",
-     "text_en": "Manufacture of textiles: -4.35% in September 2026, versus 0.32% (-4.67 percentage points) in August 2026, and versus 0.02% (-4.37 percentage points) in September 2025, the lowest in the available data (since February 2023).",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-4"
-    },
-    {
-     "id": "27913795-002",
-     "kind": "series_change",
-     "text_ar": "صُنع المنسوجات: -3.24% في سبتمبر 2026، مقابل 1.18% (-4.42 نقطة مئوية) في أغسطس 2026، ومقابل 0.58% (-3.82 نقطة مئوية) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2024).",
-     "text_en": "Manufacture of textiles: -3.24% in September 2026, versus 1.18% (-4.42 percentage points) in August 2026, and versus 0.58% (-3.82 percentage points) in September 2025, the lowest in the available data (since January 2024).",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-3"
-    },
-    {
-     "id": "27913795-003",
-     "kind": "series_change",
-     "text_ar": "صنع المعدات الكهربائية: -2.63% في سبتمبر 2026، مقابل 0.86% (-3.48 نقطة مئوية) في أغسطس 2026، ومقابل 0.08% (-2.71 نقطة مئوية) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ فبراير 2023).",
-     "text_en": "Manufacture of electrical devices: -2.63% in September 2026, versus 0.86% (-3.48 percentage points) in August 2026, and versus 0.08% (-2.71 percentage points) in September 2025, the lowest in the available data (since February 2023).",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-4"
-    },
-    {
-     "id": "27913795-004",
-     "kind": "series_change",
-     "text_ar": "صُنع المنتجات الغذائية: 6.09% في سبتمبر 2026، مقابل 5.35% (+0.74 نقطة مئوية) في أغسطس 2026، ومقابل 0.09% (+6 نقطة مئوية) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2024).",
-     "text_en": "Manufacture of food products: 6.09% in September 2026, versus 5.35% (+0.74 percentage points) in August 2026, and versus 0.09% (+6 percentage points) in September 2025, the highest in the available data (since January 2024).",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-3"
-    },
-    {
-     "id": "27913795-006",
-     "kind": "series_change",
-     "text_ar": "صُنع المنسوجات: 96.88 نقطة في سبتمبر 2026، مقابل 101.29 (-4.35%) في أغسطس 2026، ومقابل 100.12 (-3.24%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2023).",
-     "text_en": "Manufacture of textiles: 96.88 points in September 2026, versus 101.29 (-4.35%) in August 2026, and versus 100.12 (-3.24%) in September 2025, the lowest in the available data (since January 2023).",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-2"
-    },
-    {
-     "id": "27913795-007",
-     "kind": "series_change",
-     "text_ar": "صُنع المنتجات الغذائية: 106.22 نقطة في سبتمبر 2026، مقابل 105.52 (+0.67%) في أغسطس 2026، ومقابل 100.12 (+6.09%) في سبتمبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2023).",
-     "text_en": "Manufacture of food products: 106.22 points in September 2026, versus 105.52 (+0.67%) in August 2026, and versus 100.12 (+6.09%) in September 2025, the highest in the available data (since January 2023).",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-2"
-    },
-    {
-     "id": "27913795-011",
-     "kind": "cross_section",
-     "text_ar": "الأعلى بين 3 بنود هو الصناعة التحويلية (7.01%) والأدنى هو إمدادات الكهرباء والغاز والبخار وتكييف الهواء (2.22%) في سبتمبر 2026.",
-     "text_en": "Highest of 3 items is Manufacturing (7.01%), lowest is Electricity, gas, steam and air conditioning supply (2.22%) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_1-1"
-    },
-    {
-     "id": "27913795-012",
-     "kind": "cross_section",
-     "text_ar": "الأرقـــام القياســـية / سبتمبر 2026: الأعلى بين 3 بنود هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (121.34%) والأدنى هو إمدادات الكهرباء والغاز والبخار وتكييف الهواء (100.71%) في سبتمبر 2026.",
-     "text_en": "Index Numbers: Highest of 3 items is Water supply; sewerage, waste management and remediation activities (121.34%), lowest is Electricity, gas, steam and air conditioning supply (100.71%) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_1-1"
-    },
-    {
-     "id": "27913795-014",
-     "kind": "cross_section",
-     "text_ar": "الأعلى بين 18 بنداً هو صُنع الملبوسات (12.25%) والأدنى هو الأنشطة الاقتصادية الأخرى (-3.66%) في سبتمبر 2026.",
-     "text_en": "Highest of 18 items is Manufacture of wearing apparel (12.25%), lowest is Other Economic Activities (-3.66%) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-1"
-    },
-    {
-     "id": "27913795-015",
-     "kind": "cross_section",
-     "text_ar": "الأرقـــام القياســـية / سبتمبر 2026: الأعلى بين 18 بنداً هو إمدادات المياه وأنشطة الصرف الصحي وإدارة النفايات (121.34%) والأدنى هو صناعة الآلات والمعدات غير المصنفة في موضع آخر (96.49%) في سبتمبر 2026.",
-     "text_en": "Index Numbers: Highest of 18 items is Water supply; sewerage, waste management and remediation activities (121.34%), lowest is Manufacture of equipment and not elsewhere classif (96.49%) in September 2026.",
-     "period": "2026-09",
-     "dataset_id": "producer-price-index-for_2-1"
-    }
-   ]
-  },
-  {
-   "publication_id": "27800375",
-   "title_ar": "الرقم القياسي لأسعار المستهلك لشهر أكتوبر 2026",
-   "title_en": "Consumer Price Index – October 2026",
-   "release_date": "2026-11-15",
-   "insight_count": 38,
-   "headlines": [
-    {
-     "id": "27800375-001",
-     "kind": "series_change",
-     "text_ar": "الرقم القياسي العام بدون أسعار الطاقة | الأرقام القياسية: 106.05 نقطة في أكتوبر 2026، مقابل 105.92 (+0.12%) في سبتمبر 2026، ومقابل 104.32 (+1.65%) في أكتوبر 2025.",
-     "text_en": "General Price Index Excluding Energy | Index Numbers: 106.05 points in October 2026, versus 105.92 (+0.12%) in September 2026, and versus 104.32 (+1.65%) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_1-1"
-    },
-    {
-     "id": "27800375-002",
-     "kind": "series_change",
-     "text_ar": "الرقم القياسي العام | الأرقام القياسية: 105.89 نقطة في أكتوبر 2026، مقابل 105.77 (+0.11%) في سبتمبر 2026، ومقابل 104.12 (+1.7%) في أكتوبر 2025.",
-     "text_en": "General Index | Index Numbers: 105.89 points in October 2026, versus 105.77 (+0.11%) in September 2026, and versus 104.12 (+1.7%) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_1-1"
-    },
-    {
-     "id": "27800375-003",
-     "kind": "series_change",
-     "text_ar": "خدمات الرعاية الوقائية: 2.86% في أكتوبر 2026، مقابل 2.55% (+0.31 نقطة مئوية) في سبتمبر 2026، ومقابل -2.17% (+5.03 نقطة مئوية) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2024).",
-     "text_en": "Preventive care services: 2.86% in October 2026, versus 2.55% (+0.31 percentage points) in September 2026, and versus -2.17% (+5.03 percentage points) in October 2025, the highest in the available data (since January 2024).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_5-2"
-    },
-    {
-     "id": "27800375-004",
-     "kind": "series_change",
-     "text_ar": "الإيجارات التقديرية للسكن: 3.14% في أكتوبر 2026، مقابل 3.41% (-0.27 نقطة مئوية) في سبتمبر 2026، ومقابل 5.55% (-2.42 نقطة مئوية) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ يناير 2024).",
-     "text_en": "IMPUTED RENTALS FOR HOUSING: 3.14% in October 2026, versus 3.41% (-0.27 percentage points) in September 2026, and versus 5.55% (-2.42 percentage points) in October 2025, the lowest in the available data (since January 2024).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_5-2"
-    },
-    {
-     "id": "27800375-006",
-     "kind": "series_change",
-     "text_ar": "التأمين المرتبط بالنقل: 114.99 نقطة في أكتوبر 2026، مقابل 111.91 (+2.76%) في سبتمبر 2026، ومقابل 107.55 (+6.92%) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
-     "text_en": "Insurance connected with transport: 114.99 points in October 2026, versus 111.91 (+2.76%) in September 2026, and versus 107.55 (+6.92%) in October 2025, the highest in the available data (since January 2013).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_5-1"
-    },
-    {
-     "id": "27800375-007",
-     "kind": "series_change",
-     "text_ar": "التأمين: 114.14 نقطة في أكتوبر 2026، مقابل 111.38 (+2.47%) في سبتمبر 2026، ومقابل 107.16 (+6.51%) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
-     "text_en": "INSURANCE: 114.14 points in October 2026, versus 111.38 (+2.47%) in September 2026, and versus 107.16 (+6.51%) in October 2025, the highest in the available data (since January 2013).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_5-1"
-    },
-    {
-     "id": "27800375-009",
-     "kind": "series_change",
-     "text_ar": "الأرقام القياسية Index Numbers / الجوف: 106.63 نقطة في أكتوبر 2026، مقابل 106.35 (+0.26%) في سبتمبر 2026، ومقابل 102.36 (+4.17%) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
-     "text_en": "Al Jouf: 106.63 points in October 2026, versus 106.35 (+0.26%) in September 2026, and versus 102.36 (+4.17%) in October 2025, the highest in the available data (since January 2013).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_4-1"
-    },
-    {
-     "id": "27800375-010",
-     "kind": "series_change",
-     "text_ar": "الأرقام القياسية Index Numbers / الرياض: 108.53 نقطة في أكتوبر 2026، مقابل 108.26 (+0.24%) في سبتمبر 2026، ومقابل 106.25 (+2.14%) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ يناير 2013).",
-     "text_en": "Riyadh: 108.53 points in October 2026, versus 108.26 (+0.24%) in September 2026, and versus 106.25 (+2.14%) in October 2025, the highest in the available data (since January 2013).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_4-1"
-    },
-    {
-     "id": "27800375-012",
-     "kind": "series_change",
-     "text_ar": "الأغذية الجاهزة والمنتجات الغذائية الأخرى غير المصنفة في موضع آخر: 0.84% في أكتوبر 2026، ومقابل 0.19% (+0.64 نقطة مئوية) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ أكتوبر 2013).",
-     "text_en": "Ready-made food and other food products n.e.c.: 0.84% in October 2026, and versus 0.19% (+0.64 percentage points) in October 2025, the highest in the available data (since October 2013).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_5-3"
-    },
-    {
-     "id": "27800375-013",
-     "kind": "series_change",
-     "text_ar": "التأمين: 2.47% في أكتوبر 2026، ومقابل 0.03% (+2.45 نقطة مئوية) في أكتوبر 2025، وهي الأعلى في البيانات المتاحة (منذ أكتوبر 2013).",
-     "text_en": "INSURANCE: 2.47% in October 2026, and versus 0.03% (+2.45 percentage points) in October 2025, the highest in the available data (since October 2013).",
-     "period": "2026-10",
-     "dataset_id": "consumer-price-index_5-3"
-    }
-   ]
-  },
-  {
-   "publication_id": "27800282",
-   "title_ar": "الرقم القياسي لأسعار الجملة لشهر أكتوبر 2026",
-   "title_en": "Wholesale Price Index – October 2026",
-   "release_date": "2026-11-15",
-   "insight_count": 13,
-   "headlines": [
-    {
-     "id": "27800282-001",
-     "kind": "series_change",
-     "text_ar": "الرقم القياسي العام | الأرقام القياسية / أكتوبر: 111.22 نقطة في أكتوبر 2026، ومقابل 106.39 (+4.54%) في أكتوبر 2025.",
-     "text_en": "General index | Index Numbers / Oct: 111.22 points in October 2026, and versus 106.39 (+4.54%) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_1-1"
-    },
-    {
-     "id": "27800282-002",
-     "kind": "series_change",
-     "text_ar": "المجموع دون الطاقة | الأرقام القياسية / أكتوبر: 105.74 نقطة في أكتوبر 2026، ومقابل 101.36 (+4.32%) في أكتوبر 2025.",
-     "text_en": "General Price Index Excluding Energy | Index Numbers / Oct: 105.74 points in October 2026, and versus 101.36 (+4.32%) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_1-1"
-    },
-    {
-     "id": "27800282-003",
-     "kind": "series_change",
-     "text_ar": "جبس: -4% في أكتوبر 2026، مقابل 0.36% (-4.36 نقطة مئوية) في سبتمبر 2026، ومقابل 0.02% (-4.02 نقطة مئوية) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ فبراير 2023).",
-     "text_en": "October | Gypsum: -4% in October 2026, versus 0.36% (-4.36 percentage points) in September 2026, and versus 0.02% (-4.02 percentage points) in October 2025, the lowest in the available data (since February 2023).",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_3-2"
-    },
-    {
-     "id": "27800282-004",
-     "kind": "mover_up",
-     "text_ar": "غازات نفطية: 11.42% في أكتوبر 2026، مقابل -3.75% (+15.17 نقطة مئوية) في سبتمبر 2026، ومقابل 0% (+11.42 نقطة مئوية) في أكتوبر 2025.",
-     "text_en": "October | Petroleum gases: 11.42% in October 2026, versus -3.75% (+15.17 percentage points) in September 2026, and versus 0% (+11.42 percentage points) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_3-2"
-    },
-    {
-     "id": "27800282-006",
-     "kind": "mover_up",
-     "text_ar": "الباحة: 1.46% في أكتوبر 2026، مقابل -1.04% (+2.49 نقطة مئوية) في سبتمبر 2026، ومقابل 0.53% (+0.92 نقطة مئوية) في أكتوبر 2025.",
-     "text_en": "October | Al Baha: 1.46% in October 2026, versus -1.04% (+2.49 percentage points) in September 2026, and versus 0.53% (+0.92 percentage points) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_2-2"
-    },
-    {
-     "id": "27800282-007",
-     "kind": "mover_up",
-     "text_ar": "الجوف: 3.25% في أكتوبر 2026، مقابل 1.99% (+1.27 نقطة مئوية) في سبتمبر 2026، ومقابل 4.62% (-1.37 نقطة مئوية) في أكتوبر 2025.",
-     "text_en": "Al Jouf / معدل التغير السنوي Annual Rate of Change: 3.25% in October 2026, versus 1.99% (+1.27 percentage points) in September 2026, and versus 4.62% (-1.37 percentage points) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_2-3"
-    },
-    {
-     "id": "27800282-008",
-     "kind": "mover_down",
-     "text_ar": "الرياض: 4% في أكتوبر 2026، مقابل 4.41% (-0.4 نقطة مئوية) في سبتمبر 2026، ومقابل 3.46% (+0.54 نقطة مئوية) في أكتوبر 2025.",
-     "text_en": "Riyadh / معدل التغير السنوي Annual Rate of Change: 4% in October 2026, versus 4.41% (-0.4 percentage points) in September 2026, and versus 3.46% (+0.54 percentage points) in October 2025.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_2-3"
-    },
-    {
-     "id": "27800282-011",
-     "kind": "cross_section",
-     "text_ar": "الأعلى بين 535 بنداً هو فوسفات ثلاثي الأمونيوم، أملاح وأملاح بروكسية (40.7%) والأدنى هو ألياف تيلية نسجية اصطناعية مجهزة لأغراض الغزل (-12.98%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات).",
-     "text_en": "Highest of 535 items is Triammonium phosphate, salts and peroxysalts (40.7%), lowest is Man-made textile staple fibres prepared for spinning (-12.98%) in October 2026 (table: Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate...).",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_1-2"
-    },
-    {
-     "id": "27800282-012",
-     "kind": "cross_section",
-     "text_ar": "الأعلى بين 535 بنداً هو فوسفات ثلاثي الأمونيوم، أملاح وأملاح بروكسية (15.22%) والأدنى هو حلويات سكرية (بما في ذلك الشكولاته البيضاء) (-6.76%) في أكتوبر 2026 (الجدول: الأرقام القياسية ومعدلات التغيّر حسب تصنيف المنتجات).",
-     "text_en": "Highest of 535 items is Triammonium phosphate, salts and peroxysalts (15.22%), lowest is Sugar confectionery (including white chocolate) (-6.76%) in October 2026 (table: Price Indices and Rates of Change by Product Classification 2023=100 Index Numbers Rate...).",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_1-2"
-    },
-    {
-     "id": "27800282-013",
-     "kind": "cross_section",
-     "text_ar": "الأعلى بين 163 بنداً هو -0.7189665800279799 [-0.7189665800279799] (38.49%) والأدنى هو -0.7189665800279799 [-0.7189665800279799] (-12.98%) في أكتوبر 2026.",
-     "text_en": "Highest of 163 items is -0.7189665800279799 [-0.7189665800279799] (38.49%), lowest is -0.7189665800279799 [-0.7189665800279799] (-12.98%) in October 2026.",
-     "period": "2026-10",
-     "dataset_id": "wholesale-price-index_3-3"
-    }
-   ]
-  },
-  {
-   "publication_id": "27741845",
-   "title_ar": "متوسطات أسعار السلع والخدمات لشهر أكتوبر 2026",
-   "title_en": "Average service prices for October 2026",
-   "release_date": "2026-11-15",
-   "insight_count": 11,
-   "headlines": [
-    {
-     "id": "27741845-001",
-     "kind": "series_change",
-     "text_ar": "السلع و الخدمات GOODS AND SERVICES | طماطم مستورد: -1.86% في أكتوبر 2026، مقابل -5.83% (+3.97 نقطة مئوية) في سبتمبر 2026، وهي الأعلى في البيانات المتاحة (منذ يناير 2026).",
-     "text_en": "السلع و الخدمات GOODS AND SERVICES | Imported tomatoes | نسبة التغير Percent Change: -1.86% in October 2026, versus -5.83% (+3.97 percentage points) in September 2026, the highest in the available data (since January 2026).",
-     "period": "2026-10",
-     "dataset_id": "average-service-prices-for_3"
-    },
-    {
-     "id": "27741845-002",
-     "kind": "series_change",
-     "text_ar": "السلع و الخدمات GOODS AND SERVICES | ليمون وسط أفريقي: -1.47% في أكتوبر 2026، مقابل -5.06% (+3.59 نقطة مئوية) في سبتمبر 2026، وهي الأعلى في البيانات المتاحة (منذ يناير 2026).",
-     "text_en": "السلع و الخدمات GOODS AND SERVICES | medium African Lemon | نسبة التغير Percent Change: -1.47% in October 2026, versus -5.06% (+3.59 percentage points) in September 2026, the highest in the available data (since January 2026).",
-     "period": "2026-10",
-     "dataset_id": "average-service-prices-for_3"
-    },
-    {
-     "id": "27741845-003",
-     "kind": "mover_down",
-     "text_ar": "السلع و الخدمات GOODS AND SERVICES | بصل مدور محلي: 3.03% في أكتوبر 2026، مقابل 16.04% (-13.01 نقطة مئوية) في سبتمبر 2026.",
-     "text_en": "السلع و الخدمات GOODS AND SERVICES | Local Onion | نسبة التغير Percent Change: 3.03% in October 2026, versus 16.04% (-13.01 percentage points) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "average-service-prices-for_2"
-    },
-    {
-     "id": "27741845-004",
-     "kind": "mover_up",
-     "text_ar": "السلع و الخدمات GOODS AND SERVICES | برتقال أبو صرة مصري: 9.47% في أكتوبر 2026، مقابل 3.21% (+6.26 نقطة مئوية) في سبتمبر 2026.",
-     "text_en": "السلع و الخدمات GOODS AND SERVICES | Abu Sorra egyptian Orange | نسبة التغير Percent Change: 9.47% in October 2026, versus 3.21% (+6.26 percentage points) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "average-service-prices-for_2"
-    },
-    {
-     "id": "27741845-007",
-     "kind": "cross_section",
-     "text_ar": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses: الأعلى بين 25 بنداً هو بصل مدور محلي (42.41%) والأدنى هو طماطم محلي (-24.97%) في أكتوبر 2026.",
-     "text_en": "الخضروات والدرنات والموز والبقوليات المطهوة Cooked vegetables, tubers, bananas and pulses: Highest of 25 items is Local Onion (42.41%), lowest is Local tomatoes (-24.97%) in October 2026.",
-     "period": "2026-10",
-     "dataset_id": "average-service-prices-for_1"
-    },
-    {
-     "id": "27741845-008",
-     "kind": "cross_section",
-     "text_ar": "السلع الإنشائية CONSTRUCTIONAL GOODS: الأعلى بين 37 بنداً هو كيابل ربط الحديد صيني (3.19%) والأدنى هو بلوك أسود مقاس 20 سم (-0.43%) في أكتوبر 2026 (الجدول: متوسطات الأسعار و التغيرات الشهرية و السنوية في المملكة، أكتوبر 2026م).",
-     "text_en": "السلع الإنشائية CONSTRUCTIONAL GOODS: Highest of 37 items is Chinese Iron-binding cables (3.19%), lowest is 20cm black Block (-0.43%) in October 2026 (table: Average Prices and Monthly & Annual Changes in the Kingdom, Oct 2026 Average Prices...).",
-     "period": "2026-10",
-     "dataset_id": "average-service-prices-for_1"
     }
    ]
   }

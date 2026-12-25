@@ -1,0 +1,895 @@
+{
+ "publication_id": "28448199",
+ "datasets": 5,
+ "insight_count": 22,
+ "headline_ids": [
+  "28448199-001",
+  "28448199-002",
+  "28448199-005",
+  "28448199-007",
+  "28448199-009",
+  "28448199-015"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / المجموع | واردات Import: 28,050 مليون ريال في نوفمبر 2026، مقابل 19,601 (+43.1%) في أكتوبر 2026.",
+   "text_en": "Total / Air | واردات Import: 28,050 million SAR in November 2026, versus 19,601 (+43.1%) in October 2026.",
+   "numbers": {
+    "value": 28049.758712,
+    "period": "2026-11",
+    "prev_value": 19601.301361,
+    "prev_period": "2026-10",
+    "prev_diff": 8448.457351,
+    "prev_pct": 43.1015124731
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 28049.758712,
+     "cell": "5!R33C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 19601.301361,
+     "cell": "5!R33C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "جوي / المجموع | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / المجموع | صادرات غير بترولية non-oil exports: 14,034 مليون ريال في نوفمبر 2026، مقابل 16,808 (-16.51%) في أكتوبر 2026.",
+   "text_en": "Total / Sea | صادرات غير بترولية non-oil exports: 14,034 million SAR in November 2026, versus 16,808 (-16.51%) in October 2026.",
+   "numbers": {
+    "value": 14033.832872,
+    "period": "2026-11",
+    "prev_value": 16808.47749,
+    "prev_period": "2026-10",
+    "prev_diff": -2774.644618,
+    "prev_pct": -16.5074119274
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 14033.832872,
+     "cell": "5!R5C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 16808.47749,
+     "cell": "5!R5C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "بحري / المجموع | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / المجموع | صادرات غير بترولية non-oil exports: 3,554 مليون ريال في نوفمبر 2026، مقابل 3,080 (+15.37%) في أكتوبر 2026.",
+   "text_en": "Total / Air | صادرات غير بترولية non-oil exports: 3,554 million SAR in November 2026, versus 3,080 (+15.37%) in October 2026.",
+   "numbers": {
+    "value": 3553.560447,
+    "period": "2026-11",
+    "prev_value": 3080.077159,
+    "prev_period": "2026-10",
+    "prev_diff": 473.483288,
+    "prev_pct": 15.3724489212
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 3553.560447,
+     "cell": "5!R33C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 3080.077159,
+     "cell": "5!R33C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "جوي / المجموع | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-003",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بري / المجموع | واردات Import: 10,998 مليون ريال في نوفمبر 2026، مقابل 9,597 (+14.59%) في أكتوبر 2026.",
+   "text_en": "Total / Land | واردات Import: 10,998 million SAR in November 2026, versus 9,597 (+14.59%) in October 2026.",
+   "numbers": {
+    "value": 10997.575167,
+    "period": "2026-11",
+    "prev_value": 9597.479893,
+    "prev_period": "2026-10",
+    "prev_diff": 1400.095274,
+    "prev_pct": 14.5881553242
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 10997.575167,
+     "cell": "5!R20C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 9597.479893,
+     "cell": "5!R20C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "بري / المجموع | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-004",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | واردات Import: 82,500 مليون ريال في نوفمبر 2026، مقابل 73,700 (+11.94%) في أكتوبر 2026.",
+   "text_en": "Total | واردات Import: 82,500 million SAR in November 2026, versus 73,700 (+11.94%) in October 2026.",
+   "numbers": {
+    "value": 82500.357328,
+    "period": "2026-11",
+    "prev_value": 73699.509798,
+    "prev_period": "2026-10",
+    "prev_diff": 8800.84753,
+    "prev_pct": 11.9415279072
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 82500.357328,
+     "cell": "4!R149C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 73699.509798,
+     "cell": "4!R144C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "الإجمالي | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-005",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / الإجمالي | واردات Import: 82,500 مليون ريال في نوفمبر 2026، مقابل 73,700 (+11.94%) في أكتوبر 2026.",
+   "text_en": "Total | واردات Import: 82,500 million SAR in November 2026, versus 73,700 (+11.94%) in October 2026.",
+   "numbers": {
+    "value": 82500.357327,
+    "period": "2026-11",
+    "prev_value": 73699.509798,
+    "prev_period": "2026-10",
+    "prev_diff": 8800.847529,
+    "prev_pct": 11.9415279058
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 82500.357327,
+     "cell": "5!R45C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 73699.509798,
+     "cell": "5!R45C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "جوي / الإجمالي | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | صادرات غير بترولية non-oil exports: 26,520 مليون ريال في نوفمبر 2026، مقابل 29,028 (-8.64%) في أكتوبر 2026.",
+   "text_en": "Total | صادرات غير بترولية non-oil exports: 26,520 million SAR in November 2026, versus 29,028 (-8.64%) in October 2026.",
+   "numbers": {
+    "value": 26520.041374,
+    "period": "2026-11",
+    "prev_value": 29028.034438,
+    "prev_period": "2026-10",
+    "prev_diff": -2507.993064,
+    "prev_pct": -8.6398997127
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 26520.041374,
+     "cell": "2!R26C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 29028.034438,
+     "cell": "2!R26C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "الإجمالي | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الأقسام، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by section, value in SAR million",
+   "id": "28448199-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / الإجمالي | صادرات غير بترولية non-oil exports: 26,520 مليون ريال في نوفمبر 2026، مقابل 29,028 (-8.64%) في أكتوبر 2026.",
+   "text_en": "Total | صادرات غير بترولية non-oil exports: 26,520 million SAR in November 2026, versus 29,028 (-8.64%) in October 2026.",
+   "numbers": {
+    "value": 26520.041374,
+    "period": "2026-11",
+    "prev_value": 29028.034438,
+    "prev_period": "2026-10",
+    "prev_diff": -2507.993064,
+    "prev_pct": -8.6398997127
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 26520.041374,
+     "cell": "5!R45C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 29028.034438,
+     "cell": "5!R45C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "جوي / الإجمالي | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-008",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "ليبيا | واردات Import: 0.3 مليون ريال في نوفمبر 2026، مقابل 0 (+267,812%) في أكتوبر 2026.",
+   "text_en": "Libya | واردات Import: 0.3 million SAR in November 2026, versus 0 (+267,812%) in October 2026.",
+   "numbers": {
+    "value": 0.302741,
+    "period": "2026-11",
+    "prev_value": 0.000113,
+    "prev_period": "2026-10",
+    "prev_diff": 0.302628,
+    "prev_pct": 267812.389380531
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.302741,
+     "cell": "4!R87C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.000113,
+     "cell": "4!R83C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "ليبيا | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-009",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "جوي / مطار الملك عبدالعزيز الدولي بجدة | واردات Import: 15,334 مليون ريال في نوفمبر 2026، مقابل 10,870 (+41.06%) في أكتوبر 2026.",
+   "text_en": "King Abdulaziz International Airport in Jeddah | واردات Import: 15,334 million SAR in November 2026, versus 10,870 (+41.06%) in October 2026.",
+   "numbers": {
+    "value": 15334.326427,
+    "period": "2026-11",
+    "prev_value": 10870.492628,
+    "prev_period": "2026-10",
+    "prev_diff": 4463.833799,
+    "prev_pct": 41.0637673172
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 15334.326427,
+     "cell": "5!R34C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 10870.492628,
+     "cell": "5!R34C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "جوي / مطار الملك عبدالعزيز الدولي بجدة | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-010",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الولايات المتحدة الأمريكية | صادرات غير بترولية non-oil exports: 925.81 مليون ريال في نوفمبر 2026، مقابل 2,290 (-59.57%) في أكتوبر 2026.",
+   "text_en": "U.S.A | صادرات غير بترولية non-oil exports: 925.81 million SAR in November 2026, versus 2,290 (-59.57%) in October 2026.",
+   "numbers": {
+    "value": 925.80813,
+    "period": "2026-11",
+    "prev_value": 2289.990899,
+    "prev_period": "2026-10",
+    "prev_diff": -1364.182769,
+    "prev_pct": -59.5715367077
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 925.80813,
+     "cell": "4!R9C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 2289.990899,
+     "cell": "4!R7C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "الولايات المتحدة الأمريكية | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-011",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء رأس الخير | واردات Import: 107.21 مليون ريال في نوفمبر 2026، مقابل 845.7 (-87.32%) في أكتوبر 2026.",
+   "text_en": "Ras Al Khair Sea Port | واردات Import: 107.21 million SAR in November 2026, versus 845.7 (-87.32%) in October 2026.",
+   "numbers": {
+    "value": 107.209911,
+    "period": "2026-11",
+    "prev_value": 845.700564,
+    "prev_period": "2026-10",
+    "prev_diff": -738.490653,
+    "prev_pct": -87.3229467304
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 107.209911,
+     "cell": "5!R14C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 845.700564,
+     "cell": "5!R12C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "بحري / ميناء رأس الخير | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-012",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "سنغافورة | صادرات غير بترولية non-oil exports: 1,086 مليون ريال في نوفمبر 2026، مقابل 394.56 (+175.25%) في أكتوبر 2026.",
+   "text_en": "Singapore | صادرات غير بترولية non-oil exports: 1,086 million SAR in November 2026, versus 394.56 (+175.25%) in October 2026.",
+   "numbers": {
+    "value": 1086.041442,
+    "period": "2026-11",
+    "prev_value": 394.562297,
+    "prev_period": "2026-10",
+    "prev_diff": 691.479145,
+    "prev_pct": 175.2522099191
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 1086.041442,
+     "cell": "4!R25C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 394.562297,
+     "cell": "4!R36C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "سنغافورة | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء الجبيل | صادرات غير بترولية non-oil exports: 268.96 مليون ريال في نوفمبر 2026، مقابل 40.7 (+560.82%) في أكتوبر 2026.",
+   "text_en": "Jubail Sea Port | صادرات غير بترولية non-oil exports: 268.96 million SAR in November 2026, versus 40.7 (+560.82%) in October 2026.",
+   "numbers": {
+    "value": 268.956774,
+    "period": "2026-11",
+    "prev_value": 40.70075,
+    "prev_period": "2026-10",
+    "prev_diff": 228.256024,
+    "prev_pct": 560.8152773598
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 268.956774,
+     "cell": "5!R16C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 40.70075,
+     "cell": "5!R17C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "بحري / ميناء الجبيل | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-014",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "non-oil-trade_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أحذية، أغطية رأس، مظلات وعصي | صادرات غير بترولية non-oil exports: 46.5 مليون ريال في نوفمبر 2026، مقابل 10.32 (+350.71%) في أكتوبر 2026.",
+   "text_en": "Footwear, headgear, umbrellas, sticks | صادرات غير بترولية non-oil exports: 46.5 million SAR in November 2026, versus 10.32 (+350.71%) in October 2026.",
+   "numbers": {
+    "value": 46.501431,
+    "period": "2026-11",
+    "prev_value": 10.317333,
+    "prev_period": "2026-10",
+    "prev_diff": 36.184098,
+    "prev_pct": 350.7117391675
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 46.501431,
+     "cell": "2!R16C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 10.317333,
+     "cell": "2!R16C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "أحذية، أغطية رأس، مظلات وعصي | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الأقسام، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by section, value in SAR million",
+   "id": "28448199-015",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "non-oil-trade_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أسلحة وذخائر، أجزاؤها ولوازمها | واردات Import: 2,324 مليون ريال في نوفمبر 2026، مقابل 1,070 (+117.29%) في أكتوبر 2026.",
+   "text_en": "Arms and ammunition; parts and accessories thereof | واردات Import: 2,324 million SAR in November 2026, versus 1,070 (+117.29%) in October 2026.",
+   "numbers": {
+    "value": 2324.489822,
+    "period": "2026-11",
+    "prev_value": 1069.772237,
+    "prev_period": "2026-10",
+    "prev_diff": 1254.717585,
+    "prev_pct": 117.2882919937
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 2324.489822,
+     "cell": "2!R23C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 1069.772237,
+     "cell": "2!R23C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "أسلحة وذخائر، أجزاؤها ولوازمها | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الأقسام، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by section, value in SAR million",
+   "id": "28448199-016",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "non-oil-trade_5",
+   "sheet": "5",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "بحري / ميناء رابغ | صادرات غير بترولية non-oil exports: 0 مليون ريال في نوفمبر 2026، مقابل 125.87 (-100%) في أكتوبر 2026.",
+   "text_en": "Rabigh Sea Port | صادرات غير بترولية non-oil exports: 0 million SAR in November 2026, versus 125.87 (-100%) in October 2026.",
+   "numbers": {
+    "value": 0.0,
+    "period": "2026-11",
+    "prev_value": 125.873326,
+    "prev_period": "2026-10",
+    "prev_diff": -125.873326,
+    "prev_pct": -100.0
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 0.0,
+     "cell": "5!R17C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 125.873326,
+     "cell": "5!R16C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "بحري / ميناء رابغ | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب وسيلة النقل والمنافذ الجمركية، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by mode of transport and customs port, value in SAR million",
+   "id": "28448199-017",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "موزمبيق | واردات Import: 0 مليون ريال في نوفمبر 2026، مقابل 0.39 (-99.99%) في أكتوبر 2026.",
+   "text_en": "Mozambique | واردات Import: 0 million SAR in November 2026, versus 0.39 (-99.99%) in October 2026.",
+   "numbers": {
+    "value": 3e-05,
+    "period": "2026-11",
+    "prev_value": 0.387836,
+    "prev_period": "2026-10",
+    "prev_diff": -0.387806,
+    "prev_pct": -99.9922647717
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 3e-05,
+     "cell": "4!R96C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 0.387836,
+     "cell": "4!R94C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "موزمبيق | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-018",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "non-oil-trade_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "أسلحة وذخائر، أجزاؤها ولوازمها | صادرات غير بترولية non-oil exports: 90.36 مليون ريال في نوفمبر 2026، مقابل 225.07 (-59.85%) في أكتوبر 2026.",
+   "text_en": "Arms and ammunition; parts and accessories thereof | صادرات غير بترولية non-oil exports: 90.36 million SAR in November 2026, versus 225.07 (-59.85%) in October 2026.",
+   "numbers": {
+    "value": 90.358778,
+    "period": "2026-11",
+    "prev_value": 225.071039,
+    "prev_period": "2026-10",
+    "prev_diff": -134.712261,
+    "prev_pct": -59.8532186098
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 90.358778,
+     "cell": "2!R23C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 225.071039,
+     "cell": "2!R23C3",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "أسلحة وذخائر، أجزاؤها ولوازمها | صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الأقسام، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by section, value in SAR million",
+   "id": "28448199-019",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "non-oil-trade_2",
+   "sheet": "2",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "معادن عادية ومصنوعاتها | واردات Import: 5,879 مليون ريال في نوفمبر 2026، مقابل 6,735 (-12.71%) في أكتوبر 2026.",
+   "text_en": "Base metals and their articles | واردات Import: 5,879 million SAR in November 2026, versus 6,735 (-12.71%) in October 2026.",
+   "numbers": {
+    "value": 5879.258519,
+    "period": "2026-11",
+    "prev_value": 6735.036922,
+    "prev_period": "2026-10",
+    "prev_diff": -855.778403,
+    "prev_pct": -12.7063654277
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 5879.258519,
+     "cell": "2!R19C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-10",
+     "value": 6735.036922,
+     "cell": "2!R19C4",
+     "publication_id": "28173775"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "معادن عادية ومصنوعاتها | واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الأقسام، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by section, value in SAR million",
+   "id": "28448199-020",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "صادرات غير بترولية non-oil exports: الأعلى بين 5 بنود هو غينيا الفرنسية (5.09 مليون ريال) والأدنى هو إسواتيني (سوازيلاند) (0 مليون ريال) في نوفمبر 2026.",
+   "text_en": "صادرات غير بترولية non-oil exports: Highest of 5 items is French Guiana (5.09 million SAR), lowest is Eswatini (Swaziland) (0 million SAR) in November 2026.",
+   "numbers": {
+    "items": 5,
+    "highest": 5.0904,
+    "lowest": 0.0,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 5.0904,
+     "cell": "4!R122C3",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-11",
+     "value": 0.0,
+     "cell": "4!R110C3",
+     "publication_id": "28448199"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "صادرات غير بترولية non-oil exports",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-021",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "non-oil-trade_4",
+   "sheet": "4",
+   "period": "2026-11",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "واردات Import: الأعلى بين 5 بنود هو إسواتيني (سوازيلاند) (10.78 مليون ريال) والأدنى هو المالديف (0 مليون ريال) في نوفمبر 2026.",
+   "text_en": "واردات Import: Highest of 5 items is Eswatini (Swaziland) (10.78 million SAR), lowest is Maldives (0 million SAR) in November 2026.",
+   "numbers": {
+    "items": 5,
+    "highest": 10.778177,
+    "lowest": 0.0,
+    "period": "2026-11"
+   },
+   "evidence": [
+    {
+     "period": "2026-11",
+     "value": 10.778177,
+     "cell": "4!R110C4",
+     "publication_id": "28448199"
+    },
+    {
+     "period": "2026-11",
+     "value": 0.0,
+     "cell": "4!R137C4",
+     "publication_id": "28448199"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_non-oil_Nov2026.xlsx/b8ce4c7c-f3bd-a742-afd1-900bb8a82b28",
+   "series_label": "واردات Import",
+   "table_title": "الصادرات غير البترولية (تشمل إعادة التصدير) والواردات حسب الدول، القيمة بالمليون ريال Non-oil exports (include re-exports) and imports by country, value in SAR million",
+   "id": "28448199-022",
+   "headline": false
+  }
+ ],
+ "title_ar": "إحصاءات التجارة الدولية غير البترولية في السلع للمملكة العربية السعودية لشهر نوفمبر 2026",
+ "title_en": "Non oil International trade in goods statistics for Saudi Arabia in November 2026",
+ "release_date": "2026-12-24",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2026-12-25T16:03:13+00:00"
+}

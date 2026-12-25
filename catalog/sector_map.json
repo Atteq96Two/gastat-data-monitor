@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-22",
+"generated": "2026-12-25",
 "statuses": {
 "consumer_good": 667,
-"not_sector": 1185,
+"not_sector": 1191,
 "mapped": 1088,
 "aggregate": 79,
 "unresolved": 25,
@@ -24538,6 +24538,17 @@
 },
 {
 "family": "non-oil-trade",
+"label": "2026* / نوفمبر",
+"status": "not_sector",
+"datasets": [
+"non-oil-trade_1",
+"non-oil-trade_8"
+],
+"n_datasets": 2,
+"note": "period"
+},
+{
+"family": "non-oil-trade",
 "label": "آلات وأجهزة آلية ومعدات كهربائية وأجزاؤها",
 "status": "mapped",
 "datasets": [
@@ -24795,6 +24806,16 @@
 },
 {
 "family": "non-oil-trade",
+"label": "أيسلندا",
+"status": "not_sector",
+"datasets": [
+"non-oil-trade_4"
+],
+"n_datasets": 1,
+"note": "country"
+},
+{
+"family": "non-oil-trade",
 "label": "إثيوبيا",
 "status": "not_sector",
 "datasets": [
@@ -24838,6 +24859,16 @@
 "non-oil-trade_6-2"
 ],
 "n_datasets": 3,
+"note": "country"
+},
+{
+"family": "non-oil-trade",
+"label": "إسواتيني (سوازيلاند)",
+"status": "not_sector",
+"datasets": [
+"non-oil-trade_4"
+],
+"n_datasets": 1,
 "note": "country"
 },
 {
@@ -25202,9 +25233,10 @@
 "label": "المالديف",
 "status": "not_sector",
 "datasets": [
+"non-oil-trade_4",
 "non-oil-trade_6-1"
 ],
-"n_datasets": 1,
+"n_datasets": 2,
 "note": "country"
 },
 {
@@ -26000,6 +26032,16 @@
 },
 {
 "family": "non-oil-trade",
+"label": "جزيرة نورفولك",
+"status": "not_sector",
+"datasets": [
+"non-oil-trade_4"
+],
+"n_datasets": 1,
+"note": "country"
+},
+{
+"family": "non-oil-trade",
 "label": "جمهورية الدومينيكان",
 "status": "not_sector",
 "datasets": [
@@ -26154,6 +26196,16 @@
 {
 "family": "non-oil-trade",
 "label": "جوي / مطار الأمير نايف بالقصيم",
+"status": "not_sector",
+"datasets": [
+"non-oil-trade_5"
+],
+"n_datasets": 1,
+"note": "transport mode or customs port"
+},
+{
+"family": "non-oil-trade",
+"label": "جوي / مطار الجوف",
 "status": "not_sector",
 "datasets": [
 "non-oil-trade_5"
@@ -26608,6 +26660,16 @@
 "non-oil-trade_6-1"
 ],
 "n_datasets": 2,
+"note": "country"
+},
+{
+"family": "non-oil-trade",
+"label": "غينيا الفرنسية",
+"status": "not_sector",
+"datasets": [
+"non-oil-trade_4"
+],
+"n_datasets": 1,
 "note": "country"
 },
 {
