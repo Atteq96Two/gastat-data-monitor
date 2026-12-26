@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:03:13+00:00",
+ "generated_at": "2026-12-26T12:10:13+00:00",
  "count": 199,
  "publications": [
   {
@@ -71,7 +71,7 @@
      "size_bytes": 244,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Oct2026+%281%29.xlsx/2ce825db-c4b8-7fd3-f501-3edfa8bac663",
      "version": "version=1.0&t=1798090476451",
-     "sha256": "6cce38aa9cea850a5558f6af3a51241622b4583b877a719575f80f237b255168"
+     "sha256": "ecb19a0e1efcc52dfbbe172a9d02013e25e1039e2856889956820af6539a08d9"
     }
    ],
    "status": "failed",
