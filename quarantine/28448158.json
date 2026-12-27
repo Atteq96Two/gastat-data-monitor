@@ -1,0 +1,20 @@
+{
+ "publication_id": 28448158,
+ "title_en": "International Trade in Goods, October 2026",
+ "release_date": "2026-12-24",
+ "tables": [
+  {
+   "pub": 28448158,
+   "sheet": "11",
+   "block": 0,
+   "dataset_id": "international-trade-in-goods_11",
+   "fingerprint": "8f0d6d3e6879",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 1600,
+   "title": "الصادرات والواردات حسب أكبر 3 سلع لجميع الفصول (الحد السادس من النظام المنسق) في شهر أكتوبر 2026*م، القيمة بالمليون ريال Exports and imports by top 3 commodity for all chapters (HS 6 digit) in October",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "verified_at": "2026-12-25T16:03:34+00:00",
+ "verified_at": "2026-12-27T08:07:47+00:00",
  "publications": {
   "21692297": {
    "checked": 216,
@@ -248,8 +248,12 @@
   "28448199": {
    "checked": 422,
    "different": 0
+  },
+  "28448158": {
+   "checked": 52613,
+   "different": 0
   }
  },
- "total_checked": 488689,
+ "total_checked": 541302,
  "total_different": 0
 }

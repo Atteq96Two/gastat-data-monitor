@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:10:13+00:00",
+ "generated_at": "2026-12-27T08:06:24+00:00",
  "count": 199,
  "publications": [
   {
@@ -68,14 +68,22 @@
     {
      "type": "xlsx",
      "name": "ITR_Oct2026 (1).xlsx",
-     "size_bytes": 244,
+     "size_bytes": 2334847,
      "url": "https://www.stats.gov.sa/documents/20117/2435267/ITR_Oct2026+%281%29.xlsx/2ce825db-c4b8-7fd3-f501-3edfa8bac663",
      "version": "version=1.0&t=1798090476451",
-     "sha256": "ecb19a0e1efcc52dfbbe172a9d02013e25e1039e2856889956820af6539a08d9"
+     "sha256": "2c44c970b7afc33b49beaf0388c6892f2f33df3bb57c82cb8d4e89d0af832f60"
     }
    ],
-   "status": "failed",
-   "last_error": "File is not a zip file"
+   "status": "processed_with_quarantine",
+   "last_error": "File is not a zip file",
+   "processed_at": "2026-12-27T08:06:24+00:00",
+   "tables": {
+    "held": 3,
+    "pass": 28,
+    "quarantined_new_layout": 1
+   },
+   "values_added": 10490,
+   "values_revised": 1549
   },
   {
    "publication_id": 28394334,

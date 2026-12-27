@@ -2,6 +2,152 @@
  "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
  "releases": [
   {
+   "publication_id": "28448199",
+   "title_ar": "إحصاءات التجارة الدولية غير البترولية في السلع للمملكة العربية السعودية لشهر نوفمبر 2026",
+   "title_en": "Non oil International trade in goods statistics for Saudi Arabia in November 2026",
+   "release_date": "2026-12-24",
+   "insight_count": 22,
+   "headlines": [
+    {
+     "id": "28448199-001",
+     "kind": "series_change",
+     "text_ar": "جوي / المجموع | واردات Import: 28,050 مليون ريال في نوفمبر 2026، مقابل 19,601 (+43.1%) في أكتوبر 2026.",
+     "text_en": "Total / Air | واردات Import: 28,050 million SAR in November 2026, versus 19,601 (+43.1%) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "non-oil-trade_5"
+    },
+    {
+     "id": "28448199-002",
+     "kind": "series_change",
+     "text_ar": "بحري / المجموع | صادرات غير بترولية non-oil exports: 14,034 مليون ريال في نوفمبر 2026، مقابل 16,808 (-16.51%) في أكتوبر 2026.",
+     "text_en": "Total / Sea | صادرات غير بترولية non-oil exports: 14,034 million SAR in November 2026, versus 16,808 (-16.51%) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "non-oil-trade_5"
+    },
+    {
+     "id": "28448199-005",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | واردات Import: 82,500 مليون ريال في نوفمبر 2026، مقابل 73,700 (+11.94%) في أكتوبر 2026.",
+     "text_en": "Total | واردات Import: 82,500 million SAR in November 2026, versus 73,700 (+11.94%) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "non-oil-trade_4"
+    },
+    {
+     "id": "28448199-007",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | صادرات غير بترولية non-oil exports: 26,520 مليون ريال في نوفمبر 2026، مقابل 29,028 (-8.64%) في أكتوبر 2026.",
+     "text_en": "Total | صادرات غير بترولية non-oil exports: 26,520 million SAR in November 2026, versus 29,028 (-8.64%) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "non-oil-trade_2"
+    },
+    {
+     "id": "28448199-009",
+     "kind": "mover_up",
+     "text_ar": "ليبيا | واردات Import: 0.3 مليون ريال في نوفمبر 2026، مقابل 0 (+267,812%) في أكتوبر 2026.",
+     "text_en": "Libya | واردات Import: 0.3 million SAR in November 2026, versus 0 (+267,812%) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "non-oil-trade_4"
+    },
+    {
+     "id": "28448199-015",
+     "kind": "mover_up",
+     "text_ar": "أحذية، أغطية رأس، مظلات وعصي | صادرات غير بترولية non-oil exports: 46.5 مليون ريال في نوفمبر 2026، مقابل 10.32 (+350.71%) في أكتوبر 2026.",
+     "text_en": "Footwear, headgear, umbrellas, sticks | صادرات غير بترولية non-oil exports: 46.5 million SAR in November 2026, versus 10.32 (+350.71%) in October 2026.",
+     "period": "2026-11",
+     "dataset_id": "non-oil-trade_2"
+    }
+   ]
+  },
+  {
+   "publication_id": "28448158",
+   "title_ar": "التجارة الدولية في السلع أكتوبر 2026",
+   "title_en": "International Trade in Goods, October 2026",
+   "release_date": "2026-12-24",
+   "insight_count": 150,
+   "headlines": [
+    {
+     "id": "28448158-001",
+     "kind": "series_change",
+     "text_ar": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | نسبة من الإجمالي العام | صادرات Export: 0 مليون ريال في أكتوبر 2026، مقابل 0 (-74.68%) في سبتمبر 2026، ومقابل 0 (-66.59%) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | % of grand total | صادرات Export: 0 million SAR in October 2026, versus 0 (-74.68%) in September 2026, and versus 0 (-66.59%) in October 2025, the lowest in the available data (since 2025).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_7-7"
+    },
+    {
+     "id": "28448158-002",
+     "kind": "series_change",
+     "text_ar": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | الإجمالي | صادرات Export: 152.69 مليون ريال في أكتوبر 2026، مقابل 521.16 (-70.7%) في سبتمبر 2026، ومقابل 354.42 (-56.92%) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | Total | صادرات Export: 152.69 million SAR in October 2026, versus 521.16 (-70.7%) in September 2026, and versus 354.42 (-56.92%) in October 2025, the lowest in the available data (since 2025).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_7-7"
+    },
+    {
+     "id": "28448158-003",
+     "kind": "series_change",
+     "text_ar": "نسبة من الإجمالي العام | صادرات Export: 0.01 مليون ريال في أكتوبر 2026، مقابل 0.01 (-28.96%) في سبتمبر 2026، ومقابل 0.05 (-85.23%) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "% of grand total | صادرات Export: 0.01 million SAR in October 2026, versus 0.01 (-28.96%) in September 2026, and versus 0.05 (-85.23%) in October 2025, the lowest in the available data (since 2025).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_7-6"
+    },
+    {
+     "id": "28448158-004",
+     "kind": "series_change",
+     "text_ar": "جوي / المجموع | صادرات غير بترولية Non-oil export: 3,136 مليون ريال في أكتوبر 2026، مقابل 4,141 (-24.28%) في سبتمبر 2026، ومقابل 8,451 (-62.9%) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "Total / Air | صادرات غير بترولية Non-oil export: 3,136 million SAR in October 2026, versus 4,141 (-24.28%) in September 2026, and versus 8,451 (-62.9%) in October 2025, the lowest in the available data (since 2025).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_5"
+    },
+    {
+     "id": "28448158-005",
+     "kind": "series_change",
+     "text_ar": "نسبة من الإجمالي العام | واردات Import: 0.06 مليون ريال في أكتوبر 2026، مقابل 0.06 (-2.75%) في سبتمبر 2026، ومقابل 0.1 (-36.9%) في أكتوبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
+     "text_en": "% of grand total | واردات Import: 0.06 million SAR in October 2026, versus 0.06 (-2.75%) in September 2026, and versus 0.1 (-36.9%) in October 2025, the lowest in the available data (since 2025).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_7-6"
+    },
+    {
+     "id": "28448158-006",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | صلال وجلود ومصنوعاتها، حقائب وما يماثلها: 34.76 مليون ريال في أكتوبر 2026، مقابل 19.28 (+80.27%) في سبتمبر 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Skins, leather and their articles, handbags and similar: 34.76 million SAR in October 2026, versus 19.28 (+80.27%) in September 2026, the highest in the available data (since March 2026).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_6-1"
+    },
+    {
+     "id": "28448158-007",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 99.65 مليون ريال في أكتوبر 2026، مقابل 312.47 (-68.11%) في سبتمبر 2026، وهي الأدنى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 99.65 million SAR in October 2026, versus 312.47 (-68.11%) in September 2026, the lowest in the available data (since March 2026).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_6-1"
+    },
+    {
+     "id": "28448158-010",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | خشب وفلين ومواد ضفر ومصنوعاتها: 716.62 مليون ريال في أكتوبر 2026، مقابل 517.27 (+38.54%) في سبتمبر 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Wood, cork, plaiting materials and their articles: 716.62 million SAR in October 2026, versus 517.27 (+38.54%) in September 2026, the highest in the available data (since March 2026).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_6-2"
+    },
+    {
+     "id": "28448158-012",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | مصنوعات من حجر، جص، إسمنت، خزف، زجاج: 818.71 مليون ريال في أكتوبر 2026، مقابل 680.91 (+20.24%) في سبتمبر 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
+     "text_en": "Total | Articles of stone, plaster, cement, ceramic, glass: 818.71 million SAR in October 2026, versus 680.91 (+20.24%) in September 2026, the highest in the available data (since March 2026).",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_6-2"
+    },
+    {
+     "id": "28448158-013",
+     "kind": "series_change",
+     "text_ar": "الإجمالي | صادرات Export: 1,074 مليون ريال في أكتوبر 2026، مقابل 895.52 (+19.95%) في سبتمبر 2026، ومقابل 765.43 (+40.34%) في أكتوبر 2025.",
+     "text_en": "Total | صادرات Export: 1,074 million SAR in October 2026, versus 895.52 (+19.95%) in September 2026, and versus 765.43 (+40.34%) in October 2025.",
+     "period": "2026-10",
+     "dataset_id": "international-trade-in-goods_7-5"
+    }
+   ]
+  },
+  {
    "publication_id": "28280998",
    "title_ar": "الرقم القياسي لأسعار المنتجين أكتوبر 2026",
    "title_en": "Producer Price Index for October 2026",
@@ -566,152 +712,6 @@
      "text_en": "Highest of 3 items is Retail trade, except motor vehicles and motorcycles (132.13 points), lowest is Sale and repair of motor vehicles and motorcycles (117.4 points) in Q3 2026.",
      "period": "2026-Q3",
      "dataset_id": "wholesale-retail-trade_6"
-    }
-   ]
-  },
-  {
-   "publication_id": "28173775",
-   "title_ar": "التجارة الدولية السلعية غير البترولية للمملكة العربية السعودية لشهر أكتوبر 2026",
-   "title_en": "Non oil International trade in goods for Saudi Arabia in October 2026",
-   "release_date": "2026-11-25",
-   "insight_count": 24,
-   "headlines": [
-    {
-     "id": "28173775-001",
-     "kind": "series_change",
-     "text_ar": "جوي / المجموع | صادرات غير بترولية non-oil exports: 3,080 مليون ريال في أكتوبر 2026، مقابل 4,133 (-25.48%) في سبتمبر 2026.",
-     "text_en": "Total / Air | صادرات غير بترولية non-oil exports: 3,080 million SAR in October 2026, versus 4,133 (-25.48%) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "non-oil-trade_5"
-    },
-    {
-     "id": "28173775-002",
-     "kind": "series_change",
-     "text_ar": "بري / المجموع | واردات Import: 9,597 مليون ريال في أكتوبر 2026، مقابل 8,424 (+13.93%) في سبتمبر 2026.",
-     "text_en": "Total / Land | واردات Import: 9,597 million SAR in October 2026, versus 8,424 (+13.93%) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "non-oil-trade_5"
-    },
-    {
-     "id": "28173775-007",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | واردات Import: 73,700 مليون ريال في أكتوبر 2026، مقابل 69,127 (+6.62%) في سبتمبر 2026.",
-     "text_en": "Total | واردات Import: 73,700 million SAR in October 2026, versus 69,127 (+6.62%) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "non-oil-trade_4"
-    },
-    {
-     "id": "28173775-008",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | صادرات غير بترولية non-oil exports: 29,028 مليون ريال في أكتوبر 2026، مقابل 27,828 (+4.31%) في سبتمبر 2026.",
-     "text_en": "Total | صادرات غير بترولية non-oil exports: 29,028 million SAR in October 2026, versus 27,828 (+4.31%) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "non-oil-trade_2"
-    },
-    {
-     "id": "28173775-011",
-     "kind": "mover_up",
-     "text_ar": "الصين | واردات Import: 20,544 مليون ريال في أكتوبر 2026، مقابل 16,927 (+21.37%) في سبتمبر 2026.",
-     "text_en": "China | واردات Import: 20,544 million SAR in October 2026, versus 16,927 (+21.37%) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "non-oil-trade_4"
-    },
-    {
-     "id": "28173775-015",
-     "kind": "mover_up",
-     "text_ar": "أسلحة وذخائر، أجزاؤها ولوازمها | واردات Import: 1,070 مليون ريال في أكتوبر 2026، مقابل 517.46 (+106.74%) في سبتمبر 2026.",
-     "text_en": "Arms and ammunition; parts and accessories thereof | واردات Import: 1,070 million SAR in October 2026, versus 517.46 (+106.74%) in September 2026.",
-     "period": "2026-10",
-     "dataset_id": "non-oil-trade_2"
-    }
-   ]
-  },
-  {
-   "publication_id": "28173735",
-   "title_ar": "التجارة الدولية في السلع سبتمبر 2026",
-   "title_en": "International Trade in Goods, September 2026",
-   "release_date": "2026-11-25",
-   "insight_count": 154,
-   "headlines": [
-    {
-     "id": "28173735-001",
-     "kind": "series_change",
-     "text_ar": "جوي / المجموع | صادرات غير بترولية Non-oil export: 4,138 مليون ريال في سبتمبر 2026، مقابل 5,306 (-22.01%) في أغسطس 2026، ومقابل 8,930 (-53.66%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
-     "text_en": "Total / Air | صادرات غير بترولية Non-oil export: 4,138 million SAR in September 2026, versus 5,306 (-22.01%) in August 2026, and versus 8,930 (-53.66%) in September 2025, the lowest in the available data (since 2025).",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_5"
-    },
-    {
-     "id": "28173735-002",
-     "kind": "series_change",
-     "text_ar": "نسبة من الإجمالي العام | واردات Import: 0.07 مليون ريال في سبتمبر 2026، مقابل 0.07 (-9.49%) في أغسطس 2026، ومقابل 0.12 (-45.33%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
-     "text_en": "% of grand total | واردات Import: 0.07 million SAR in September 2026, versus 0.07 (-9.49%) in August 2026, and versus 0.12 (-45.33%) in September 2025, the lowest in the available data (since 2025).",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_7-6"
-    },
-    {
-     "id": "28173735-003",
-     "kind": "series_change",
-     "text_ar": "نسبة من الإجمالي العام | صادرات Export: 0.01 مليون ريال في سبتمبر 2026، مقابل 0.01 (-6.2%) في أغسطس 2026، ومقابل 0.05 (-81.85%) في سبتمبر 2025، وهي الأدنى في البيانات المتاحة (منذ 2025).",
-     "text_en": "% of grand total | صادرات Export: 0.01 million SAR in September 2026, versus 0.01 (-6.2%) in August 2026, and versus 0.05 (-81.85%) in September 2025, the lowest in the available data (since 2025).",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_7-6"
-    },
-    {
-     "id": "28173735-005",
-     "kind": "series_change",
-     "text_ar": "حسب الاستخدام النهائي(*) by end-use(*) | استثمار ثابت إجمالي | صادرات Export: 3,608 مليون ريال في سبتمبر 2026، مقابل 1,187 (+204.09%) في أغسطس 2026، ومقابل 2,349 (+53.61%) في سبتمبر 2025.",
-     "text_en": "حسب الاستخدام النهائي(*) by end-use(*) | Gross Fixed Capital Formation | صادرات Export: 3,608 million SAR in September 2026, versus 1,187 (+204.09%) in August 2026, and versus 2,349 (+53.61%) in September 2025.",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_7-4"
-    },
-    {
-     "id": "28173735-006",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 3,878 مليون ريال في سبتمبر 2026، مقابل 1,628 (+138.25%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
-     "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 3,878 million SAR in September 2026, versus 1,628 (+138.25%) in August 2026, the highest in the available data (since March 2026).",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_6-1"
-    },
-    {
-     "id": "28173735-007",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | أدوات وأجهزة للبصريات أو للتصوير أو للقياس أو للفحص أو للطب، الساعات والأدوات الموسيقية: 312.47 مليون ريال في سبتمبر 2026، مقابل 132.05 (+136.63%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
-     "text_en": "Total | Optical, photographic, measuring, checking, medical instruments and apparatus; clocks and musical Instruments: 312.47 million SAR in September 2026, versus 132.05 (+136.63%) in August 2026, the highest in the available data (since March 2026).",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_6-1"
-    },
-    {
-     "id": "28173735-009",
-     "kind": "series_change",
-     "text_ar": "الإجمالي | عربات، طائرات، بواخر، ومعدات نقل مماثلة: 8,713 مليون ريال في سبتمبر 2026، مقابل 5,943 (+46.62%) في أغسطس 2026، وهي الأعلى في البيانات المتاحة (منذ مارس 2026).",
-     "text_en": "Total | Vehicles, alrcraft, vessels and associated transport equipment: 8,713 million SAR in September 2026, versus 5,943 (+46.62%) in August 2026, the highest in the available data (since March 2026).",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_6-2"
-    },
-    {
-     "id": "28173735-010",
-     "kind": "series_change",
-     "text_ar": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | نسبة من الإجمالي العام | صادرات Export: 0 مليون ريال في سبتمبر 2026، مقابل 0.01 (-39.14%) في أغسطس 2026، ومقابل 0 (+16.44%) في سبتمبر 2025.",
-     "text_en": "تصنيع الحرف اليدوية ومنتجات التصميم: Manufacturing of crafts and design goods: | % of grand total | صادرات Export: 0 million SAR in September 2026, versus 0.01 (-39.14%) in August 2026, and versus 0 (+16.44%) in September 2025.",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_7-7"
-    },
-    {
-     "id": "28173735-012",
-     "kind": "series_change",
-     "text_ar": "بري / المجموع | واردات Import: 8,408 مليون ريال في سبتمبر 2026، مقابل 6,210 (+35.4%) في أغسطس 2026، ومقابل 8,268 (+1.7%) في سبتمبر 2025.",
-     "text_en": "Total / Land | واردات Import: 8,408 million SAR in September 2026, versus 6,210 (+35.4%) in August 2026, and versus 8,268 (+1.7%) in September 2025.",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_5"
-    },
-    {
-     "id": "28173735-013",
-     "kind": "series_change",
-     "text_ar": "الإجمالي العام | صادرات Export: 115,500 مليون ريال في سبتمبر 2026، مقابل 87,534 (+31.95%) في أغسطس 2026، ومقابل 101,166 (+14.17%) في سبتمبر 2025.",
-     "text_en": "Grand Total | صادرات Export: 115,500 million SAR in September 2026, versus 87,534 (+31.95%) in August 2026, and versus 101,166 (+14.17%) in September 2025.",
-     "period": "2026-09",
-     "dataset_id": "international-trade-in-goods_4"
     }
    ]
   }
