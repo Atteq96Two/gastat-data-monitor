@@ -1,7 +1,82 @@
 {
- "generated_at": "2026-12-27T08:06:24+00:00",
- "count": 199,
+ "generated_at": "2026-12-28T15:11:19+00:00",
+ "count": 201,
  "publications": [
+  {
+   "publication_id": 30314673,
+   "slug": "environment-statistics-2025-1",
+   "title_ar": "نشرة الإحصاءات البيئية 2025",
+   "title_en": "Environment Statistics 2025",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات البيئة",
+    "الإحصاءات البيئية",
+    "الإحصاءات المكانية والموارد"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-28",
+   "published_at_utc": "2026-12-28T06:31:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Environment Statistics 2025 -AR.pdf",
+     "size_bytes": 427747,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Environment+Statistics+2025+-AR.pdf/46176c4e-2c54-c283-bbaa-4dd97693f001",
+     "version": "version=1.0&t=1798439421341",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Environment Statistics 2025 - AR (1).xlsx",
+     "size_bytes": 965363,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Environment+Statistics+2025+-+AR+%281%29.xlsx/4abbb86f-9f42-31af-693e-386eb9ebf110",
+     "version": "version=1.0&t=1798439433985",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 30217558,
+   "slug": "small-and-medium-establishments-statistics-2025",
+   "title_ar": "إحصاءات المنشآت الصغيرة والمتوسطة 2025",
+   "title_en": "Small and Medium Establishments Statistics 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات المنشآت الصغيرة والمتوسطة"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-28",
+   "published_at_utc": "2026-12-28T05:34:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Small and Medium Enterprises Statistics 2025 AR.pdf",
+     "size_bytes": 156445,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Small+and+Medium+Enterprises+Statistics+2025+AR.pdf/50d97ee5-7dab-9b36-4c67-08b2344ad73b",
+     "version": "version=1.0&t=1798435969763",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Small and Medium Enterprises Statistics 2025 (1).xlsx",
+     "size_bytes": 330058,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Small+and+Medium+Enterprises+Statistics+2025+%281%29.xlsx/47a9293e-ce08-7998-9df5-bbfbbb5d097e",
+     "version": "version=1.0&t=1798435987091",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
   {
    "publication_id": 28448199,
    "slug": "non-oil-international-trade-in-goods-statistics-for-saudi-arabia-in-november-2026",

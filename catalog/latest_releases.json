@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-27T08:06:24+00:00",
+ "generated_at": "2026-12-28T15:11:19+00:00",
  "releases": [
+  {
+   "publication_id": 30314673,
+   "title_ar": "نشرة الإحصاءات البيئية 2025",
+   "title_en": "Environment Statistics 2025",
+   "release_date": "2026-12-28",
+   "domain": "Environmental and Spatial Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 30217558,
+   "title_ar": "إحصاءات المنشآت الصغيرة والمتوسطة 2025",
+   "title_en": "Small and Medium Establishments Statistics 2025",
+   "release_date": "2026-12-28",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
   {
    "publication_id": 28448199,
    "title_ar": "إحصاءات التجارة الدولية غير البترولية في السلع للمملكة العربية السعودية لشهر نوفمبر 2026",
@@ -250,24 +268,6 @@
    "title_en": "Research and Development Statistics 2025",
    "release_date": "2026-11-16",
    "domain": "Economic Statistics",
-   "reference_period": "2025",
-   "status": "out_of_scope"
-  },
-  {
-   "publication_id": 27913795,
-   "title_ar": "الرقم القياسي لأسعار المنتجين سبتمبر 2026",
-   "title_en": "Producer Price Index for September 2026",
-   "release_date": "2026-11-16",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-09",
-   "status": "processed"
-  },
-  {
-   "publication_id": 27830257,
-   "title_ar": "إحصاءات الثروة الحيوانية 2025",
-   "title_en": "Livestock Statistics 2025",
-   "release_date": "2026-11-15",
-   "domain": "Environmental and Spatial Statistics",
    "reference_period": "2025",
    "status": "out_of_scope"
   }
