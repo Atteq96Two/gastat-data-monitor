@@ -1,0 +1,853 @@
+{
+ "publication_id": "31906275",
+ "datasets": 3,
+ "insight_count": 16,
+ "headline_ids": [
+  "31906275-001",
+  "31906275-002",
+  "31906275-003",
+  "31906275-004",
+  "31906275-006",
+  "31906275-009"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: -62,585 مليون ريال في الربع الثالث 2026، مقابل -61,316 (+2.07%) في الربع الثاني 2026، ومقابل -65,984 (-5.15%) في الربع الثالث 2025.",
+   "text_en": "Total: -62,585 million SAR in Q3 2026, versus -61,316 (+2.07%) in Q2 2026, and versus -65,984 (-5.15%) in Q3 2025.",
+   "numbers": {
+    "value": -62584.7925226966,
+    "period": "2026-Q3",
+    "prev_value": -61316.1880509351,
+    "prev_period": "2026-Q2",
+    "prev_diff": -1268.6044717615,
+    "prev_pct": 2.0689552174,
+    "yoy_value": -65984.2903169143,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 3399.4977942177,
+    "yoy_pct": -5.1519805364,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": -62584.7925226966,
+     "cell": "Trade Balance - الميزان التجاري!R54C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": -61316.1880509351,
+     "cell": "Trade Balance - الميزان التجاري!R54C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": -65984.2903169143,
+     "cell": "Trade Balance - الميزان التجاري!R54C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الإجمالي",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "31906275-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: 58,885 مليون ريال في الربع الثالث 2026، مقابل 59,531 (-1.08%) في الربع الثاني 2026، ومقابل 56,049 (+5.06%) في الربع الثالث 2025.",
+   "text_en": "Total: 58,885 million SAR in Q3 2026, versus 59,531 (-1.08%) in Q2 2026, and versus 56,049 (+5.06%) in Q3 2025.",
+   "numbers": {
+    "value": 58885.2271622353,
+    "period": "2026-Q3",
+    "prev_value": 59531.0940695923,
+    "prev_period": "2026-Q2",
+    "prev_diff": -645.8669073571,
+    "prev_pct": -1.084923631,
+    "yoy_value": 56048.6742869371,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 2836.5528752982,
+    "yoy_pct": 5.0608741623,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 58885.2271622353,
+     "cell": "Export-الصادرات!R54C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 59531.0940695923,
+     "cell": "Export-الصادرات!R54C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 56048.6742869371,
+     "cell": "Export-الصادرات!R54C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الإجمالي",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "31906275-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي: 121,470 مليون ريال في الربع الثالث 2026، مقابل 120,847 (+0.52%) في الربع الثاني 2026، ومقابل 122,033 (-0.46%) في الربع الثالث 2025.",
+   "text_en": "Total: 121,470 million SAR in Q3 2026, versus 120,847 (+0.52%) in Q2 2026, and versus 122,033 (-0.46%) in Q3 2025.",
+   "numbers": {
+    "value": 121470.0196849319,
+    "period": "2026-Q3",
+    "prev_value": 120847.2821205274,
+    "prev_period": "2026-Q2",
+    "prev_diff": 622.7375644044,
+    "prev_pct": 0.5153095324,
+    "yoy_value": 122032.9646038513,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -562.9449189195,
+    "yoy_pct": -0.4613056159,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 121470.0196849319,
+     "cell": "Import-الواردات!R54C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 120847.2821205274,
+     "cell": "Import-الواردات!R54C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 122032.9646038513,
+     "cell": "Import-الواردات!R54C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الإجمالي",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "31906275-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الخدمات الحكومية: -2,174 مليون ريال في الربع الثالث 2026، مقابل -5,469 (-60.26%) في الربع الثاني 2026، ومقابل -4,047 (-46.29%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Government services: -2,174 million SAR in Q3 2026, versus -5,469 (-60.26%) in Q2 2026, and versus -4,047 (-46.29%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": -2173.6289303768,
+    "period": "2026-Q3",
+    "prev_value": -5469.0213326708,
+    "prev_period": "2026-Q2",
+    "prev_diff": 3295.392402294,
+    "prev_pct": -60.2556143383,
+    "yoy_value": -4046.6691290604,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 1873.0401986836,
+    "yoy_pct": -46.2859734499,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": -2173.6289303768,
+     "cell": "Trade Balance - الميزان التجاري!R32C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": -5469.0213326708,
+     "cell": "Trade Balance - الميزان التجاري!R32C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": -4046.6691290604,
+     "cell": "Trade Balance - الميزان التجاري!R32C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الخدمات الحكومية",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "31906275-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "التأمين المساندة: -694.58 مليون ريال في الربع الثالث 2026، مقابل -446.94 (+55.41%) في الربع الثاني 2026، ومقابل -465.14 (+49.33%) في الربع الثالث 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Auxiliary Insurance: -694.58 million SAR in Q3 2026, versus -446.94 (+55.41%) in Q2 2026, and versus -465.14 (+49.33%) in Q3 2025, the lowest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": -694.5818324473,
+    "period": "2026-Q3",
+    "prev_value": -446.938563213,
+    "prev_period": "2026-Q2",
+    "prev_diff": -247.6432692343,
+    "prev_pct": 55.4087943215,
+    "yoy_value": -465.1429342089,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -229.4388982384,
+    "yoy_pct": 49.326536289,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": -694.5818324473,
+     "cell": "Trade Balance - الميزان التجاري!R36C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": -446.938563213,
+     "cell": "Trade Balance - الميزان التجاري!R36C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": -465.1429342089,
+     "cell": "Trade Balance - الميزان التجاري!R36C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "التأمين المساندة",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "31906275-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "التأمين المساندة: 893.88 مليون ريال في الربع الثالث 2026، مقابل 655.66 (+36.33%) في الربع الثاني 2026، ومقابل 612.98 (+45.83%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Auxiliary Insurance: 893.88 million SAR in Q3 2026, versus 655.66 (+36.33%) in Q2 2026, and versus 612.98 (+45.83%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 893.8794175424,
+    "period": "2026-Q3",
+    "prev_value": 655.662,
+    "prev_period": "2026-Q2",
+    "prev_diff": 238.2174175424,
+    "prev_pct": 36.3323507451,
+    "yoy_value": 612.9772255935,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 280.9021919489,
+    "yoy_pct": 45.8258774095,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 893.8794175424,
+     "cell": "Import-الواردات!R36C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 655.662,
+     "cell": "Import-الواردات!R36C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 612.9772255935,
+     "cell": "Import-الواردات!R36C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "التأمين المساندة",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "31906275-006",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "low",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الخدمات الحكومية: 4,647 مليون ريال في الربع الثالث 2026، مقابل 7,294 (-36.3%) في الربع الثاني 2026، ومقابل 6,097 (-23.79%) في الربع الثالث 2025، وهي الأدنى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Government services: 4,647 million SAR in Q3 2026, versus 7,294 (-36.3%) in Q2 2026, and versus 6,097 (-23.79%) in Q3 2025, the lowest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 4646.58461823,
+    "period": "2026-Q3",
+    "prev_value": 7294.2907431162,
+    "prev_period": "2026-Q2",
+    "prev_diff": -2647.7061248862,
+    "prev_pct": -36.2983354809,
+    "yoy_value": 6096.8130767521,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -1450.2284585221,
+    "yoy_pct": -23.7866642829,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4646.58461823,
+     "cell": "Import-الواردات!R32C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 7294.2907431162,
+     "cell": "Import-الواردات!R32C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 6096.8130767521,
+     "cell": "Import-الواردات!R32C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الخدمات الحكومية",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "31906275-007",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إعادة التأمين: -378.16 مليون ريال في الربع الثالث 2026، مقابل -531.12 (-28.8%) في الربع الثاني 2026، ومقابل -592.83 (-36.21%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Reinsurance: -378.16 million SAR in Q3 2026, versus -531.12 (-28.8%) in Q2 2026, and versus -592.83 (-36.21%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": -378.1570973159,
+    "period": "2026-Q3",
+    "prev_value": -531.120403715,
+    "prev_period": "2026-Q2",
+    "prev_diff": 152.9633063991,
+    "prev_pct": -28.8001186415,
+    "yoy_value": -592.8259231978,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 214.6688258818,
+    "yoy_pct": -36.2111064111,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": -378.1570973159,
+     "cell": "Trade Balance - الميزان التجاري!R34C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": -531.120403715,
+     "cell": "Trade Balance - الميزان التجاري!R34C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": -592.8259231978,
+     "cell": "Trade Balance - الميزان التجاري!R34C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "إعادة التأمين",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "31906275-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "إعادة التأمين: 533.36 مليون ريال في الربع الثالث 2026، مقابل 422.57 (+26.22%) في الربع الثاني 2026، ومقابل 298.78 (+78.51%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Reinsurance: 533.36 million SAR in Q3 2026, versus 422.57 (+26.22%) in Q2 2026, and versus 298.78 (+78.51%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 533.3583814047,
+    "period": "2026-Q3",
+    "prev_value": 422.573596285,
+    "prev_period": "2026-Q2",
+    "prev_diff": 110.7847851197,
+    "prev_pct": 26.216684169,
+    "yoy_value": 298.7808836405,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 234.5774977641,
+    "yoy_pct": 78.5115482978,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 533.3583814047,
+     "cell": "Export-الصادرات!R34C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 422.573596285,
+     "cell": "Export-الصادرات!R34C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 298.7808836405,
+     "cell": "Export-الصادرات!R34C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "إعادة التأمين",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "31906275-009",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "التعليمية: 260.02 مليون ريال في الربع الثالث 2026، مقابل 213.49 (+21.79%) في الربع الثاني 2026، ومقابل 180.51 (+44.05%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Education: 260.02 million SAR in Q3 2026, versus 213.49 (+21.79%) in Q2 2026, and versus 180.51 (+44.05%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 260.0190857273,
+    "period": "2026-Q3",
+    "prev_value": 213.4924008576,
+    "prev_period": "2026-Q2",
+    "prev_diff": 46.5266848697,
+    "prev_pct": 21.7931339396,
+    "yoy_value": 180.5099881899,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 79.5090975374,
+    "yoy_pct": 44.0469241257,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 260.0190857273,
+     "cell": "Export-الصادرات!R43C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 213.4924008576,
+     "cell": "Export-الصادرات!R43C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 180.5099881899,
+     "cell": "Export-الصادرات!R43C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "التعليمية",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "31906275-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_import",
+   "sheet": "Import-الواردات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الاستشارات المهنية والإدارية: 11,214 مليون ريال في الربع الثالث 2026، مقابل 9,530 (+17.68%) في الربع الثاني 2026، ومقابل 8,251 (+35.91%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Professional and management consulting: 11,214 million SAR in Q3 2026, versus 9,530 (+17.68%) in Q2 2026, and versus 8,251 (+35.91%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 11214.2012598861,
+    "period": "2026-Q3",
+    "prev_value": 9529.57,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1684.6312598861,
+    "prev_pct": 17.6779357294,
+    "yoy_value": 8251.3285860482,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 2962.8726738379,
+    "yoy_pct": 35.9078255452,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 11214.2012598861,
+     "cell": "Import-الواردات!R25C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 9529.57,
+     "cell": "Import-الواردات!R25C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 8251.3285860482,
+     "cell": "Import-الواردات!R25C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الاستشارات المهنية والإدارية",
+   "table_title": "الواردات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Imports by Type of Service ( مليون million )",
+   "id": "31906275-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "خدمات التأمين ومعاشات التقاعد: 1,420 مليون ريال في الربع الثالث 2026، مقابل 1,387 (+2.37%) في الربع الثاني 2026، ومقابل 1,010 (+40.63%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "Insurance and Pensions services: 1,420 million SAR in Q3 2026, versus 1,387 (+2.37%) in Q2 2026, and versus 1,010 (+40.63%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 1419.7404446442,
+    "period": "2026-Q3",
+    "prev_value": 1386.9021209277,
+    "prev_period": "2026-Q2",
+    "prev_diff": 32.8383237165,
+    "prev_pct": 2.3677463046,
+    "yoy_value": 1009.5376384427,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 410.2028062015,
+    "yoy_pct": 40.6327402349,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 1419.7404446442,
+     "cell": "Export-الصادرات!R33C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1386.9021209277,
+     "cell": "Export-الصادرات!R33C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 1009.5376384427,
+     "cell": "Export-الصادرات!R33C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "خدمات التأمين ومعاشات التقاعد",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "31906275-012",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "لغرض الأعمال: 846.12 مليون ريال في الربع الثالث 2026، مقابل 79.42 (+965.32%) في الربع الثاني 2026، ومقابل 1,226 (-30.99%) في الربع الثالث 2025.",
+   "text_en": "For business purposes: 846.12 million SAR in Q3 2026, versus 79.42 (+965.32%) in Q2 2026, and versus 1,226 (-30.99%) in Q3 2025.",
+   "numbers": {
+    "value": 846.1240383208,
+    "period": "2026-Q3",
+    "prev_value": 79.4240947586,
+    "prev_period": "2026-Q2",
+    "prev_diff": 766.6999435622,
+    "prev_pct": 965.3241197045,
+    "yoy_value": 1226.0517754779,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -379.9277371571,
+    "yoy_pct": -30.9879031829,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 846.1240383208,
+     "cell": "Trade Balance - الميزان التجاري!R6C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 79.4240947586,
+     "cell": "Trade Balance - الميزان التجاري!R6C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 1226.0517754779,
+     "cell": "Trade Balance - الميزان التجاري!R6C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "لغرض الأعمال",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "31906275-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_trade-balance",
+   "sheet": "Trade Balance - الميزان التجاري",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الشخصية الأخرى: -9.95 مليون ريال في الربع الثالث 2026، مقابل 6.62 (-250.41%) في الربع الثاني 2026، ومقابل -108.76 (-90.85%) في الربع الثالث 2025.",
+   "text_en": "Other personal: -9.95 million SAR in Q3 2026, versus 6.62 (-250.41%) in Q2 2026, and versus -108.76 (-90.85%) in Q3 2025.",
+   "numbers": {
+    "value": -9.951958793,
+    "period": "2026-Q3",
+    "prev_value": 6.6166730875,
+    "prev_period": "2026-Q2",
+    "prev_diff": -16.5686318805,
+    "prev_pct": -250.407291721,
+    "yoy_value": -108.7559936236,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 98.8040348307,
+    "yoy_pct": -90.8492778546,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": -9.951958793,
+     "cell": "Trade Balance - الميزان التجاري!R44C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 6.6166730875,
+     "cell": "Trade Balance - الميزان التجاري!R44C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": -108.7559936236,
+     "cell": "Trade Balance - الميزان التجاري!R44C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "الشخصية الأخرى",
+   "table_title": "الميزان التجاري للتجارة الدولية في الخدمات International Trade in Services Balance ( مليون million )",
+   "id": "31906275-014",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "لغرض الأعمال: 3,167 مليون ريال في الربع الثالث 2026، مقابل 2,075 (+52.61%) في الربع الثاني 2026، ومقابل 3,864 (-18.05%) في الربع الثالث 2025.",
+   "text_en": "For business purposes: 3,167 million SAR in Q3 2026, versus 2,075 (+52.61%) in Q2 2026, and versus 3,864 (-18.05%) in Q3 2025.",
+   "numbers": {
+    "value": 3166.9665610319,
+    "period": "2026-Q3",
+    "prev_value": 2075.1426220363,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1091.8239389955,
+    "prev_pct": 52.6144047836,
+    "yoy_value": 3864.3823851293,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -697.4158240974,
+    "yoy_pct": -18.0472777948,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3166.9665610319,
+     "cell": "Export-الصادرات!R6C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 2075.1426220363,
+     "cell": "Export-الصادرات!R6C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 3864.3823851293,
+     "cell": "Export-الصادرات!R6C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "لغرض الأعمال",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "31906275-015",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "international-trade-in-services_export",
+   "sheet": "Export-الصادرات",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال: 508.07 مليون ريال في الربع الثالث 2026، مقابل 691.61 (-26.54%) في الربع الثاني 2026، ومقابل 500.12 (+1.59%) في الربع الثالث 2025.",
+   "text_en": "Technical, trade-related, and other business services: 508.07 million SAR in Q3 2026, versus 691.61 (-26.54%) in Q2 2026, and versus 500.12 (+1.59%) in Q3 2025.",
+   "numbers": {
+    "value": 508.0682498662,
+    "period": "2026-Q3",
+    "prev_value": 691.6058201449,
+    "prev_period": "2026-Q2",
+    "prev_diff": -183.5375702788,
+    "prev_pct": -26.5378868906,
+    "yoy_value": 500.1176864604,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 7.9505634057,
+    "yoy_pct": 1.5897384998,
+    "history_observations": 15,
+    "history_start": "2023-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 508.0682498662,
+     "cell": "Export-الصادرات!R24C3",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 691.6058201449,
+     "cell": "Export-الصادرات!R24C4",
+     "publication_id": "31906275"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 500.1176864604,
+     "cell": "Export-الصادرات!R24C7",
+     "publication_id": "31906275"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+   "series_label": "المتعلقة بالتجارة، وغيرها من خدمات الأعمال",
+   "table_title": "الصادرات للتجارة الدولية في الخدمات حسب نوع الخدمة International Trade in Services Exports by Type of Service ( مليون million )",
+   "id": "31906275-016",
+   "headline": false
+  }
+ ],
+ "title_ar": "التجارة الدولية في الخدمات للربع الثالث 2026",
+ "title_en": "International Trade in Services, Q3 2026",
+ "release_date": "2026-12-30",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2027-01-01T23:11:50+00:00"
+}

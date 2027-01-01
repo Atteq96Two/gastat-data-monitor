@@ -1,0 +1,24 @@
+fingerprint: 08e0daf3f856
+status: pending_review
+first_seen:
+  publication_id: 32281359
+  sheet: '2026'
+  release_date: '2026-12-31'
+label_roles:
+- label_en
+header_level_types:
+- year
+- ar
+value_columns: 3
+measure_types:
+- index
+units:
+- index
+scales:
+- 1
+period_sources:
+- header
+title_sample: المؤشرات الرئيسة لثقة المستهلك The Main Indices of Consumer Confidence
+  جدول(1) المؤشرات الرئيسة The Main Indices
+validation_on_first_run: pass
+notes: []

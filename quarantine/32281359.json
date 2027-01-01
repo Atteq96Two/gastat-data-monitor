@@ -1,0 +1,20 @@
+{
+ "publication_id": 32281359,
+ "title_en": "Consumer Confidence Index – Q3 of 2026",
+ "release_date": "2026-12-31",
+ "tables": [
+  {
+   "pub": 32281359,
+   "sheet": "2026",
+   "block": 0,
+   "dataset_id": "consumer-confidence-index_sheet",
+   "fingerprint": "08e0daf3f856",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 6,
+   "title": "المؤشرات الرئيسة لثقة المستهلك The Main Indices of Consumer Confidence جدول(1) المؤشرات الرئيسة The Main Indices",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

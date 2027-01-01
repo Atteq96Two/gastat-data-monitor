@@ -1,0 +1,1191 @@
+{
+ "publication_id": "31771033",
+ "datasets": 6,
+ "insight_count": 23,
+ "headline_ids": [
+  "31771033-001",
+  "31771033-002",
+  "31771033-003",
+  "31771033-004",
+  "31771033-007",
+  "31771033-008",
+  "31771033-019",
+  "31771033-020",
+  "31771033-021"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عدد الشقق المخدومة ومرافق الضيافة الأخرى: 3,346 في الربع الثالث 2026، مقابل 3,258 (+2.7%) في الربع الثاني 2026، ومقابل 2,955 (+13.23%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الإجمالي | عدد الشقق المخدومة ومرافق الضيافة الأخرى: 3,346 in Q3 2026, versus 3,258 (+2.7%) in Q2 2026, and versus 2,955 (+13.23%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 3346.0,
+    "period": "2026-Q3",
+    "prev_value": 3258.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 88.0,
+    "prev_pct": 2.701043585,
+    "yoy_value": 2955.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 391.0,
+    "yoy_pct": 13.2318104907,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3346.0,
+     "cell": "2.1!R18C3",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3258.0,
+     "cell": "2.1!R18C3",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 2955.0,
+     "cell": "2.1!R18C4",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الإجمالي | عدد الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | إجمالي المرافق المرخصة: 6,364 في الربع الثالث 2026، مقابل 6,278 (+1.37%) في الربع الثاني 2026، ومقابل 5,622 (+13.2%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الإجمالي | إجمالي المرافق المرخصة: 6,364 in Q3 2026, versus 6,278 (+1.37%) in Q2 2026, and versus 5,622 (+13.2%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 6364.0,
+    "period": "2026-Q3",
+    "prev_value": 6278.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 86.0,
+    "prev_pct": 1.3698630137,
+    "yoy_value": 5622.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 742.0,
+    "yoy_pct": 13.1981501245,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 6364.0,
+     "cell": "2.1!R18C5",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 6278.0,
+     "cell": "2.1!R18C5",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 5622.0,
+     "cell": "2.1!R18C5",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الإجمالي | إجمالي المرافق المرخصة",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى: 114,875 في الربع الثالث 2026، مقابل 113,504 (+1.21%) في الربع الثاني 2026، ومقابل 100,303 (+14.53%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الإجمالي | عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى: 114,875 in Q3 2026, versus 113,504 (+1.21%) in Q2 2026, and versus 100,303 (+14.53%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 114875.0,
+    "period": "2026-Q3",
+    "prev_value": 113504.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1371.0,
+    "prev_pct": 1.2078869467,
+    "yoy_value": 100303.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 14572.0,
+    "yoy_pct": 14.5279802199,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 114875.0,
+     "cell": "2.2!R18C3",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 113504.0,
+     "cell": "2.2!R18C3",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 100303.0,
+     "cell": "2.2!R18C4",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الإجمالي | عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عدد الغرف المتاحة في الفنادق: 495,055 في الربع الثالث 2026، مقابل 509,394 (-2.81%) في الربع الثاني 2026، ومقابل 464,672 (+6.54%) في الربع الثالث 2025.",
+   "text_en": "الإجمالي | عدد الغرف المتاحة في الفنادق: 495,055 in Q3 2026, versus 509,394 (-2.81%) in Q2 2026, and versus 464,672 (+6.54%) in Q3 2025.",
+   "numbers": {
+    "value": 495055.0,
+    "period": "2026-Q3",
+    "prev_value": 509394.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": -14339.0,
+    "prev_pct": -2.8149134069,
+    "yoy_value": 464672.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 30383.0,
+    "yoy_pct": 6.5385906618,
+    "history_observations": 6,
+    "history_start": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 495055.0,
+     "cell": "2.2!R18C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 509394.0,
+     "cell": "2.2!R18C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 464672.0,
+     "cell": "2.2!R18C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الإجمالي | عدد الغرف المتاحة في الفنادق",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | إجمالي الغرف المتاحة: 609,930 في الربع الثالث 2026، مقابل 622,898 (-2.08%) في الربع الثاني 2026، ومقابل 564,975 (+7.96%) في الربع الثالث 2025.",
+   "text_en": "الإجمالي | إجمالي الغرف المتاحة: 609,930 in Q3 2026, versus 622,898 (-2.08%) in Q2 2026, and versus 564,975 (+7.96%) in Q3 2025.",
+   "numbers": {
+    "value": 609930.0,
+    "period": "2026-Q3",
+    "prev_value": 622898.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": -12968.0,
+    "prev_pct": -2.0818817848,
+    "yoy_value": 564975.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 44955.0,
+    "yoy_pct": 7.9569892473,
+    "history_observations": 6,
+    "history_start": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 609930.0,
+     "cell": "2.2!R18C5",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 622898.0,
+     "cell": "2.2!R18C5",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 564975.0,
+     "cell": "2.2!R18C5",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الإجمالي | إجمالي الغرف المتاحة",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-005",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | عدد الفنادق: 3,018 في الربع الثالث 2026، مقابل 3,020 (-0.07%) في الربع الثاني 2026، ومقابل 2,667 (+13.16%) في الربع الثالث 2025.",
+   "text_en": "الإجمالي | عدد الفنادق: 3,018 in Q3 2026, versus 3,020 (-0.07%) in Q2 2026, and versus 2,667 (+13.16%) in Q3 2025.",
+   "numbers": {
+    "value": 3018.0,
+    "period": "2026-Q3",
+    "prev_value": 3020.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": -2.0,
+    "prev_pct": -0.0662251656,
+    "yoy_value": 2667.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 351.0,
+    "yoy_pct": 13.1608548931,
+    "history_observations": 6,
+    "history_start": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3018.0,
+     "cell": "2.1!R18C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3020.0,
+     "cell": "2.1!R18C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 2667.0,
+     "cell": "2.1!R18C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الإجمالي | عدد الفنادق",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_1-6",
+   "sheet": "1.6 ",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد المنشآت السياحية: 181,574 في الربع الثالث 2026، مقابل 179,507 (+1.15%) في الربع الثاني 2026، ومقابل 168,325 (+7.87%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2022).",
+   "text_en": "عدد المنشآت السياحية: 181,574 in Q3 2026, versus 179,507 (+1.15%) in Q2 2026, and versus 168,325 (+7.87%) in Q3 2025, the highest in the available data (since Q1 2022).",
+   "numbers": {
+    "value": 181574.0,
+    "period": "2026-Q3",
+    "prev_value": 179507.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2067.0,
+    "prev_pct": 1.1514871286,
+    "yoy_value": 168325.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 13249.0,
+    "yoy_pct": 7.8710827269,
+    "history_start": "2022-Q1",
+    "history_observations": 19
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 181574.0,
+     "cell": "1.6 !R22C2",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 179507.0,
+     "cell": "1.6 !R21C2",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 168325.0,
+     "cell": "1.6 !R18C2",
+     "publication_id": "31771033"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "عدد المنشآت السياحية",
+   "table_title": "المؤشرات الرئيسية للمنشآت السياحية جدول 1.6 الربع عدد المنشآت السياحية",
+   "id": "31771033-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_1-5",
+   "sheet": "1.5",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد المشتغلين السعوديين: 258,356 في الربع الثالث 2026، مقابل 258,043 (+0.12%) في الربع الثاني 2026، ومقابل 245,171 (+5.38%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2023).",
+   "text_en": "عدد المشتغلين السعوديين: 258,356 in Q3 2026, versus 258,043 (+0.12%) in Q2 2026, and versus 245,171 (+5.38%) in Q3 2025, the highest in the available data (since Q1 2023).",
+   "numbers": {
+    "value": 258356.0,
+    "period": "2026-Q3",
+    "prev_value": 258043.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 313.0,
+    "prev_pct": 0.1212976132,
+    "yoy_value": 245171.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 13185.0,
+    "yoy_pct": 5.3778791129,
+    "history_start": "2023-Q1",
+    "history_observations": 15
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 258356.0,
+     "cell": "1.5!R18C2",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 258043.0,
+     "cell": "1.5!R17C2",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 245171.0,
+     "cell": "1.5!R14C2",
+     "publication_id": "31771033"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "عدد المشتغلين السعوديين",
+   "table_title": "المؤشرات الرئيسية للمشتغلين في الأنشطة السياحية جدول 1.5",
+   "id": "31771033-008",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجوف | عدد الفنادق: 14 في الربع الثالث 2026، مقابل 12 (+16.67%) في الربع الثاني 2026، ومقابل 11 (+27.27%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الجوف | عدد الفنادق: 14 in Q3 2026, versus 12 (+16.67%) in Q2 2026, and versus 11 (+27.27%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 14.0,
+    "period": "2026-Q3",
+    "prev_value": 12.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2.0,
+    "prev_pct": 16.6666666667,
+    "yoy_value": 11.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 3.0,
+    "yoy_pct": 27.2727272727,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 14.0,
+     "cell": "2.1!R17C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 12.0,
+     "cell": "2.1!R17C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 11.0,
+     "cell": "2.1!R17C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الجوف | عدد الفنادق",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-009",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الباحة | عدد الغرف المتاحة في الفنادق: 732 في الربع الثالث 2026، مقابل 644 (+13.66%) في الربع الثاني 2026، ومقابل 510 (+43.53%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الباحة | عدد الغرف المتاحة في الفنادق: 732 in Q3 2026, versus 644 (+13.66%) in Q2 2026, and versus 510 (+43.53%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 732.0,
+    "period": "2026-Q3",
+    "prev_value": 644.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 88.0,
+    "prev_pct": 13.6645962733,
+    "yoy_value": 510.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 222.0,
+    "yoy_pct": 43.5294117647,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 732.0,
+     "cell": "2.2!R16C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 644.0,
+     "cell": "2.2!R16C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 510.0,
+     "cell": "2.2!R16C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الباحة | عدد الغرف المتاحة في الفنادق",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-010",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الباحة | إجمالي المرافق المرخصة: 99 في الربع الثالث 2026، مقابل 89 (+11.24%) في الربع الثاني 2026، ومقابل 89 (+11.24%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الباحة | إجمالي المرافق المرخصة: 99 in Q3 2026, versus 89 (+11.24%) in Q2 2026, and versus 89 (+11.24%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 99.0,
+    "period": "2026-Q3",
+    "prev_value": 89.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 10.0,
+    "prev_pct": 11.2359550562,
+    "yoy_value": 89.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 10.0,
+    "yoy_pct": 11.2359550562,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 99.0,
+     "cell": "2.1!R16C5",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 89.0,
+     "cell": "2.1!R16C5",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 89.0,
+     "cell": "2.1!R16C5",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الباحة | إجمالي المرافق المرخصة",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-011",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الباحة | عدد الشقق المخدومة ومرافق الضيافة الأخرى: 82 في الربع الثالث 2026، مقابل 74 (+10.81%) في الربع الثاني 2026، ومقابل 75 (+9.33%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الباحة | عدد الشقق المخدومة ومرافق الضيافة الأخرى: 82 in Q3 2026, versus 74 (+10.81%) in Q2 2026, and versus 75 (+9.33%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 82.0,
+    "period": "2026-Q3",
+    "prev_value": 74.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 8.0,
+    "prev_pct": 10.8108108108,
+    "yoy_value": 75.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 7.0,
+    "yoy_pct": 9.3333333333,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 82.0,
+     "cell": "2.1!R16C3",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 74.0,
+     "cell": "2.1!R16C3",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 75.0,
+     "cell": "2.1!R16C4",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الباحة | عدد الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-012",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الباحة | إجمالي الغرف المتاحة: 3,230 في الربع الثالث 2026، مقابل 2,942 (+9.79%) في الربع الثاني 2026، ومقابل 2,910 (+11%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الباحة | إجمالي الغرف المتاحة: 3,230 in Q3 2026, versus 2,942 (+9.79%) in Q2 2026, and versus 2,910 (+11%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 3230.0,
+    "period": "2026-Q3",
+    "prev_value": 2942.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 288.0,
+    "prev_pct": 9.7892590075,
+    "yoy_value": 2910.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 320.0,
+    "yoy_pct": 10.9965635739,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3230.0,
+     "cell": "2.2!R16C5",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 2942.0,
+     "cell": "2.2!R16C5",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 2910.0,
+     "cell": "2.2!R16C5",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الباحة | إجمالي الغرف المتاحة",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-013",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الباحة | عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى: 2,498 في الربع الثالث 2026، مقابل 2,298 (+8.7%) في الربع الثاني 2026، ومقابل 2,400 (+4.08%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الباحة | عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى: 2,498 in Q3 2026, versus 2,298 (+8.7%) in Q2 2026, and versus 2,400 (+4.08%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 2498.0,
+    "period": "2026-Q3",
+    "prev_value": 2298.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 200.0,
+    "prev_pct": 8.7032201915,
+    "yoy_value": 2400.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 98.0,
+    "yoy_pct": 4.0833333333,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 2498.0,
+     "cell": "2.2!R16C3",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 2298.0,
+     "cell": "2.2!R16C3",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 2400.0,
+     "cell": "2.2!R16C4",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الباحة | عدد الغرف المتاحة في الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-014",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الباحة | عدد الفنادق: 17 في الربع الثالث 2026، مقابل 15 (+13.33%) في الربع الثاني 2026، ومقابل 14 (+21.43%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الباحة | عدد الفنادق: 17 in Q3 2026, versus 15 (+13.33%) in Q2 2026, and versus 14 (+21.43%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 17.0,
+    "period": "2026-Q3",
+    "prev_value": 15.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2.0,
+    "prev_pct": 13.3333333333,
+    "yoy_value": 14.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 3.0,
+    "yoy_pct": 21.4285714286,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 17.0,
+     "cell": "2.1!R16C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 15.0,
+     "cell": "2.1!R16C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 14.0,
+     "cell": "2.1!R16C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الباحة | عدد الفنادق",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عسير | عدد الفنادق: 125 في الربع الثالث 2026، مقابل 112 (+11.61%) في الربع الثاني 2026، ومقابل 108 (+15.74%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "عسير | عدد الفنادق: 125 in Q3 2026, versus 112 (+11.61%) in Q2 2026, and versus 108 (+15.74%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 125.0,
+    "period": "2026-Q3",
+    "prev_value": 112.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 13.0,
+    "prev_pct": 11.6071428571,
+    "yoy_value": 108.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 17.0,
+    "yoy_pct": 15.7407407407,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 125.0,
+     "cell": "2.1!R10C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 112.0,
+     "cell": "2.1!R10C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 108.0,
+     "cell": "2.1!R10C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "عسير | عدد الفنادق",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-016",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "الجوف | عدد الغرف المتاحة في الفنادق: 699 في الربع الثالث 2026، مقابل 630 (+10.95%) في الربع الثاني 2026، ومقابل 559 (+25.04%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "الجوف | عدد الغرف المتاحة في الفنادق: 699 in Q3 2026, versus 630 (+10.95%) in Q2 2026, and versus 559 (+25.04%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 699.0,
+    "period": "2026-Q3",
+    "prev_value": 630.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 69.0,
+    "prev_pct": 10.9523809524,
+    "yoy_value": 559.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 140.0,
+    "yoy_pct": 25.0447227191,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 699.0,
+     "cell": "2.2!R17C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 630.0,
+     "cell": "2.2!R17C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 559.0,
+     "cell": "2.2!R17C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "الجوف | عدد الغرف المتاحة في الفنادق",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عسير | عدد الغرف المتاحة في الفنادق: 5,669 في الربع الثالث 2026، مقابل 5,134 (+10.42%) في الربع الثاني 2026، ومقابل 4,877 (+16.24%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الثاني 2025).",
+   "text_en": "عسير | عدد الغرف المتاحة في الفنادق: 5,669 in Q3 2026, versus 5,134 (+10.42%) in Q2 2026, and versus 4,877 (+16.24%) in Q3 2025, the highest in the available data (since Q2 2025).",
+   "numbers": {
+    "value": 5669.0,
+    "period": "2026-Q3",
+    "prev_value": 5134.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 535.0,
+    "prev_pct": 10.4207245812,
+    "yoy_value": 4877.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 792.0,
+    "yoy_pct": 16.2394914907,
+    "history_start": "2025-Q2",
+    "history_observations": 6
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 5669.0,
+     "cell": "2.2!R10C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 5134.0,
+     "cell": "2.2!R10C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 4877.0,
+     "cell": "2.2!R10C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "عسير | عدد الغرف المتاحة في الفنادق",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-018",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_1-1",
+   "sheet": "1.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "عدد الشقق المخدومة ومرافق الضيافة الأخرى: 3,346 في الربع الثالث 2026، مقابل 3,258 (+2.7%) في الربع الثاني 2026، ومقابل 2,955 (+13.23%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2024).",
+   "text_en": "عدد الشقق المخدومة ومرافق الضيافة الأخرى: 3,346 in Q3 2026, versus 3,258 (+2.7%) in Q2 2026, and versus 2,955 (+13.23%) in Q3 2025, the highest in the available data (since Q1 2024).",
+   "numbers": {
+    "value": 3346.0,
+    "period": "2026-Q3",
+    "prev_value": 3258.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 88.0,
+    "prev_pct": 2.701043585,
+    "yoy_value": 2955.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 391.0,
+    "yoy_pct": 13.2318104907,
+    "history_start": "2024-Q1",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3346.0,
+     "cell": "1.1!R14C2",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3258.0,
+     "cell": "1.1!R13C2",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 2955.0,
+     "cell": "1.1!R10C2",
+     "publication_id": "31771033"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "عدد الشقق المخدومة ومرافق الضيافة الأخرى",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة جدول 1.1",
+   "id": "31771033-019",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "high",
+   "dataset_id": "tourism-establishments_1-1",
+   "sheet": "1.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "إجمالي المرافق المرخصة: 6,364 في الربع الثالث 2026، مقابل 6,278 (+1.37%) في الربع الثاني 2026، ومقابل 5,622 (+13.2%) في الربع الثالث 2025، وهي الأعلى في البيانات المتاحة (منذ الربع الأول 2024).",
+   "text_en": "إجمالي المرافق المرخصة: 6,364 in Q3 2026, versus 6,278 (+1.37%) in Q2 2026, and versus 5,622 (+13.2%) in Q3 2025, the highest in the available data (since Q1 2024).",
+   "numbers": {
+    "value": 6364.0,
+    "period": "2026-Q3",
+    "prev_value": 6278.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 86.0,
+    "prev_pct": 1.3698630137,
+    "yoy_value": 5622.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 742.0,
+    "yoy_pct": 13.1981501245,
+    "history_start": "2024-Q1",
+    "history_observations": 11
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 6364.0,
+     "cell": "1.1!R14C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 6278.0,
+     "cell": "1.1!R13C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 5622.0,
+     "cell": "1.1!R10C4",
+     "publication_id": "31771033"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "إجمالي المرافق المرخصة",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة جدول 1.1",
+   "id": "31771033-020",
+   "headline": true
+  },
+  {
+   "kind": "revision",
+   "dataset_id": "tourism-establishments_1-2",
+   "sheet": "",
+   "period": "2025-Q4",
+   "measure_type": "",
+   "unit": "",
+   "unit_ok": true,
+   "is_total": false,
+   "text_ar": "عُدّلت 2 قيمة منشورة سابقاً في جدول واحد. أكبر تعديل نسبي:  (2025-Q4) من 0.56 إلى 0.56.",
+   "text_en": "2 previously published values were revised across 1 tables. Largest relative change:  (2025-Q4) from 0.56 to 0.56.",
+   "numbers": {
+    "revised_values": 2,
+    "tables": 1,
+    "old": 0.5593988159,
+    "new": 0.5595466938
+   },
+   "evidence": [],
+   "series_label": "",
+   "table_title": "",
+   "id": "31771033-021",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "tourism-establishments_2-2",
+   "sheet": "2.2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مكة المكرمة | عدد الغرف المتاحة في الفنادق: 345,382 في الربع الثالث 2026، مقابل 365,584 (-5.53%) في الربع الثاني 2026، ومقابل 335,007 (+3.1%) في الربع الثالث 2025.",
+   "text_en": "مكة المكرمة | عدد الغرف المتاحة في الفنادق: 345,382 in Q3 2026, versus 365,584 (-5.53%) in Q2 2026, and versus 335,007 (+3.1%) in Q3 2025.",
+   "numbers": {
+    "value": 345382.0,
+    "period": "2026-Q3",
+    "prev_value": 365584.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": -20202.0,
+    "prev_pct": -5.5259529958,
+    "yoy_value": 335007.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 10375.0,
+    "yoy_pct": 3.096950213,
+    "history_observations": 6,
+    "history_start": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 345382.0,
+     "cell": "2.2!R6C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 365584.0,
+     "cell": "2.2!R6C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 335007.0,
+     "cell": "2.2!R6C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "مكة المكرمة | عدد الغرف المتاحة في الفنادق",
+   "table_title": "عدد الغرف المتاحة في مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.2",
+   "id": "31771033-022",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "tourism-establishments_2-1",
+   "sheet": "2.1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "count",
+   "unit_ok": true,
+   "text_ar": "مكة المكرمة | عدد الفنادق: 1,612 في الربع الثالث 2026، مقابل 1,684 (-4.28%) في الربع الثاني 2026، ومقابل 1,484 (+8.63%) في الربع الثالث 2025.",
+   "text_en": "مكة المكرمة | عدد الفنادق: 1,612 in Q3 2026, versus 1,684 (-4.28%) in Q2 2026, and versus 1,484 (+8.63%) in Q3 2025.",
+   "numbers": {
+    "value": 1612.0,
+    "period": "2026-Q3",
+    "prev_value": 1684.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": -72.0,
+    "prev_pct": -4.2755344418,
+    "yoy_value": 1484.0,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 128.0,
+    "yoy_pct": 8.6253369272,
+    "history_observations": 6,
+    "history_start": "2025-Q2"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 1612.0,
+     "cell": "2.1!R6C4",
+     "publication_id": "31771033"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1684.0,
+     "cell": "2.1!R6C4",
+     "publication_id": "21692297"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 1484.0,
+     "cell": "2.1!R6C3",
+     "publication_id": "10556774"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+   "series_label": "مكة المكرمة | عدد الفنادق",
+   "table_title": "عدد مرافق الضيافة السياحية المرخصة حسب المناطق الإدارية ونوع المرفق للربع الثالث لعام 2026 جدول 2.1",
+   "id": "31771033-023",
+   "headline": false
+  }
+ ],
+ "title_ar": "إحصاءات المنشآت السياحية للربع الثالث 2026",
+ "title_en": "Tourism Establishments Statistics – Q3 of 2026",
+ "release_date": "2026-12-31",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2027-01-01T23:11:50+00:00"
+}

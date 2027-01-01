@@ -1,7 +1,637 @@
 {
- "generated_at": "2026-12-28T15:11:19+00:00",
- "count": 201,
+ "generated_at": "2027-01-01T23:11:50+00:00",
+ "count": 217,
  "publications": [
+  {
+   "publication_id": 32281623,
+   "slug": "register-based-labour-market-statistics-q3-2026",
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثالث لعام 2026",
+   "title_en": "Register-based Labour Market Statistics- Q3, 2026",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل",
+    "إحصاءات سوق العمل السجلية"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T06:16:00Z",
+   "reference_period": "2026",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "xlsx",
+     "name": "Register-based Labour Market Statistics- Q3 2026 AR.xlsx",
+     "size_bytes": 652787,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Register-based+Labour+Market+Statistics-+Q3+2026+AR.xlsx/74ad58a1-135b-a17e-1c8c-54e0b1f1797c",
+     "version": "version=1.0&t=1798697729546",
+     "sha256": "4faf4a0198e156f87f49b38c30f7b21abbe9094bd31a65ae677a4338beb097d7"
+    }
+   ],
+   "status": "processed",
+   "processed_at": "2027-01-01T23:11:50+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 20,
+    "held": 1
+   },
+   "values_added": 2255,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 32281582,
+   "slug": "labor-market-statistics-q3-2026-1",
+   "title_ar": "إحصاءات سوق العمل للربع الثالث 2026",
+   "title_en": "Labor Market Statistics- Q3 2026",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات سوق العمل"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T06:14:00Z",
+   "reference_period": "2026-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Labor Market Statistics- Q3 2026-AR (1).pdf",
+     "size_bytes": 266457,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics-+Q3+2026-AR+%281%29.pdf/a1865688-e151-3ea0-db9a-0388eb311175",
+     "version": "version=1.0&t=1798700560998",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Labor Market Statistics Q3 2026 AR (1).xlsx",
+     "size_bytes": 426235,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+     "version": "version=1.0&t=1798697533938",
+     "sha256": "ff75d2ecd47b40b4f69c108e8b1a6413df40b0db3322d2afb5f352377121e67b"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2027-01-01T23:11:50+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "held": 3,
+    "pass": 47,
+    "quarantined_new_layout": 1
+   },
+   "values_added": 2796,
+   "values_revised": 9
+  },
+  {
+   "publication_id": 32281517,
+   "slug": "water-accounts-publication-2025",
+   "title_ar": "إحصاءات حسابات المياه 2025",
+   "title_en": "Water Accounts Publication 2025",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات البيئة",
+    "الإحصاءات المكانية والموارد",
+    "حسابات المياه"
+   ],
+   "frequency": "biennial",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T06:08:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Water Accounts Publication 2025 AR.pdf",
+     "size_bytes": 261446,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Water+Accounts+Publication+2025+AR.pdf/f1824acc-760b-2c41-850b-044f6db72572",
+     "version": "version=1.0&t=1798697094668",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "‏‏Water Accounts 2025_AR (1).xlsx",
+     "size_bytes": 153154,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/%E2%80%8F%E2%80%8FWater+Accounts+2025_AR+%281%29.xlsx/d606b5dd-3bc6-f317-3b30-f7288f66f6f7",
+     "version": "version=1.0&t=1798697170688",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32281359,
+   "slug": "consumer-confidence-index-q3-of-2026",
+   "title_ar": "مؤشر ثقة المستهلك للربع الثالث 2026",
+   "title_en": "Consumer Confidence Index – Q3 of 2026",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات الأحوال المعيشية",
+    "إحصاءات مؤشر ثقة المستهلك"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T05:48:00Z",
+   "reference_period": "2026-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Consumer Confidence Index  Q3 of 2026-AR.pdf",
+     "size_bytes": 162150,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Consumer+Confidence+Index++Q3+of+2026-AR.pdf/2a997c18-5815-9454-a6b6-475a9a0b128c",
+     "version": "version=1.0&t=1798692766277",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "CCI.Q3_2026.xlsx",
+     "size_bytes": 132864,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/CCI.Q3_2026.xlsx/97a14e40-d716-b35a-a98a-e25503f4bb1c",
+     "version": "version=1.0&t=1798692821407",
+     "sha256": "f816f95574c32e677980e1a2e83f44b3ffa01fdca3bda5ad028d6102dc6ec104"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2027-01-01T23:11:50+00:00",
+   "tables": {
+    "quarantined_new_layout": 1,
+    "pass": 1
+   },
+   "values_added": 6,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 32281299,
+   "slug": "foreign-direct-investment-q3-of-2026",
+   "title_ar": "الاستثمار الأجنبي المباشر للربع الثالث 2026",
+   "title_en": "Foreign Direct Investment, Q3 of 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الاستثمار",
+    "إحصاءات الاستثمار الأجنبي المباشر"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T05:47:00Z",
+   "reference_period": "2026-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Foreign Direct Investment, Q3 of 2026  AR.pdf",
+     "size_bytes": 199182,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Foreign+Direct+Investment%2C+Q3+of+2026++AR.pdf/0896b914-f2ee-0c30-71cb-3743b02f4faf",
+     "version": "version=1.0&t=1798692427131",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Foreign Direct Investment, Q3 of 2026 (1).xlsx",
+     "size_bytes": 126203,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Foreign+Direct+Investment%2C+Q3+of+2026+%281%29.xlsx/de1797ef-3398-42df-0701-05aa25997ddf",
+     "version": "version=1.0&t=1798692446981",
+     "sha256": "feb872aa8cad607ab13763338cb693f482fe2c735f0d9d25d85616420ba0cdc7"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2027-01-01T23:11:50+00:00",
+   "tables": {
+    "skipped_navigation": 1,
+    "quarantined_new_layout": 1
+   },
+   "values_added": 0,
+   "values_revised": 0
+  },
+  {
+   "publication_id": 32281247,
+   "slug": "population-estimates-publication-2026",
+   "title_ar": "نشرة التقديرات السكانية لعام 2026",
+   "title_en": "Population Estimates Publication 2026",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات التقديرات السكانية",
+    "إحصاءات حيوية و سكانية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T05:45:00Z",
+   "reference_period": "2026",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Population Estimates Publication 2026 AR.pdf",
+     "size_bytes": 192984,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Population+Estimates+Publication+2026+AR.pdf/3a37e560-e699-18b2-b165-34bd4b7e9a36",
+     "version": "version=1.0&t=1798692020621",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Population Estimates Publication.xlsx",
+     "size_bytes": 39896,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Population+Estimates+Publication.xlsx/78789736-bbbd-489b-5c42-5c6ab804323b",
+     "version": "version=1.0&t=1798691998488",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32281183,
+   "slug": "digital-economy-statistics-2025",
+   "title_ar": "إحصاءات الاقتصاد الرقمي 2025",
+   "title_en": "Digital Economy Statistics 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الاقتصاد الرقمي"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T05:43:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Digital Economy Statistics 2025 - AR.pdf",
+     "size_bytes": 141106,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Digital+Economy+Statistics+2025+-+AR.pdf/584b610e-f379-43d7-306e-9059fa58d47c",
+     "version": "version=1.0&t=1798691334123",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Digital_Economy 2025 (1).xlsx",
+     "size_bytes": 109685,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Digital_Economy+2025+%281%29.xlsx/13727aa9-9fd1-0e16-4cce-efeb44fe28e5",
+     "version": "version=1.0&t=1798691436033",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 31771033,
+   "slug": "tourism-establishments-statistics-q3-of-2026",
+   "title_ar": "إحصاءات المنشآت السياحية للربع الثالث 2026",
+   "title_en": "Tourism Establishments Statistics – Q3 of 2026",
+   "domain_id": "environment_spatial",
+   "domain_ar": "الإحصاءات البيئية والمكانية",
+   "domain_en": "Environmental and Spatial Statistics",
+   "subjects_ar": [
+    "إحصاءات السياحة والحج والعمرة",
+    "إحصاءات المنشآت السياحية",
+    "الإحصاءات المكانية والموارد"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T05:42:00Z",
+   "reference_period": "2026-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Tourism_Establishments_Statistics_Q3_2026_AR.pdf",
+     "size_bytes": 372649,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_2026_AR.pdf/befe0b21-2368-7f72-8321-dcc9fc7b11cd",
+     "version": "version=1.0&t=1798518613999",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Tourism_Establishments_Statistics_Q3_of_2026_AR (1).xlsx",
+     "size_bytes": 562466,
+     "url": "https://www.stats.gov.sa/documents/20117/2435281/Tourism_Establishments_Statistics_Q3_of_2026_AR+%281%29.xlsx/94a42698-2af5-3e52-604a-ab9b2719f9f1",
+     "version": "version=1.0&t=1798518637298",
+     "sha256": "3eda0f9af996072484f8aca1f8130c10a3372d539cbd5310fdda0117419ad648"
+    }
+   ],
+   "status": "processed_with_quarantine",
+   "processed_at": "2027-01-01T23:11:50+00:00",
+   "tables": {
+    "held": 35,
+    "pass": 6,
+    "quarantined_new_layout": 16
+   },
+   "values_added": 94,
+   "values_revised": 2
+  },
+  {
+   "publication_id": 28448940,
+   "slug": "healthcare-statistics-2026",
+   "title_ar": "إحصاءات الرعاية الصحية 2026",
+   "title_en": "Healthcare Statistics 2026",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات الرعاية الصحية",
+    "إحصاءات الصحة"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T14:07:00Z",
+   "reference_period": "2026",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "نشرة إحصاءات الرعاية الصحية 2026 v4.pdf",
+     "size_bytes": 116710,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/%D9%86%D8%B4%D8%B1%D8%A9+%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA+%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9+2026+v4.pdf/961e9667-009e-6026-7f91-8f11eb58dd06",
+     "version": "version=1.0&t=1798724787752",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Health Care Statistics 2026 AR (1)",
+     "size_bytes": 148847,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Health+Care+Statistics+2026+AR+%282%29.xlsx/b0534949-a8dc-0317-ffe0-1f700739ea6e",
+     "version": "version=1.0&t=1798708042857",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 28448870,
+   "slug": "women-health-and-reproductive-care-statistics-2026",
+   "title_ar": "إحصاءات صحة المرأة والرعاية الإنجابية 2026",
+   "title_en": "Women Health and Reproductive Care Statistics 2026",
+   "domain_id": "social",
+   "domain_ar": "الإحصاءات الاجتماعية",
+   "domain_en": "Social Statistics",
+   "subjects_ar": [
+    "إحصاءات الصحة",
+    "إحصاءات صحة المرأة والرعاية الإنجابية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-31",
+   "published_at_utc": "2026-12-31T14:10:00Z",
+   "reference_period": "2026",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "إحصاءات صحة المرأة والرعاية الإنجابية 2026 v2 31_12.pdf",
+     "size_bytes": 189857,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA+%D8%B5%D8%AD%D8%A9+%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9+%D9%88%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9+%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%A8%D9%8A%D8%A9+2026+v2+31_12.pdf/b5e21313-708f-1399-ad7e-1e3882677d0c",
+     "version": "version=1.0&t=1798726138117",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Women Health 2026 AR (1)",
+     "size_bytes": 209918,
+     "url": "https://www.stats.gov.sa/documents/20117/2435273/Women+Health+2026+AR+%282%29.xlsx/ed3ed977-6262-f83c-cf92-bc3d9a3c7ff4",
+     "version": "version=1.0&t=1798708186685",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32224871,
+   "slug": "structural-business-statistics-for-other-specialized-service-activities-2025",
+   "title_ar": "إحصاءات الاعمال الهيكلية للأنشطة الخدمية المتخصصة الأخرى 2025",
+   "title_en": "Structural Business Statistics for Other Specialized Service Activities 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات الأعمال الهيكلية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-30",
+   "published_at_utc": "2026-12-30T05:45:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Other Specialized Service Activities during  2025 AR.pdf",
+     "size_bytes": 159951,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Other+Specialized+Service+Activities+during++2025+AR.pdf/489fa8cd-d369-4359-b719-fe66ce6f0175",
+     "version": "version=1.0&t=1798606465809",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Other Specialized Service Activities during  2025 (1).xlsx",
+     "size_bytes": 622587,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Other+Specialized+Service+Activities+during++2025+%281%29.xlsx/5cec5067-8dc0-fe87-4857-9c38ecbb8626",
+     "version": "version=1.0&t=1798606491546",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32224820,
+   "slug": "structural-business-statistics-for-industrial-activities-2025",
+   "title_ar": "إحصاءات الأعمال الهيكلية للأنشطة الصناعية 2025",
+   "title_en": "Structural Business Statistics for Industrial Activities 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات الأعمال الهيكلية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-30",
+   "published_at_utc": "2026-12-30T05:45:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "industrial activities during 2025-AR.pdf",
+     "size_bytes": 145177,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/industrial+activities+during+2025-AR.pdf/f9bb3944-ffe6-0dcb-cf87-f0fc6b622236",
+     "version": "version=1.0&t=1798606177499",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "industrial activities during 2025 (1).xlsx",
+     "size_bytes": 380017,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/industrial+activities+during+2025+%281%29.xlsx/eeb0ce51-0a52-bb78-103a-e4954d7f321e",
+     "version": "version=1.0&t=1798606212043",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32224761,
+   "slug": "structural-business-statistics-for-information-and-communication-activities-2025",
+   "title_ar": "إحصاءات الأعمال الهيكلية لأنشطة المعلومات والاتصالات 2025",
+   "title_en": "Structural Business Statistics for Information and Communication Activities 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات الأعمال الهيكلية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-30",
+   "published_at_utc": "2026-12-30T05:45:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Information and communications activities_AR.pdf",
+     "size_bytes": 199547,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Information+and+communications+activities_AR.pdf/cd6b83c5-2852-90cf-4c30-ca5453e3acd8",
+     "version": "version=1.0&t=1798605860971",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "Information and communications activities  2025 (1).xlsx",
+     "size_bytes": 803732,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Information+and+communications+activities++2025+%281%29.xlsx/036eca45-d193-9fe9-a124-adde3197cff5",
+     "version": "version=1.0&t=1798605887165",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32224710,
+   "slug": "structural-business-statistics-for-transportation-storage-activities-2025",
+   "title_ar": "إحصاءات الأعمال الهيكلية لأنشطة النقل والتخزين 2025",
+   "title_en": "Structural Business Statistics for Transportation & Storage Activities 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات الأعمال الهيكلية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-30",
+   "published_at_utc": "2026-12-30T05:45:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "transportation and storage activities during 2025 AR.pdf",
+     "size_bytes": 257989,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/transportation+and+storage+activities+during+2025+AR.pdf/1f5a98b5-229b-c560-eb32-e8aaba6ec0f1",
+     "version": "version=1.0&t=1798605587731",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "transportation and storage activities during 2025 (1).xlsx",
+     "size_bytes": 205821,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/transportation+and+storage+activities+during+2025+%281%29.xlsx/56a66fbf-ee80-b3d7-1edc-c4207c7f0530",
+     "version": "version=1.0&t=1798605624040",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 32224659,
+   "slug": "structural-business-statistics-for-wholesale-and-retail-trade-activities-2025",
+   "title_ar": "إحصاءات الأعمال الهيكلية لأنشطة تجارة الجملة والتجزئة 2025",
+   "title_en": "Structural Business Statistics for Wholesale and Retail Trade Activities 2025",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات الأعمال",
+    "إحصاءات الأعمال الهيكلية"
+   ],
+   "frequency": "annual",
+   "release_date": "2026-12-30",
+   "published_at_utc": "2026-12-30T05:45:00Z",
+   "reference_period": "2025",
+   "period_type": "year",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "Wholesale and Retail Trade Activities 2025 AR.pdf",
+     "size_bytes": 141360,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/Wholesale+and+Retail+Trade+Activities+2025+AR.pdf/ba1f46fc-2f14-2873-4af6-93cf87bcb615",
+     "version": "version=1.0&t=1798605253876",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "wholesale and retail trade activities 2025 (1).xlsx",
+     "size_bytes": 297548,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/wholesale+and+retail+trade+activities+2025+%281%29.xlsx/c0181c00-ca26-4080-0faa-6f8218f85830",
+     "version": "version=1.0&t=1798605281420",
+     "sha256": null
+    }
+   ],
+   "status": "new"
+  },
+  {
+   "publication_id": 31906275,
+   "slug": "international-trade-in-services-q3-2026",
+   "title_ar": "التجارة الدولية في الخدمات للربع الثالث 2026",
+   "title_en": "International Trade in Services, Q3 2026",
+   "domain_id": "economic",
+   "domain_ar": "الإحصاءات الاقتصادية",
+   "domain_en": "Economic Statistics",
+   "subjects_ar": [
+    "إحصاءات التجارة الدولية",
+    "التجارة الدولية للخدمات"
+   ],
+   "frequency": "quarterly",
+   "release_date": "2026-12-30",
+   "published_at_utc": "2026-12-30T05:44:00Z",
+   "reference_period": "2026-Q3",
+   "period_type": "quarter",
+   "files": [
+    {
+     "type": "pdf",
+     "name": "ITS Q3 2026 AR.pdf",
+     "size_bytes": 267987,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/ITS+Q3+2026+AR.pdf/5b49bc7f-1f9a-5a38-cffb-33c73afa3c19",
+     "version": "version=1.0&t=1798606657567",
+     "sha256": null
+    },
+    {
+     "type": "xlsx",
+     "name": "ITS_Q3_2026 (1).xlsx",
+     "size_bytes": 312208,
+     "url": "https://www.stats.gov.sa/documents/20117/2435267/ITS_Q3_2026+%281%29.xlsx/63fd3d1a-b8e6-4483-23c8-27cf9fa1918c",
+     "version": "version=1.0&t=1798606671102",
+     "sha256": "76d8d8f78e2dc01de74f8ecfb7404af16f24a015c5610135f15c523793236270"
+    }
+   ],
+   "status": "processed",
+   "processed_at": "2027-01-01T23:11:50+00:00",
+   "tables": {
+    "skipped_navigation": 2,
+    "pass": 3
+   },
+   "values_added": 276,
+   "values_revised": 0
+  },
   {
    "publication_id": 30314673,
    "slug": "environment-statistics-2025-1",

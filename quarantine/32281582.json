@@ -1,0 +1,20 @@
+{
+ "publication_id": 32281582,
+ "title_en": "Labor Market Statistics- Q3 2026",
+ "release_date": "2026-12-31",
+ "tables": [
+  {
+   "pub": 32281582,
+   "sheet": "2-9",
+   "block": 0,
+   "dataset_id": "labor-market-statistics_2-9",
+   "fingerprint": "00acc4ca20dd",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 342,
+   "title": "إحصاءات سوق العمل الربع الثالث 2026 التوزيع النسبي للمتعطلين بحسب الجنسية و الجنس و خبرة العمل السابق - سلسلة زمنية (%) جدول (2-9) الربع / السنة المتعطلون سبق لهم العمل المتعطلون لم يسبق لهم العمل الج",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

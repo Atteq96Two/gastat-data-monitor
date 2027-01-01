@@ -1,0 +1,20 @@
+{
+ "publication_id": 32281299,
+ "title_en": "Foreign Direct Investment, Q3 of 2026",
+ "release_date": "2026-12-31",
+ "tables": [
+  {
+   "pub": 32281299,
+   "sheet": "نتائج تدفقات الاستثمار الأجنبي ",
+   "block": 0,
+   "dataset_id": "foreign-direct-investment_sheet",
+   "fingerprint": "9f1562b263a6",
+   "status": "quarantined_new_layout",
+   "checks": [],
+   "rows": 45,
+   "title": "تدفقات الاستثمار الأجنبي المباشر الربعي لعام 2026 * Quarterly ( in flow , out flow , net inflow ) FDI 2026* (مليون ريال سعودي) (Million SAR)",
+   "measure_types": [],
+   "recipe": "pending_review"
+  }
+ ]
+}

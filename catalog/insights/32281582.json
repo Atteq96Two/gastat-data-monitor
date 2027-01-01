@@ -1,0 +1,2721 @@
+{
+ "publication_id": "32281582",
+ "datasets": 40,
+ "insight_count": 66,
+ "headline_ids": [
+  "32281582-001",
+  "32281582-002",
+  "32281582-003",
+  "32281582-004",
+  "32281582-005",
+  "32281582-007",
+  "32281582-019",
+  "32281582-020",
+  "32281582-025",
+  "32281582-026"
+ ],
+ "insights": [
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الاناث: 4.87% في الربع الثالث 2026، مقابل 3.82% (+1.05 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الاناث: 4.87% in Q3 2026, versus 3.82% (+1.05 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 4.8683388992,
+    "period": "2026-Q3",
+    "prev_value": 3.8193258427,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1.0490130565
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4.8683388992,
+     "cell": "2-4!R21C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3.8193258427,
+     "cell": "2-4!R21C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-001",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الاناث: 32.65% في الربع الثالث 2026، مقابل 33.4% (-0.75 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الاناث: 32.65% in Q3 2026, versus 33.4% (-0.75 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 32.6545482124,
+    "period": "2026-Q3",
+    "prev_value": 33.4022182612,
+    "prev_period": "2026-Q2",
+    "prev_diff": -0.7476700488
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 32.6545482124,
+     "cell": "4-3!R18C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 33.4022182612,
+     "cell": "4-3!R18C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_4-4"
+   ],
+   "id": "32281582-002",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الذكور: 94.24% في الربع الثالث 2026، مقابل 93.6% (+0.65 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الذكور: 94.24% in Q3 2026, versus 93.6% (+0.65 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 94.2430772331,
+    "period": "2026-Q3",
+    "prev_value": 93.5958460858,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.6472311473
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 94.2430772331,
+     "cell": "4-3!R18C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 93.5958460858,
+     "cell": "4-3!R18C5",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_4-4"
+   ],
+   "id": "32281582-003",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الذكور: 64.45% في الربع الثالث 2026، مقابل 63.88% (+0.57 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الذكور: 64.45% in Q3 2026, versus 63.88% (+0.57 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 64.4504789032,
+    "period": "2026-Q3",
+    "prev_value": 63.8843535582,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.566125345
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 64.4504789032,
+     "cell": "5-3!R18C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 63.8843535582,
+     "cell": "5-3!R18C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_5-4"
+   ],
+   "id": "32281582-004",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الإجمالي: 49.22% في الربع الثالث 2026، مقابل 48.7% (+0.52 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الإجمالي: 49.22% in Q3 2026, versus 48.7% (+0.52 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 49.2189308072,
+    "period": "2026-Q3",
+    "prev_value": 48.6971000368,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.5218307704
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 49.2189308072,
+     "cell": "5-3!R18C4",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 48.6971000368,
+     "cell": "5-3!R18C4",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الإجمالي",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_5-4"
+   ],
+   "id": "32281582-005",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الاناث: 34.17% في الربع الثالث 2026، مقابل 33.68% (+0.48 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الاناث: 34.17% in Q3 2026, versus 33.68% (+0.48 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 34.1655942024,
+    "period": "2026-Q3",
+    "prev_value": 33.6808660512,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.4847281512
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 34.1655942024,
+     "cell": "5-3!R18C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 33.6808660512,
+     "cell": "5-3!R18C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_5-4"
+   ],
+   "id": "32281582-006",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الذكور: 5.31% في الربع الثالث 2026، مقابل 4.84% (+0.47 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الذكور: 5.31% in Q3 2026, versus 4.84% (+0.47 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 5.3108335455,
+    "period": "2026-Q3",
+    "prev_value": 4.8435283691,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.4673051764
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 5.3108335455,
+     "cell": "2-4!R21C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4.8435283691,
+     "cell": "2-4!R21C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-007",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / الاناث: 8.05% في الربع الثالث 2026، مقابل 7.59% (+0.47 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / الاناث: 8.05% in Q3 2026, versus 7.59% (+0.47 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 8.0540887947,
+    "period": "2026-Q3",
+    "prev_value": 7.5884351784,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.4656536162
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 8.0540887947,
+     "cell": "2-4!R21C9",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 7.5884351784,
+     "cell": "2-4!R21C9",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / الاناث",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-008",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / الذكور: 82.96% في الربع الثالث 2026، مقابل 82.52% (+0.44 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / الذكور: 82.96% in Q3 2026, versus 82.52% (+0.44 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 82.9615833629,
+    "period": "2026-Q3",
+    "prev_value": 82.5229900753,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.4385932875
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 82.9615833629,
+     "cell": "4-3!R18C8",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 82.5229900753,
+     "cell": "4-3!R18C8",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_4-4"
+   ],
+   "id": "32281582-009",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الذكور: 95.06% في الربع الثالث 2026، مقابل 94.63% (+0.43 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الذكور: 95.06% in Q3 2026, versus 94.63% (+0.43 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 95.0590118351,
+    "period": "2026-Q3",
+    "prev_value": 94.6279125342,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.4310993009
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 95.0590118351,
+     "cell": "5-3!R18C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 94.6279125342,
+     "cell": "5-3!R18C5",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_5-4"
+   ],
+   "id": "32281582-010",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / الذكور: 84.66% في الربع الثالث 2026، مقابل 84.25% (+0.41 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / الذكور: 84.66% in Q3 2026, versus 84.25% (+0.41 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 84.6629487247,
+    "period": "2026-Q3",
+    "prev_value": 84.2511033196,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.4118454051
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 84.6629487247,
+     "cell": "5-3!R18C8",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 84.2511033196,
+     "cell": "5-3!R18C8",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_5-4"
+   ],
+   "id": "32281582-011",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الاناث: 34.33% في الربع الثالث 2026، مقابل 34.73% (-0.4 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الاناث: 34.33% in Q3 2026, versus 34.73% (-0.4 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 34.3256365278,
+    "period": "2026-Q3",
+    "prev_value": 34.7286173172,
+    "prev_period": "2026-Q2",
+    "prev_diff": -0.4029807893
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 34.3256365278,
+     "cell": "5-3!R18C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 34.7286173172,
+     "cell": "5-3!R18C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_5-4"
+   ],
+   "id": "32281582-012",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الاناث: 30.86% في الربع الثالث 2026، مقابل 30.46% (+0.4 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الاناث: 30.86% in Q3 2026, versus 30.46% (+0.4 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 30.8571706391,
+    "period": "2026-Q3",
+    "prev_value": 30.4607252071,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.3964454319
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 30.8571706391,
+     "cell": "4-3!R18C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 30.4607252071,
+     "cell": "4-3!R18C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_4-4"
+   ],
+   "id": "32281582-013",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الإجمالي: 6.84% في الربع الثالث 2026، مقابل 6.48% (+0.35 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الإجمالي: 6.84% in Q3 2026, versus 6.48% (+0.35 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 6.8374177568,
+    "period": "2026-Q3",
+    "prev_value": 6.4840723715,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.3533453853
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 6.8374177568,
+     "cell": "2-4!R21C4",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 6.4840723715,
+     "cell": "2-4!R21C4",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الإجمالي",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-014",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الإجمالي: 45.85% في الربع الثالث 2026، مقابل 45.54% (+0.31 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الإجمالي: 45.85% in Q3 2026, versus 45.54% (+0.31 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 45.8536268925,
+    "period": "2026-Q3",
+    "prev_value": 45.5395448276,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.3140820649
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 45.8536268925,
+     "cell": "4-3!R18C4",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 45.5395448276,
+     "cell": "4-3!R18C4",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الإجمالي",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_4-4"
+   ],
+   "id": "32281582-015",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الذكور: 61.03% في الربع الثالث 2026، مقابل 60.79% (+0.24 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الذكور: 61.03% in Q3 2026, versus 60.79% (+0.24 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 61.0276212494,
+    "period": "2026-Q3",
+    "prev_value": 60.7900967702,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.2375244792
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 61.0276212494,
+     "cell": "4-3!R18C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 60.7900967702,
+     "cell": "4-3!R18C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_4-4"
+   ],
+   "id": "32281582-016",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الذكور: 0.86% في الربع الثالث 2026، مقابل 1.09% (-0.23 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الذكور: 0.86% in Q3 2026, versus 1.09% (-0.23 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 0.8583453438,
+    "period": "2026-Q3",
+    "prev_value": 1.0906575245,
+    "prev_period": "2026-Q2",
+    "prev_diff": -0.2323121807
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 0.8583453438,
+     "cell": "2-4!R21C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1.0906575245,
+     "cell": "2-4!R21C5",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-017",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الاناث: 9.68% في الربع الثالث 2026، مقابل 9.56% (+0.12 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الاناث: 9.68% in Q3 2026, versus 9.56% (+0.12 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 9.6834948742,
+    "period": "2026-Q3",
+    "prev_value": 9.5607424084,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.1227524658
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 9.6834948742,
+     "cell": "2-4!R21C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 9.5607424084,
+     "cell": "2-4!R21C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-018",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الاناث: 2,522 ريال في الربع الثالث 2026، مقابل 2,395 (+5.29%) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الاناث: 2,522 SAR in Q3 2026, versus 2,395 (+5.29%) in Q2 2026.",
+   "numbers": {
+    "value": 2521.9006909185,
+    "period": "2026-Q3",
+    "prev_value": 2395.2920234785,
+    "prev_period": "2026-Q2",
+    "prev_diff": 126.60866744,
+    "prev_pct": 5.2857299318
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 2521.9006909185,
+     "cell": "6-1!R32C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 2395.2920234785,
+     "cell": "6-1!R32C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الاناث",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_6-2",
+    "labor-market-statistics_6-3"
+   ],
+   "id": "32281582-019",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الذكور: 4,052 ريال في الربع الثالث 2026، مقابل 4,249 (-4.65%) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الذكور: 4,052 SAR in Q3 2026, versus 4,249 (-4.65%) in Q2 2026.",
+   "numbers": {
+    "value": 4051.7650819616,
+    "period": "2026-Q3",
+    "prev_value": 4249.4522356093,
+    "prev_period": "2026-Q2",
+    "prev_diff": -197.6871536477,
+    "prev_pct": -4.6520620232
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4051.7650819616,
+     "cell": "6-1!R32C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4249.4522356093,
+     "cell": "6-1!R32C5",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الذكور",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_6-2",
+    "labor-market-statistics_6-3"
+   ],
+   "id": "32281582-020",
+   "headline": true
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / غير السعوديين / الإجمالي: 3,923 ريال في الربع الثالث 2026، مقابل 4,090 (-4.09%) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / غير السعوديين / الإجمالي: 3,923 SAR in Q3 2026, versus 4,090 (-4.09%) in Q2 2026.",
+   "numbers": {
+    "value": 3923.0506798595,
+    "period": "2026-Q3",
+    "prev_value": 4090.3973005819,
+    "prev_period": "2026-Q2",
+    "prev_diff": -167.3466207224,
+    "prev_pct": -4.0912070008
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3923.0506798595,
+     "cell": "6-1!R32C7",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4090.3973005819,
+     "cell": "6-1!R32C7",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / غير السعوديين / الإجمالي",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_6-2",
+    "labor-market-statistics_6-3"
+   ],
+   "id": "32281582-021",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي / الذكور: 5,615 ريال في الربع الثالث 2026، مقابل 5,832 (-3.72%) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي / الذكور: 5,615 SAR in Q3 2026, versus 5,832 (-3.72%) in Q2 2026.",
+   "numbers": {
+    "value": 5614.8932597207,
+    "period": "2026-Q3",
+    "prev_value": 5831.5565089847,
+    "prev_period": "2026-Q2",
+    "prev_diff": -216.663249264,
+    "prev_pct": -3.7153588228
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 5614.8932597207,
+     "cell": "6-1!R32C8",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 5831.5565089847,
+     "cell": "6-1!R32C8",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / الإجمالي / الذكور",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_6-2",
+    "labor-market-statistics_6-3"
+   ],
+   "id": "32281582-022",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / الإجمالي: 5,614 ريال في الربع الثالث 2026، مقابل 5,794 (-3.11%) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / الإجمالي: 5,614 SAR in Q3 2026, versus 5,794 (-3.11%) in Q2 2026.",
+   "numbers": {
+    "value": 5613.7871309742,
+    "period": "2026-Q3",
+    "prev_value": 5794.1415850696,
+    "prev_period": "2026-Q2",
+    "prev_diff": -180.3544540954,
+    "prev_pct": -3.1127036067
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 5613.7871309742,
+     "cell": "6-1!R32C10",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 5794.1415850696,
+     "cell": "6-1!R32C10",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / الإجمالي",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_6-2",
+    "labor-market-statistics_6-3"
+   ],
+   "id": "32281582-023",
+   "headline": false
+  },
+  {
+   "kind": "series_change",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الإجمالي | الجنسية / السعوديين / الذكور: 11,788 ريال في الربع الثالث 2026، مقابل 12,104 (-2.61%) في الربع الثاني 2026.",
+   "text_en": "الإجمالي | الجنسية / السعوديين / الذكور: 11,788 SAR in Q3 2026, versus 12,104 (-2.61%) in Q2 2026.",
+   "numbers": {
+    "value": 11788.1345340247,
+    "period": "2026-Q3",
+    "prev_value": 12103.5001103761,
+    "prev_period": "2026-Q2",
+    "prev_diff": -315.3655763514,
+    "prev_pct": -2.6055733753
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 11788.1345340247,
+     "cell": "6-1!R32C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 12103.5001103761,
+     "cell": "6-1!R32C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": true,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الإجمالي | الجنسية / السعوديين / الذكور",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "also_in_tables": [
+    "labor-market-statistics_6-2",
+    "labor-market-statistics_6-3"
+   ],
+   "id": "32281582-024",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-1",
+   "sheet": "2-1",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 4.87% في الربع الثالث 2026، مقابل 3.82% (+1.05 نقطة مئوية) في الربع الثاني 2026، ومقابل 4% (+0.87 نقطة مئوية) في الربع الثالث 2025.",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 4.87% in Q3 2026, versus 3.82% (+1.05 percentage points) in Q2 2026, and versus 4% (+0.87 percentage points) in Q3 2025.",
+   "numbers": {
+    "value": 4.8683388992,
+    "period": "2026-Q3",
+    "prev_value": 3.8193258427,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1.0490130565,
+    "yoy_value": 4.0024056743,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 0.8659332249,
+    "history_observations": 23,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4.8683388992,
+     "cell": "2-1!R30C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3.8193258427,
+     "cell": "2-1!R29C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 4.0024056743,
+     "cell": "2-1!R26C6",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 المعدل الربعي للبطالة حسب الجنسية والجنس- سلسة زمنية جدول (2-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-025",
+   "headline": true
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-1",
+   "sheet": "4-1",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 32.65% في الربع الثالث 2026، مقابل 33.4% (-0.75 نقطة مئوية) في الربع الثاني 2026، ومقابل 33.65% (-1 نقطة مئوية) في الربع الثالث 2025.",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 32.65% in Q3 2026, versus 33.4% (-0.75 percentage points) in Q2 2026, and versus 33.65% (-1 percentage points) in Q3 2025.",
+   "numbers": {
+    "value": 32.6545482124,
+    "period": "2026-Q3",
+    "prev_value": 33.4022182612,
+    "prev_period": "2026-Q2",
+    "prev_diff": -0.7476700488,
+    "yoy_value": 33.6514798966,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -0.9969316843,
+    "history_observations": 23,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 32.6545482124,
+     "cell": "4-1!R30C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 33.4022182612,
+     "cell": "4-1!R29C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 33.6514798966,
+     "cell": "4-1!R26C6",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 المعدل الربعي للمشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس - سلسلة زمنية جدول (4-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-026",
+   "headline": true
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-1",
+   "sheet": "4-1",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الذكور: 94.24% في الربع الثالث 2026، مقابل 93.6% (+0.65 نقطة مئوية) في الربع الثاني 2026، ومقابل 92.93% (+1.32 نقطة مئوية) في الربع الثالث 2025.",
+   "text_en": "الجنسية / غير السعوديين / الذكور: 94.24% in Q3 2026, versus 93.6% (+0.65 percentage points) in Q2 2026, and versus 92.93% (+1.32 percentage points) in Q3 2025.",
+   "numbers": {
+    "value": 94.2430772331,
+    "period": "2026-Q3",
+    "prev_value": 93.5958460858,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.6472311473,
+    "yoy_value": 92.9260218729,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 1.3170553603,
+    "history_observations": 23,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 94.2430772331,
+     "cell": "4-1!R30C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 93.5958460858,
+     "cell": "4-1!R29C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 92.9260218729,
+     "cell": "4-1!R26C5",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 المعدل الربعي للمشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس - سلسلة زمنية جدول (4-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-027",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-1",
+   "sheet": "5-1",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / السعوديين / الذكور: 64.45% في الربع الثالث 2026، مقابل 63.88% (+0.57 نقطة مئوية) في الربع الثاني 2026، ومقابل 64.34% (+0.11 نقطة مئوية) في الربع الثالث 2025.",
+   "text_en": "الجنسية / السعوديين / الذكور: 64.45% in Q3 2026, versus 63.88% (+0.57 percentage points) in Q2 2026, and versus 64.34% (+0.11 percentage points) in Q3 2025.",
+   "numbers": {
+    "value": 64.4504789032,
+    "period": "2026-Q3",
+    "prev_value": 63.8843535582,
+    "prev_period": "2026-Q2",
+    "prev_diff": 0.566125345,
+    "yoy_value": 64.340783816,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": 0.1096950871,
+    "history_observations": 22,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 64.4504789032,
+     "cell": "5-1!R30C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 63.8843535582,
+     "cell": "5-1!R29C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 64.340783816,
+     "cell": "5-1!R26C2",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 المعدل الربعي للمشاركة في القوى العاملة حسب الجنسية والجنس - سلسة الزمنية جدول (5-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-028",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-1",
+   "sheet": "5-1",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الاناث: 34.33% في الربع الثالث 2026، مقابل 34.73% (-0.4 نقطة مئوية) في الربع الثاني 2026، ومقابل 35.06% (-0.73 نقطة مئوية) في الربع الثالث 2025.",
+   "text_en": "الجنسية / غير السعوديين / الاناث: 34.33% in Q3 2026, versus 34.73% (-0.4 percentage points) in Q2 2026, and versus 35.06% (-0.73 percentage points) in Q3 2025.",
+   "numbers": {
+    "value": 34.3256365278,
+    "period": "2026-Q3",
+    "prev_value": 34.7286173172,
+    "prev_period": "2026-Q2",
+    "prev_diff": -0.4029807893,
+    "yoy_value": 35.0595667548,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -0.733930227,
+    "history_observations": 22,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 34.3256365278,
+     "cell": "5-1!R30C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 34.7286173172,
+     "cell": "5-1!R29C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 35.0595667548,
+     "cell": "5-1!R26C6",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 المعدل الربعي للمشاركة في القوى العاملة حسب الجنسية والجنس - سلسة الزمنية جدول (5-1-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-029",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-1",
+   "sheet": "2-1",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الجنسية / غير السعوديين / الذكور: 0.86% في الربع الثالث 2026، مقابل 1.09% (-0.23 نقطة مئوية) في الربع الثاني 2026، ومقابل 1.17% (-0.31 نقطة مئوية) في الربع الثالث 2025.",
+   "text_en": "الجنسية / غير السعوديين / الذكور: 0.86% in Q3 2026, versus 1.09% (-0.23 percentage points) in Q2 2026, and versus 1.17% (-0.31 percentage points) in Q3 2025.",
+   "numbers": {
+    "value": 0.8583453438,
+    "period": "2026-Q3",
+    "prev_value": 1.0906575245,
+    "prev_period": "2026-Q2",
+    "prev_diff": -0.2323121807,
+    "yoy_value": 1.1681197256,
+    "yoy_period": "2025-Q3",
+    "yoy_diff": -0.3097743818,
+    "history_observations": 23,
+    "history_start": "2021-Q1"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 0.8583453438,
+     "cell": "2-1!R30C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1.0906575245,
+     "cell": "2-1!R29C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2025-Q3",
+     "value": 1.1681197256,
+     "cell": "2-1!R26C5",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 المعدل الربعي للبطالة حسب الجنسية والجنس- سلسة زمنية جدول (2-1) الربع / السنة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-030",
+   "headline": false
+  },
+  {
+   "kind": "revision",
+   "dataset_id": "labor-market-statistics_6-4",
+   "sheet": "",
+   "period": "2026-Q2",
+   "measure_type": "",
+   "unit": "",
+   "unit_ok": true,
+   "is_total": false,
+   "text_ar": "عُدّلت 9 قيمة منشورة سابقاً في جدول واحد. أكبر تعديل نسبي:  (2026-Q2) من 48.27 إلى 49.07.",
+   "text_en": "9 previously published values were revised across 1 tables. Largest relative change:  (2026-Q2) from 48.27 to 49.07.",
+   "numbers": {
+    "revised_values": 9,
+    "tables": 1,
+    "old": 48.2721969405,
+    "new": 49.0743733896
+   },
+   "evidence": [],
+   "series_label": "",
+   "table_title": "",
+   "id": "32281582-031",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "تخصصات مرحلة الدبلوم فأعلى | الخدمات | الجنسية / غير السعوديين / الاناث: 0% في الربع الثالث 2026، مقابل 44.56% (-44.56 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "تخصصات مرحلة الدبلوم فأعلى | الخدمات | الجنسية / غير السعوديين / الاناث: 0% in Q3 2026, versus 44.56% (-44.56 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 0.0,
+    "period": "2026-Q3",
+    "prev_value": 44.5617057937,
+    "prev_period": "2026-Q2",
+    "prev_diff": -44.5617057937
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 0.0,
+     "cell": "2-3!R34C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 44.5617057937,
+     "cell": "2-3!R34C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "تخصصات مرحلة الدبلوم فأعلى | الخدمات | الجنسية / غير السعوديين / الاناث",
+   "table_title": "معدل البطالة للحاصلين على الدبلوم العالي حسب الجنسية و الجنس والتخصص الدراسي جدول (2-3-2) التخصصات التعليمية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-032",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "تخصصات مرحلة الدبلوم فأعلى | الفنون والعلوم الإنسانية | الجنسية / غير السعوديين / الاناث: 25.9% في الربع الثالث 2026، مقابل 4.01% (+21.89 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "تخصصات مرحلة الدبلوم فأعلى | الفنون والعلوم الإنسانية | الجنسية / غير السعوديين / الاناث: 25.9% in Q3 2026, versus 4.01% (+21.89 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 25.896342562,
+    "period": "2026-Q3",
+    "prev_value": 4.007507736,
+    "prev_period": "2026-Q2",
+    "prev_diff": 21.888834826
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 25.896342562,
+     "cell": "2-3!R28C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4.007507736,
+     "cell": "2-3!R28C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "تخصصات مرحلة الدبلوم فأعلى | الفنون والعلوم الإنسانية | الجنسية / غير السعوديين / الاناث",
+   "table_title": "معدل البطالة للحاصلين على الدبلوم العالي حسب الجنسية و الجنس والتخصص الدراسي جدول (2-3-2) التخصصات التعليمية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-033",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "دبلوم مشارك | الجنسية / غير السعوديين / الاناث: 14.27% في الربع الثالث 2026، مقابل 25.36% (-11.09 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "دبلوم مشارك | الجنسية / غير السعوديين / الاناث: 14.27% in Q3 2026, versus 25.36% (-11.09 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 14.2687446546,
+    "period": "2026-Q3",
+    "prev_value": 25.3607563443,
+    "prev_period": "2026-Q2",
+    "prev_diff": -11.0920116898
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 14.2687446546,
+     "cell": "5-3!R13C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 25.3607563443,
+     "cell": "5-3!R13C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "دبلوم مشارك | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-034",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "دبلوم مشارك | الجنسية / غير السعوديين / الاناث: 13.63% في الربع الثالث 2026، مقابل 23.18% (-9.55 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "دبلوم مشارك | الجنسية / غير السعوديين / الاناث: 13.63% in Q3 2026, versus 23.18% (-9.55 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 13.6272925972,
+    "period": "2026-Q3",
+    "prev_value": 23.1796317797,
+    "prev_period": "2026-Q2",
+    "prev_diff": -9.5523391826
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 13.6272925972,
+     "cell": "4-3!R13C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 23.1796317797,
+     "cell": "4-3!R13C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "دبلوم مشارك | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-035",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "المستوى التعليمي | ماجستير أو ما يعادلها | الجنسية / غير السعوديين / الاناث: 10.26% في الربع الثالث 2026، مقابل 16.47% (-6.21 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "المستوى التعليمي | ماجستير أو ما يعادلها | الجنسية / غير السعوديين / الاناث: 10.26% in Q3 2026, versus 16.47% (-6.21 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 10.2618045816,
+    "period": "2026-Q3",
+    "prev_value": 16.4745848811,
+    "prev_period": "2026-Q2",
+    "prev_diff": -6.2127802995
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 10.2618045816,
+     "cell": "2-3!R17C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 16.4745848811,
+     "cell": "2-3!R17C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "المستوى التعليمي | ماجستير أو ما يعادلها | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل البطالة حسب الجنسية والجنس والمستوى التعليمي جدول (2-3-1) التعليم الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-036",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-3",
+   "sheet": "5-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "دكتوراه | الجنسية / السعوديين / الاناث: 90.54% في الربع الثالث 2026، مقابل 84.39% (+6.14 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "دكتوراه | الجنسية / السعوديين / الاناث: 90.54% in Q3 2026, versus 84.39% (+6.14 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 90.5352153041,
+    "period": "2026-Q3",
+    "prev_value": 84.391416309,
+    "prev_period": "2026-Q2",
+    "prev_diff": 6.1437989951
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 90.5352153041,
+     "cell": "5-3!R17C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 84.391416309,
+     "cell": "5-3!R17C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "دكتوراه | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والمستوى التعليمي جدول (5-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-037",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-3",
+   "sheet": "4-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "دكتوراه | الجنسية / السعوديين / الاناث: 84.25% في الربع الثالث 2026، مقابل 78.74% (+5.51 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "دكتوراه | الجنسية / السعوديين / الاناث: 84.25% in Q3 2026, versus 78.74% (+5.51 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 84.2480475747,
+    "period": "2026-Q3",
+    "prev_value": 78.7364806867,
+    "prev_period": "2026-Q2",
+    "prev_diff": 5.511566888
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 84.2480475747,
+     "cell": "4-3!R17C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 78.7364806867,
+     "cell": "4-3!R17C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "دكتوراه | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمستوى التعليمي جدول (4-3) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-038",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-4",
+   "sheet": "5-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الحدود الشماليه | الجنسية / غير السعوديين / الاناث: 63.51% في الربع الثالث 2026، مقابل 58.96% (+4.55 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الحدود الشماليه | الجنسية / غير السعوديين / الاناث: 63.51% in Q3 2026, versus 58.96% (+4.55 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 63.510340613,
+    "period": "2026-Q3",
+    "prev_value": 58.9615397183,
+    "prev_period": "2026-Q2",
+    "prev_diff": 4.5488008947
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 63.510340613,
+     "cell": "5-4!R16C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 58.9615397183,
+     "cell": "5-4!R16C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الحدود الشماليه | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة الجنسية والجنس والمنطقة الإدارية جدول (5-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-039",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-4",
+   "sheet": "4-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "جازان | الجنسية / غير السعوديين / الاناث: 23.5% في الربع الثالث 2026، مقابل 27.96% (-4.45 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "جازان | الجنسية / غير السعوديين / الاناث: 23.5% in Q3 2026, versus 27.96% (-4.45 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 23.5046015996,
+    "period": "2026-Q3",
+    "prev_value": 27.9562086759,
+    "prev_period": "2026-Q2",
+    "prev_diff": -4.4516070762
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 23.5046015996,
+     "cell": "4-4!R17C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 27.9562086759,
+     "cell": "4-4!R17C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "جازان | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمنطقة الإدارية جدول (4-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-040",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "نجران | الجنسية / السعوديين / الاناث: 9.22% في الربع الثالث 2026، مقابل 4.82% (+4.39 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "نجران | الجنسية / السعوديين / الاناث: 9.22% in Q3 2026, versus 4.82% (+4.39 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 9.2151380302,
+    "period": "2026-Q3",
+    "prev_value": 4.8249560783,
+    "prev_period": "2026-Q2",
+    "prev_diff": 4.3901819518
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 9.2151380302,
+     "cell": "2-4!R18C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4.8249560783,
+     "cell": "2-4!R18C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "نجران | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-041",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-4",
+   "sheet": "5-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "جازان | الجنسية / غير السعوديين / الاناث: 24.69% في الربع الثالث 2026، مقابل 28.77% (-4.07 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "جازان | الجنسية / غير السعوديين / الاناث: 24.69% in Q3 2026, versus 28.77% (-4.07 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 24.6921738792,
+    "period": "2026-Q3",
+    "prev_value": 28.7665051306,
+    "prev_period": "2026-Q2",
+    "prev_diff": -4.0743312513
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 24.6921738792,
+     "cell": "5-4!R17C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 28.7665051306,
+     "cell": "5-4!R17C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "جازان | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة الجنسية والجنس والمنطقة الإدارية جدول (5-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-042",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-3",
+   "sheet": "2-3",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "المستوى التعليمي | بكالوريوس أو ما يعادلها | الجنسية / غير السعوديين / الاناث: 15.78% في الربع الثالث 2026، مقابل 11.95% (+3.83 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "المستوى التعليمي | بكالوريوس أو ما يعادلها | الجنسية / غير السعوديين / الاناث: 15.78% in Q3 2026, versus 11.95% (+3.83 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 15.7752446407,
+    "period": "2026-Q3",
+    "prev_value": 11.948534038,
+    "prev_period": "2026-Q2",
+    "prev_diff": 3.8267106027
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 15.7752446407,
+     "cell": "2-3!R16C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 11.948534038,
+     "cell": "2-3!R16C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "المستوى التعليمي | بكالوريوس أو ما يعادلها | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل البطالة حسب الجنسية والجنس والمستوى التعليمي جدول (2-3-1) التعليم الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-043",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-4",
+   "sheet": "4-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الحدود الشماليه | الجنسية / غير السعوديين / الاناث: 61.52% في الربع الثالث 2026، مقابل 58.13% (+3.39 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الحدود الشماليه | الجنسية / غير السعوديين / الاناث: 61.52% in Q3 2026, versus 58.13% (+3.39 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 61.519410762,
+    "period": "2026-Q3",
+    "prev_value": 58.1250204228,
+    "prev_period": "2026-Q2",
+    "prev_diff": 3.3943903391
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 61.519410762,
+     "cell": "4-4!R16C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 58.1250204228,
+     "cell": "4-4!R16C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الحدود الشماليه | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والمنطقة الإدارية جدول (4-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-044",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-4",
+   "sheet": "2-4",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "تبوك | الجنسية / السعوديين / الاناث: 13.87% في الربع الثالث 2026، مقابل 17.26% (-3.39 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "تبوك | الجنسية / السعوديين / الاناث: 13.87% in Q3 2026, versus 17.26% (-3.39 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 13.8664974445,
+    "period": "2026-Q3",
+    "prev_value": 17.2551857955,
+    "prev_period": "2026-Q2",
+    "prev_diff": -3.3886883509
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 13.8664974445,
+     "cell": "2-4!R14C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 17.2551857955,
+     "cell": "2-4!R14C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "تبوك | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الثالث 2026 معدل البطالة حسب الجنسية والجنس والمنطقة الإدارية جدول (2-4) المنطقة الإدارية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-045",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الأفراد في سن العمل الأساسي / 45-54 | الجنسية / غير السعوديين / الاناث: 29.03% في الربع الثالث 2026، مقابل 32.04% (-3.01 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الأفراد في سن العمل الأساسي / 45-54 | الجنسية / غير السعوديين / الاناث: 29.03% in Q3 2026, versus 32.04% (-3.01 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 29.0315526249,
+    "period": "2026-Q3",
+    "prev_value": 32.0374518066,
+    "prev_period": "2026-Q2",
+    "prev_diff": -3.0058991816
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 29.0315526249,
+     "cell": "4-2!R11C7",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 32.0374518066,
+     "cell": "4-2!R11C7",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الأفراد في سن العمل الأساسي / 45-54 | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والفئة العمرية جدول (4-2) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-046",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-2",
+   "sheet": "2-2",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الأفراد من سن 55 وما فوق / + 55 | الجنسية / غير السعوديين / الاناث: 3.72% في الربع الثالث 2026، مقابل 0.98% (+2.74 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الأفراد من سن 55 وما فوق / + 55 | الجنسية / غير السعوديين / الاناث: 3.72% in Q3 2026, versus 0.98% (+2.74 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 3.7161309854,
+    "period": "2026-Q3",
+    "prev_value": 0.9780370625,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2.738093923
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 3.7161309854,
+     "cell": "2-2!R13C7",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 0.9780370625,
+     "cell": "2-2!R13C7",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الأفراد من سن 55 وما فوق / + 55 | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل البطالة حسب الجنسية والجنس والفئة العمرية جدول (2-2) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-047",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الأفراد في سن العمل الأساسي / 45-54 | الجنسية / غير السعوديين / الاناث: 29.7% في الربع الثالث 2026، مقابل 32.39% (-2.69 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الأفراد في سن العمل الأساسي / 45-54 | الجنسية / غير السعوديين / الاناث: 29.7% in Q3 2026, versus 32.39% (-2.69 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 29.6983080339,
+    "period": "2026-Q3",
+    "prev_value": 32.3927650579,
+    "prev_period": "2026-Q2",
+    "prev_diff": -2.694457024
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 29.6983080339,
+     "cell": "5-2!R11C7",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 32.3927650579,
+     "cell": "5-2!R11C7",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الأفراد في سن العمل الأساسي / 45-54 | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والفئة العمرية جدول (5-2) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-048",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_4-2",
+   "sheet": "4-2",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الشباب / 15-24 | الجنسية / غير السعوديين / الذكور: 66.08% في الربع الثالث 2026، مقابل 63.77% (+2.31 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الشباب / 15-24 | الجنسية / غير السعوديين / الذكور: 66.08% in Q3 2026, versus 63.77% (+2.31 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 66.0774368569,
+    "period": "2026-Q3",
+    "prev_value": 63.7710372264,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2.3063996306
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 66.0774368569,
+     "cell": "4-2!R8C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 63.7710372264,
+     "cell": "4-2!R8C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الشباب / 15-24 | الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشتغلين من السكان في سن العمل (15 سنة فأكثر) حسب الجنسية والجنس والفئة العمرية جدول (4-2) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-049",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_5-2",
+   "sheet": "5-2",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الأفراد من سن 55 وما فوق / + 55 | الجنسية / غير السعوديين / الاناث: 16.67% في الربع الثالث 2026، مقابل 14.93% (+1.74 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الأفراد من سن 55 وما فوق / + 55 | الجنسية / غير السعوديين / الاناث: 16.67% in Q3 2026, versus 14.93% (+1.74 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 16.6682085397,
+    "period": "2026-Q3",
+    "prev_value": 14.9258573148,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1.7423512249
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 16.6682085397,
+     "cell": "5-2!R13C7",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 14.9258573148,
+     "cell": "5-2!R13C7",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الأفراد من سن 55 وما فوق / + 55 | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل المشاركة في القوى العاملة حسب الجنسية والجنس والفئة العمرية جدول (5-2) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-050",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_2-2",
+   "sheet": "2-2",
+   "period": "2026-Q3",
+   "measure_type": "rate",
+   "unit": "percent_or_fraction",
+   "unit_ok": true,
+   "text_ar": "الشباب / 15-24 | الجنسية / غير السعوديين / الذكور: 5.38% في الربع الثالث 2026، مقابل 6.67% (-1.3 نقطة مئوية) في الربع الثاني 2026.",
+   "text_en": "الشباب / 15-24 | الجنسية / غير السعوديين / الذكور: 5.38% in Q3 2026, versus 6.67% (-1.3 percentage points) in Q2 2026.",
+   "numbers": {
+    "value": 5.3775204322,
+    "period": "2026-Q3",
+    "prev_value": 6.6738540692,
+    "prev_period": "2026-Q2",
+    "prev_diff": -1.2963336369
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 5.3775204322,
+     "cell": "2-2!R8C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 6.6738540692,
+     "cell": "2-2!R8C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الشباب / 15-24 | الجنسية / غير السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 معدل البطالة حسب الجنسية والجنس والفئة العمرية جدول (2-2) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-051",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "65 + | الجنسية / السعوديين / الاناث: 15,043 ريال في الربع الثالث 2026، مقابل 3,535 (+325.54%) في الربع الثاني 2026.",
+   "text_en": "65 + | الجنسية / السعوديين / الاناث: 15,043 SAR in Q3 2026, versus 3,535 (+325.54%) in Q2 2026.",
+   "numbers": {
+    "value": 15042.9252782194,
+    "period": "2026-Q3",
+    "prev_value": 3535.0515463918,
+    "prev_period": "2026-Q2",
+    "prev_diff": 11507.8737318276,
+    "prev_pct": 325.5362356335
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 15042.9252782194,
+     "cell": "6-1!R31C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3535.0515463918,
+     "cell": "6-1!R31C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "65 + | الجنسية / السعوديين / الاناث",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-052",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-3",
+   "sheet": "6-3",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "غير مبين | الجنسية / الإجمالي / الاناث: 4,000 ريال في الربع الثالث 2026، مقابل 1,500 (+166.67%) في الربع الثاني 2026.",
+   "text_en": "غير مبين | الجنسية / الإجمالي / الاناث: 4,000 SAR in Q3 2026, versus 1,500 (+166.67%) in Q2 2026.",
+   "numbers": {
+    "value": 4000.0,
+    "period": "2026-Q3",
+    "prev_value": 1500.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2500.0,
+    "prev_pct": 166.6666666667
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4000.0,
+     "cell": "6-3!R11C9",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1500.0,
+     "cell": "6-3!R11C9",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "غير مبين | الجنسية / الإجمالي / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والأنشطة الاقتصادية الرئيسية المجمعة (ريال سعودي) جدول (6-3) الأنشطة الاقتصادية المجمعة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-053",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-3",
+   "sheet": "6-3",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "غير مبين | الجنسية / السعوديين / الاناث: 4,000 ريال في الربع الثالث 2026، مقابل 1,500 (+166.67%) في الربع الثاني 2026.",
+   "text_en": "غير مبين | الجنسية / السعوديين / الاناث: 4,000 SAR in Q3 2026, versus 1,500 (+166.67%) in Q2 2026.",
+   "numbers": {
+    "value": 4000.0,
+    "period": "2026-Q3",
+    "prev_value": 1500.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": 2500.0,
+    "prev_pct": 166.6666666667
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4000.0,
+     "cell": "6-3!R11C3",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1500.0,
+     "cell": "6-3!R11C3",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "غير مبين | الجنسية / السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والأنشطة الاقتصادية الرئيسية المجمعة (ريال سعودي) جدول (6-3) الأنشطة الاقتصادية المجمعة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-054",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-3",
+   "sheet": "6-3",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "غير مبين | الجنسية / الإجمالي / الذكور: 0 ريال في الربع الثالث 2026، مقابل 5,436 (-100%) في الربع الثاني 2026.",
+   "text_en": "غير مبين | الجنسية / الإجمالي / الذكور: 0 SAR in Q3 2026, versus 5,436 (-100%) in Q2 2026.",
+   "numbers": {
+    "value": 0.0,
+    "period": "2026-Q3",
+    "prev_value": 5436.188077246,
+    "prev_period": "2026-Q2",
+    "prev_diff": -5436.188077246,
+    "prev_pct": -100.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 0.0,
+     "cell": "6-3!R11C8",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 5436.188077246,
+     "cell": "6-3!R11C8",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "غير مبين | الجنسية / الإجمالي / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والأنشطة الاقتصادية الرئيسية المجمعة (ريال سعودي) جدول (6-3) الأنشطة الاقتصادية المجمعة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-055",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-3",
+   "sheet": "6-3",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "غير مبين | الجنسية / السعوديين / الذكور: 0 ريال في الربع الثالث 2026، مقابل 7,000 (-100%) في الربع الثاني 2026.",
+   "text_en": "غير مبين | الجنسية / السعوديين / الذكور: 0 SAR in Q3 2026, versus 7,000 (-100%) in Q2 2026.",
+   "numbers": {
+    "value": 0.0,
+    "period": "2026-Q3",
+    "prev_value": 7000.0,
+    "prev_period": "2026-Q2",
+    "prev_diff": -7000.0,
+    "prev_pct": -100.0
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 0.0,
+     "cell": "6-3!R11C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 7000.0,
+     "cell": "6-3!R11C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "غير مبين | الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والأنشطة الاقتصادية الرئيسية المجمعة (ريال سعودي) جدول (6-3) الأنشطة الاقتصادية المجمعة الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-056",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "65 + | الجنسية / الإجمالي / الاناث: 4,821 ريال في الربع الثالث 2026، مقابل 3,080 (+56.51%) في الربع الثاني 2026.",
+   "text_en": "65 + | الجنسية / الإجمالي / الاناث: 4,821 SAR in Q3 2026, versus 3,080 (+56.51%) in Q2 2026.",
+   "numbers": {
+    "value": 4821.3517461161,
+    "period": "2026-Q3",
+    "prev_value": 3080.4833453497,
+    "prev_period": "2026-Q2",
+    "prev_diff": 1740.8684007664,
+    "prev_pct": 56.5128327473
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4821.3517461161,
+     "cell": "6-1!R31C9",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 3080.4833453497,
+     "cell": "6-1!R31C9",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "65 + | الجنسية / الإجمالي / الاناث",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-057",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "19-15 | الجنسية / غير السعوديين / الاناث: 1,000 ريال في الربع الثالث 2026، مقابل 1,559 (-35.87%) في الربع الثاني 2026.",
+   "text_en": "19-15 | الجنسية / غير السعوديين / الاناث: 1,000 SAR in Q3 2026, versus 1,559 (-35.87%) in Q2 2026.",
+   "numbers": {
+    "value": 1000.0,
+    "period": "2026-Q3",
+    "prev_value": 1559.2409240924,
+    "prev_period": "2026-Q2",
+    "prev_diff": -559.2409240924,
+    "prev_pct": -35.8662292306
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 1000.0,
+     "cell": "6-1!R21C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1559.2409240924,
+     "cell": "6-1!R21C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "19-15 | الجنسية / غير السعوديين / الاناث",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-058",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "65 + | الجنسية / السعوديين / الذكور: 6,985 ريال في الربع الثالث 2026، مقابل 10,233 (-31.74%) في الربع الثاني 2026.",
+   "text_en": "65 + | الجنسية / السعوديين / الذكور: 6,985 SAR in Q3 2026, versus 10,233 (-31.74%) in Q2 2026.",
+   "numbers": {
+    "value": 6985.4806070826,
+    "period": "2026-Q3",
+    "prev_value": 10233.4995985011,
+    "prev_period": "2026-Q2",
+    "prev_diff": -3248.0189914184,
+    "prev_pct": -31.7390835868
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 6985.4806070826,
+     "cell": "6-1!R31C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 10233.4995985011,
+     "cell": "6-1!R31C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "65 + | الجنسية / السعوديين / الذكور",
+   "table_title": "متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية الخمسية (ريال سعودي) جدول (6-1-2) الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-059",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-2",
+   "sheet": "6-2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تعليم الطفولة المبكرة | الجنسية / السعوديين / الذكور: 5,300 ريال في الربع الثالث 2026، مقابل 4,364 (+21.45%) في الربع الثاني 2026.",
+   "text_en": "تعليم الطفولة المبكرة | الجنسية / السعوديين / الذكور: 5,300 SAR in Q3 2026, versus 4,364 (+21.45%) in Q2 2026.",
+   "numbers": {
+    "value": 5299.6726019529,
+    "period": "2026-Q3",
+    "prev_value": 4363.6889991729,
+    "prev_period": "2026-Q2",
+    "prev_diff": 935.98360278,
+    "prev_pct": 21.4493655015
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 5299.6726019529,
+     "cell": "6-2!R9C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4363.6889991729,
+     "cell": "6-2!R9C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "تعليم الطفولة المبكرة | الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والمستوى التعليمي (ريال سعودي) جدول (6-2) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-060",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-2",
+   "sheet": "6-2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تعليم الطفولة المبكرة | الجنسية / غير السعوديين / الاناث: 1,404 ريال في الربع الثالث 2026، مقابل 1,205 (+16.53%) في الربع الثاني 2026.",
+   "text_en": "تعليم الطفولة المبكرة | الجنسية / غير السعوديين / الاناث: 1,404 SAR in Q3 2026, versus 1,205 (+16.53%) in Q2 2026.",
+   "numbers": {
+    "value": 1403.9570568212,
+    "period": "2026-Q3",
+    "prev_value": 1204.8001352151,
+    "prev_period": "2026-Q2",
+    "prev_diff": 199.1569216061,
+    "prev_pct": 16.5302871227
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 1403.9570568212,
+     "cell": "6-2!R9C6",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 1204.8001352151,
+     "cell": "6-2!R9C6",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "تعليم الطفولة المبكرة | الجنسية / غير السعوديين / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والمستوى التعليمي (ريال سعودي) جدول (6-2) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-061",
+   "headline": false
+  },
+  {
+   "kind": "mover_up",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-2",
+   "sheet": "6-2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "تعليم الطفولة المبكرة | الجنسية / السعوديين / الإجمالي: 4,977 ريال في الربع الثالث 2026، مقابل 4,345 (+14.56%) في الربع الثاني 2026.",
+   "text_en": "تعليم الطفولة المبكرة | الجنسية / السعوديين / الإجمالي: 4,977 SAR in Q3 2026, versus 4,345 (+14.56%) in Q2 2026.",
+   "numbers": {
+    "value": 4977.3437094682,
+    "period": "2026-Q3",
+    "prev_value": 4344.6105329549,
+    "prev_period": "2026-Q2",
+    "prev_diff": 632.7331765133,
+    "prev_pct": 14.5636339947
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 4977.3437094682,
+     "cell": "6-2!R9C4",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 4344.6105329549,
+     "cell": "6-2!R9C4",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "تعليم الطفولة المبكرة | الجنسية / السعوديين / الإجمالي",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والمستوى التعليمي (ريال سعودي) جدول (6-2) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-062",
+   "headline": false
+  },
+  {
+   "kind": "mover_down",
+   "flag": "",
+   "dataset_id": "labor-market-statistics_6-2",
+   "sheet": "6-2",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "دكتوراه | الجنسية / السعوديين / الذكور: 28,395 ريال في الربع الثالث 2026، مقابل 32,094 (-11.53%) في الربع الثاني 2026.",
+   "text_en": "دكتوراه | الجنسية / السعوديين / الذكور: 28,395 SAR in Q3 2026, versus 32,094 (-11.53%) in Q2 2026.",
+   "numbers": {
+    "value": 28394.8684543981,
+    "period": "2026-Q3",
+    "prev_value": 32094.2923130139,
+    "prev_period": "2026-Q2",
+    "prev_diff": -3699.4238586157,
+    "prev_pct": -11.5267344814
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 28394.8684543981,
+     "cell": "6-2!R17C2",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q2",
+     "value": 32094.2923130139,
+     "cell": "6-2!R17C2",
+     "publication_id": "21717806"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "دكتوراه | الجنسية / السعوديين / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر في العمل الرئيسي حسب الجنسية والجنس والمستوى التعليمي (ريال سعودي) جدول (6-2) المستوى التعليمي الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-063",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الاناث: الأعلى بين 7 بنود هو الأفراد في سن العمل الأساسي / 7701.2701650452955 (9,105 ريال) والأدنى هو الشباب / 2893.939793193362 (2,716 ريال) في الربع الثالث 2026.",
+   "text_en": "الجنسية / الإجمالي / الاناث: Highest of 7 items is الأفراد في سن العمل الأساسي / 7701.2701650452955 (9,105 SAR), lowest is الشباب / 2893.939793193362 (2,716 SAR) in Q3 2026.",
+   "numbers": {
+    "items": 7,
+    "highest": 9105.2228101027,
+    "lowest": 2715.7478229297,
+    "period": "2026-Q3"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 9105.2228101027,
+     "cell": "6-1!R11C10",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q3",
+     "value": 2715.7478229297,
+     "cell": "6-1!R8C10",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / الإجمالي / الاناث",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية (ريال سعودي) جدول (6-1-1) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-064",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجنسية / الإجمالي / الذكور: الأعلى بين 7 بنود هو الأفراد في سن العمل الأساسي / 7701.2701650452955 (7,503 ريال) والأدنى هو الشباب / 2893.939793193362 (2,920 ريال) في الربع الثالث 2026.",
+   "text_en": "الجنسية / الإجمالي / الذكور: Highest of 7 items is الأفراد في سن العمل الأساسي / 7701.2701650452955 (7,503 SAR), lowest is الشباب / 2893.939793193362 (2,920 SAR) in Q3 2026.",
+   "numbers": {
+    "items": 7,
+    "highest": 7503.2635590507,
+    "lowest": 2919.7602742981,
+    "period": "2026-Q3"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 7503.2635590507,
+     "cell": "6-1!R11C9",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q3",
+     "value": 2919.7602742981,
+     "cell": "6-1!R8C9",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / الإجمالي / الذكور",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية (ريال سعودي) جدول (6-1-1) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-065",
+   "headline": false
+  },
+  {
+   "kind": "cross_section",
+   "dataset_id": "labor-market-statistics_6-1",
+   "sheet": "6-1",
+   "period": "2026-Q3",
+   "measure_type": "level",
+   "unit": "SAR",
+   "unit_ok": true,
+   "text_ar": "الجنسية / السعوديين / الإجمالي: الأعلى بين 7 بنود هو الأفراد في سن العمل الأساسي / 7701.2701650452955 (14,526 ريال) والأدنى هو الشباب / 2893.939793193362 (5,730 ريال) في الربع الثالث 2026.",
+   "text_en": "الجنسية / السعوديين / الإجمالي: Highest of 7 items is الأفراد في سن العمل الأساسي / 7701.2701650452955 (14,526 SAR), lowest is الشباب / 2893.939793193362 (5,730 SAR) in Q3 2026.",
+   "numbers": {
+    "items": 7,
+    "highest": 14525.6886276204,
+    "lowest": 5729.5917554723,
+    "period": "2026-Q3"
+   },
+   "evidence": [
+    {
+     "period": "2026-Q3",
+     "value": 14525.6886276204,
+     "cell": "6-1!R11C5",
+     "publication_id": "32281582"
+    },
+    {
+     "period": "2026-Q3",
+     "value": 5729.5917554723,
+     "cell": "6-1!R8C5",
+     "publication_id": "32281582"
+    }
+   ],
+   "is_total": false,
+   "source_file_url": "https://www.stats.gov.sa/documents/20117/2435273/Labor+Market+Statistics+Q3+2026+AR+%281%29.xlsx/3fec90e0-4206-6f69-2e0d-e408677fd4eb",
+   "series_label": "الجنسية / السعوديين / الإجمالي",
+   "table_title": "إحصاءات سوق العمل الربع الثالث 2026 متوسط ​​الأجر الشهري للمشتغلين بأجر من العمل الرئيسي حسب الجنسية والجنس والفئة العمرية (ريال سعودي) جدول (6-1-1) الفئات السكانية الفرعية الفئات العمرية الجنسية السعوديين غير السعوديين الإجمالي",
+   "id": "32281582-066",
+   "headline": false
+  }
+ ],
+ "title_ar": "إحصاءات سوق العمل للربع الثالث 2026",
+ "title_en": "Labor Market Statistics- Q3 2026",
+ "release_date": "2026-12-31",
+ "source": "الهيئة العامة للإحصاء / General Authority for Statistics",
+ "method": "Computed from stored data with fixed templates. No language model. Each insight lists the source cells.",
+ "generated_at": "2027-01-01T23:11:50+00:00"
+}

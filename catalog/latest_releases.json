@@ -1,6 +1,150 @@
 {
- "generated_at": "2026-12-28T15:11:19+00:00",
+ "generated_at": "2027-01-01T23:11:50+00:00",
  "releases": [
+  {
+   "publication_id": 32281623,
+   "title_ar": "الإحصاءات السجليَّة لسوق العمل للربع الثالث لعام 2026",
+   "title_en": "Register-based Labour Market Statistics- Q3, 2026",
+   "release_date": "2026-12-31",
+   "domain": "Social Statistics",
+   "reference_period": "2026",
+   "status": "processed"
+  },
+  {
+   "publication_id": 32281582,
+   "title_ar": "إحصاءات سوق العمل للربع الثالث 2026",
+   "title_en": "Labor Market Statistics- Q3 2026",
+   "release_date": "2026-12-31",
+   "domain": "Social Statistics",
+   "reference_period": "2026-Q3",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 32281517,
+   "title_ar": "إحصاءات حسابات المياه 2025",
+   "title_en": "Water Accounts Publication 2025",
+   "release_date": "2026-12-31",
+   "domain": "Environmental and Spatial Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 32281359,
+   "title_ar": "مؤشر ثقة المستهلك للربع الثالث 2026",
+   "title_en": "Consumer Confidence Index – Q3 of 2026",
+   "release_date": "2026-12-31",
+   "domain": "Social Statistics",
+   "reference_period": "2026-Q3",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 32281299,
+   "title_ar": "الاستثمار الأجنبي المباشر للربع الثالث 2026",
+   "title_en": "Foreign Direct Investment, Q3 of 2026",
+   "release_date": "2026-12-31",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-Q3",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 32281247,
+   "title_ar": "نشرة التقديرات السكانية لعام 2026",
+   "title_en": "Population Estimates Publication 2026",
+   "release_date": "2026-12-31",
+   "domain": "Social Statistics",
+   "reference_period": "2026",
+   "status": "new"
+  },
+  {
+   "publication_id": 32281183,
+   "title_ar": "إحصاءات الاقتصاد الرقمي 2025",
+   "title_en": "Digital Economy Statistics 2025",
+   "release_date": "2026-12-31",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 31771033,
+   "title_ar": "إحصاءات المنشآت السياحية للربع الثالث 2026",
+   "title_en": "Tourism Establishments Statistics – Q3 of 2026",
+   "release_date": "2026-12-31",
+   "domain": "Environmental and Spatial Statistics",
+   "reference_period": "2026-Q3",
+   "status": "processed_with_quarantine"
+  },
+  {
+   "publication_id": 28448940,
+   "title_ar": "إحصاءات الرعاية الصحية 2026",
+   "title_en": "Healthcare Statistics 2026",
+   "release_date": "2026-12-31",
+   "domain": "Social Statistics",
+   "reference_period": "2026",
+   "status": "new"
+  },
+  {
+   "publication_id": 28448870,
+   "title_ar": "إحصاءات صحة المرأة والرعاية الإنجابية 2026",
+   "title_en": "Women Health and Reproductive Care Statistics 2026",
+   "release_date": "2026-12-31",
+   "domain": "Social Statistics",
+   "reference_period": "2026",
+   "status": "new"
+  },
+  {
+   "publication_id": 32224871,
+   "title_ar": "إحصاءات الاعمال الهيكلية للأنشطة الخدمية المتخصصة الأخرى 2025",
+   "title_en": "Structural Business Statistics for Other Specialized Service Activities 2025",
+   "release_date": "2026-12-30",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 32224820,
+   "title_ar": "إحصاءات الأعمال الهيكلية للأنشطة الصناعية 2025",
+   "title_en": "Structural Business Statistics for Industrial Activities 2025",
+   "release_date": "2026-12-30",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 32224761,
+   "title_ar": "إحصاءات الأعمال الهيكلية لأنشطة المعلومات والاتصالات 2025",
+   "title_en": "Structural Business Statistics for Information and Communication Activities 2025",
+   "release_date": "2026-12-30",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 32224710,
+   "title_ar": "إحصاءات الأعمال الهيكلية لأنشطة النقل والتخزين 2025",
+   "title_en": "Structural Business Statistics for Transportation & Storage Activities 2025",
+   "release_date": "2026-12-30",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 32224659,
+   "title_ar": "إحصاءات الأعمال الهيكلية لأنشطة تجارة الجملة والتجزئة 2025",
+   "title_en": "Structural Business Statistics for Wholesale and Retail Trade Activities 2025",
+   "release_date": "2026-12-30",
+   "domain": "Economic Statistics",
+   "reference_period": "2025",
+   "status": "new"
+  },
+  {
+   "publication_id": 31906275,
+   "title_ar": "التجارة الدولية في الخدمات للربع الثالث 2026",
+   "title_en": "International Trade in Services, Q3 2026",
+   "release_date": "2026-12-30",
+   "domain": "Economic Statistics",
+   "reference_period": "2026-Q3",
+   "status": "processed"
+  },
   {
    "publication_id": 30314673,
    "title_ar": "نشرة الإحصاءات البيئية 2025",
@@ -126,150 +270,6 @@
    "domain": "Environmental and Spatial Statistics",
    "reference_period": "2025",
    "status": "new"
-  },
-  {
-   "publication_id": 28269349,
-   "title_ar": "مؤشر ثقة الأعمال لشهر نوفمبر 2026",
-   "title_en": "Business Confidence Index for November 2026",
-   "release_date": "2026-12-09",
-   "domain": null,
-   "reference_period": "2026-11",
-   "status": "processed"
-  },
-  {
-   "publication_id": 28267931,
-   "title_ar": "الناتج المحلي الإجمالي للربع الثالث 2026",
-   "title_en": "Gross Domestic Product Q3 of 2026",
-   "release_date": "2026-12-08",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-Q3",
-   "status": "processed"
-  },
-  {
-   "publication_id": 28266122,
-   "title_ar": "نشرة الحسابات القومية السنوية لعام 2025",
-   "title_en": "Annual National Accounts Publication 2025",
-   "release_date": "2026-12-08",
-   "domain": "Economic Statistics",
-   "reference_period": "2025",
-   "status": "new"
-  },
-  {
-   "publication_id": 28265142,
-   "title_ar": "جداول العرض والاستخدام، وجداول المدخلات والمخرجات حسب الأبواب من 2018 - 2024",
-   "title_en": "Supply and Use Tables and Input-Output Tables by Sections (2018-2024)",
-   "release_date": "2026-12-08",
-   "domain": "Economic Statistics",
-   "reference_period": "2018",
-   "status": "new"
-  },
-  {
-   "publication_id": 28265101,
-   "title_ar": "جداول العرض والاستخدام، وجداول المدخلات والمخرجات حسب الأقسام من 2018 - 2024",
-   "title_en": "Supply and Use Tables and Input-Output Tables by Divisions (2018-2024)",
-   "release_date": "2026-12-08",
-   "domain": "Economic Statistics",
-   "reference_period": "2018",
-   "status": "new"
-  },
-  {
-   "publication_id": 28254126,
-   "title_ar": "إحصاءات منظمات القطاع غير الربحي 2025",
-   "title_en": "Non-Profit Organization Statistics 2025",
-   "release_date": "2026-12-03",
-   "domain": "Economic Statistics",
-   "reference_period": "2025",
-   "status": "new"
-  },
-  {
-   "publication_id": 28236288,
-   "title_ar": "إحصاءات ديموغرافية الأعمال 2025",
-   "title_en": "Business Demography Statistics 2025",
-   "release_date": "2026-11-30",
-   "domain": "Economic Statistics",
-   "reference_period": "2025",
-   "status": "new"
-  },
-  {
-   "publication_id": 28236238,
-   "title_ar": "إحصاءات تجارة الجملة والتجزئة للربع الثالث 2026",
-   "title_en": "Wholesale and Retail Trade Statistics, Q3 of 2026",
-   "release_date": "2026-11-30",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-Q3",
-   "status": "processed"
-  },
-  {
-   "publication_id": 28234785,
-   "title_ar": "إحصاءات العمرة للربع الثاني 2026",
-   "title_en": "Umrah Statistics Q2 2026",
-   "release_date": "2026-11-29",
-   "domain": "Environmental and Spatial Statistics",
-   "reference_period": "2026-Q2",
-   "status": "processed"
-  },
-  {
-   "publication_id": 28173775,
-   "title_ar": "التجارة الدولية السلعية غير البترولية للمملكة العربية السعودية لشهر أكتوبر 2026",
-   "title_en": "Non oil International trade in goods for Saudi Arabia in October 2026",
-   "release_date": "2026-11-25",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-10",
-   "status": "processed"
-  },
-  {
-   "publication_id": 28173735,
-   "title_ar": "التجارة الدولية في السلع سبتمبر 2026",
-   "title_en": "International Trade in Goods, September 2026",
-   "release_date": "2026-11-25",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-09",
-   "status": "processed"
-  },
-  {
-   "publication_id": 28143661,
-   "title_ar": "إحصاءات الطاقة الكهربائية 2025",
-   "title_en": "Electrical Energy Statistics 2025",
-   "release_date": "2026-11-24",
-   "domain": "Environmental and Spatial Statistics",
-   "reference_period": "2025",
-   "status": "new"
-  },
-  {
-   "publication_id": 28114598,
-   "title_ar": "الرقم القياسي لتكاليف البناء لشهر أكتوبر 2026",
-   "title_en": "Construction Cost Index for October 2026",
-   "release_date": "2026-11-23",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-10",
-   "status": "new"
-  },
-  {
-   "publication_id": 28086788,
-   "title_ar": "الإحصاءات الزراعية 2025",
-   "title_en": "Agricultural Statistics 2025",
-   "release_date": "2026-11-22",
-   "domain": "Environmental and Spatial Statistics",
-   "reference_period": "2025",
-   "status": "new"
-  },
-  {
-   "publication_id": 28086726,
-   "title_ar": "إحصاءات مؤشرات الأعمال قصيرة المدى لشهر سبتمبر 2026",
-   "title_en": "Short-Term Business Indicators Statistics- September 2026",
-   "release_date": "2026-11-22",
-   "domain": "Economic Statistics",
-   "reference_period": "2026-09",
-   "status": "new"
-  },
-  {
-   "publication_id": 27913882,
-   "title_ar": "إحصاءات البحث والتطوير 2025",
-   "title_en": "Research and Development Statistics 2025",
-   "release_date": "2026-11-16",
-   "domain": "Economic Statistics",
-   "reference_period": "2025",
-   "status": "out_of_scope"
   }
  ]
 }

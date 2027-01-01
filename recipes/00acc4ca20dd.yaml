@@ -1,0 +1,27 @@
+fingerprint: 00acc4ca20dd
+status: pending_review
+first_seen:
+  publication_id: 32281582
+  sheet: 2-9
+  release_date: '2026-12-31'
+label_roles:
+- label_ar
+- code
+header_level_types:
+- ar
+- ar
+- ar
+- ar
+value_columns: 18
+measure_types:
+- distribution
+units:
+- percent
+scales:
+- 1
+period_sources:
+- sheet_title
+title_sample: 'إحصاءات سوق العمل الربع الثالث 2026 التوزيع النسبي للمتعطلين بحسب الجنسية
+  و الجنس و خبرة العمل السابق - سلسلة زمنية (%) '
+validation_on_first_run: pass
+notes: []
